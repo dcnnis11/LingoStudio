@@ -1,0 +1,152 @@
+{
+  "id": 7,
+  "language_code": "ru",
+  "slug": "zeit-vergangenheit-aspekt",
+  "title_de": "Zeit, Vergangenheit & Verbalaspekt",
+  "title_ru": "Вре́мя, проше́дшее вре́мя и вид глаго́ла",
+  "level": "A2–B1",
+  "summary_de": "Modul 7 bildet das grammatische Kernstück der russischen Verbalsyntax auf dem Niveau A2–B1. Ausgehend von der Bildung des Präteritums (-л/-ла/-ло/-ли) einschließlich der konsonantischen und beweglichen Ausnahmen (шёл, мог, нёс, рос, у́мер) und der Betonungssprünge erschließen Sie das Herzstück des russischen Verbsystems: den Verbalaspekt (вид глаго́ла). Sie lernen, den unvollendeten (НСВ) und den vollendeten Aspekt (СВ) in Vergangenheit und Zukunft präzise zu unterscheiden, Aspektpaare systematisch über Präfixe, Sekundärimperfektiva (-ыва-/-ива-), Stammwechsel und Suppletivformen zu bilden und die feine Semantik der Negation (не + НСВ vs. не + СВ) zu meistern. Eingebettet sind diese Strukturen in lebendige Biografien, Alltagsplanung sowie vier prägende Epochen der russischen Geschichte.",
+  "learning_goals": [
+    "Die Formen des Präteritums (-л/-ла/-ло/-ли) samt Ausnahmen (шёл, мог, нёс, рос, у́мер) und beweglichen Betonungsmustern (была́, дала́, на́чал/начала́, про́жил/прожила́) sicher bilden und beim Erzählen über Lebensläufe anwenden.",
+    "Die Grundopposition zwischen unvollendetem Aspekt (НСВ: Prozess, Dauer, Wiederholung, Faktizität) und vollendetem Aspekt (СВ: Ergebnis, Einzelhandlung, Handlungsfolge) anhand von Signalwörtern und Kontexten fehlerfrei treffen.",
+    "Aspektpaare systematisch nach ihren vier Bildungsmechanismen — reine Präfigierung, sekundäre Imperfektivierung (-ыва-/-ива-, -а-/-я-), Stamm-/Betonungswechsel und Suppletivpaare (говори́ть/сказа́ть, брать/взять, класть/положи́ть) — erkennen und korrekt einsetzen.",
+    "Das zusammengesetzte Futur (бу́ду + Infinitiv НСВ) vom einfachen Futur (konjugierter Stamm СВ) sicher abgrenzen und die Negation mit beiden Aspekten (nicht gewollt/nicht üblich vs. noch nicht geschafft/nicht zustande gekommen) nuanciert verwenden.",
+    "Historische und biografische Texte über vier Schlüsselmomente der russischen Geschichte (Kiewer Rus, Peter der Große, Literatur des 19. Jahrhunderts, Raumfahrt) mit sicheren Zeitkonnektoren verstehen und sprachlich analysieren."
+  ],
+  "lesson_ids": [
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "reading_essay": {
+    "id": "ru_m07_essay",
+    "title_de": "Vier Kapitel russischer Geschichte: Kiewer Rus, Peter der Große, Literatur und Raumfahrt",
+    "title_ru": "Четы́ре главы́ ру́сской исто́рии: Ки́евская Русь, Пётр Пе́рвый, литерату́ра и ко́смос",
+    "theme": "Vier Kapitel russischer Geschichte: Kiewer Rus, Peter der Große, Literatur und Raumfahrt",
+    "text_ru": "Исто́рию Росси́и ча́сто де́лят на не́сколько я́рких эпо́х, ка́ждая из кото́рых оста́вила глубо́кий след в культу́ре и языке́. Пе́рвая глава́ начала́сь в Ки́евской Руси́. В девятсо́т во́семьдесят восьмо́м году́ князь Влади́мир при́нял христиа́нство из Византи́и. По́сле э́того в стране́ акти́вно развива́лись пи́сьменность, и́конопись и архитекту́ра, а мона́хи на́чали вести́ пе́рвые ле́тописи. Эти дре́вние те́ксты до сих пор помога́ют исто́рикам понима́ть, как жи́ли лю́ди ты́сячу лет наза́д.\n\nВтора́я эпо́ха неразры́вно свя́зана с и́менем царя́ Петра́ Пе́рвого. В на́чале восемна́дцатого ве́ка он провёл масштабные рефо́рмы, постро́ил флот и в ты́сяча семьсо́т тре́тьем году́ основа́л Санкт-Петербу́рг на берега́х Невы́. По слова́м кла́ссиков, Пётр «проруби́л окно́ в Евро́пу»: в ру́сский язы́к вошло́ мно́го но́вых терми́нов, откры́лась Акаде́мия нау́к, измени́лась систе́ма образова́ния и быт горожа́н.\n\nДевятна́дцатый век стал золоты́м ве́ком ру́сской литерату́ры. Алекса́ндр Пу́шкин, Лев Толсто́й, Фёдор Достое́вский и Анто́н Че́хов созда́ли произведе́ния, кото́рые бы́стро вы́шли за преде́лы страны́. Пока́ чита́тели в Евро́пе открыва́ли для себя́ «Войну́ и мир», в само́й Росси́и литерату́ра формирова́ла представле́ния о со́вести, до́лге и челове́ческой судьбе́.\n\nЧетвёртая глава́ откры́лась в двадца́том ве́ке, когда́ челове́чество шагну́ло в ко́смос. Двена́дцатого апре́ля ты́сяча девятьсо́т шестьдеся́т пе́рвого го́да Ю́рий Гага́рин соверши́л пе́рвый в исто́рии полёт вокру́г Земли́ и благополу́чно верну́лся домо́й. Его́ коро́ткое «Пое́хали!» навсегда́ вошло́ в па́мять наро́да. Так че́рез ве́ки ру́сская исто́рия соедини́ла дре́вние тради́ции, сме́лые рефо́рмы, вели́кое сло́во и мечту́ о звёздах.",
+    "translation_de": "Die Geschichte Russlands wird oft in mehrere markante Epochen unterteilt, von denen jede tiefe Spuren in Kultur und Sprache hinterlassen hat. Das erste Kapitel begann in der Kiewer Rus. Im Jahr 988 nahm Fürst Wladimir das Christentum aus Byzanz an. Danach entwickelten sich im Land aktiv Schriftlichkeit, Ikonenmalerei und Architektur, und Mönche begannen, die ersten Chroniken zu führen. Diese alten Texte helfen Historikern bis heute zu verstehen, wie die Menschen vor tausend Jahren lebten.\n\nDie zweite Epoche ist untrennbar mit dem Namen von Zar Peter dem Großen verbunden. Zu Beginn des 18. Jahrhunderts führte er umfassende Reformen durch, baute eine Flotte auf und gründete im Jahr 1703 Sankt Petersburg an den Ufern der Newa. Nach den Worten der Klassiker „schlug Peter ein Fenster nach Europa auf“: Zahlreiche neue Fachbegriffe gelangten in die russische Sprache, die Akademie der Wissenschaften wurde eröffnet, das Bildungssystem und der Alltag der Stadtbewohner veränderten sich.\n\nDas 19. Jahrhundert wurde zum Goldenen Zeitalter der russischen Literatur. Alexander Puschkin, Lew Tolstoi, Fjodor Dostojewski und Anton Tschechow schufen Werke, die rasch über die Grenzen des Landes hinausgelangten. Während Leser in Europa „Krieg und Frieden“ für sich entdeckten, prägte die Literatur in Russland selbst die Vorstellungen von Gewissen, Pflicht und menschlichem Schicksal.\n\nDas vierte Kapitel öffnete sich im 20. Jahrhundert, als die Menschheit in den Weltraum vorstieß. Am 12. April 1961 unternahm Juri Gagarin den ersten Flug der Geschichte um die Erde und kehrte wohlbehalten heim. Sein kurzes „Пое́хали!“ („Los geht’s!“) ging für immer in das Gedächtnis des Volkes ein. So verband die russische Geschichte über die Jahrhunderte hinweg alte Traditionen, kühne Reformen, das große Wort und den Traum von den Sternen.",
+    "cultural_context_de": "Dieser Essay führt bewusst die beiden Pole des russischen Verbalaspekts in echter historischer Prosa zusammen: vollendete Verben (оста́вила, начала́сь, при́нял, провёл, постро́ил, основа́л, откры́лась, созда́ли, соверши́л, верну́лся) markieren punktuelle Wendepunkte und die Abfolge großer Ereignisse; unvollendete Verben (де́лят, развива́лись, жи́ли, открыва́ли, формирова́ла) zeichnen dagegen länger anhaltende Prozesse, Epochenstimmungen und parallele Abläufe.\n\nAuch kulturgeschichtlich bilden diese vier Stationen den zentralen Referenzrahmen im russischsprachigen Bildungsgedächtnis: Die Christianisierung von 988 (Креще́ние Руси́) begründete über das Kirchenslawische die gemeinsame Schrifttradition; Peters Reformen ab 1700 führten zur bis heute spürbaren Schicht westeuropäischer Lehnwörter im Russischen; die Literatur des 19. Jahrhunderts galt über Generationen hinweg als moralische Ersatzinstanz der Gesellschaft; und Gagarins Flug 1961 wird in Russland bis heute jährlich am 12. April als День космона́втики (Tag der Kosmonautik) gefeiert.",
+    "glossary": [
+      {
+        "word": "глава́",
+        "plain": "глава",
+        "german": "Kapitel; Oberhaupt",
+        "note": "f., Gen. главы́, Pl. гла́вы"
+      },
+      {
+        "word": "эпо́ха",
+        "plain": "эпоха",
+        "german": "Epoche, Zeitalter",
+        "note": "f., Gen. эпо́хи, Pl. эпо́хи"
+      },
+      {
+        "word": "князь",
+        "plain": "князь",
+        "german": "Fürst",
+        "note": "m., belebt, Gen. кня́зя, Pl. князья́"
+      },
+      {
+        "word": "христиа́нство",
+        "plain": "христианство",
+        "german": "Christentum",
+        "note": "n., nur Sg., Gen. христиа́нства"
+      },
+      {
+        "word": "ле́топись",
+        "plain": "летопись",
+        "german": "Chronik, Annalen",
+        "note": "f., Gen. ле́тописи, Pl. ле́тописи"
+      },
+      {
+        "word": "пи́сьменность",
+        "plain": "письменность",
+        "german": "Schriftlichkeit, Schrifttum",
+        "note": "f., nur Sg., Gen. пи́сьменности"
+      },
+      {
+        "word": "неразры́вно",
+        "plain": "неразрывно",
+        "german": "untrennbar, unauflöslich",
+        "note": "Adv. (oft: неразры́вно свя́зан с + Instr.)"
+      },
+      {
+        "word": "проруби́ть",
+        "plain": "прорубить",
+        "german": "durchschlagen, aufhauen",
+        "note": "pf. (impf. проруба́ть); Wendung: проруби́ть окно́ в Евро́пу"
+      },
+      {
+        "word": "произведе́ние",
+        "plain": "произведение",
+        "german": "Werk (Literatur, Kunst, Musik)",
+        "note": "n., Gen. произведе́ния, Pl. произведе́ния"
+      },
+      {
+        "word": "со́весть",
+        "plain": "совесть",
+        "german": "Gewissen",
+        "note": "f., nur Sg., Gen. со́вести"
+      },
+      {
+        "word": "полёт",
+        "plain": "полёт",
+        "german": "Flug",
+        "note": "m., Gen. полёта, Pl. полёты (ё ohne Akzent)"
+      },
+      {
+        "word": "благополу́чно",
+        "plain": "благополучно",
+        "german": "wohlbehalten, glücklich, erfolgreich",
+        "note": "Adv."
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question_de": "Welche kulturelle Folge hatte die Annahme des Christentums durch Fürst Wladimir im Jahr 988 laut dem ersten Absatz?",
+        "options": [
+          "Schriftlichkeit, Ikonenmalerei und Architektur entwickelten sich aktiv, und Mönche begannen, Chroniken zu führen.",
+          "Die russische Sprache übernahm sofort eine große Zahl westeuropäischer Begriffe aus dem Flottenbau.",
+          "Die Akademie der Wissenschaften wurde auf den Ufern der Newa gegründet.",
+          "Die ersten Übersetzungen russischer Romane des 19. Jahrhunderts wurden nach Europa verschickt."
+        ],
+        "correct_index": 0,
+        "explanation_de": "Im ersten Absatz heißt es: «По́сле э́того в стране́ акти́вно развива́лись пи́сьменность, и́конопись и архитекту́ра, а мона́хи на́чали вести́ пе́рвые ле́тописи.»"
+      },
+      {
+        "question_de": "Was beschreibt die Redewendung «проруби́л окно́ в Евро́пу» im Abschnitt über Peter den Großen?",
+        "options": [
+          "Seine Reise zu den Mönchen von Byzanz.",
+          "Seine Öffnung Russlands nach Westen durch Reformen, neue Begriffe, Wissenschaft und Bildung.",
+          "Die Gründung der ersten Raumfahrtstation an der Newa.",
+          "Den Bau von Holzbrücken zwischen Kiew und Sankt Petersburg."
+        ],
+        "correct_index": 1,
+        "explanation_de": "Unmittelbar nach der Wendung erläutert der Text die Folgen: zahlreiche neue Begriffe im Russischen, die Eröffnung der Akademie der Wissenschaften sowie der Wandel von Bildung und städtischem Alltag."
+      },
+      {
+        "question_de": "Warum steht im Satz «Пока́ чита́тели в Евро́пе открыва́ли для себя́ „Войну́ и мир“, литерату́ра формирова́ла…» der unvollendete Aspekt?",
+        "options": [
+          "Weil beide Handlungen sich gegenseitig ausschließen.",
+          "Weil beide Handlungen in der Vergangenheit noch nicht begonnen hatten.",
+          "Weil zwei parallel und über längere Zeit ablaufende historische Prozesse dargestellt werden.",
+          "Weil es sich um ein einmaliges, plötzlich abgeschlossenes Ereignis an einem einzigen Tag handelt."
+        ],
+        "correct_index": 2,
+        "explanation_de": "Die Konjunktion пока́ („während“) verknüpft hier zwei gleichzeitige, andauernde Prozesse (открыва́ли / формирова́ла) — ein klassischer Anwendungsfall des unvollendeten Aspekts (НСВ)."
+      },
+      {
+        "question_de": "Welcher historische Ausruf Gagarins vom 12. April 1961 ging nach dem Text in das Gedächtnis des Volkes ein?",
+        "options": [
+          "«Здра́вствуйте!»",
+          "«Спаси́бо!»",
+          "«Начнём!»",
+          "«Пое́хали!»"
+        ],
+        "correct_index": 3,
+        "explanation_de": "Der letzte Absatz zitiert wörtlich: «Его́ коро́ткое „Пое́хали!“ навсегда́ вошло́ в па́мять наро́да.»"
+      }
+    ]
+  }
+}

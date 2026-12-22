@@ -1,0 +1,1383 @@
+{
+  "id": 22,
+  "module_id": 5,
+  "language_code": "ru",
+  "title_de": "Modalausdrücke (мо́жно, нельзя́, на́до, до́лжен) & Ratschläge",
+  "title_ru": "Мода́льные слова́ и сове́ты",
+  "subtitle_de": "Erlaubnis, Verbot und Pflicht mit Dativ, der Kontrast ну́жен vs. на́до sowie до́лжен und höfliche Ratschläge",
+  "level": "A2",
+  "estimated_minutes": 35,
+  "xp_reward": 150,
+  "summary_de": "Im Russischen gibt es nur wenige klassische Modalverben wie мочь — Erlaubnis, Verbot, Notwendigkeit und Empfehlungen werden überwiegend mit unpersönlichen Modalwörtern (мо́жно, нельзя́, на́до, ну́жно, пора́, сто́ит) und Kurzform-Adjektiven (ну́жен, до́лжен) ausgedrückt. In dieser Lektion beherrschen Sie das Zusammenspiel aus Dativ- und Nominativkonstruktionen, grenzen ну́жен (etwas brauchen) präzise von на́до (etwas tun müssen) ab und üben das Formulieren von Regeln und höflichen Ratschlägen im Alltag.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Unpersönliche Modalwörter mit Dativ (+ Infinitiv)",
+      "body_md": "Für Regeln, Erlaubnis, Verbot und innere wie äußere Notwendigkeit nutzt das Russische das bewährte Schema **`(Person im Dativ) + Modalwort + Infinitiv`**:\n\n| Modalwort | Bedeutung | Besonderheit / Beispiel |\n|---|---|---|\n| **мо́жно** | man darf / kann; es ist möglich | Здесь **мо́жно** фотографи́ровать? — Да, **мо́жно**. |\n| **нельзя́** | man darf nicht / verboten; es ist unmöglich | В музе́е **нельзя́** тро́гать экспона́ты. *(immer mit Inf. impf. bei Verboten!)* |\n| **на́до** | muss, man muss *(alltagssprachlicher)* | **Мне на́до** купи́ть биле́т на по́езд. |\n| **ну́жно** | muss, es ist nötig *(neutraler/sachlicher)* | **Нам ну́жно** успе́ть на самолёт. |\n| **необходи́мо** | es ist unbedingt erforderlich *(formell)* | **Вам необходи́мо** подпи́сать догово́р. |\n| **пора́** | es ist höchste Zeit | **Нам пора́** идти́ домо́й! |\n| **сто́ит / не сто́ит** | es lohnt sich / es lohnt sich nicht | **Тебе́ сто́ит** посмотре́ть э́тот фильм. |\n\nIn **Vergangenheit** und **Zukunft** treten die neutralen Formen **`бы́ло`** bzw. **`бу́дет`** hinzu: *Мне **на́до бы́ло** рабо́тать.* (Ich musste arbeiten.) / *Нам **нельзя́ бу́дет** опа́здывать.* (Wir werden nicht zu spät kommen dürfen.)",
+      "examples": [
+        {
+          "ru": "Извини́те, здесь мо́жно откры́ть окно́? — Коне́чно, в кабине́те ду́шно.",
+          "de": "Entschuldigen Sie, darf man hier das Fenster öffnen? — Natürlich, im Raum ist es stickig.",
+          "note_de": "мо́жно + pf. Infinitiv für einmalige Bitte",
+          "voice": "female"
+        },
+        {
+          "ru": "В библиоте́ке нельзя́ разгова́ривать гро́мко и кури́ть.",
+          "de": "In der Bibliothek darf man nicht laut reden und nicht rauchen.",
+          "note_de": "нельзя́ + impf. Infinitiv für generelle Verbote",
+          "voice": "male"
+        },
+        {
+          "ru": "Уже́ де́сять часо́в, мне пора́ идти́ на вокза́л.",
+          "de": "Es ist schon zehn Uhr, es ist Zeit für mich, zum Bahnhof zu gehen.",
+          "note_de": "пора́ + Dativ + Infinitiv",
+          "voice": "female"
+        },
+        {
+          "ru": "Тебе́ не сто́ит пережива́ть из-за э́того экза́мена.",
+          "de": "Es lohnt sich für dich nicht, dich wegen dieser Prüfung zu sorgen.",
+          "note_de": "не сто́ит als sanfter Ratschlag",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Kontrast: ну́жен (brauchen) vs. на́до (tun müssen)",
+      "body_md": "Deutschsprachige Lernende verwechseln häufig **`ну́жен`** und **`на́до`**. Dabei ist die Abgrenzung glasklar — sie hängt davon ab, ob ein **Substantiv** oder ein **Verb (Infinitiv)** folgt:\n\n| Kriterium | **ну́жен / нужна́ / ну́жно / нужны́** | **на́до** *(bzw. unpers. ну́жно)* |\n|---|---|---|\n| **Folgewort** | **Substantiv / Pronomen im Nominativ!** | **Verb im Infinitiv!** |\n| **Bedeutung** | „jemand **braucht etwas / jemanden**“ | „jemand **muss etwas tun**“ |\n| **Person** | **Dativ** (*мне, тебе́, ему́…*) | **Dativ** (*мне, тебе́, ему́…*) |\n| **Kongruenz** | richtet sich nach Genus & Numerus des **Substantivs** | **unveränderlich** |\n| **Vergangenheit** | **был ну́жен / была́ нужна́ / бы́ло ну́жно / бы́ли нужны́** | **на́до бы́ло** (+ Inf.) |\n\n**Merke:** Bei *ну́жен* ist die gebrauchte Sache das **Subjekt** im Nominativ:\n- *Мне **ну́жен** па́спорт.* (m. Sg.) — Ich brauche einen Reisepass.\n- *Мне **нужна́** спра́вка.* (f. Sg.) — Ich brauche eine Bescheinigung.\n- *Мне **ну́жно** вре́мя.* (n. Sg.) — Ich brauche Zeit.\n- *Мне **нужны́** де́ньги.* (Pl.) — Ich brauche Geld.\n- *Мне **на́до** позвони́ть.* (Inf.!) — Ich muss anrufen. *(Alltag: auch «мне ну́жно позвони́ть»)*",
+      "examples": [
+        {
+          "ru": "Для офо́рмления ви́зы мне нужна́ фотогра́фия и ну́жен па́спорт.",
+          "de": "Für die Beantragung des Visums brauche ich ein Foto und einen Reisepass.",
+          "note_de": "нужна́ (f. Sg.) vs. ну́жен (m. Sg.)!",
+          "voice": "female"
+        },
+        {
+          "ru": "Тебе́ не на́до плати́ть за биле́т — он уже́ опла́чен.",
+          "de": "Du musst das Ticket nicht bezahlen — es ist schon bezahlt.",
+          "note_de": "на́до + Infinitiv (unveränderlich)",
+          "voice": "male"
+        },
+        {
+          "ru": "Вчера́ нам бы́ли нужны́ все докуме́нты к четырём часа́м.",
+          "de": "Gestern brauchten wir alle Dokumente bis vier Uhr.",
+          "note_de": "Plural Vergangenheit: бы́ли нужны́",
+          "voice": "female"
+        },
+        {
+          "ru": "Нам на́до вы́йти ра́ньше, потому́ что в це́нтре про́бки.",
+          "de": "Wir müssen früher losgehen, weil im Zentrum Stau ist.",
+          "note_de": "на́до + вы́йти (Inf.)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Persönliche Pflicht (до́лжен) & Ratschläge formulieren",
+      "body_md": "Im Gegensatz zu *на́до / ну́жно* (Dativ!) ist **`до́лжен`** ein persönliches Kurzform-Adjektiv — das Subjekt steht im **Nominativ**:\n\n| Subjekt (Nom.) | Präsens | Vergangenheit | Zukunft |\n|---|---|---|---|\n| он / **я** (m.) / **ты** (m.) | **до́лжен** | **до́лжен был** | **до́лжен бу́дет / бу́ду** |\n| она́ / **я** (f.) / **ты** (f.) | **должна́** | **должна́ была́** | **должна́ бу́дет / бу́ду** |\n| оно́ | **должно́** | **должно́ бы́ло** | **должно́ бу́дет** |\n| мы / вы / они́ | **должны́** | **должны́ бы́ли** | **должны́ бу́дут / бу́дем** |\n\n**Wichtige Nuance:** *на́до / ну́жно* drückt eher eine allgemeine oder situative Notwendigkeit aus; **`до́лжен`** betont eine **persönliche Pflicht, Verantwortung oder Erwartung** (*Ich schulde es / Es ist meine Pflicht*).\n\n**Ratschläge höflich abstufen:**\n- Direkt: *Тебе́ на́до отдохну́ть.* / *Сходи́ к врачу́.*\n- Freundlich: *Я сове́тую тебе́ отдохну́ть.* / *Тебе́ сто́ит попро́бовать.*\n- Sehr höflich: *Я бы посове́товал(а) вам прове́рить расписа́ние.* / *Лу́чше позвони́ть зара́нее.*",
+      "examples": [
+        {
+          "ru": "Ка́ждый води́тель до́лжен соблюда́ть пра́вила доро́жного движе́ния.",
+          "de": "Jeder Fahrer muss die Verkehrsregeln einhalten.",
+          "note_de": "Subjekt im Nom. → до́лжен",
+          "voice": "male"
+        },
+        {
+          "ru": "Она́ должна́ была́ сда́ть отчёт ещё вчера́.",
+          "de": "Sie hätte den Bericht schon gestern abgeben müssen.",
+          "note_de": "должна́ была́ (f. Verg.)",
+          "voice": "female"
+        },
+        {
+          "ru": "Я сове́тую тебе́ зара́нее заброни́ровать сто́лик.",
+          "de": "Ich rate dir, den Tisch im Voraus zu reservieren.",
+          "note_de": "сове́товать кому́? (Dat.) + Inf.",
+          "voice": "male"
+        },
+        {
+          "ru": "Мы не должны́ опа́здывать на де́ловую встре́чу.",
+          "de": "Wir dürfen zu einem Geschäftstermin nicht zu spät kommen.",
+          "note_de": "не должны́ = Verbot/Pflicht",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Dativ vs. Nominativ: на́до/ну́жно vs. до́лжен!",
+      "body_md": "Merken Sie sich die beiden Satzbau-Welten:\n- **Dativ-Welt:** *Мне **на́до** идти́.* / *Тебе́ **мо́жно** войти́.* / *Ей **нужна́** по́мощь.*\n- **Nominativ-Welt:** *Я **до́лжен** идти́.* / *Она́ **должна́** позвони́ть.* / *Они́ **должны́** подожда́ть.*\n\nMischen Sie niemals *мне до́лжен* oder *я на́до*!"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Нельзя́ vs. не на́до: Ein gewaltiger Bedeutungsunterschied!",
+      "body_md": "- **`нельзя́`** = **Verbot** (*du darfst nicht!*): *Здесь нельзя́ паркова́ться.* (Parkverbot!)\n- **`не на́до` / `не ну́жно`** = **keine Notwendigkeit** (*du brauchst nicht / mach dir keine Mühe*): *Не на́до покупа́ть хлеб, он уже́ есть.* (Du brauchst kein Brot zu kaufen.)\n\nEbenso: **`мо́жно`** kann als Frage auch „Darf ich…?“ heißen: *Мо́жно войти́?* (Darf man eintreten?)"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "ну́жен + Nomen vs. на́до + Verb",
+      "body_md": "Stellen Sie sich eine ganz einfache Prüffrage:\n- Folgt ein **Ding oder eine Person**? → **`ну́жен / нужна́ / ну́жно / нужны́`** (*Мне **нужна́** кни́га.*)\n- Folgt ein **Tun (Infinitiv)**? → **`на́до`** oder **`ну́жно`** (*Мне **на́до** чита́ть.*)\n\nAchtung: *«Мне **ну́жно** вре́мя»* sieht aus wie ein Adverb, ist aber die **neutrale Kurzform von ну́жен**, weil *вре́мя* ein Neutrum ist!"
+    },
+    {
+      "kind": "kultur",
+      "title_de": "„Страна́ сове́тов“: Die Kultur des guten Ratschlags",
+      "body_md": "In Russland gibt man einander — und manchmal sogar Fremden im Park oder Bus — auffallend offen praktische Ratschläge (*сове́ты*): *«Вам лу́чше оде́ться тепле́е»* oder *«Попро́буйте э́тот чай»*. Im Scherz nennt man das ein Erbe der *страна́ сове́тов* (Wortspiel: Sowjetunion = „Land der Räte / Ratschläge“). Solche Hinweise sind fast nie belehrend gemeint, sondern Ausdruck von Anteilnahme."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Regeln im öffentlichen Raum: Von «Запрещено́!» bis zu höflichen Bitten",
+    "body_md": "Auf Schildern, in der Metro und in Behörden begegnet man in Russland sehr direkten unpersönlichen Verboten: *«Кури́ть запрещено́!»* (Rauchen verboten!), *«Вход воспрещён!»* (Eintritt verboten!), *«Не прислоня́ться!»* (Nicht anlehnen — klassischer Aufdruck in der Moskauer Metro!). In der direkten Kommunikation unter Kollegen oder mit Kunden bevorzugt man jedoch zunehmend weichere Formulierungen: Statt eines harten *«Вы должны́»* nutzt man häufig *«Не могли́ бы вы…?»* (Könnten Sie bitte…?), *«Лу́чше сде́лать так»* (Es ist besser, es so zu machen) oder *«Не сто́ит спеши́ть»* (Man sollte es nicht überstürzen). Das kurze *«Мо́жно?»* ist übrigens im Alltag universell einsetzbar — an der Bürotür, am freien Stuhl im Café oder beim Vorbeigehen in einer engen Straßenbahn."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l22_v01",
+      "word": "мо́жно",
+      "plain": "можно",
+      "transliteration": "mozhno",
+      "german": "man darf / kann; es ist möglich",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "unpersönliches Modalwort + Infinitiv"
+      },
+      "example_ru": "Мо́жно зада́ть вам оди́н вопро́с?",
+      "example_de": "Darf ich Ihnen eine Frage stellen?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v02",
+      "word": "нельзя́",
+      "plain": "нельзя",
+      "transliteration": "nel'zya",
+      "german": "man darf nicht, verboten; unmöglich",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "für Verbote mit impf. Infinitiv"
+      },
+      "example_ru": "За рулём нельзя́ по́льзоваться телефо́ном.",
+      "example_de": "Am Steuer darf man kein Telefon benutzen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v03",
+      "word": "на́до",
+      "plain": "надо",
+      "transliteration": "nado",
+      "german": "müssen, man muss (mit Infinitiv)",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "unveränderlich; Verg. на́до бы́ло, Zuk. на́до бу́дет"
+      },
+      "example_ru": "Нам на́до купи́ть биле́ты зара́нее.",
+      "example_de": "Wir müssen die Fahrkarten im Voraus kaufen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v04",
+      "word": "ну́жно",
+      "plain": "нужно",
+      "transliteration": "nuzhno",
+      "german": "nötig, man muss (sachlich)",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "unpers. + Inf. oder n. Kurzform von ну́жен"
+      },
+      "example_ru": "Вам ну́жно отдохну́ть по́сле доро́ги.",
+      "example_de": "Sie müssen sich nach der Reise ausruhen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v05",
+      "word": "ну́жен",
+      "plain": "нужен",
+      "transliteration": "nuzhen",
+      "german": "gebraucht, nötig (m.; f. нужна́, n. ну́жно, pl. нужны́)",
+      "pos": "adjective",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "Kurzform: Person im Dat., Sache im Nom."
+      },
+      "example_ru": "Мне сро́чно ну́жен но́вый слова́рь.",
+      "example_de": "Ich brauche dringend ein neues Wörterbuch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v06",
+      "word": "до́лжен",
+      "plain": "должен",
+      "transliteration": "dolzhen",
+      "german": "müssen, verpflichtet sein (f. должна́, n. должно́, pl. должны́)",
+      "pos": "adjective",
+      "grammar": {
+        "cases": [
+          "Nom."
+        ],
+        "notes": "Kurzform mit Subjekt im Nominativ!"
+      },
+      "example_ru": "Ты до́лжен обяза́тельно позвони́ть роди́телям.",
+      "example_de": "Du musst unbedingt deine Eltern anrufen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v07",
+      "word": "необходи́мо",
+      "plain": "необходимо",
+      "transliteration": "neobkhodimo",
+      "german": "unbedingt notwendig, erforderlich",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "formeller als на́до / ну́жно"
+      },
+      "example_ru": "Для рабо́ты необходи́мо зна́ние англи́йского языка́.",
+      "example_de": "Für die Arbeit sind Englischkenntnisse erforderlich.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v08",
+      "word": "пора́",
+      "plain": "пора",
+      "transliteration": "pora",
+      "german": "es ist Zeit (zu)",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "mit Dativ + Infinitiv: нам пора́ идти́"
+      },
+      "example_ru": "Уже́ по́здно, де́тям пора́ спать.",
+      "example_de": "Es ist schon spät, für die Kinder ist es Zeit zu schlafen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v09",
+      "word": "сто́ит",
+      "plain": "стоит",
+      "transliteration": "stoit",
+      "german": "es lohnt sich, es empfiehlt sich",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "-",
+        "conjugation": "II",
+        "form_1sg": "-",
+        "form_3pl": "сто́ят",
+        "case_government": "кому́? (Dat.) + Inf."
+      },
+      "example_ru": "Тебе́ сто́ит посети́ть Третьяко́вскую галере́ю.",
+      "example_de": "Es lohnt sich für dich, die Tretjakow-Galerie zu besuchen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v10",
+      "word": "приходи́ться",
+      "plain": "приходиться",
+      "transliteration": "prikhodit'sya",
+      "german": "müssen (gezwungen sein)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "прийти́сь",
+        "conjugation": "II",
+        "form_1sg": "-",
+        "form_3pl": "-",
+        "case_government": "кому́? (Dat.) + Inf. (unpersönlich)"
+      },
+      "example_ru": "Ему́ ча́сто прихо́дится встава́ть в шесть утра́.",
+      "example_de": "Er muss oft um sechs Uhr morgens aufstehen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v11",
+      "word": "разреша́ть",
+      "plain": "разрешать",
+      "transliteration": "razreshat'",
+      "german": "erlauben, gestatten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "разреши́ть",
+        "conjugation": "I",
+        "form_1sg": "разреша́ю",
+        "form_3pl": "разреша́ют",
+        "case_government": "кому́? (Dat.) + Inf. / что? (Akk.)"
+      },
+      "example_ru": "В на́шем о́фисе разреша́ют рабо́тать из до́ма по пя́тницам.",
+      "example_de": "In unserem Büro ist es erlaubt, freitags von zu Hause zu arbeiten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v12",
+      "word": "запреща́ть",
+      "plain": "запрещать",
+      "transliteration": "zapreshchat'",
+      "german": "verbieten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "запрети́ть",
+        "conjugation": "I",
+        "form_1sg": "запреща́ю",
+        "form_3pl": "запреща́ют",
+        "case_government": "кому́? (Dat.) + Inf. / что? (Akk.)"
+      },
+      "example_ru": "Врач запрети́л ему́ бе́гать две неде́ли.",
+      "example_de": "Der Arzt hat ihm verboten, zwei Wochen lang zu laufen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v13",
+      "word": "сове́товать",
+      "plain": "советовать",
+      "transliteration": "sovetovat'",
+      "german": "raten, empfehlen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "посове́товать",
+        "conjugation": "I",
+        "form_1sg": "сове́тую",
+        "form_3pl": "сове́туют",
+        "case_government": "кому́? (Dat.) + Inf."
+      },
+      "example_ru": "Я сове́тую вам нача́ть с просто́го те́кста.",
+      "example_de": "Ich rate Ihnen, mit einem einfachen Text zu beginnen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v14",
+      "word": "рекомендова́ть",
+      "plain": "рекомендовать",
+      "transliteration": "rekomendovat'",
+      "german": "empfehlen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "biaspectual",
+        "aspect_pair": "порекомендова́ть",
+        "conjugation": "I",
+        "form_1sg": "рекоменду́ю",
+        "form_3pl": "рекоменду́ют",
+        "case_government": "кому́? (Dat.) что? (Akk.) / + Inf."
+      },
+      "example_ru": "Консульта́нт рекомендова́л нам э́тот маршру́т.",
+      "example_de": "Der Berater empfahl uns diese Route.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v15",
+      "word": "предлага́ть",
+      "plain": "предлагать",
+      "transliteration": "predlagat'",
+      "german": "vorschlagen, anbieten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "предложи́ть",
+        "conjugation": "I",
+        "form_1sg": "предлага́ю",
+        "form_3pl": "предлага́ют",
+        "case_government": "кому́? (Dat.) что? (Akk.) / + Inf."
+      },
+      "example_ru": "Я предлага́ю перенести́ встре́чу на вто́рник.",
+      "example_de": "Ich schlage vor, das Treffen auf Dienstag zu verschieben.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v16",
+      "word": "соблюда́ть",
+      "plain": "соблюдать",
+      "transliteration": "soblyudat'",
+      "german": "einhalten, befolgen (Regeln)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "соблюсти́",
+        "conjugation": "I",
+        "form_1sg": "соблюда́ю",
+        "form_3pl": "соблюда́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "В музе́е ну́жно соблюда́ть тишину́.",
+      "example_de": "Im Museum muss man Ruhe bewahren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v17",
+      "word": "наруша́ть",
+      "plain": "нарушать",
+      "transliteration": "narushat'",
+      "german": "verletzen, übertreten (Regel/Gesetz)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "нару́шить",
+        "conjugation": "I",
+        "form_1sg": "наруша́ю",
+        "form_3pl": "наруша́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Никто́ не име́ет пра́ва наруша́ть зако́н.",
+      "example_de": "Niemand hat das Recht, das Gesetz zu brechen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v18",
+      "word": "тре́бовать",
+      "plain": "требовать",
+      "transliteration": "trebovat'",
+      "german": "fordern, verlangen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "потре́бовать",
+        "conjugation": "I",
+        "form_1sg": "тре́бую",
+        "form_3pl": "тре́буют",
+        "case_government": "что? (Akk.) / чего́? (Gen.) от кого́?"
+      },
+      "example_ru": "Но́вый прое́кт тре́бует мно́го вре́мени и внима́ния.",
+      "example_de": "Das neue Projekt erfordert viel Zeit und Aufmerksamkeit.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v19",
+      "word": "предупрежда́ть",
+      "plain": "предупреждать",
+      "transliteration": "preduprezhdat'",
+      "german": "warnen, vorab Bescheid geben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "предупреди́ть",
+        "conjugation": "I",
+        "form_1sg": "предупрежда́ю",
+        "form_3pl": "предупрежда́ют",
+        "case_government": "кого́? (Akk.) о чём? (Präp.)"
+      },
+      "example_ru": "Е́сли опозда́ете, предупреди́те нас зара́нее.",
+      "example_de": "Wenn Sie sich verspäten, geben Sie uns vorher Bescheid.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v20",
+      "word": "проси́ть",
+      "plain": "просить",
+      "transliteration": "prosit'",
+      "german": "bitten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "попроси́ть",
+        "conjugation": "II",
+        "form_1sg": "прошу́",
+        "form_3pl": "про́сят",
+        "case_government": "кого́? (Akk.) о чём? (Präp.) / + Inf."
+      },
+      "example_ru": "Прошу́ вас не оставля́ть ве́щи без присмо́тра.",
+      "example_de": "Ich bitte Sie, Ihre Sachen nicht unbeaufsichtigt zu lassen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v21",
+      "word": "соглаша́ться",
+      "plain": "соглашаться",
+      "transliteration": "soglashat'sya",
+      "german": "zustimmen, einverstanden sein",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "согласи́ться",
+        "conjugation": "I",
+        "form_1sg": "соглаша́юсь",
+        "form_3pl": "соглаша́ются",
+        "case_government": "с кем? / с чем? (Instr.)"
+      },
+      "example_ru": "Я по́лностью соглаша́юсь с ва́шим мне́нием.",
+      "example_de": "Ich stimme Ihrer Meinung vollkommen zu.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v22",
+      "word": "отка́зываться",
+      "plain": "отказываться",
+      "transliteration": "otkazyvat'sya",
+      "german": "ablehnen, verzichten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "отказа́ться",
+        "conjugation": "I",
+        "form_1sg": "отка́зываюсь",
+        "form_3pl": "отка́зываются",
+        "case_government": "от чего́? (Gen.) / + Inf."
+      },
+      "example_ru": "Он ве́жливо отказа́лся от приглаше́ния.",
+      "example_de": "Er lehnte die Einladung höflich ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v23",
+      "word": "сове́т",
+      "plain": "совет",
+      "transliteration": "sovet",
+      "german": "Rat, Ratschlag",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сове́та",
+        "nominative_pl": "сове́ты",
+        "animate": false
+      },
+      "example_ru": "Спаси́бо тебе́ за це́нный сове́т!",
+      "example_de": "Danke dir für den wertvollen Rat!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v24",
+      "word": "пра́вило",
+      "plain": "правило",
+      "transliteration": "pravilo",
+      "german": "Regel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "пра́вила",
+        "nominative_pl": "пра́вила",
+        "animate": false
+      },
+      "example_ru": "В на́шем до́ме де́йствует про́стое пра́вило: по́сле десяти́ — тишина́.",
+      "example_de": "In unserem Haus gilt eine einfache Regel: nach zehn Uhr ist Ruhe.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v25",
+      "word": "зако́н",
+      "plain": "закон",
+      "transliteration": "zakon",
+      "german": "Gesetz",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "зако́на",
+        "nominative_pl": "зако́ны",
+        "animate": false
+      },
+      "example_ru": "Э́тот зако́н защища́ет права́ пассажи́ров.",
+      "example_de": "Dieses Gesetz schützt die Rechte der Fahrgäste.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v26",
+      "word": "разреше́ние",
+      "plain": "разрешение",
+      "transliteration": "razresheniye",
+      "german": "Erlaubnis, Genehmigung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "разреше́ния",
+        "nominative_pl": "разреше́ния",
+        "animate": false
+      },
+      "example_ru": "Без разреше́ния сюда́ входи́ть нельзя́.",
+      "example_de": "Ohne Erlaubnis darf man hier nicht eintreten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v27",
+      "word": "запре́т",
+      "plain": "запрет",
+      "transliteration": "zapret",
+      "german": "Verbot",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "запре́та",
+        "nominative_pl": "запре́ты",
+        "animate": false
+      },
+      "example_ru": "В зда́нии де́йствует стро́гий запре́т на куре́ние.",
+      "example_de": "Im Gebäude gilt ein strenges Rauchverbot.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v28",
+      "word": "обя́занность",
+      "plain": "обязанность",
+      "transliteration": "obyazannost'",
+      "german": "Pflicht, Aufgabe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "обя́занности",
+        "nominative_pl": "обя́занности",
+        "animate": false
+      },
+      "example_ru": "В мои́ обя́занности вхо́дит отве́т на пи́сьма клие́нтов.",
+      "example_de": "Zu meinen Aufgaben gehört die Beantwortung von Kundenmails.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v29",
+      "word": "штраф",
+      "plain": "штраф",
+      "transliteration": "shtraf",
+      "german": "Bußgeld, Geldstrafe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "штра́фа",
+        "nominative_pl": "штра́фы",
+        "animate": false
+      },
+      "example_ru": "За прое́зд без биле́та придётся заплати́ть штраф.",
+      "example_de": "Für das Fahren ohne Fahrkarte muss man eine Geldstrafe zahlen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v30",
+      "word": "про́пуск",
+      "plain": "пропуск",
+      "transliteration": "propusk",
+      "german": "Passierschein, Ausweis, Eintrittskarte (Betrieb)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "про́пуска",
+        "nominative_pl": "пропуска́",
+        "animate": false
+      },
+      "example_ru": "Что́бы войти́ в о́фис, тебе́ ну́жен про́пуск.",
+      "example_de": "Um das Büro zu betreten, brauchst du einen Ausweis.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v31",
+      "word": "спра́вка",
+      "plain": "справка",
+      "transliteration": "spravka",
+      "german": "Bescheinigung, Attest; Auskunft",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "спра́вки",
+        "nominative_pl": "спра́вки",
+        "animate": false
+      },
+      "example_ru": "Для бассе́йна мне нужна́ медици́нская спра́вка.",
+      "example_de": "Für das Schwimmbad brauche ich ein ärztliches Attest.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v32",
+      "word": "па́спорт",
+      "plain": "паспорт",
+      "transliteration": "pasport",
+      "german": "Reisepass, Inlandspass",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "па́спорта",
+        "nominative_pl": "паспорта́",
+        "animate": false
+      },
+      "example_ru": "Не забу́дь па́спорт: без него́ не пу́стят на по́езд.",
+      "example_de": "Vergiss den Pass nicht: ohne ihn lassen sie dich nicht in den Zug.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v33",
+      "word": "догово́р",
+      "plain": "договор",
+      "transliteration": "dogovor",
+      "german": "Vertrag",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "догово́ра",
+        "nominative_pl": "догово́ры",
+        "animate": false
+      },
+      "example_ru": "Пе́ред по́дписью внима́тельно прочита́йте догово́р.",
+      "example_de": "Lesen Sie den Vertrag vor der Unterschrift aufmerksam durch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v34",
+      "word": "о́пыт",
+      "plain": "опыт",
+      "transliteration": "opyt",
+      "german": "Erfahrung; Experiment",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "о́пыта",
+        "nominative_pl": "о́пыты",
+        "animate": false
+      },
+      "example_ru": "Для э́той до́лжности ну́жен о́пыт рабо́ты не ме́нее двух лет.",
+      "example_de": "Für diese Stelle braucht man mindestens zwei Jahre Berufserfahrung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v35",
+      "word": "вы́бор",
+      "plain": "выбор",
+      "transliteration": "vybor",
+      "german": "Wahl, Auswahl",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "вы́бора",
+        "nominative_pl": "вы́боры",
+        "animate": false
+      },
+      "example_ru": "У нас не́ было друго́го вы́бора.",
+      "example_de": "Wir hatten keine andere Wahl.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v36",
+      "word": "предупрежде́ние",
+      "plain": "предупреждение",
+      "transliteration": "preduprezhdeniye",
+      "german": "Warnung, Hinweis",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "предупрежде́ния",
+        "nominative_pl": "предупрежде́ния",
+        "animate": false
+      },
+      "example_ru": "На вхо́де виси́т предупрежде́ние о ремо́нте.",
+      "example_de": "Am Eingang hängt ein Hinweis auf Renovierungsarbeiten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v37",
+      "word": "запрещено́",
+      "plain": "запрещено",
+      "transliteration": "zapreshcheno",
+      "german": "verboten (amtlich, auf Schildern)",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "Kurzform Partizip Perfekt Passiv"
+      },
+      "example_ru": "В э́той зо́не кури́ть стро́го запрещено́.",
+      "example_de": "In diesem Bereich ist das Rauchen streng verboten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v38",
+      "word": "зара́нее",
+      "plain": "заранее",
+      "transliteration": "zaraneye",
+      "german": "im Voraus, vorher",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "sehr häufig in Bitten und Dankesformeln: спаси́бо зара́нее"
+      },
+      "example_ru": "Биле́ты в теа́тр лу́чше покупа́ть зара́нее.",
+      "example_de": "Theaterkarten kauft man besser im Voraus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v39",
+      "word": "обяза́тельно",
+      "plain": "обязательно",
+      "transliteration": "obyazatel'no",
+      "german": "unbedingt, auf jeden Fall",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "auch als Antwort: Обяза́тельно!"
+      },
+      "example_ru": "Вы обяза́тельно должны́ попро́бовать ме́стный сыр.",
+      "example_de": "Sie müssen unbedingt den örtlichen Käse probieren.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v40",
+      "word": "ве́жливо",
+      "plain": "вежливо",
+      "transliteration": "vezhlivo",
+      "german": "höflich",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Gegenteil: гру́бо"
+      },
+      "example_ru": "Сотру́дник ве́жливо объясни́л нам но́вые пра́вила.",
+      "example_de": "Der Mitarbeiter erklärte uns höflich die neuen Regeln.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v41",
+      "word": "ви́за",
+      "plain": "виза",
+      "transliteration": "viza",
+      "german": "Visum",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ви́зы",
+        "nominative_pl": "ви́зы",
+        "animate": false
+      },
+      "example_ru": "Для пое́здки за грани́цу тебе́ нужна́ ви́за.",
+      "example_de": "Für die Auslandsreise brauchst du ein Visum.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v42",
+      "word": "страхо́вка",
+      "plain": "страховка",
+      "transliteration": "strakhovka",
+      "german": "Versicherung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "страхо́вки",
+        "nominative_pl": "страхо́вки",
+        "animate": false,
+        "notes": "Gen. Pl.: страхо́вок"
+      },
+      "example_ru": "Пе́ред вы́летом обяза́тельно офо́рми медици́нскую страхо́вку.",
+      "example_de": "Schließe vor dem Abflug unbedingt eine Krankenversicherung ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v43",
+      "word": "инстру́кция",
+      "plain": "инструкция",
+      "transliteration": "instruktsiya",
+      "german": "Anleitung, Vorschrift",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "инстру́кции",
+        "nominative_pl": "инстру́кции",
+        "animate": false,
+        "notes": "по инстру́кции (Dat.) = laut Anleitung/Vorschrift"
+      },
+      "example_ru": "Ну́жно де́йствовать стро́го по инстру́кции.",
+      "example_de": "Man muss streng nach Vorschrift handeln.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v44",
+      "word": "отве́тственность",
+      "plain": "ответственность",
+      "transliteration": "otvetstvennost'",
+      "german": "Verantwortung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "отве́тственности",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "нести́ отве́тственность за + Akk. (Verantwortung tragen für)"
+      },
+      "example_ru": "Нача́льник несёт отве́тственность за весь прое́кт.",
+      "example_de": "Der Chef trägt die Verantwortung für das ganze Projekt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v45",
+      "word": "паркова́ться",
+      "plain": "парковаться",
+      "transliteration": "parkovat'sya",
+      "german": "parken",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "припаркова́ться",
+        "conjugation": "I",
+        "form_1sg": "парку́юсь",
+        "form_3pl": "парку́ются",
+        "case_government": "где? (Präp.) / у чего́? (Gen.)"
+      },
+      "example_ru": "Здесь запрещено́ паркова́ться ря́дом с вхо́дом.",
+      "example_de": "Hier ist es verboten, neben dem Eingang zu parken.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v46",
+      "word": "обгоня́ть",
+      "plain": "обгонять",
+      "transliteration": "obgonyat'",
+      "german": "überholen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "обогна́ть",
+        "conjugation": "I",
+        "form_1sg": "обгоня́ю",
+        "form_3pl": "обгоня́ют",
+        "case_government": "кого́? / что? (Akk.)"
+      },
+      "example_ru": "На э́том уча́стке доро́ги нельзя́ обгоня́ть грузовики́.",
+      "example_de": "Auf diesem Straßenabschnitt darf man Lastwagen nicht überholen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l22_v47",
+      "word": "уступа́ть",
+      "plain": "уступать",
+      "transliteration": "ustupat'",
+      "german": "Vorfahrt gewähren, Platz machen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "уступи́ть",
+        "conjugation": "I",
+        "form_1sg": "уступа́ю",
+        "form_3pl": "уступа́ют",
+        "case_government": "кому́? (Dat.) что? (Akk.)"
+      },
+      "example_ru": "Води́тели должны́ уступа́ть доро́гу пешехо́дам.",
+      "example_de": "Autofahrer müssen Fußgängern Vorrang gewähren.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l22_v48",
+      "word": "реме́нь безопа́сности",
+      "plain": "ремень безопасности",
+      "transliteration": "remen' bezopasnosti",
+      "german": "Sicherheitsgurt",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "m.; Gen. Sg.: ремня́ безопа́сности (flüchtiges -е-); Instr.: ремнём безопа́сности"
+      },
+      "example_ru": "В маши́не на́до всегда́ пристёгивать реме́нь безопа́сности.",
+      "example_de": "Im Auto muss man immer den Sicherheitsgurt anlegen.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l22_d01",
+      "title_de": "Am Eingang des Museums",
+      "title_ru": "У вхо́да в музе́й",
+      "context_de": "Ein Besucher fragt die Museumsmitarbeiterin nach den Regeln.",
+      "lines": [
+        {
+          "speaker": "Ви́ктор",
+          "voice": "male",
+          "ru": "Извини́те, мо́жно войти́ в зал с рюкзако́м?",
+          "de": "Entschuldigen Sie, darf man mit dem Rucksack in den Saal gehen?",
+          "note_de": "мо́жно + pf. Inf."
+        },
+        {
+          "speaker": "Сотру́дница",
+          "voice": "female",
+          "ru": "К сожале́нию, нельзя́. Вы должны́ оста́вить его́ в гардеро́бе.",
+          "de": "Leider nicht. Sie müssen ihn an der Garderobe lassen.",
+          "note_de": "нельзя́ (Verbot); Вы должны́ (Nom. Pflicht)"
+        },
+        {
+          "speaker": "Ви́ктор",
+          "voice": "male",
+          "ru": "Поня́тно! А фотографи́ровать карти́ны мо́жно?",
+          "de": "Verstanden! Und darf man die Gemälde fotografieren?",
+          "note_de": "мо́жно + impf. Inf."
+        },
+        {
+          "speaker": "Сотру́дница",
+          "voice": "female",
+          "ru": "Без вспы́шки мо́жно, но тро́гать экспона́ты стро́го запрещено́.",
+          "de": "Ohne Blitz ja, aber die Exponate zu berühren ist streng verboten.",
+          "note_de": "запрещено́ (amtlich)"
+        },
+        {
+          "speaker": "Ви́ктор",
+          "voice": "male",
+          "ru": "Хорошо́. Мне ну́жен биле́т на гла́вную вы́ставку и аудиоги́д.",
+          "de": "Gut. Ich brauche ein Ticket für die Hauptausstellung und einen Audioguide.",
+          "note_de": "ну́жен + Substantiv im Nom."
+        },
+        {
+          "speaker": "Сотру́дница",
+          "voice": "female",
+          "ru": "Для аудиоги́да вам ну́жен па́спорт и́ли зало́г. И не на́до спеши́ть — мы рабо́таем до восьми́.",
+          "de": "Für den Audioguide brauchen Sie einen Pass oder ein Pfand. Und Sie brauchen sich nicht zu beeilen — wir haben bis acht auf.",
+          "note_de": "ну́жен (Sache) vs. не на́до (keine Pflicht + Inf.!)"
+        }
+      ]
+    },
+    {
+      "id": "ru_l22_d02",
+      "title_de": "Guter Rat vor der Dienstreise",
+      "title_ru": "Сове́т пе́ред командиро́вкой",
+      "context_de": "Irina gibt ihrem Kollegen Pavel praktische Tipps vor einem Flug nach Sibirien.",
+      "lines": [
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "Ири́на, я впервы́е лечу́ в Новосиби́рск. Мне о́чень ну́жен твой сове́т!",
+          "de": "Irina, ich fliege zum ersten Mal nach Nowosibirsk. Ich brauche deinen Rat sehr!",
+          "note_de": "ну́жен + m. Sg. сове́т"
+        },
+        {
+          "speaker": "Ири́на",
+          "voice": "female",
+          "ru": "Коне́чно! Пе́рвым де́лом тебе́ на́до взя́ть тёплую ку́ртку — там сейча́с ми́нус пятна́дцать.",
+          "de": "Natürlich! Zuerst musst du eine warme Jacke mitnehmen — dort sind jetzt minus fünfzehn Grad.",
+          "note_de": "на́до + Inf."
+        },
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "Хорошо́, что предупреди́ла! А докуме́нты мне каки́е-то нужны́?",
+          "de": "Gut, dass du mich vorgewarnt hast! Und brauche ich irgendwelche Dokumente?",
+          "note_de": "нужны́ (Pl. Nom.)"
+        },
+        {
+          "speaker": "Ири́на",
+          "voice": "female",
+          "ru": "Да, обяза́тельно па́спорт и распеча́танный про́пуск для вхо́да в о́фис партнёров.",
+          "de": "Ja, unbedingt den Pass und den ausgedruckten Passierschein für den Eintritt ins Partnerbüro.",
+          "note_de": "обяза́тельно"
+        },
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "А как лу́чше добра́ться из аэропо́рта в це́нтр?",
+          "de": "Und wie kommt man am besten vom Flughafen ins Zentrum?",
+          "note_de": "Rat erbitten"
+        },
+        {
+          "speaker": "Ири́на",
+          "voice": "female",
+          "ru": "Я сове́тую тебе́ заказа́ть такси́ зара́нее. И не сто́ит опа́здывать на пе́рвую встре́чу — дире́ктор стро́гий.",
+          "de": "Ich rate dir, das Taxi im Voraus zu bestellen. Und es lohnt sich nicht, zum ersten Treffen zu spät zu kommen — der Direktor ist streng.",
+          "note_de": "сове́тую + Dat. + Inf.; не сто́ит"
+        },
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "Спаси́бо огро́мное! Ой, уже́ пять часо́в — мне пора́ собира́ть чемода́н.",
+          "de": "Vielen lieben Dank! Oh, es ist schon fünf Uhr — für mich ist es Zeit, den Koffer zu packen.",
+          "note_de": "мне пора́ + Inf."
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l22_r01",
+    "title_de": "Tipps für einen entspannten ersten Tag im Büro",
+    "title_ru": "Сове́ты для пе́рвого дня в о́фисе",
+    "text_ru": "Пе́рвый день на но́вой рабо́те всегда́ вызыва́ет волне́ние, поэ́тому вам ну́жно споко́йно подгото́виться. Во-пе́рвых, зара́нее прове́рьте маршру́т: вы должны́ прийти́ за де́сять мину́т до нача́ла рабо́ты. Для вхо́да в зда́ние вам пона́добится па́спорт и́ли про́пуск.\n\nВо-вторы́х, на но́вом ме́сте не на́до стесня́ться задава́ть вопро́сы. Е́сли вам нужна́ по́мощь и́ли сове́т, ве́жливо спроси́те колле́гу. Но по́мните: нельзя́ наруша́ть вну́тренние пра́вила о́фиса и гро́мко говори́ть по телефо́ну в о́бщем за́ле. А е́сли вы не зна́ете, где нахо́дится ку́хня, мо́жно про́сто улыбну́ться и спроси́ть сосе́да по столу́. О́пытные сотру́дники сове́туют не пыта́ться вы́учить всё сра́зу: вам ну́жно вре́мя, что́бы осво́иться.",
+    "translation_de": "Der erste Tag an einem neuen Arbeitsplatz ruft immer Aufregung hervor, deshalb müssen Sie sich ruhig vorbereiten. Erstens prüfen Sie die Route im Voraus: Sie müssen zehn Minuten vor Arbeitsbeginn erscheinen. Für den Eintritt ins Gebäude benötigen Sie einen Pass oder Passierschein.\n\nZweitens braucht man sich am neuen Ort nicht zu scheuen, Fragen zu stellen. Wenn Sie Hilfe oder einen Rat brauchen, fragen Sie höflich einen Kollegen. Aber denken Sie daran: Man darf die internen Büroregeln nicht verletzen und im Großraumbüro nicht laut telefonieren. Und wenn Sie nicht wissen, wo die Küche ist, kann man einfach lächeln und den Tischnachbarn fragen. Erfahrene Mitarbeiter raten, nicht zu versuchen, alles sofort zu lernen: Sie brauchen Zeit, um sich einzugewöhnen.",
+    "notes_de": "Beachten Sie das perfekte Nebeneinander aller Modalstrukturen: *вам ну́жно подгото́виться* (Inf.), *вы должны́ прийти́* (Nom.!), *не на́до стесня́ться* (keine Pflicht), *вам нужна́ по́мощь* (f. Sg. Nomen!), *нельзя́ наруша́ть* (Verbot), *мо́жно спроси́ть* (Möglichkeit) und *вам ну́жно вре́мя* (n. Sg. Nomen!)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l22_e01",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Hören Sie den Satz und wählen Sie die genaue Bedeutung.",
+      "audio_text_ru": "В э́том музе́е нельзя́ фотографи́ровать со вспы́шкой.",
+      "voice": "female",
+      "options": [
+        "In diesem Museum darf man nicht mit Blitz fotografieren.",
+        "In diesem Museum muss man mit Blitz fotografieren.",
+        "In diesem Museum braucht man kein Ticket zu kaufen.",
+        "In diesem Museum kann man kostenlos Kameras ausleihen."
+      ],
+      "correct_index": 0,
+      "explanation_de": "«нельзя́ + impf. Inf.» drückt ein Verbot aus: „man darf nicht mit Blitz fotografieren“."
+    },
+    {
+      "id": "ru_l22_e02",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Hören Sie die Aussage und wählen Sie die logischste Reaktion.",
+      "audio_text_ru": "Извини́те, мо́жно здесь сесть?",
+      "voice": "male",
+      "options": [
+        "Да, коне́чно, э́то ме́сто свобо́дно.",
+        "Мне ну́жен па́спорт.",
+        "Ему́ два́дцать пять лет.",
+        "Я наруша́ю пра́вила."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Auf die höfliche Frage «мо́жно здесь сесть?» („Darf man sich hier hinsetzen?“) passt die Erlaubnis «Да, коне́чно, э́то ме́сто свобо́дно»."
+    },
+    {
+      "id": "ru_l22_e03",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Welchen Satz hören Sie?",
+      "audio_text_ru": "Тебе́ не на́до плати́ть за э́ту спра́вку.",
+      "voice": "female",
+      "options": [
+        "Тебе́ не на́до плати́ть за э́ту спра́вку.",
+        "Тебе́ нельзя́ плати́ть за э́ту спра́вку.",
+        "Тебе́ нужна́ э́та спра́вка.",
+        "Ты до́лжен заплати́ть за э́ту спра́вку."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Zu hören ist «не на́до плати́ть» (du brauchst nicht zu bezahlen) — kein Verbot («нельзя́»)."
+    },
+    {
+      "id": "ru_l22_e04",
+      "type": "word_bank",
+      "prompt_de": "Bauen Sie den russischen Satz: „Für den Eintritt brauche ich eine Bescheinigung.“",
+      "target_tokens": [
+        "Для",
+        "вхо́да",
+        "мне",
+        "нужна́",
+        "спра́вка."
+      ],
+      "distractors": [
+        "я",
+        "ну́жен",
+        "на́до"
+      ],
+      "translation_ru": "Для вхо́да мне нужна́ спра́вка.",
+      "voice": "male",
+      "explanation_de": "«спра́вка» ist Femininum Singular im Nominativ, daher lautet die Kurzform «нужна́» (Person im Dativ: «мне»)."
+    },
+    {
+      "id": "ru_l22_e05",
+      "type": "word_bank",
+      "prompt_de": "Bauen Sie den russischen Satz: „Sie muss den Vertrag morgen unterschreiben.“",
+      "target_tokens": [
+        "Она́",
+        "должна́",
+        "подписа́ть",
+        "догово́р",
+        "за́втра."
+      ],
+      "distractors": [
+        "Ей",
+        "до́лжен",
+        "нужна́"
+      ],
+      "translation_ru": "Она́ должна́ подписа́ть догово́р за́втра.",
+      "voice": "female",
+      "explanation_de": "Bei «до́лжен» steht das Subjekt im Nominativ («Она́») und richtet sich nach dem Genus: Femininum «должна́»."
+    },
+    {
+      "id": "ru_l22_e06",
+      "type": "word_bank",
+      "prompt_de": "Bauen Sie den russischen Satz: „Ich rate dir, die Fahrkarten im Voraus zu kaufen.“",
+      "target_tokens": [
+        "Я",
+        "сове́тую",
+        "тебе́",
+        "купи́ть",
+        "биле́ты",
+        "зара́нее."
+      ],
+      "distractors": [
+        "тебя́",
+        "покупа́ю",
+        "по́сле"
+      ],
+      "translation_ru": "Я сове́тую тебе́ купи́ть биле́ты зара́нее.",
+      "voice": "male",
+      "explanation_de": "«сове́товать» regiert den Dativ («тебе́») + Infinitiv; «зара́нее» bedeutet „im Voraus“."
+    },
+    {
+      "id": "ru_l22_e07",
+      "type": "grammar_cloze",
+      "prompt_de": "Wählen Sie die korrekte Form: ну́жен / нужна́ / ну́жно / нужны́.",
+      "sentence_ru": "Для пое́здки за грани́цу вам ___ де́йствующие паспорта́.",
+      "sentence_de": "Für die Auslandsreise brauchen Sie gültige Pässe.",
+      "options": [
+        "нужны́",
+        "ну́жен",
+        "нужна́",
+        "ну́жно"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "«де́йствующие паспорта́» steht im Nominativ Plural, deshalb heißt es «нужны́»."
+    },
+    {
+      "id": "ru_l22_e08",
+      "type": "grammar_cloze",
+      "prompt_de": "Wählen Sie «нельзя́» oder «не на́до» sinngemäß.",
+      "sentence_ru": "___ покупа́ть молоко́ — в холоди́льнике уже́ есть две буты́лки.",
+      "sentence_de": "Du brauchst keine Milch zu kaufen — im Kühlschrank sind schon zwei Flaschen.",
+      "options": [
+        "Не на́до",
+        "Нельзя́",
+        "Запрещено́",
+        "Не сто́им"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Es liegt kein Verbot vor, sondern fehlende Notwendigkeit („brauchst nicht“) → «Не на́до»."
+    },
+    {
+      "id": "ru_l22_e09",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänzen Sie die korrekte Form von «до́лжен».",
+      "sentence_ru": "Вчера́ мы ___ бы́ли сдать все кни́ги в библиоте́ку.",
+      "sentence_de": "Gestern mussten wir alle Bücher in der Bibliothek abgeben.",
+      "options": [
+        "должны́",
+        "до́лжен",
+        "должна́",
+        "должно́"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Passend zum Plural-Subjekt «мы» steht «должны́» (+ «бы́ли» in der Vergangenheit)."
+    },
+    {
+      "id": "ru_l22_e10",
+      "type": "reading_comprehension",
+      "prompt_de": "Lesen Sie das Hinweisschild und beantworten Sie die Frage.",
+      "passage_ru": "Уважа́емые посети́тели! В за́ле запрещено́ гро́мко разгова́ривать, есть и пить. Про́сим выключа́ть звук на телефо́нах. При вы́ходе необходи́мо сдать про́пуск охра́не.",
+      "question_de": "Was muss man beim Verlassen des Gebäudes tun?",
+      "options": [
+        "Den Passierschein beim Wachdienst abgeben.",
+        "Eine Geldstrafe bezahlen.",
+        "Die Telefonnummer angeben.",
+        "Ein neues Ticket kaufen."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Im letzten Satz steht: «При вы́ходе необходи́мо сдать про́пуск охра́не.»"
+    },
+    {
+      "id": "ru_l22_e11",
+      "type": "reading_comprehension",
+      "prompt_de": "Lesen Sie den Rat und wählen Sie die korrekte Aussage.",
+      "passage_ru": "Е́сли вы лети́те без багажа́, вам не на́до стоя́ть в о́череди на сто́йке регистра́ции. Но вам всё равно́ ну́жен па́спорт и поса́дочный тало́н.",
+      "question_de": "Was braucht man auch ohne Gepäck unbedingt?",
+      "options": [
+        "Einen Pass und eine Bordkarte.",
+        "Eine ärztliche Bescheinigung.",
+        "Einen langen Aufenthalt am Schalter.",
+        "Eine schriftliche Genehmigung."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Im Text steht: «Но вам всё равно́ ну́жен па́спорт и поса́дочный тало́н.»"
+    },
+    {
+      "id": "ru_l22_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hören Sie?",
+      "audio_text_ru": "сове́т",
+      "voice": "male",
+      "phonetic_focus_de": "Endung und Bedeutung: сове́т vs. свет",
+      "options": [
+        {
+          "ru": "сове́т",
+          "plain": "совет",
+          "german": "Rat, Ratschlag"
+        },
+        {
+          "ru": "свет",
+          "plain": "свет",
+          "german": "Licht"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "«сове́т» hat zwei Silben mit reduziertem unbetontem о (/sɐˈvʲet/), «свет» ist einsilbig."
+    },
+    {
+      "id": "ru_l22_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hören Sie?",
+      "audio_text_ru": "сто́ит",
+      "voice": "female",
+      "phonetic_focus_de": "Wortakzent: сто́ит (kosten / lohnen) vs. стои́т (stehen)",
+      "options": [
+        {
+          "ru": "сто́ит",
+          "plain": "стоит",
+          "german": "es lohnt sich / es kostet"
+        },
+        {
+          "ru": "стои́т",
+          "plain": "стоит",
+          "german": "er/sie/es steht"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Beide Wörter schreiben sich ohne Akzent gleich! Die Betonung auf der ersten Silbe («сто́ит») bedeutet „es lohnt sich / kostet“."
+    },
+    {
+      "id": "ru_l22_e14",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordnen Sie die Begriffe rund um Regeln und Pflichten richtig zu.",
+      "pairs": [
+        {
+          "left": "запре́т",
+          "right": "Verbot"
+        },
+        {
+          "left": "спра́вка",
+          "right": "Bescheinigung, Attest"
+        },
+        {
+          "left": "зара́нее",
+          "right": "im Voraus"
+        },
+        {
+          "left": "соблюда́ть",
+          "right": "einhalten (Regeln)"
+        },
+        {
+          "left": "штраф",
+          "right": "Bußgeld"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Alle fünf Wörter sind hochfrequent auf Hinweisschildern, bei Behörden und in Arbeitskontexten."
+    },
+    {
+      "id": "ru_l22_e15",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Hören Sie die Ausdrücke und ordnen Sie sie der korrekten Schreibweise zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "нельзя́",
+          "audio_ru": "нельзя́"
+        },
+        {
+          "left": "Audio 2",
+          "right": "обя́занность",
+          "audio_ru": "обя́занность"
+        },
+        {
+          "left": "Audio 3",
+          "right": "предлага́ть",
+          "audio_ru": "предлага́ть"
+        },
+        {
+          "left": "Audio 4",
+          "right": "догово́р",
+          "audio_ru": "догово́р"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Achten Sie bei «догово́р» auf die normsprachliche Betonung auf der letzten Silbe und bei «обя́занность» auf das doppelte н."
+    }
+  ]
+}

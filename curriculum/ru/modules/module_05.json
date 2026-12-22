@@ -1,0 +1,151 @@
+{
+  "id": 5,
+  "language_code": "ru",
+  "slug": "ziele-gefuehle-dativ",
+  "title_de": "Ziele, Gefühle, Alter & Dativ",
+  "title_ru": "Це́ли, чу́вства, во́зраст и да́тельный паде́ж",
+  "level": "A2",
+  "summary_de": "In Modul 5 erarbeiten Sie den russischen Dativ (да́тельный паде́ж) in seiner ganzen funktionalen Breite: als Kasus des indirekten Objekts und der Personenrichtung (к врачу́, к дру́гу), als Kasus von Kommunikationskanälen und Verteilungen (по телефо́ну, по по́чте), als logisches Subjekt in unpersönlichen Gefühls-, Zustands- und Alterskonstruktionen (мне хо́лодно, мне нра́вится, мне два́дцать лет) sowie in Modalausdrücken (мо́жно, нельзя́, на́до, ну́жен, до́лжен). Abgerundet wird das Modul durch praxisnahes Vokabular zu Gesundheit, Arztbesuch, Terminen und emotionalen Nuancen sowie die präzise Abgrenzung von мне нра́вится vs. я люблю́ und ну́жен vs. на́до.",
+  "learning_goals": [
+    "Den Dativ Singular und Plural von Substantiven, Adjektiven und Personal- bzw. Possessivpronomen (einschließlich der н--Erweiterung nach Präpositionen: к нему́, к ней, к ним) sicher bilden und mit den Präpositionen к und по korrekt einsetzen.",
+    "Unpersönliche Zustands-, Empfindungs- und Alterskonstruktionen mit Dativ in Gegenwart, Vergangenheit (бы́ло) und Zukunft (бу́дет) souverän anwenden und die Differenz zwischen мне нра́вится und я люблю́ präzise beherrschen.",
+    "Modalausdrücke (мо́жно, нельзя́, на́до, ну́жно, пора́, сто́ит), die Kurzformen ну́жен/нужна́/ну́жно/нужны́ sowie до́лжен/должна́/должно́/должны́ grammatisch korrekt konstruieren und höfliche Ratschläge formulieren.",
+    "Körperteile, typische Symptome, Medikamente, Arzttermine und feine Gefühlsnuancen sicher benennen und natürliche Empathieformeln im Gespräch verwenden.",
+    "Kulturelle Besonderheiten im russischen Umgang mit Gefühlen, Ehrlichkeit bei der Frage «Как дела́?», Fürsorge (о́собая забо́та) und Gesundheit (Hausmittel, поликли́ника, ско́рая по́мощь) einordnen."
+  ],
+  "lesson_ids": [
+    20,
+    21,
+    22,
+    23
+  ],
+  "reading_essay": {
+    "id": "ru_m05_essay",
+    "title_de": "Winterkälte, Tee und Herzenswärme: Wie man in Russland über Gefühle und Befinden spricht",
+    "title_ru": "Зи́мний хо́лод, чай и душе́вное тепло́: как в Росси́и говоря́т о чу́вствах и самочу́вствии",
+    "theme": "Winterkälte, Tee und Herzenswärme: Wie man in Russland über Gefühle und Befinden spricht",
+    "text_ru": "В Росси́и зима́ — э́то не то́лько снег и си́льный моро́з, но и осо́бое состоя́ние души́. Когда́ на у́лице ми́нус два́дцать, да́же коро́ткая прогу́лка стано́вится испыта́нием: челове́ку бы́стро стано́вится хо́лодно, замерза́ют ру́ки и лицо́, а дыша́ть тру́дно. Но сто́ит верну́ться домо́й, как всё меня́ется. В тёплой кварти́ре сра́зу чу́вствуется ую́т: мо́жно снять тяжёлую ку́ртку, согре́ться у батаре́и и с облегче́нием сказа́ть: «Как же здесь хорошо́!»\n\nОсо́бую роль в э́том ритуа́ле игра́ет горя́чий чай. В ру́сском до́ме го́стю всегда́ предло́жат ча́шку кре́пкого ча́я с лимо́ном, мёдом и́ли мали́новым варе́ньем. Е́сли дру́гу гру́стно и́ли у него́ просту́да, его́ не оста́вят одного́: ему́ обяза́тельно позвоня́т, даду́т до́брый сове́т и пожела́ют ско́рого выздоровле́ния. За столо́м с ча́ем лю́ди говоря́т о чу́вствах пря́мо и и́скренне. В Росси́и не при́нято отве́чать «отли́чно!» на вопро́с «Как дела́?», е́сли на душе́ трево́жно и́ли тяжело́ — собесе́днику мо́жно че́стно сказа́ть: «Немно́го уста́л» и́ли «Мне сего́дня гру́стно».\n\nЭ́та откры́тость удиви́тельным о́бразом сочета́ется с забо́той о бли́зких. Ма́ма обяза́тельно спра́шивает да́же взро́слого сы́на: «Тебе́ не хо́лодно? На́до наде́ть ша́пку!» — не потому́, что не доверя́ет ему́, а потому́, что так проявля́ется её любо́вь. И ско́лько бы лет ни бы́ло челове́ку — два́дцать и́ли се́мьдесят — ему́ всегда́ прия́тно слы́шать тёплые слова́ и чу́вствовать, что о нём ду́мают. Так зи́мний хо́лод то́лько сильне́е напомина́ет о гла́вном: когда́ ря́дом свои́ лю́ди, любо́й моро́з не стра́шен.",
+    "translation_de": "In Russland ist der Winter nicht nur Schnee und starker Frost, sondern auch ein besonderer Zustand der Seele. Wenn es draußen minus zwanzig Grad hat, wird selbst ein kurzer Spaziergang zur Bewährungsprobe: Einem wird schnell kalt, Hände und Gesicht frieren, und das Atmen fällt schwer. Doch kaum kehrt man nach Hause zurück, ändert sich alles. In der warmen Wohnung spürt man sofort Behaglichkeit: Man kann die schwere Jacke ausziehen, sich an der Heizung aufwärmen und erleichtert sagen: „Wie schön ist es doch hier!“\n\nEine besondere Rolle in diesem Ritual spielt heißer Tee. In einem russischen Haushalt bietet man dem Gast immer eine Tasse starken Tee mit Zitrone, Honig oder Himbeermarmelade an. Wenn ein Freund traurig ist oder eine Erkältung hat, lässt man ihn nicht allein: Man ruft ihn unbedingt an, gibt ihm einen guten Rat und wünscht ihm rasche Genesung. Am Tisch beim Tee sprechen die Menschen direkt und aufrichtig über ihre Gefühle. In Russland ist es nicht üblich, auf die Frage „Wie geht es dir?“ mit „ausgezeichnet!“ zu antworten, wenn einem innerlich unruhig oder schwer ums Herz ist — man kann dem Gesprächspartner ehrlich sagen: „Ich bin ein bisschen müde“ oder „Ich bin heute traurig“.\n\nDiese Offenheit verbindet sich auf erstaunliche Weise mit der Fürsorge für nahestehende Menschen. Eine Mutter fragt selbst ihren erwachsenen Sohn unbedingt: „Ist dir nicht kalt? Du musst eine Mütze aufsetzen!“ — nicht, weil sie ihm nicht vertraut, sondern weil sich darin ihre Liebe zeigt. Und wie alt ein Mensch auch sein mag — zwanzig oder siebzig —, es ist ihm immer angenehm, warme Worte zu hören und zu spüren, dass man an ihn denkt. So erinnert die Winterkälte nur umso stärker an das Wesentliche: Wenn man seine eigenen Leute an seiner Seite hat, schreckt einen kein Frost.",
+    "cultural_context_de": "Im russischen Kulturraum unterscheiden sich Höflichkeitskonventionen rund um Befinden und Gefühle deutlich von angelsächsischen Small-Talk-Mustern. Die Frage «Как дела́?» (Wie geht's?) ist unter Bekannten und Freunden keine leere Grußfloskel, sondern eine echte Einladung zu einer ehrlichen Antwort — positive wie nachdenkliche Reaktionen («Норма́льно», «Потихо́ньку», «Немно́го уста́л», «Быва́ло и лу́чше») sind sozial vollkommen akzeptiert.\n\nSprachlich zeigt sich die tiefe Verbindung von Körper, Gefühl und Umgebung in der Häufigkeit unpersönlicher Dativkonstruktionen: «мне хо́лодно», «мне гру́стно», «мне прия́тно», «на душе́ тяжело́». Das Gefühl erscheint nicht als aktive Leistung des Ichs, sondern als Zustand, der einem Menschen widerfährt. Hinzu kommt die Kultur der Fürsorge (забо́та): Tee mit Himbeermarmelade (мали́новое варе́нье) und Honig gilt traditionell als erstes Hausmittel bei Erkältungen, und wohlmeinende Hinweise zu Mütze, Schal oder Gesundheit sind im Freundes- und Familienkreis kein Übergriff, sondern ein Zeichen echter Verbundenheit.",
+    "glossary": [
+      {
+        "word": "состоя́ние",
+        "plain": "состояние",
+        "german": "Zustand, Verfassung",
+        "note": "n., Gen. состоя́ния, Pl. состоя́ния"
+      },
+      {
+        "word": "испыта́ние",
+        "plain": "испытание",
+        "german": "Prüfung, Bewährungsprobe",
+        "note": "n., Gen. испыта́ния, Pl. испыта́ния"
+      },
+      {
+        "word": "ую́т",
+        "plain": "уют",
+        "german": "Gemütlichkeit, Behaglichkeit",
+        "note": "m., Gen. ую́та (meist Sg.)"
+      },
+      {
+        "word": "облегче́ние",
+        "plain": "облегчение",
+        "german": "Erleichterung",
+        "note": "n., Gen. облегче́ния; с облегче́нием = erleichtert"
+      },
+      {
+        "word": "варе́нье",
+        "plain": "варенье",
+        "german": "Marmelade, Konfitüre (mit ganzen Früchten)",
+        "note": "n., Gen. варе́нья; мали́новое варе́нье = Himbeermarmelade"
+      },
+      {
+        "word": "просту́да",
+        "plain": "простуда",
+        "german": "Erkältung",
+        "note": "f., Gen. просту́ды; у него́ просту́да = er ist erkältet"
+      },
+      {
+        "word": "выздоровле́ние",
+        "plain": "выздоровление",
+        "german": "Genesung",
+        "note": "n., Gen. выздоровле́ния; ско́рого выздоровле́ния = gute Besserung!"
+      },
+      {
+        "word": "и́скренне",
+        "plain": "искренне",
+        "german": "aufrichtig, ehrlich",
+        "note": "Adverb (von и́скренний)"
+      },
+      {
+        "word": "собесе́дник",
+        "plain": "собеседник",
+        "german": "Gesprächspartner",
+        "note": "m., Gen. собесе́дника, Pl. собесе́дники (belebt)"
+      },
+      {
+        "word": "трево́жно",
+        "plain": "тревожно",
+        "german": "unruhig, beklommen, sorgenvoll",
+        "note": "Prädikativ/Adverb; на душе́ трево́жно"
+      },
+      {
+        "word": "забо́та",
+        "plain": "забота",
+        "german": "Fürsorge, Sorge",
+        "note": "f., Gen. забо́ты; забо́та о ком? (Präp.)"
+      },
+      {
+        "word": "доверя́ть",
+        "plain": "доверять",
+        "german": "vertrauen",
+        "note": "impf. (pf. дове́рить), Dativ: кому́?"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question_de": "Was macht laut dem ersten Absatz die Rückkehr in die warme Wohnung besonders angenehm?",
+        "options": [
+          "Man kann die schwere Jacke ausziehen, sich an der Heizung wärmen und die Behaglichkeit spüren.",
+          "Man öffnet sofort alle Fenster, um frische Winterluft hereinzulassen.",
+          "Man bereitet ein großes Sommeressen für die Nachbarn vor.",
+          "Man geht sofort wieder spazieren, weil die Kälte verschwindet."
+        ],
+        "correct_index": 0,
+        "explanation_de": "Im ersten Absatz heißt es: «мо́жно снять тяжёлую ку́ртку, согре́ться у батаре́и и с облегче́нием сказа́ть: «Как же здесь хорошо́!»»."
+      },
+      {
+        "question_de": "Wie verhält man sich laut dem Essay bei der Frage «Как дела́?», wenn man müde oder traurig ist?",
+        "options": [
+          "Man muss aus Höflichkeit immer «отли́чно!» sagen.",
+          "Man darf ehrlich antworten, z. B. «Немно́го уста́л» oder «Мне сего́дня гру́стно».",
+          "Man wechselt sofort das Thema und spricht über das Wetter.",
+          "Man antwortet grundsätzlich nur per Telefon."
+        ],
+        "correct_index": 1,
+        "explanation_de": "Der Text betont ausdrücklich, dass man in Russland nicht «отли́чно!» antwortet, wenn einem schwer ums Herz ist, sondern dem Gesprächspartner ehrlich sein Befinden mitteilen darf."
+      },
+      {
+        "question_de": "Warum fragt die Mutter im dritten Absatz ihren erwachsenen Sohn, ob er eine Mütze aufsetzt?",
+        "options": [
+          "Weil sie ihm grundsätzlich misstraut und ihn kontrollieren will.",
+          "Weil sich darin ihre Liebe und Fürsorge für ihn ausdrückt.",
+          "Weil er gerade erst sieben Jahre alt geworden ist.",
+          "Weil sie eine neue Mütze im Geschäft kaufen möchte."
+        ],
+        "correct_index": 1,
+        "explanation_de": "Im Essay steht: «не потому́, что не доверя́ет ему́, а потому́, что так проявля́ется её любо́вь.»"
+      },
+      {
+        "question_de": "Welche typischen Dativkonstruktionen kommen im Text vor?",
+        "options": [
+          "челове́ку стано́вится хо́лодно, ему́ обяза́тельно позвоня́т, ско́лько бы лет ни бы́ло челове́ку",
+          "на у́лице ми́нус два́дцать, в тёплой кварти́ре, за столо́м с ча́ем",
+          "ко́мната без окна́, у него́ просту́да, о нём ду́мают",
+          "вы́йти из до́ма, сня́ть тяжёлую ку́ртку, игра́ть осо́бую роль"
+        ],
+        "correct_index": 0,
+        "explanation_de": "Alle drei Ausdrücke in der ersten Option stehen im Dativ (челове́ку, ему́) — als erlebende Person, indirektes Objekt nach позвони́ть und bei einer Altersangabe."
+      }
+    ]
+  }
+}

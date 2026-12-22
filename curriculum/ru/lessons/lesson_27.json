@@ -1,0 +1,1380 @@
+{
+  "id": 27,
+  "module_id": 6,
+  "language_code": "ru",
+  "title_de": "Russische Küche, Gastfreundschaft (засто́лье) & Feiertage",
+  "title_ru": "Ру́сская ку́хня, засто́лье и пра́здники",
+  "subtitle_de": "Traditionelle Gerichte mit Instrumental (с/без), Glückwünsche (поздравля́ть с + Instr.), Trinksprüche (за + Akk.) und Feste",
+  "level": "A2",
+  "estimated_minutes": 35,
+  "xp_reward": 160,
+  "summary_de": "Zum Abschluss von Modul 6 führen Sie alle Strukturen des Instrumentals und der reflexiven Verben in einem lebendigen Kulturkontext zusammen: der russischen Küche, dem засто́лье und den großen Feiertagen des Jahres. Sie lernen traditionelle Gerichte und Beilagen (борщ со смета́ной, блины́ с икро́й, пирожки́ с капу́стой), gratulieren sicher mit поздравля́ть с + Instrumental, formulieren Wünsche (жела́ть + Dat. + Gen.) und verstehen die Sprach- und Benimmregeln russischer Trinksprüche (вы́пить за + Akkusativ).",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Glückwünsche, Feiertage & Toasts: с + Instrumental vs. за + Akkusativ",
+      "body_md": "Rund um Feste, Geburtstage und das засто́лье begegnen zwei extrem häufige Muster, deren Kasus Lernende sicher auseinanderhalten müssen:\n\n| Situation | Struktur & Kasus | Beispiele |\n|---|---|---|\n| **Gratulieren zu einem Anlass** | **поздравля́ть / поздра́вить** кого́? (`Akk.`) **с** чем? (`Instr.!`) | Поздравля́ю тебя́ **с днём рожде́ния**! **С Но́вым го́дом!** **С пра́здником!** |\n| **Einen Wunsch aussprechen** | **жела́ть / пожела́ть** кому́? (`Dat.`) чего́? (`Gen.!`) | Жела́ю вам **здоро́вья**, **сча́стья** и **успе́хов**! |\n| **Trinkspruch / Toast ausbringen** | **пи́ть / вы́пить** **за** кого́? / **за** что? (`Akk.!`) | Вы́пьем **за дру́жбу**, **за любо́вь**, **за здоро́вье** и **за встре́чу**! |\n| **Anstoßen** | **чо́каться / чо́кнуться** с кем? (`Instr.`) чем? (`Instr.`) | Чо́кнемся **бока́лами**! |\n\n*Wichtige Kurzformeln:* **С Но́вым го́дом!** (Frohes neues Jahr!), **С Рождество́м!** (Frohe Weihnachten!), **С Восьмы́м ма́рта!** (Alles Gute zum Frauentag!), **С Днём Побе́ды!** (Alles Gute zum Tag des Sieges!), **С наступа́ющим!** (Einen guten Rutsch / schon vorab frohes Fest!).",
+      "examples": [
+        {
+          "ru": "От всей души́ поздравля́ю вас с Но́вым го́дом и жела́ю кре́пкого здоро́вья!",
+          "de": "Von ganzem Herzen gratuliere ich Ihnen zum neuen Jahr und wünsche Ihnen gute Gesundheit!",
+          "note_de": "поздравля́ть с + Instr.; жела́ть + Dat. + Gen.",
+          "voice": "male"
+        },
+        {
+          "ru": "Друзья́, дава́йте вы́пьем за на́шу дру́жбу и за но́вые успе́хи!",
+          "de": "Freunde, lasst uns auf unsere Freundschaft und auf neue Erfolge trinken!",
+          "note_de": "вы́пить за + Akk. (дру́жбу, успе́хи)",
+          "voice": "female"
+        },
+        {
+          "ru": "Пе́ред то́стом го́сти вста́ли с бока́лами и поздра́вили хозя́йку с днём рожде́ния.",
+          "de": "Vor dem Toast standen die Gäste mit den Gläsern auf und gratulierten der Gastgeberin zum Geburtstag.",
+          "note_de": "пе́ред то́стом, с бока́лами, с днём рожде́ния (alle Instr.!)",
+          "voice": "male"
+        },
+        {
+          "ru": "С наступа́ющим пра́здником! Пу́сть в ва́шем до́ме всегда́ бу́дет тепло́ и вку́сно.",
+          "de": "Schönen bevorstehenden Feiertag! Möge es in Ihrem Haus immer warm und lecker sein.",
+          "note_de": "С наступа́ющим! — typische Formel vor einem großen Fest",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Speisen, Füllungen & Beilagen mit с / со (+ Instrumental)",
+      "body_md": "Auf russischen Speisekarten und am Familientisch werden Füllungen, Saucen und Beilagen praktisch immer mit **с / со + Instrumental** (oder dem Gegenteil **без + Genitiv**) angegeben:\n\n| Typ | Russisches Muster | Bedeutung |\n|---|---|---|\n| **Suppen** | борщ **со смета́ной**, щи **с капу́стой**, окро́шка **на ква́се** | Borschtsch mit Schmand, Kohlsuppe, Okroschka mit Kwas |\n| **Bliny & Teigwaren** | блины́ **с икро́й / с варе́ньем / со смета́ной**, пельме́ни **с ма́слом** | Bliny mit Kaviar/Konfitüre/Schmand, Pelmeni mit Butter |\n| **Piroggen & Brote** | пирожки́ **с мя́сом / с карто́шкой / с я́блоками** | Piroggen mit Fleisch/Kartoffeln/Äpfeln |\n| **Getränke** | морс **из клю́квы**, компо́т **из я́блок**, чай **с мёдом** | Cranberrysaft, Obstkompott, Tee mit Honig |\n\n*Achtung:* **На** steht bei der Basisflüssigkeit kalter Suppen (**окро́шка на ква́се / на кефи́ре**), **из** (+ Genitiv) bei der Ausgangszutat von Getränken (**компо́т из я́блок**, **морс из брусни́ки**).",
+      "examples": [
+        {
+          "ru": "Ба́бушка напекла́ пирожки́ с капу́стой, с гриба́ми и с я́блоками.",
+          "de": "Die Großmutter hat Piroggen mit Kohl, mit Pilzen und mit Äpfeln gebacken.",
+          "note_de": "Füllungen immer с + Instrumental (Sg. oder Pl.)",
+          "voice": "female"
+        },
+        {
+          "ru": "На Ма́сленицу мы всегда́ еди́м горя́чие блины́ со смета́ной и́ли с икро́й.",
+          "de": "Zur Masleniza essen wir immer heiße Bliny mit Schmand oder mit Kaviar.",
+          "note_de": "со vor смета́ной (Konsonantengruppe см-!)",
+          "voice": "male"
+        },
+        {
+          "ru": "На пра́здничный стол пода́ли пельме́ни с ма́слом, квас и сала́т «оливье́».",
+          "de": "Auf den Festtagstisch stellte man Pelmeni mit Butter, Kwas und Oliviersalat.",
+          "note_de": "оливье́ ist unveränderlich (Fremdwort auf -е)",
+          "voice": "female"
+        },
+        {
+          "ru": "Мне, пожа́луйста, борщ без смета́ны и стака́н холо́дного ква́са.",
+          "de": "Für mich bitte Borschtsch ohne Schmand und ein Glas kalten Kwas.",
+          "note_de": "без + Genitiv (смета́ны)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Tischgespräche, Höflichkeitsimperative & reflexives Einladen",
+      "body_md": "Am russischen Festtisch hört man zahlreiche warme, oft **reflexive Imperative** und feste Höflichkeitsformeln:\n\n| Formel | Bedeutung | Grammatikhinweis |\n|---|---|---|\n| **Приса́живайтесь!** | Nehmen Sie doch bitte Platz! | refl. Imperativ Pl. (`-е` + `-сь`) |\n| **Угоща́йтесь!** | Greifen Sie zu / Bedienen Sie sich! | refl. Imperativ Pl. (`-е` + `-сь`) |\n| **Не стесня́йтесь!** | Zieren Sie sich nicht / Genieren Sie sich nicht! | refl. Imperativ Pl. |\n| **Прия́тного аппети́та!** | Guten Appetit! | fester Genitiv-Wunsch |\n| **Переда́йте, пожа́луйста, ...** | Reichen Sie bitte ...! | `+ Akkusativ` (хлеб, соль, сала́т) |\n| **О́чень вку́сно! Спаси́бо хозя́йке!** | Sehr lecker! Danke an die Gastgeberin! | Kompliment an die Köchin/Gastgeberin |",
+      "examples": [
+        {
+          "ru": "Проходи́те, приса́живайтесь за стол и не стесня́йтесь — угоща́йтесь!",
+          "de": "Kommen Sie herein, setzen Sie sich an den Tisch und zieren Sie sich nicht — greifen Sie zu!",
+          "note_de": "Drei reflexive Höflichkeitsimperative auf -тесь!",
+          "voice": "female"
+        },
+        {
+          "ru": "Переда́йте, пожа́луйста, смета́ну и хлеб. — Коне́чно, бери́те!",
+          "de": "Reichen Sie bitte den Schmand und das Brot. — Natürlich, nehmen Sie!",
+          "note_de": "Höfliche Tischbitte",
+          "voice": "male"
+        },
+        {
+          "ru": "Борщ получи́лся про́сто волше́бным! Огро́мное спаси́бо хозя́йке!",
+          "de": "Der Borschtsch ist einfach zauberhaft gelungen! Herzlichen Dank an die Gastgeberin!",
+          "note_de": "получи́ться + Instrumental (волше́бным)",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Doppel-Check bei Festen: с + Instr. vs. за + Akk. vs. жела́ть + Gen.",
+      "body_md": "Alle drei zentralen Festformeln verwenden unterschiedliche Kasus:\n- **Поздравля́ю с** Но́вым го́дом! *(Instrumental)*\n- **Вы́пьем за** дру́жбу! *(Akkusativ)*\n- **Жела́ю** сча́стья и здоро́вья! *(Genitiv)*"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Не *С днём рождениям / *С Новым года!",
+      "body_md": "Beachte bei den beiden häufigsten Glückwünschen exakt die Instrumental-Endungen:\n- **С днём рожде́ния!** *(день → днём im Instr., aber рожде́ния bleibt im **Genitiv**!)*\n- **С Но́вым го́дом!** *(Adjektiv **-ым** + Substantiv **-ом**)*\n- **С Рождество́м!** *(Neutrum auf -о́ → **-о́м**)*"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Борщ со смета́ной — warum со?",
+      "body_md": "Vor einer Konsonantengruppe mit **с/з/ш/ж + Konsonant** (hier **с + м** in *смета́на*) fügt das Russische zur leichteren Aussprache ein **-о** an: **со смета́ной**, genau wie **со мной** und **ря́дом со шко́лой**."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Die Neujahrsnacht: Russland feiert mit оливье́ und мандари́ны",
+      "body_md": "In Russland ist **Но́вый год** (31. Dezember / 1. Januar) das größte Familienfest des Jahres — vergleichbar mit Heiligabend in Deutschland. Auf keinem Tisch fehlen **сала́т «оливье́»**, **селёдка под шу́бой**, **мандари́ны**, **шампа́нское** und der Fernsehklassiker *«Иро́ния судьбы́»*. Punkt Mitternacht wünscht man sich beim Glockenspiel des Kremls (*бой кура́нтов*) Glück für das kommende Jahr."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Засто́лье, Toasts und die Etikette beim Einladen",
+    "body_md": "Wer in Russland zum **засто́лье** eingeladen wird, sollte drei ungeschriebene Regeln kennen: Erstens kommt man selten mit leeren Händen (üblich sind **торт**, **конфе́ты**, **пирожки́** oder Blumen — bei frischen Blumen unbedingt eine **ungerade Zahl**, denn gerade Zahlen schenkt man nur bei Traueranlässen!). Zweitens gilt es als unhöflich, das Glas bei einem Toast einfach still und hastig auszutrinken — man hört zu, lächelt und stößt mit **«За здоро́вье!»** oder **«За встре́чу!»** an. Drittens endet eine echte russische Einladung fast nie ohne Tee (**чаепи́тие**): Selbst nach einem üppigen Essen erscheinen **чай с лимо́ном**, **варе́нье**, Kuchen und lange Gespräche in der Küche."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l27_v01",
+      "word": "борщ",
+      "plain": "борщ",
+      "transliteration": "borshch",
+      "german": "Borschtsch (Rote-Bete-Suppe)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "борща́",
+        "nominative_pl": "борщи́",
+        "animate": false
+      },
+      "example_ru": "В ру́сских дома́х борщ всегда́ подаю́т со смета́ной.",
+      "example_de": "In russischen Haushalten serviert man Borschtsch immer mit Schmand.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v02",
+      "word": "щи",
+      "plain": "щи",
+      "transliteration": "shchi",
+      "german": "Schtschi (Kohlsuppe)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "щей",
+        "nominative_pl": "щи",
+        "animate": false
+      },
+      "example_ru": "К горя́чим щам хозя́йка подала́ чёрный хлеб.",
+      "example_de": "Zur heißen Kohlsuppe reichte die Gastgeberin Schwarzbrot.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v03",
+      "word": "окро́шка",
+      "plain": "окрошка",
+      "transliteration": "okroshka",
+      "german": "Okroschka (kalte Sommersuppe)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "окро́шки",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "В жару́ мы люби́м окро́шку на ква́се.",
+      "example_de": "Bei Hitze lieben wir Okroschka auf Kwas-Basis.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v04",
+      "word": "пельме́ни",
+      "plain": "пельмени",
+      "transliteration": "pel'meni",
+      "german": "Pelmeni (gefüllte Teigtaschen)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "пельме́ней",
+        "nominative_pl": "пельме́ни",
+        "animate": false
+      },
+      "example_ru": "Мы все́й семьёй ле́пим пельме́ни с мя́сом.",
+      "example_de": "Wir formen mit der ganzen Familie Pelmeni mit Fleisch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v05",
+      "word": "блины́",
+      "plain": "блины",
+      "transliteration": "bliny",
+      "german": "Bliny (dünne Pfannkuchen)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "блино́в",
+        "nominative_pl": "блины́",
+        "animate": false
+      },
+      "example_ru": "На Ма́сленицу пеку́т блины́ с икро́й и варе́ньем.",
+      "example_de": "Zur Masleniza backt man Bliny mit Kaviar und Konfitüre.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v06",
+      "word": "пирожо́к",
+      "plain": "пирожок",
+      "transliteration": "pirozhok",
+      "german": "Pirogge (gefülltes Gebäck)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пирожка́",
+        "nominative_pl": "пирожки́",
+        "animate": false
+      },
+      "example_ru": "Возьми́ пирожо́к с капу́стой и́ли с я́блоками!",
+      "example_de": "Nimm eine Pirogge mit Kohl oder mit Äpfeln!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v07",
+      "word": "оливье́",
+      "plain": "оливье",
+      "transliteration": "oliv'ye",
+      "german": "Oliviersalat (russischer Festtagssalat)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "оливье́",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Без сала́та «оливье́» Но́вый год не быва́ет!",
+      "example_de": "Ohne Oliviersalat gibt es kein richtiges Neujahrsfest!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v08",
+      "word": "смета́на",
+      "plain": "сметана",
+      "transliteration": "smetana",
+      "german": "Schmand, saure Sahne",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "смета́ны",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Я люблю́ борщ и пельме́ни со смета́ной.",
+      "example_de": "Ich mag Borschtsch und Pelmeni mit Schmand.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v09",
+      "word": "икра́",
+      "plain": "икра",
+      "transliteration": "ikra",
+      "german": "Kaviar",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "икры́",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "На пра́здничный стол поста́вили бутербро́ды с кра́сной икро́й.",
+      "example_de": "Auf den Festtagstisch stellte man Häppchen mit rotem Kaviar.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v10",
+      "word": "варе́нье",
+      "plain": "варенье",
+      "transliteration": "varen'ye",
+      "german": "Konfitüre (mit ganzen Früchten/Beeren)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "варе́нья",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "К ча́ю ба́бушка откры́ла ба́нку мали́нового варе́нья.",
+      "example_de": "Zum Tee öffnete die Großmutter ein Glas Himbeerkonfitüre.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v11",
+      "word": "квас",
+      "plain": "квас",
+      "transliteration": "kvas",
+      "german": "Kwas (traditionelles Brotgetränk)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ква́са",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Дома́шний квас отли́чно освежа́ет ле́том.",
+      "example_de": "Hausgemachter Kwas erfrischt im Sommer hervorragend.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v12",
+      "word": "морс",
+      "plain": "морс",
+      "transliteration": "mors",
+      "german": "Mors (Beerengetränk)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "мо́рса",
+        "nominative_pl": "мо́рсы",
+        "animate": false
+      },
+      "example_ru": "Де́тям нали́ли холо́дный морс из клю́квы.",
+      "example_de": "Den Kindern schenkte man kalten Cranberry-Mors ein.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v13",
+      "word": "компо́т",
+      "plain": "компот",
+      "transliteration": "kompot",
+      "german": "Kompott, Fruchtgetränk",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "компо́та",
+        "nominative_pl": "компо́ты",
+        "animate": false
+      },
+      "example_ru": "По́сле обе́да мы вы́пили компо́т из сухофру́ктов.",
+      "example_de": "Nach dem Mittagessen tranken wir Trockenobst-Kompott.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v14",
+      "word": "капу́ста",
+      "plain": "капуста",
+      "transliteration": "kapusta",
+      "german": "Kohl",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "капу́сты",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Са́мые вку́сные пирожки́ — с ква́шеной капу́стой.",
+      "example_de": "Die leckersten Piroggen sind die mit Sauerkraut.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v15",
+      "word": "свёкла",
+      "plain": "свёкла",
+      "transliteration": "svyokla",
+      "german": "Rote Bete",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "свёклы",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Для борща́ ну́жно купи́ть свёклу и морко́вь.",
+      "example_de": "Für den Borschtsch muss man Rote Bete und Karotten kaufen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v16",
+      "word": "огуре́ц",
+      "plain": "огурец",
+      "transliteration": "ogurets",
+      "german": "Gurke (солёные огурцы́ = Salzgurken)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "огурца́",
+        "nominative_pl": "огурцы́",
+        "animate": false
+      },
+      "example_ru": "На столе́ стоя́ла таре́лка с солёными огурца́ми.",
+      "example_de": "Auf dem Tisch stand ein Teller mit Salzgurken.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v17",
+      "word": "мандари́н",
+      "plain": "мандарин",
+      "transliteration": "mandarin",
+      "german": "Mandarine",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "мандари́на",
+        "nominative_pl": "мандари́ны",
+        "animate": false
+      },
+      "example_ru": "За́пах мандари́нов напомина́ет о Но́вом го́де.",
+      "example_de": "Der Duft von Mandarinen erinnert an das neue Jahr.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v18",
+      "word": "шампа́нское",
+      "plain": "шампанское",
+      "transliteration": "shampanskoye",
+      "german": "Sekt, Champagner",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "шампа́нского",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "В по́лночь мы открыва́ем буты́лку шампа́нского.",
+      "example_de": "Um Mitternacht öffnen wir eine Flasche Sekt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v19",
+      "word": "заку́ска",
+      "plain": "закуска",
+      "transliteration": "zakuska",
+      "german": "Vorspeise, kalter Imbiss",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "заку́ски",
+        "nominative_pl": "заку́ски",
+        "animate": false
+      },
+      "example_ru": "На заку́ску хозя́йка пригото́вила грибы́ и сыр.",
+      "example_de": "Als Vorspeise bereitete die Gastgeberin Pilze und Käse zu.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v20",
+      "word": "засто́лье",
+      "plain": "застолье",
+      "transliteration": "zastol'ye",
+      "german": "gesellige Tafelrunde, Festmahl",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "засто́лья",
+        "nominative_pl": "засто́лья",
+        "animate": false
+      },
+      "example_ru": "Пра́здничное засто́лье дли́лось до глубо́кой но́чи.",
+      "example_de": "Das festliche Tafelgelage dauerte bis tief in die Nacht.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v21",
+      "word": "гостеприи́мство",
+      "plain": "гостеприимство",
+      "transliteration": "gostepriimstvo",
+      "german": "Gastfreundschaft",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "гостеприи́мства",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Спаси́бо за ва́ше тёплое гостеприи́мство!",
+      "example_de": "Vielen Dank für Ihre herzliche Gastfreundschaft!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v22",
+      "word": "хозя́ин",
+      "plain": "хозяин",
+      "transliteration": "khozyain",
+      "german": "Gastgeber, Hausherr",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "хозя́ина",
+        "nominative_pl": "хозя́ева",
+        "animate": true
+      },
+      "example_ru": "Хозя́ева встре́тили нас с широ́кой улы́бкой.",
+      "example_de": "Die Gastgeber empfingen uns mit einem breiten Lächeln.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v23",
+      "word": "хозя́йка",
+      "plain": "хозяйка",
+      "transliteration": "khozyayka",
+      "german": "Gastgeberin, Hausherrin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "хозя́йки",
+        "nominative_pl": "хозя́йки",
+        "animate": true
+      },
+      "example_ru": "Го́сти поблагодари́ли хозя́йку за вку́сный у́жин.",
+      "example_de": "Die Gäste dankten der Gastgeberin für das leckere Abendessen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v24",
+      "word": "бока́л",
+      "plain": "бокал",
+      "transliteration": "bokal",
+      "german": "Wein-/Sektglas, Kelch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "бока́ла",
+        "nominative_pl": "бока́лы",
+        "animate": false
+      },
+      "example_ru": "Подни́мем бока́лы за здоро́вье и сча́стье!",
+      "example_de": "Lasst uns die Gläser auf Gesundheit und Glück erheben!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v25",
+      "word": "тост",
+      "plain": "тост",
+      "transliteration": "tost",
+      "german": "Trinkspruch, Toast",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "то́ста",
+        "nominative_pl": "то́сты",
+        "animate": false
+      },
+      "example_ru": "Де́душка сказа́л о́чень тро́гательный тост.",
+      "example_de": "Der Großvater hielt einen sehr bewegenden Toast.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v26",
+      "word": "пра́здник",
+      "plain": "праздник",
+      "transliteration": "prazdnik",
+      "german": "Feiertag, Fest",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пра́здника",
+        "nominative_pl": "пра́здники",
+        "animate": false
+      },
+      "example_ru": "Поздравля́ю вас с пра́здником весны́!",
+      "example_de": "Ich gratuliere Ihnen zum Frühlingsfest!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v27",
+      "word": "Рождество́",
+      "plain": "Рождество",
+      "transliteration": "Rozhdestvo",
+      "german": "Weihnachten (orthodox am 7. Januar)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "Рождества́",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "В Росси́и Рождество́ отмеча́ют седьмо́го января́.",
+      "example_de": "In Russland feiert man Weihnachten am siebten Januar.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v28",
+      "word": "Ма́сленица",
+      "plain": "Масленица",
+      "transliteration": "Maslenitsa",
+      "german": "Masleniza (Butterwoche / Frühjahrsfest)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "Ма́сленицы",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "На Ма́сленицу в го́родах устраи́вают я́рмарки.",
+      "example_de": "Zur Masleniza veranstaltet man in den Städten Jahrmärkte.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v29",
+      "word": "ёлка",
+      "plain": "ёлка",
+      "transliteration": "yolka",
+      "german": "Tannenbaum, Weihnachts-/Neujahrsbaum",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ёлки",
+        "nominative_pl": "ёлки",
+        "animate": false
+      },
+      "example_ru": "Под ёлкой лежа́т пода́рки для дете́й.",
+      "example_de": "Unter dem Tannenbaum liegen Geschenke für die Kinder.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v30",
+      "word": "пода́рок",
+      "plain": "подарок",
+      "transliteration": "podarok",
+      "german": "Geschenk",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пода́рка",
+        "nominative_pl": "пода́рки",
+        "animate": false
+      },
+      "example_ru": "Го́сти пришли́ в дом с краси́выми пода́рками.",
+      "example_de": "Die Gäste kamen mit schönen Geschenken ins Haus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v31",
+      "word": "поздравля́ть",
+      "plain": "поздравлять",
+      "transliteration": "pozdravlyat'",
+      "german": "gratulieren (zu)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поздра́вить",
+        "conjugation": "I",
+        "form_1sg": "поздравля́ю",
+        "form_3pl": "поздравля́ют",
+        "case_government": "кого́? (Akk.) с чем? (Instr.)"
+      },
+      "example_ru": "Поздравля́ем тебя́ с днём рожде́ния!",
+      "example_de": "Wir gratulieren dir zum Geburtstag!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v32",
+      "word": "жела́ть",
+      "plain": "желать",
+      "transliteration": "zhelat'",
+      "german": "wünschen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пожела́ть",
+        "conjugation": "I",
+        "form_1sg": "жела́ю",
+        "form_3pl": "жела́ют",
+        "case_government": "кому́? (Dat.) чего́? (Gen.)"
+      },
+      "example_ru": "Жела́ю вам сча́стья, любви́ и уда́чи!",
+      "example_de": "Ich wünsche Ihnen Glück, Liebe und Erfolg!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v33",
+      "word": "угоща́ться",
+      "plain": "угощаться",
+      "transliteration": "ugoshchat'sya",
+      "german": "zugreifen, sich bedienen (beim Essen)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "угости́ться",
+        "conjugation": "I",
+        "form_1sg": "угоща́юсь",
+        "form_3pl": "угоща́ются",
+        "case_government": "чем? (Instr.)"
+      },
+      "example_ru": "Угоща́йтесь, пожа́луйста, све́жими пирожка́ми!",
+      "example_de": "Greifen Sie bitte zu den frischen Piroggen zu!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v34",
+      "word": "чо́каться",
+      "plain": "чокаться",
+      "transliteration": "chokat'sya",
+      "german": "mit den Gläsern anstoßen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "чо́кнуться",
+        "conjugation": "I",
+        "form_1sg": "чо́каюсь",
+        "form_3pl": "чо́каются",
+        "case_government": "с кем? (Instr.) бока́лами (Instr.)"
+      },
+      "example_ru": "По́сле то́ста все чо́каются бока́лами.",
+      "example_de": "Nach dem Trinkspruch stoßen alle mit den Gläsern an.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v35",
+      "word": "отмеча́ть",
+      "plain": "отмечать",
+      "transliteration": "otmechat'",
+      "german": "feiern (ein Fest); vermerken",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "отме́тить",
+        "conjugation": "I",
+        "form_1sg": "отмеча́ю",
+        "form_3pl": "отмеча́ют",
+        "case_government": "что? (Akk.) с кем? (Instr.)"
+      },
+      "example_ru": "Мы отмеча́ем Но́вый год с роди́телями.",
+      "example_de": "Wir feiern Neujahr mit den Eltern.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v36",
+      "word": "печь",
+      "plain": "печь",
+      "transliteration": "pech'",
+      "german": "backen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "испе́чь",
+        "conjugation": "I",
+        "form_1sg": "пеку́",
+        "form_3pl": "пеку́т",
+        "case_government": "что? (Akk.) с чем? (Instr.)"
+      },
+      "example_ru": "В воскресе́нье ма́ма печёт блины́ и пироги́.",
+      "example_de": "Am Sonntag backt Mama Bliny und Kuchen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v37",
+      "word": "приса́живаться",
+      "plain": "присаживаться",
+      "transliteration": "prisazhivat'sya",
+      "german": "Platz nehmen, sich setzen (höflich)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "присе́сть",
+        "conjugation": "I",
+        "form_1sg": "приса́живаюсь",
+        "form_3pl": "приса́живаются",
+        "case_government": "куда́? (за стол / на стул)"
+      },
+      "example_ru": "Проходи́те, приса́живайтесь за стол!",
+      "example_de": "Kommen Sie herein, nehmen Sie am Tisch Platz!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v38",
+      "word": "стесня́ться",
+      "plain": "стесняться",
+      "transliteration": "stesnyat'sya",
+      "german": "sich genieren, schüchtern sein",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "постесня́ться",
+        "conjugation": "I",
+        "form_1sg": "стесня́юсь",
+        "form_3pl": "стесня́ются",
+        "case_government": "кого́? чего́? (Gen.) / + Inf."
+      },
+      "example_ru": "Чу́вствуйте себя́ как до́ма, не стесня́йтесь!",
+      "example_de": "Fühlen Sie sich wie zu Hause, genieren Sie sich nicht!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v39",
+      "word": "здоро́вье",
+      "plain": "здоровье",
+      "transliteration": "zdorov'ye",
+      "german": "Gesundheit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "здоро́вья",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Подни́мем бока́лы за ва́ше здоро́вье!",
+      "example_de": "Erheben wir die Gläser auf Ihre Gesundheit!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v40",
+      "word": "С Но́вым го́дом!",
+      "plain": "С Новым годом!",
+      "transliteration": "S Novym godom!",
+      "german": "Frohes neues Jahr!",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Instrumental nach с (elliptisch für поздравля́ю с Но́вым го́дом!)"
+      },
+      "example_ru": "Друзья́, с Но́вым го́дом, с но́вым сча́стьем!",
+      "example_de": "Freunde, frohes neues Jahr, auf neues Glück!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v41",
+      "word": "запека́ть",
+      "plain": "запекать",
+      "transliteration": "zapekat'",
+      "german": "im Ofen backen, garen, überbacken",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "запе́чь",
+        "conjugation": "I",
+        "form_1sg": "запека́ю",
+        "form_3pl": "запека́ют",
+        "case_government": "что? (Akk.) в чём? (Präp.)"
+      },
+      "example_ru": "На пра́здник мы запека́ем карто́фель и ры́бу в духо́вке.",
+      "example_de": "Zum Feiertag backen wir Kartoffeln und Fisch im Ofen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v42",
+      "word": "кипяти́ть",
+      "plain": "кипятить",
+      "transliteration": "kipyatit'",
+      "german": "aufkochen, zum Kochen bringen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "вскипяти́ть",
+        "conjugation": "II",
+        "form_1sg": "кипячу́",
+        "form_3pl": "кипятя́т",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Пе́ред зава́риванием ча́я мы кипяти́м све́жую во́ду.",
+      "example_de": "Vor dem Teeaufbrühen kochen wir frisches Wasser auf.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v43",
+      "word": "туши́ть",
+      "plain": "тушить",
+      "transliteration": "tushit'",
+      "german": "schmoren, dünsten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "потуши́ть",
+        "conjugation": "II",
+        "form_1sg": "тушу́",
+        "form_3pl": "ту́шат",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "О́вощи ну́жно туши́ть на ме́дленном огне́ два́дцать мину́т.",
+      "example_de": "Das Gemüse muss zwanzig Minuten bei schwacher Hitze geschmort werden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v44",
+      "word": "лавро́вый лист",
+      "plain": "лавровый лист",
+      "transliteration": "lavrovyy list",
+      "german": "Lorbeerblatt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "лавро́вого листа́",
+        "nominative_pl": "лавро́вые ли́стья",
+        "animate": false,
+        "notes": "feststehendes Küchengewürz für Suppen und Eintöpfe"
+      },
+      "example_ru": "Для арома́та доба́вь в бульо́н оди́н лавро́вый лист.",
+      "example_de": "Für das Aroma gib ein Lorbeerblatt in die Brühe.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v45",
+      "word": "кори́ца",
+      "plain": "корица",
+      "transliteration": "koritsa",
+      "german": "Zimt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "кори́цы",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Зимо́й я люблю́ пить горя́чий чай с кори́цей и мёдом.",
+      "example_de": "Im Winter trinke ich gern heißen Tee mit Zimt und Honig.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v46",
+      "word": "горчи́ца",
+      "plain": "горчица",
+      "transliteration": "gorchitsa",
+      "german": "Senf",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "горчи́цы",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Э́ти пельме́ни о́чень вку́сные с о́строй горчи́цей.",
+      "example_de": "Diese Pelmeni schmecken mit scharfem Senf sehr gut.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l27_v47",
+      "word": "гре́чка",
+      "plain": "гречка",
+      "transliteration": "grechka",
+      "german": "Buchweizen, Buchweizengrütze",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "гре́чки",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "На гарни́р мы ча́сто гото́вим гре́чку со сли́вочным ма́слом.",
+      "example_de": "Als Beilage machen wir oft Buchweizen mit Butter.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l27_v48",
+      "word": "Па́сха",
+      "plain": "Пасха",
+      "transliteration": "Paskha",
+      "german": "Ostern (und traditionelles Quarkdessert)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "Па́схи",
+        "nominative_pl": "Па́схи",
+        "animate": false
+      },
+      "example_ru": "На Па́сху в семье́ традицио́нно кра́сят я́йца и пеку́т куличи́.",
+      "example_de": "Zu Ostern färbt man in der Familie traditionell Eier und bäckt Kulitsch-Kuchen.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l27_d01",
+      "title_de": "Am Neujahrstisch: Empfang und erster Trinkspruch",
+      "title_ru": "За нового́дним столо́м",
+      "context_de": "Markus ist zum ersten Mal zu einem russischen Neujahrs-засто́лье bei seiner Kollegin Swetlana eingeladen.",
+      "lines": [
+        {
+          "speaker": "Светла́на",
+          "voice": "female",
+          "ru": "Ма́ркус, проходи́, раздева́йся! Вот та́почки. Приса́живайся за стол, не стесня́йся!",
+          "de": "Markus, komm rein, leg ab! Hier sind Hausschuhe. Setz dich an den Tisch, genier dich nicht!",
+          "note_de": "Typische Gastgeber-Begrüßung mit reflexiven Imperativen"
+        },
+        {
+          "speaker": "Ма́ркус",
+          "voice": "male",
+          "ru": "Спаси́бо огро́мное! С наступа́ющим Но́вым го́дом! Вот торт к ча́ю и цветы́.",
+          "de": "Vielen herzlichen Dank! Guten Rutsch / frohes bevorstehendes neues Jahr! Hier ist ein Kuchen zum Tee und Blumen.",
+          "note_de": "С наступа́ющим! (vor Mitternacht)"
+        },
+        {
+          "speaker": "Светла́на",
+          "voice": "female",
+          "ru": "Каки́е краси́вые цветы́ — и пять штук, как ну́жно! Угоща́йся: вот «оливье́» и бутербро́ды с икро́й.",
+          "de": "Was für schöne Blumen — und fünf Stück, genau wie es sich gehört! Greif zu: Hier ist Oliviersalat und Häppchen mit Kaviar.",
+          "note_de": "ungerade Blumenzahl als Etikette-Detail"
+        },
+        {
+          "speaker": "Ма́ркус",
+          "voice": "male",
+          "ru": "Всё вы́глядит невероятно вку́сно! А э́то горя́чие пирожки́ с капу́стой?",
+          "de": "Alles sieht unglaublich lecker aus! Und sind das heiße Piroggen mit Kohl?",
+          "note_de": "пирожки́ с капу́стой (с + Instr.)"
+        },
+        {
+          "speaker": "Светла́на",
+          "voice": "female",
+          "ru": "Да, и ещё блины́ со смета́ной и с варе́ньем. А ты хо́чешь морс и́ли квас?",
+          "de": "Ja, und auch noch Bliny mit Schmand und mit Konfitüre. Und möchtest du Mors oder Kwas?",
+          "note_de": "со смета́ной vs. с варе́ньем"
+        },
+        {
+          "speaker": "Ма́ркус",
+          "voice": "male",
+          "ru": "Попро́бую морс из клю́квы! Спаси́бо за тако́е гостеприи́мство.",
+          "de": "Ich probiere den Cranberry-Mors! Danke für diese Gastfreundschaft.",
+          "note_de": "морс из + Gen."
+        },
+        {
+          "speaker": "Светла́на",
+          "voice": "female",
+          "ru": "Ско́ро бой кура́нтов! Подни́мем бока́лы с шампа́нским за на́шу дру́жбу и за здоро́вье!",
+          "de": "Gleich schlagen die Kreml-Glocken! Erheben wir die Gläser mit Sekt auf unsere Freundschaft und auf die Gesundheit!",
+          "note_de": "с шампа́нским (Instr.) vs. за дру́жбу и здоро́вье (Akk.)"
+        },
+        {
+          "speaker": "Ма́ркус",
+          "voice": "male",
+          "ru": "С Но́вым го́дом, Светла́на! Жела́ю тебе́ сча́стья и успе́хов!",
+          "de": "Frohes neues Jahr, Swetlana! Ich wünsche dir Glück und Erfolg!",
+          "note_de": "С Но́вым го́дом! (Instr.); жела́ю + Dat. + Gen."
+        }
+      ]
+    },
+    {
+      "id": "ru_l27_d02",
+      "title_de": "Was kochen wir für die Gäste?",
+      "title_ru": "Что пригото́вим для госте́й?",
+      "context_de": "Andrej und Vera planen am Telefon ein gemütliches Abendessen mit Freunden.",
+      "lines": [
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "Андре́й, мы отмеча́ем твой день рожде́ния в суббо́ту. Что бу́дем гото́вить?",
+          "de": "Andrej, wir feiern deinen Geburtstag am Samstag. Was werden wir kochen?",
+          "note_de": "отмеча́ть + Akk."
+        },
+        {
+          "speaker": "Андре́й",
+          "voice": "male",
+          "ru": "Дава́й свари́м борщ со смета́ной и сле́пим пельме́ни с мя́сом!",
+          "de": "Lass uns Borschtsch mit Schmand kochen und Pelmeni mit Fleisch formen!",
+          "note_de": "со смета́ной, с мя́сом (Beilage/Füllung im Instr.)"
+        },
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "Отли́чная иде́я! А на заку́ску я сде́лаю сала́т и откро́ю солёные огурцы́.",
+          "de": "Ausgezeichnete Idee! Und als Vorspeise mache ich Salat und öffne Salzgurken.",
+          "note_de": "на заку́ску (Akk.)"
+        },
+        {
+          "speaker": "Андре́й",
+          "voice": "male",
+          "ru": "Не забу́дь про чай с лимо́ном и варе́ньем на десе́рт.",
+          "de": "Vergiss den Tee mit Zitrone und Konfitüre zum Nachtisch nicht.",
+          "note_de": "с лимо́ном и варе́ньем"
+        },
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "Коне́чно! Я ещё испеку́ пирожки́ с гриба́ми. Все оста́нутся дово́льны!",
+          "de": "Natürlich! Ich backe noch Piroggen mit Pilzen. Alle werden zufrieden sein!",
+          "note_de": "с гриба́ми (Instr. Pl.)"
+        },
+        {
+          "speaker": "Андре́й",
+          "voice": "male",
+          "ru": "Согла́сен! Уви́димся ве́чером — с меня́ компо́т и мандари́ны!",
+          "de": "Einverstanden! Wir sehen uns abends — Kompott und Mandarinen gehen auf mich!",
+          "note_de": "с меня́ (+ Nom.) = umgangssprachlich „ich bringe mit / geht auf mich“"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l27_r01",
+    "title_de": "Masleniza: Abschied vom Winter mit Bliny",
+    "title_ru": "Ма́сленица: про́воды зимы́ с блина́ми",
+    "text_ru": "В конце́ февраля́ и́ли в нача́ле ма́рта в Росси́и отмеча́ют Ма́сленицу — весе́нний пра́здник, кото́рый дли́тся це́лую неде́лю. Гла́вным блю́дом э́того вре́мени явля́ются золоты́е блины́. Их пеку́т ка́ждый день и подаю́т со смета́ной, с кра́сной икро́й, с ма́слом, с мёдом и́ли с мали́новым варе́ньем. Кру́глый горя́чий блин символизи́рует со́лнце, кото́рое ско́ро согре́ет зе́млю по́сле до́лгой зимы́. В го́родах и дере́внях лю́ди встреча́ются с друзья́ми на я́рмарках, пьют горя́чий чай из самова́ра, смею́тся и поздравля́ют друг дру́га с весно́й. В конце́ пра́здничной неде́ли де́ти и взро́слые с улы́бкой проща́ются с моро́зами и жду́т тёплых дней.",
+    "translation_de": "Ende Februar oder Anfang März feiert man in Russland die Masleniza — ein Frühlingsfest, das eine ganze Woche dauert. Das Hauptgericht dieser Zeit sind goldene Bliny. Man backt sie jeden Tag und serviert sie mit Schmand, mit rotem Kaviar, mit Butter, mit Honig oder mit Himbeerkonfitüre. Der runde, heiße Blin symbolisiert die Sonne, die bald die Erde nach dem langen Winter wärmen wird. In den Städten und Dörfern treffen sich die Menschen mit Freunden auf Jahrmärkten, trinken heißen Tee aus dem Samowar, lachen und gratulieren einander zum Frühling. Am Ende der Festwoche verabschieden sich Kinder und Erwachsene lächelnd vom Frost und warten auf warme Tage.",
+    "notes_de": "Dieser kurze Lesetext vereint die wichtigsten Grammatikthemen aus ganz Modul 6: **явля́ться + Instrumental** (*гла́вным блю́дом явля́ются*), **Beilagen mit с/со + Instrumental** (*со смета́ной, с кра́сной икро́й, с ма́слом, с мёдом, с мали́новым варе́ньем*), **reflexive Verben** (*встреча́ются, смею́тся*) und **Glückwunsch mit с + Instrumental** (*поздравля́ют друг дру́га с весно́й*)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l27_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Glückwunsch-Formel.",
+      "sentence_ru": "Поздравля́ю тебя́ ___!",
+      "sentence_de": "Ich gratuliere dir zum neuen Jahr!",
+      "options": [
+        "с Но́вый год",
+        "с Но́вым го́дом",
+        "за Но́вый год",
+        "в Но́вом го́ду"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "**Поздравля́ть с + Instrumental**: **с Но́вым го́дом!**"
+    },
+    {
+      "id": "ru_l27_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle den richtigen Kasus für den Trinkspruch.",
+      "sentence_ru": "Друзья́, вы́пьем ___!",
+      "sentence_de": "Freunde, lasst uns auf unsere Freundschaft trinken!",
+      "options": [
+        "с на́шей дру́жбой",
+        "за на́шей дру́жбой",
+        "за на́шу дру́жбу",
+        "о на́шей дру́жбе"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "Nach **вы́пить за** steht immer der **Akkusativ**: **за на́шу дру́жбу**!"
+    },
+    {
+      "id": "ru_l27_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle den richtigen Kasus für den Wunsch nach жела́ть.",
+      "sentence_ru": "Жела́ю тебе́ ___ и сча́стья!",
+      "sentence_de": "Ich wünsche dir Gesundheit und Glück!",
+      "options": [
+        "здоро́вья",
+        "здоро́вье",
+        "здоро́вьем",
+        "здоро́вью"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "**Жела́ть кому́? (Dat.) чего́? (Gen.)**: Deshalb heißt es **здоро́вья** (Genitiv)."
+    },
+    {
+      "id": "ru_l27_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Präpositionsform vor смета́на.",
+      "sentence_ru": "В Росси́и борщ подаю́т ___ смета́ной.",
+      "sentence_de": "In Russland serviert man Borschtsch mit Schmand.",
+      "options": [
+        "с",
+        "со",
+        "без",
+        "из"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Vor der Konsonantengruppe **см-** steht zur Ausspracheerleichterung **со**: **со смета́ной**."
+    },
+    {
+      "id": "ru_l27_e05",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Instrumentalform für eine Füllung.",
+      "sentence_ru": "Ба́бушка подала́ блины́ с кра́сной ___.",
+      "sentence_de": "Die Großmutter hat Bliny mit rotem Kaviar serviert.",
+      "options": [
+        "икро́й",
+        "икра́",
+        "икры́",
+        "икру́"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Die Beilage nach **с** steht im Instrumental Femininum: *икра́* → **икро́й**."
+    },
+    {
+      "id": "ru_l27_e06",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Wir gratulieren dir zum Geburtstag!“",
+      "target_tokens": [
+        "Мы",
+        "поздравля́ем",
+        "тебя́",
+        "с",
+        "днём",
+        "рожде́ния!"
+      ],
+      "distractors": [
+        "день",
+        "за",
+        "рожде́нием"
+      ],
+      "translation_ru": "Мы поздравля́ем тебя́ с днём рожде́ния!",
+      "voice": "male",
+      "explanation_de": "Feste Formel: **с днём** (Instr.) **рожде́ния** (Gen. — bleibt unverändert!)."
+    },
+    {
+      "id": "ru_l27_e07",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Nehmen Sie Platz und greifen Sie zu!“",
+      "target_tokens": [
+        "Приса́живайтесь",
+        "и",
+        "угоща́йтесь,",
+        "пожа́луйста!"
+      ],
+      "distractors": [
+        "Приса́живайся",
+        "угоща́й",
+        "стесня́йтесь"
+      ],
+      "translation_ru": "Приса́живайтесь и угоща́йтесь, пожа́луйста!",
+      "voice": "female",
+      "explanation_de": "Höfliche Aufforderung (Sie/Ihr): beide reflexiven Imperative enden auf **-тесь** (nach Vokal **-е**)."
+    },
+    {
+      "id": "ru_l27_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Auf den Tisch stellte man Bliny mit Honig.“",
+      "target_tokens": [
+        "На",
+        "стол",
+        "поста́вили",
+        "блины́",
+        "с",
+        "мёдом."
+      ],
+      "distractors": [
+        "столе́",
+        "мёда",
+        "без"
+      ],
+      "translation_ru": "На стол поста́вили блины́ с мёдом.",
+      "voice": "male",
+      "explanation_de": "Richtung auf den Tisch → **на стол** (Akk.); Beilage → **с мёдом** (Instr.)."
+    },
+    {
+      "id": "ru_l27_e09",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die richtige Bedeutung.",
+      "audio_text_ru": "Спаси́бо за тёплое гостеприи́мство и за вку́сные пирожки́!",
+      "voice": "female",
+      "options": [
+        "Danke für die herzliche Gastfreundschaft und die leckeren Piroggen!",
+        "Danke für das kalte Bier und das Brot!",
+        "Ich wünsche dir viel Gesundheit und leckere Bliny!",
+        "Frohes neues Jahr und schöne Geschenke!"
+      ],
+      "correct_index": 0,
+      "explanation_de": "**спаси́бо за + Akk.** = „Danke für…“ (*тёплое гостеприи́мство* = herzliche Gastfreundschaft)."
+    },
+    {
+      "id": "ru_l27_e10",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Gastgeber-Aufforderung und wähle die passende Antwort.",
+      "audio_text_ru": "Угоща́йтесь, пожа́луйста, вот борщ со смета́ной!",
+      "voice": "male",
+      "options": [
+        "Спаси́бо, о́чень вку́сно! Не стесня́йтесь!",
+        "Спаси́бо большо́е, вы́глядит о́чень вку́сно!",
+        "Я работа́ю перево́дчиком.",
+        "Осторо́жно, две́ри закрыва́ются!"
+      ],
+      "correct_index": 1,
+      "explanation_de": "Als Gast dankt man höflich für das angebotene Gericht und macht der Gastgeberin ein Kompliment."
+    },
+    {
+      "id": "ru_l27_e11",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die Einladung und beantworte die Frage.",
+      "passage_ru": "Дорога́я А́нна! Приглаша́ем тебя́ к нам на засто́лье в воскресе́нье! Мы бу́дем отмеча́ть Ма́сленицу. Я уже́ пригото́вила те́сто для блино́в, а муж купи́л смета́ну, кра́сную икру́ и мали́новое варе́нье. Пода́рки не нужны́ — про́сто приходи́ с хоро́шим настрое́нием!",
+      "question_de": "Was sollen die Gäste laut Einladung mitbringen?",
+      "options": [
+        "Roten Kaviar und Schmand.",
+        "Ein teures Geschenk.",
+        "Einfach gute Laune (Geschenke sind nicht nötig).",
+        "Selbstgebackene Piroggen."
+      ],
+      "correct_index": 2,
+      "explanation_de": "Im letzten Satz steht: *«Пода́рки не нужны́ — про́сто приходи́ с хоро́шим настрое́нием!»*"
+    },
+    {
+      "id": "ru_l27_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf den Vokalunterschied.",
+      "audio_text_ru": "икро́й",
+      "voice": "female",
+      "phonetic_focus_de": "Endung -о́й (Instrumental) vs. -ы́ (Genitiv)",
+      "options": [
+        {
+          "ru": "икро́й",
+          "plain": "икрой",
+          "german": "mit Kaviar (Instr.)"
+        },
+        {
+          "ru": "икры́",
+          "plain": "икры",
+          "german": "ohne Kaviar / des Kaviars (Gen.)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Der betonte Diphthong **-о́й** markiert eindeutig den Instrumental **икро́й**."
+    },
+    {
+      "id": "ru_l27_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf die Aussprache von ё.",
+      "audio_text_ru": "с днём",
+      "voice": "male",
+      "phonetic_focus_de": "Instrumental с днём vs. Akkusativ/Präp. день / о дне",
+      "options": [
+        {
+          "ru": "с днём",
+          "plain": "с днём",
+          "german": "zum (Geburts-/Feier-)Tag"
+        },
+        {
+          "ru": "о дне",
+          "plain": "о дне",
+          "german": "über den Tag"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Man hört deutlich das betonte gerundete **ё** und das **м** am Wortende: **с днём**."
+    },
+    {
+      "id": "ru_l27_e14",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die russischen Gerichte und Getränke ihrer Beschreibung zu.",
+      "pairs": [
+        {
+          "left": "окро́шка",
+          "right": "kalte Sommersuppe auf Kwas-Basis"
+        },
+        {
+          "left": "пельме́ни",
+          "right": "gefüllte Teigtaschen"
+        },
+        {
+          "left": "морс",
+          "right": "Beerengetränk (z. B. Cranberry)"
+        },
+        {
+          "left": "варе́нье",
+          "right": "Konfitüre mit ganzen Beeren"
+        },
+        {
+          "left": "засто́лье",
+          "right": "gesellige Tafelrunde / Festmahl"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Diese Begriffe bilden den Kernwortschatz der russischen Ess- und Gastkultur."
+    },
+    {
+      "id": "ru_l27_e15",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre genau zu und ordne die Audios den richtigen Fest- und Küchenbegriffen zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "со смета́ной",
+          "audio_ru": "со смета́ной"
+        },
+        {
+          "left": "Audio 2",
+          "right": "за здоро́вье",
+          "audio_ru": "за здоро́вье"
+        },
+        {
+          "left": "Audio 3",
+          "right": "с Но́вым го́дом!",
+          "audio_ru": "с Но́вым го́дом!"
+        },
+        {
+          "left": "Audio 4",
+          "right": "угоща́йтесь!",
+          "audio_ru": "угоща́йтесь!"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Achte auf die Präpositionen **со** (vor *смета́ной*), **за** (Akk. im Toast) und **с** (Instr. im Glückwunsch)."
+    }
+  ]
+}

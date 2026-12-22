@@ -1,0 +1,1402 @@
+{
+  "id": 35,
+  "module_id": 8,
+  "language_code": "ru",
+  "title_de": "Räumliche Präfixe I: при-, у-, в-, вы-",
+  "title_ru": "Приста́вки при-, у-, в-, вы-",
+  "subtitle_de": "Ankunft, Weggang, Eintritt und Ausgang mit Aspektbildung und korrekten Präpositionspaaren",
+  "level": "B1",
+  "estimated_minutes": 38,
+  "xp_reward": 165,
+  "summary_de": "Sobald ein räumliches Präfix an ein russisches Fortbewegungsverb tritt, verändert sich das gesamte System: Aus zwei imperfektiven Verben entsteht ein ganz normales Aspektpaar — das zielgerichtete Verb liefert den perfektiven Partner (прийти́, уе́хать), das nicht zielgerichtete Verb den imperfektiven Partner (приходи́ть, уезжа́ть). In dieser Lektion beherrschen Sie die vier grundlegenden Richtungspräfixe при- (an-), у- (weg-), в-/во- (hinein-) und вы- (hinaus-), die obligatorische Anfangsbetonung bei perfektivem вы́- sowie die exakte Wahl der Präpositionen (в/на vs. из/с; к vs. от).",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Die große Regel: Präfigierte Fortbewegungsverben bilden Aspektpaare",
+      "body_md": "Unpräfigiert waren *идти́* und *ходи́ть* beide imperfektiv. Mit einem **räumlichen Präfix** verschwindet die Opposition „zielgerichtet vs. nicht zielgerichtet“ — stattdessen entsteht ein **klassisches Aspektpaar**:\n\n- **Präfix + zielgerichtetes Verb** → **perfektiv (pf.)** (einmaliges Ergebnis)\n- **Präfix + nicht zielgerichtetes Verb** → **imperfektiv (impf.)** (Verlauf oder Wiederholung)\n\n| Bedeutung | Pf. (Präfix + *идти́ / е́хать*) | Impf. (Präfix + *ходи́ть / -езжа́ть*) |\n|---|---|---|\n| **ankommen (zu Fuß / Fahrzeug)** | **прийти́ / прие́хать** | **приходи́ть / приезжа́ть** |\n| **weggehen / abfahren** | **уйти́ / уе́хать** | **уходи́ть / уезжа́ть** |\n| **hineingehen / -fahren** | **войти́ / въе́хать** | **входи́ть / въезжа́ть** |\n| **hinausgehen / -fahren** | **вы́йти / вы́ехать** | **выходи́ть / выезжа́ть** |\n\nWichtig: Bei **-е́хать** wird im Imperfektiv **nicht** *-ездить*, sondern der erweiterte Stamm **-езжа́ть** (*приезжа́ть, уезжа́ть, въезжа́ть, выезжа́ть*) verwendet! Und nach Konsonantenpräfixen vor *е-* steht ein **Härtezeichen (ъ)**: **въе́хать / въезжа́ть**.",
+      "examples": [
+        {
+          "ru": "Он уже́ пришёл на рабо́ту и пьёт ко́фе.",
+          "de": "Er ist schon zur Arbeit gekommen und trinkt Kaffee.",
+          "note_de": "pf. пришёл = Ergebnis (er ist da)",
+          "voice": "female"
+        },
+        {
+          "ru": "Обы́чно он прихо́дит на рабо́ту в де́вять у́тра.",
+          "de": "Normalerweise kommt er um neun Uhr morgens zur Arbeit.",
+          "note_de": "impf. прихо́дит = Gewohnheit",
+          "voice": "male"
+        },
+        {
+          "ru": "Мы приезжа́ем в Москву́ ка́ждую о́сень.",
+          "de": "Wir reisen jeden Herbst nach Moskau an.",
+          "note_de": "impf. Stamm -езжа́ть (niemals *приездим!)",
+          "voice": "female"
+        },
+        {
+          "ru": "По́езд то́лько что вы́ехал из тунне́ля.",
+          "de": "Der Zug ist gerade aus dem Tunnel herausgefahren.",
+          "note_de": "pf. вы́ехал: Präfix вы́- trägt immer den Akzent!",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Die vier Basispräfixe: при-, у-, в-/во-, вы- & Akzent bei вы́-",
+      "body_md": "Alle vier Präfixe bilden zwei spiegelbildliche Gegensatzpaare:\n\n| Paar | Präfix | Kernbedeutung | Beispiele mit *лете́ть / нести́ / везти́* |\n|---|---|---|---|\n| **Ankunft / Weggang** | **при-** | **herbei-, ankommen** (am Ziel!) | *прилете́ть/прилета́ть*, *принести́/приноси́ть*, *привезти́/привози́ть* |\n| | **у-** | **weg-, fortgehen** (dauerhaft/länger) | *улете́ть/улета́ть*, *унести́/уноси́ть*, *увезти́/увози́ть* |\n| **Hinein / Hinaus** | **в- (во-)** | **hinein-** (einen Raum betreten) | *влете́ть/влета́ть*, *внести́/вноси́ть*, *ввезти́/ввози́ть* |\n| | **вы́- / вы-** | **hinaus-** (einen Raum verlassen) | *вы́лететь/вылета́ть*, *вы́нести/выноси́ть*, *вы́везти/вывози́ть* |\n\n**Unverzichtbare Akzentregel:** Im **perfektiven** Aspekt zieht das Präfix **вы́-** in *allen* Formen den Wortakzent auf sich (*вы́йти, вы́йду, вы́шел, вы́шла, вы́ехал, вы́нести, вы́лететь*). Im **imperfektiven** Aspekt wandert der Akzent auf den Stamm/die Endung (*выходи́ть, выхожу́, выезжа́ть, выноси́ть*).",
+      "examples": [
+        {
+          "ru": "Курье́р привёз посы́лку пря́мо к две́ри.",
+          "de": "Der Kurier hat das Paket direkt bis zur Tür gebracht.",
+          "note_de": "при- + везти́ = anliefern (mit Fahrzeug)",
+          "voice": "female"
+        },
+        {
+          "ru": "Мо́й друг улете́л в То́кио на два ме́сяца.",
+          "de": "Mein Freund ist für zwei Monate nach Tokio abgeflogen.",
+          "note_de": "у- = längeres Wegsein",
+          "voice": "male"
+        },
+        {
+          "ru": "Пожа́луйста, войди́те и закро́йте за собо́й дверь!",
+          "de": "Bitte treten Sie ein und schließen Sie die Tür hinter sich!",
+          "note_de": "во- + идти́ → войди́те (Fugenvokal -о-!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Она́ вы́шла из аудито́рии, что́бы отве́тить на звоно́к.",
+          "de": "Sie ging aus dem Hörsaal hinaus, um den Anruf anzunehmen.",
+          "note_de": "pf. вы́шла (Akzent auf вы́-!)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Die richtigen Präpositionen: в/на vs. из/с; к vs. от",
+      "body_md": "Jedes Richtungspräfix verlangt präzise **Präpositions- und Kasuspaarungen**:\n\n| Präfix | Typische Präposition + Kasus | Beispiel |\n|---|---|---|\n| **при-** (zu einem Ort) | **в / на + Akkusativ** | *прийти́ **в о́фис**, прие́хать **на вокза́л*** |\n| **при-** (zu einer Person) | **к + Dativ** | *прийти́ **к врачу́**, прие́хать **к ба́бушке*** |\n| **у-** (von einem Ort) | **из / с + Genitiv** | *уйти́ **из о́фиса**, уе́хать **с вокза́ла*** |\n| **у-** (von einer Person) | **от + Genitiv** | *уйти́ **от врача́**, уе́хать **от роди́телей*** |\n| **в- / во-** (hinein) | **в + Akkusativ** | *войти́ **в ко́мнату**, въе́хать **в гара́ж*** |\n| **вы-** (hinaus) | **из / с + Genitiv** *(Ziel: в/на + Akk.)* | *вы́йти **из ваго́на**, вы́йти **на платфо́рму*** |\n\nDenken Sie an die Paare aus früheren Modulen: **в ⇄ из**, **на ⇄ с**, **к ⇄ от**! Und bei **приходи́л** / **ухо́дил** achten Sie auf das Ergebnis: *«Анто́н приходи́л»* bedeutet „Anton war kurz da (ist aber schon wieder weg!)“, während *«Анто́н пришёл»* heißt „Anton ist angekommen (und ist jetzt hier!)“.",
+      "examples": [
+        {
+          "ru": "Мы прие́хали с аэропо́рта в гости́ницу по́здно но́чью.",
+          "de": "Wir sind spät nachts vom Flughafen ins Hotel angekommen.",
+          "note_de": "с + Gen. (Ausgangspunkt) → в + Akk. (Ziel)",
+          "voice": "female"
+        },
+        {
+          "ru": "Он ушёл от дру́га в де́сять часо́в ве́чера.",
+          "de": "Er ging um zehn Uhr abends von seinem Freund weg.",
+          "note_de": "Person als Ausgangspunkt: от + Gen.",
+          "voice": "male"
+        },
+        {
+          "ru": "Пассажи́ры вы́шли из авто́буса на коне́чной остано́вке.",
+          "de": "Die Fahrgäste stiegen an der Endhaltestelle aus dem Bus aus.",
+          "note_de": "aussteigen = вы́йти из + Gen.",
+          "voice": "female"
+        },
+        {
+          "ru": "К тебе́ у́тром приходи́л сосе́д, но тебя́ не́ было до́ма.",
+          "de": "Heute Morgen war der Nachbar kurz bei dir, aber du warst nicht zu Hause.",
+          "note_de": "impf. приходи́л = war da und ging wieder!",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Annulliertes Ergebnis: приходи́л vs. пришёл",
+      "body_md": "Eines der genialsten Details des Russischen:\n- **Ма́ша пришла́.** = Mascha ist angekommen (**sie ist jetzt hier!**).\n- **Ма́ша приходи́ла.** = Mascha war kurz da (**sie ist schon wieder weg!**).\nDasselbe gilt für **приезжа́л** (war zu Besuch, ist abgereist) und **уходи́л** (war kurz weg, ist wieder da)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Härtezeichen ъ bei въе́хать / въезжа́ть!",
+      "body_md": "Nach einem Konsonantenpräfix vor **е, ё, ю, я** muss ein **ъ** stehen: **въе́хать** (hineinfahren), **въезжа́ть**, **въезд** (Einfahrt). Bei **вы́ехать** steht kein Härtezeichen, weil **ы** ein Vokal ist!"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Die drei unzertrennlichen Präpositionspaare",
+      "body_md": "Merke dir immer im Paar, woher jemand kommt und wohin er geht:\n- **в** (hinein) ⇄ **из** (heraus)\n- **на** (auf/zu Veranstaltung) ⇄ **с** (herab/von)\n- **к** (zu Person) ⇄ **от** (von Person)"
+    },
+    {
+      "kind": "kultur",
+      "title_de": "«Выхо́дите?» — Die wichtigste Frage in Bus und Metro",
+      "body_md": "In vollen russischen Bussen, Straßenbahnen und Metrowaggons hört man kurz vor jeder Haltestelle die höfliche Frage: **«Вы выхо́дите?»** (Steigen Sie aus?). Lautet die Antwort *«Нет»*, bittet man um Durchlass mit *«Разреши́те, пожа́луйста!»* — einfach *«Да»* zu sagen reicht hingegen, um sofort Platz zu bekommen."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "«Присе́сть на доро́жку» und «выходи́ть из до́ма»: Abschiedsbräuche",
+    "body_md": "Bevor man in Russland zu einer größeren Reise aufbricht (**уезжа́ть / выезжа́ть**), kennen viele Familien noch den alten Brauch **«присе́сть на доро́жку»** — sich mit gepackten Koffern für einen kurzen stillen Moment gemeinsam hinzusetzen, bevor man durch die Tür geht (**вы́йти из до́ма**). Es soll Ruhe schenken, vergessene Dinge in Erinnerung rufen und eine glückliche Reise wünschen. Und beim Abschied sagt man traditionell **«Счастли́вого пути́!»** (Gute Reise!) oder **«Добро́ пожа́ловать!»**, wenn Gäste ankommen (**приезжа́ют**)."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l35_v01",
+      "word": "прийти́",
+      "plain": "прийти",
+      "transliteration": "priyti",
+      "german": "ankommen, hinkommen (zu Fuß)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "приходи́ть",
+        "conjugation": "I",
+        "form_1sg": "приду́",
+        "form_3pl": "приду́т",
+        "case_government": "в/на + Akk.; к + Dat."
+      },
+      "example_ru": "Я приду́ к тебе́ ро́вно в семь.",
+      "example_de": "Ich komme Punkt sieben zu dir.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v02",
+      "word": "приходи́ть",
+      "plain": "приходить",
+      "transliteration": "prikhodit'",
+      "german": "kommen, ankommen (zu Fuß, wiederholt)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "прийти́",
+        "conjugation": "II",
+        "form_1sg": "прихожу́",
+        "form_3pl": "прихо́дят",
+        "case_government": "в/на + Akk.; к + Dat."
+      },
+      "example_ru": "Почтальо́н прихо́дит ка́ждое у́тро.",
+      "example_de": "Der Briefträger kommt jeden Morgen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v03",
+      "word": "прие́хать",
+      "plain": "приехать",
+      "transliteration": "priyekhat'",
+      "german": "ankommen, herfahren (Fahrzeug)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "приезжа́ть",
+        "conjugation": "I",
+        "form_1sg": "прие́ду",
+        "form_3pl": "прие́дут",
+        "case_government": "в/на + Akk.; из/с + Gen."
+      },
+      "example_ru": "Го́сти прие́хали из Берли́на вчера́ ве́чером.",
+      "example_de": "Die Gäste sind gestern Abend aus Berlin angekommen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v04",
+      "word": "приезжа́ть",
+      "plain": "приезжать",
+      "transliteration": "priyezzhat'",
+      "german": "ankommen, herfahren (wiederholt)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "прие́хать",
+        "conjugation": "I",
+        "form_1sg": "приезжа́ю",
+        "form_3pl": "приезжа́ют",
+        "case_government": "в/на + Akk.; из/с + Gen."
+      },
+      "example_ru": "Она́ приезжа́ет к ба́бушке два ра́за в год.",
+      "example_de": "Sie fährt zweimal im Jahr zu ihrer Großmutter.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v05",
+      "word": "уйти́",
+      "plain": "уйти",
+      "transliteration": "uyti",
+      "german": "weggehen, fortgehen (zu Fuß)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "уходи́ть",
+        "conjugation": "I",
+        "form_1sg": "уйду́",
+        "form_3pl": "уйду́т",
+        "case_government": "из/с/от + Gen."
+      },
+      "example_ru": "Он ушёл из о́фиса час наза́д.",
+      "example_de": "Er ist vor einer Stunde aus dem Büro gegangen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v06",
+      "word": "уходи́ть",
+      "plain": "уходить",
+      "transliteration": "ukhodit'",
+      "german": "weggehen (zu Fuß, wiederholt/Verlauf)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "уйти́",
+        "conjugation": "II",
+        "form_1sg": "ухожу́",
+        "form_3pl": "ухо́дят",
+        "case_government": "из/с/от + Gen."
+      },
+      "example_ru": "Не уходи́, я сейча́с верну́сь!",
+      "example_de": "Geh nicht weg, ich komme gleich zurück!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v07",
+      "word": "уе́хать",
+      "plain": "уехать",
+      "transliteration": "uyekhat'",
+      "german": "wegfahren, abreisen (Fahrzeug)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "уезжа́ть",
+        "conjugation": "I",
+        "form_1sg": "уе́ду",
+        "form_3pl": "уе́дут",
+        "case_government": "из/с/от + Gen.; в/на + Akk."
+      },
+      "example_ru": "Сосе́ди уе́хали в о́тпуск на юг.",
+      "example_de": "Die Nachbarn sind in den Urlaub in den Süden gefahren.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v08",
+      "word": "уезжа́ть",
+      "plain": "уезжать",
+      "transliteration": "uyezzhat'",
+      "german": "wegfahren, abreisen (wiederholt/Verlauf)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "уе́хать",
+        "conjugation": "I",
+        "form_1sg": "уезжа́ю",
+        "form_3pl": "уезжа́ют",
+        "case_government": "из/с/от + Gen.; в/на + Akk."
+      },
+      "example_ru": "Мы уже́ уезжа́ем, такси́ ждёт у подъе́зда.",
+      "example_de": "Wir fahren schon los, das Taxi wartet vor dem Eingang.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v09",
+      "word": "войти́",
+      "plain": "войти",
+      "transliteration": "voyti",
+      "german": "hineingehen, eintreten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "входи́ть",
+        "conjugation": "I",
+        "form_1sg": "войду́",
+        "form_3pl": "войду́т",
+        "case_government": "в + Akk."
+      },
+      "example_ru": "Мо́жно войти́? — Да, войди́те!",
+      "example_de": "Darf ich eintreten? — Ja, kommen Sie herein!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v10",
+      "word": "входи́ть",
+      "plain": "входить",
+      "transliteration": "vkhodit'",
+      "german": "hineingehen, eintreten (wiederholt)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "войти́",
+        "conjugation": "II",
+        "form_1sg": "вхожу́",
+        "form_3pl": "вхо́дят",
+        "case_government": "в + Akk."
+      },
+      "example_ru": "Вход здесь: лю́ди вхо́дят че́рез э́ту дверь.",
+      "example_de": "Der Eingang ist hier: Die Leute gehen durch diese Tür hinein.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v11",
+      "word": "въе́хать",
+      "plain": "въехать",
+      "transliteration": "vyekhat'",
+      "german": "hineinfahren; einziehen (Wohnung)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "въезжа́ть",
+        "conjugation": "I",
+        "form_1sg": "въе́ду",
+        "form_3pl": "въе́дут",
+        "case_government": "в + Akk."
+      },
+      "example_ru": "Мы въе́хали в но́вую кварти́ру в ма́е.",
+      "example_de": "Wir sind im Mai in die neue Wohnung eingezogen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v12",
+      "word": "въезжа́ть",
+      "plain": "въезжать",
+      "transliteration": "vyezzhat'",
+      "german": "hineinfahren (wiederholt/Verlauf)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "въе́хать",
+        "conjugation": "I",
+        "form_1sg": "въезжа́ю",
+        "form_3pl": "въезжа́ют",
+        "case_government": "в + Akk."
+      },
+      "example_ru": "Маши́на ме́дленно въезжа́ет во двор.",
+      "example_de": "Das Auto fährt langsam in den Hof hinein.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v13",
+      "word": "вы́йти",
+      "plain": "выйти",
+      "transliteration": "vyyti",
+      "german": "hinausgehen, aussteigen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "выходи́ть",
+        "conjugation": "I",
+        "form_1sg": "вы́йду",
+        "form_3pl": "вы́йдут",
+        "case_government": "из/с + Gen.; в/на + Akk."
+      },
+      "example_ru": "На сле́дующей остано́вке я вы́йду.",
+      "example_de": "An der nächsten Haltestelle steige ich aus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v14",
+      "word": "выходи́ть",
+      "plain": "выходить",
+      "transliteration": "vykhodit'",
+      "german": "hinausgehen, aussteigen (wiederholt)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "вы́йти",
+        "conjugation": "II",
+        "form_1sg": "выхожу́",
+        "form_3pl": "выхо́дят",
+        "case_government": "из/с + Gen.; в/на + Akk."
+      },
+      "example_ru": "Извини́те, вы выхо́дите на сле́дующей?",
+      "example_de": "Entschuldigen Sie, steigen Sie an der nächsten aus?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v15",
+      "word": "вы́ехать",
+      "plain": "выехать",
+      "transliteration": "vyyekhat'",
+      "german": "hinausfahren, losfahren (aus Stadt/Hof)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "выезжа́ть",
+        "conjugation": "I",
+        "form_1sg": "вы́еду",
+        "form_3pl": "вы́едут",
+        "case_government": "из/с + Gen."
+      },
+      "example_ru": "Мы вы́ехали из Москвы́ в шесть у́тра.",
+      "example_de": "Wir sind um sechs Uhr morgens aus Moskau losgefahren.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v16",
+      "word": "выезжа́ть",
+      "plain": "выезжать",
+      "transliteration": "vyyezzhat'",
+      "german": "hinausfahren, losfahren (wiederholt)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "вы́ехать",
+        "conjugation": "I",
+        "form_1sg": "выезжа́ю",
+        "form_3pl": "выезжа́ют",
+        "case_government": "из/с + Gen."
+      },
+      "example_ru": "Выезжа́ть из го́рода лу́чше до про́бок.",
+      "example_de": "Aus der Stadt fährt man besser vor den Staus los.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v17",
+      "word": "прилете́ть",
+      "plain": "прилететь",
+      "transliteration": "priletet'",
+      "german": "angeflogen kommen, landen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "прилета́ть",
+        "conjugation": "II",
+        "form_1sg": "прилечу́",
+        "form_3pl": "прилетя́т",
+        "case_government": "в/на + Akk.; из/с + Gen."
+      },
+      "example_ru": "Самолёт прилети́т в Шереме́тьево в по́лдень.",
+      "example_de": "Das Flugzeug landet mittags in Scheremetjewo.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v18",
+      "word": "улете́ть",
+      "plain": "улететь",
+      "transliteration": "uletet'",
+      "german": "wegfliegen, abfliegen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "улета́ть",
+        "conjugation": "II",
+        "form_1sg": "улечу́",
+        "form_3pl": "улетя́т",
+        "case_government": "из/с + Gen.; в/на + Akk."
+      },
+      "example_ru": "Они́ улете́ли на Алта́й ра́но у́тром.",
+      "example_de": "Sie sind früh morgens in den Altai abgeflogen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v19",
+      "word": "принести́",
+      "plain": "принести",
+      "transliteration": "prinesti",
+      "german": "herbringen, mitbringen (zu Fuß)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "приноси́ть",
+        "conjugation": "I",
+        "form_1sg": "принесу́",
+        "form_3pl": "принесу́т",
+        "case_government": "что? (Akk.) кому́? (Dat.)"
+      },
+      "example_ru": "Я принесу́ тебе́ э́тот уче́бник за́втра.",
+      "example_de": "Ich bringe dir dieses Lehrbuch morgen mit.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v20",
+      "word": "привезти́",
+      "plain": "привезти",
+      "transliteration": "privezti",
+      "german": "mitbringen, liefern (im Fahrzeug)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "привози́ть",
+        "conjugation": "I",
+        "form_1sg": "привезу́",
+        "form_3pl": "привезу́т",
+        "case_government": "что? (Akk.) из/с + Gen."
+      },
+      "example_ru": "Он привёз мне чай из И́ндии.",
+      "example_de": "Er hat mir Tee aus Indien mitgebracht.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v21",
+      "word": "вы́нести",
+      "plain": "вынести",
+      "transliteration": "vynesti",
+      "german": "hinaustragen (auch: ertragen)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "выноси́ть",
+        "conjugation": "I",
+        "form_1sg": "вы́несу",
+        "form_3pl": "вы́несут",
+        "case_government": "что? (Akk.) из + Gen."
+      },
+      "example_ru": "Пожа́луйста, вы́неси му́сор!",
+      "example_de": "Bring bitte den Müll raus!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v22",
+      "word": "унести́",
+      "plain": "унести",
+      "transliteration": "unesti",
+      "german": "wegtragen, mitnehmen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "уноси́ть",
+        "conjugation": "I",
+        "form_1sg": "унесу́",
+        "form_3pl": "унесу́т",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Ве́тер унёс мою́ ке́пку.",
+      "example_de": "Der Wind hat meine Kappe weggetragen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v23",
+      "word": "прибы́тие",
+      "plain": "прибытие",
+      "transliteration": "pribytiye",
+      "german": "Ankunft (Bahnhof/Flughafen)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "прибы́тия",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Вре́мя прибы́тия по́езда — де́сять со́рок пять.",
+      "example_de": "Die Ankunftszeit des Zuges ist zehn Uhr fünfundvierzig.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v24",
+      "word": "отправле́ние",
+      "plain": "отправление",
+      "transliteration": "otpravleniye",
+      "german": "Abfahrt, Abflug",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "отправле́ния",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "До отправле́ния по́езда оста́лось пять мину́т.",
+      "example_de": "Bis zur Abfahrt des Zuges bleiben fünf Minuten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v25",
+      "word": "прие́зд",
+      "plain": "приезд",
+      "transliteration": "priyezd",
+      "german": "Anreise, Ankunft",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "прие́зда",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Мы о́чень ра́ды ва́шему прие́зду!",
+      "example_de": "Wir freuen uns sehr über Ihre Ankunft!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v26",
+      "word": "отъе́зд",
+      "plain": "отъезд",
+      "transliteration": "otyezd",
+      "german": "Abreise",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "отъе́зда",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Пе́ред отъе́здом ну́жно прове́рить биле́ты.",
+      "example_de": "Vor der Abreise muss man die Tickets prüfen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v27",
+      "word": "вход",
+      "plain": "вход",
+      "transliteration": "vkhod",
+      "german": "Eingang, Eintritt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "вхо́да",
+        "nominative_pl": "вхо́ды",
+        "animate": false
+      },
+      "example_ru": "Вход в музе́й нахо́дится спра́ва.",
+      "example_de": "Der Eingang zum Museum befindet sich rechts.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v28",
+      "word": "вы́ход",
+      "plain": "выход",
+      "transliteration": "vykhod",
+      "german": "Ausgang; Ausweg",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "вы́хода",
+        "nominative_pl": "вы́ходы",
+        "animate": false
+      },
+      "example_ru": "Вы́ход на платфо́рму че́рез перехо́д.",
+      "example_de": "Der Ausgang zum Bahnsteig geht durch die Unterführung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v29",
+      "word": "въезд",
+      "plain": "въезд",
+      "transliteration": "vyezd",
+      "german": "Einfahrt; Einreise",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "въе́зда",
+        "nominative_pl": "въе́зды",
+        "animate": false
+      },
+      "example_ru": "Въезд во двор запрещён.",
+      "example_de": "Die Einfahrt in den Hof ist verboten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v30",
+      "word": "вы́езд",
+      "plain": "выезд",
+      "transliteration": "vyyezd",
+      "german": "Ausfahrt; Ausreise",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "вы́езда",
+        "nominative_pl": "вы́езды",
+        "animate": false
+      },
+      "example_ru": "На вы́езде из го́рода откры́ли но́вую запра́вку.",
+      "example_de": "An der Stadtausfahrt wurde eine neue Tankstelle eröffnet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v31",
+      "word": "тунне́ль",
+      "plain": "туннель",
+      "transliteration": "tunnel'",
+      "german": "Tunnel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "тунне́ля",
+        "nominative_pl": "тунне́ли",
+        "animate": false
+      },
+      "example_ru": "По́езд выезжа́ет из дли́нного тунне́ля.",
+      "example_de": "Der Zug fährt aus einem langen Tunnel heraus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v32",
+      "word": "посы́лка",
+      "plain": "посылка",
+      "transliteration": "posylka",
+      "german": "Paket, Päckchen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "посы́лки",
+        "nominative_pl": "посы́лки",
+        "animate": false
+      },
+      "example_ru": "Курье́р уже́ принёс твою́ посы́лку.",
+      "example_de": "Der Kurier hat dein Paket schon gebracht.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v33",
+      "word": "му́сор",
+      "plain": "мусор",
+      "transliteration": "musor",
+      "german": "Müll, Abfall",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "му́сора",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Не забу́дь вы́нести му́сор ве́чером.",
+      "example_de": "Vergiss nicht, abends den Müll rauszubringen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v34",
+      "word": "остано́вка",
+      "plain": "остановка",
+      "transliteration": "ostanovka",
+      "german": "Haltestelle, Halt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "остано́вки",
+        "nominative_pl": "остано́вки",
+        "animate": false
+      },
+      "example_ru": "Сле́дующая остано́вка — «Пло́щадь Восста́ния».",
+      "example_de": "Die nächste Haltestelle ist „Platz des Aufstands“.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v35",
+      "word": "коне́чная",
+      "plain": "конечная",
+      "transliteration": "konechnaya",
+      "german": "Endhaltestelle",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "коне́чной",
+        "nominative_pl": "коне́чные",
+        "animate": false
+      },
+      "example_ru": "Мы вы́шли на коне́чной и пошли́ пешко́м.",
+      "example_de": "Wir stiegen an der Endhaltestelle aus und gingen zu Fuß.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v36",
+      "word": "гость",
+      "plain": "гость",
+      "transliteration": "gost'",
+      "german": "Gast",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "го́стя",
+        "nominative_pl": "го́сти",
+        "animate": true
+      },
+      "example_ru": "Ско́ро приду́т го́сти, пора́ накрыва́ть на стол.",
+      "example_de": "Bald kommen die Gäste, es ist Zeit den Tisch zu decken.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v37",
+      "word": "такси́ст",
+      "plain": "таксист",
+      "transliteration": "taksist",
+      "german": "Taxifahrer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "такси́ста",
+        "nominative_pl": "такси́сты",
+        "animate": true
+      },
+      "example_ru": "Такси́ст прие́хал че́рез три мину́ты.",
+      "example_de": "Der Taxifahrer kam nach drei Minuten an.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v38",
+      "word": "то́лько что",
+      "plain": "только что",
+      "transliteration": "tol'ko chto",
+      "german": "gerade eben",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Signalwort für perfektives Präteritum"
+      },
+      "example_ru": "Авто́бус то́лько что уе́хал!",
+      "example_de": "Der Bus ist gerade eben abgefahren!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v39",
+      "word": "счастли́вого пути́!",
+      "plain": "счастливого пути!",
+      "transliteration": "schastlivogo puti!",
+      "german": "gute Reise!",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Genitiv von счастли́вый путь"
+      },
+      "example_ru": "Счастли́вого пути́, пиши́, когда́ прие́дешь!",
+      "example_de": "Gute Reise, schreib, wenn du angekommen bist!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v40",
+      "word": "добро́ пожа́ловать!",
+      "plain": "добро пожаловать!",
+      "transliteration": "dobro pozhalovat'!",
+      "german": "herzlich willkommen!",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "feste Begrüßungsformel"
+      },
+      "example_ru": "Добро́ пожа́ловать в наш го́род!",
+      "example_de": "Herzlich willkommen in unserer Stadt!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v41",
+      "word": "прибыва́ть",
+      "plain": "прибывать",
+      "transliteration": "pribyvat'",
+      "german": "eintreffen, ankommen (Zug, Flugzeug, Schiff)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "прибы́ть",
+        "conjugation": "I",
+        "form_1sg": "прибыва́ю",
+        "form_3pl": "прибыва́ют",
+        "case_government": "в/на + Akk.; из/с + Gen."
+      },
+      "example_ru": "По́езд из Каза́ни прибыва́ет на пе́рвую платфо́рму че́рез пять мину́т.",
+      "example_de": "Der Zug aus Kasan trifft in fünf Minuten an Bahnsteig eins ein.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v42",
+      "word": "впусти́ть",
+      "plain": "впустить",
+      "transliteration": "vpustit'",
+      "german": "hereinlassen, einlassen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "впуска́ть",
+        "conjugation": "II",
+        "form_1sg": "впущу́",
+        "form_3pl": "впу́стят",
+        "case_government": "кого́?/что? (Akk.) в/на + Akk."
+      },
+      "example_ru": "Охра́нник прове́рил биле́т и впусти́л нас в зал.",
+      "example_de": "Der Sicherheitsmann prüfte das Ticket und ließ uns in den Saal.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v43",
+      "word": "вы́пустить",
+      "plain": "выпустить",
+      "transliteration": "vypustit'",
+      "german": "herauslassen; herausbringen, veröffentlichen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "выпуска́ть",
+        "conjugation": "II",
+        "form_1sg": "вы́пущу",
+        "form_3pl": "вы́пустят",
+        "case_government": "кого́?/что? (Akk.)"
+      },
+      "example_ru": "Они́ вы́пустили но́вый подка́ст про жизнь в го́роде.",
+      "example_de": "Sie haben einen neuen Podcast über das Leben in der Stadt herausgebracht.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v44",
+      "word": "платфо́рма",
+      "plain": "платформа",
+      "transliteration": "platforma",
+      "german": "Bahnsteig; Plattform",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "платфо́рмы",
+        "nominative_pl": "платфо́рмы",
+        "animate": false
+      },
+      "example_ru": "Электри́чка отправля́ется со второ́й платфо́рмы.",
+      "example_de": "Der Vorortzug fährt von Bahnsteig zwei ab.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v45",
+      "word": "при́город",
+      "plain": "пригород",
+      "transliteration": "prigorod",
+      "german": "Vorort, Umland",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "при́города",
+        "nominative_pl": "при́городы",
+        "animate": false
+      },
+      "example_ru": "Мы сня́ли до́мик в ти́хом при́городе недалеко́ от ле́са.",
+      "example_de": "Wir haben ein Häuschen in einem ruhigen Vorort nahe am Wald gemietet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v46",
+      "word": "улета́ть",
+      "plain": "улетать",
+      "transliteration": "uletat'",
+      "german": "wegfliegen, abfliegen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "улете́ть",
+        "conjugation": "I",
+        "form_1sg": "улета́ю",
+        "form_3pl": "улета́ют",
+        "case_government": "в/на + Akk.; из/с + Gen."
+      },
+      "example_ru": "Мой рейс улета́ет ра́но у́тром, поэ́тому вые́дем но́чью.",
+      "example_de": "Mein Flug fliegt früh morgens ab, deshalb fahren wir nachts los.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l35_v47",
+      "word": "выходно́й",
+      "plain": "выходной",
+      "transliteration": "vykhodnoy",
+      "german": "freier Tag (Pl.: Wochenende)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "выходно́го",
+        "nominative_pl": "выходны́е",
+        "animate": false,
+        "notes": "substantiviertes Adjektiv; Plural выходны́е = Wochenende"
+      },
+      "example_ru": "В выходно́й я уезжа́ю к роди́телям на да́чу.",
+      "example_de": "An meinem freien Tag fahre ich zu meinen Eltern auf die Datscha.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l35_v48",
+      "word": "вдали́",
+      "plain": "вдали",
+      "transliteration": "vdali",
+      "german": "in der Ferne, weit weg",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "от + Gen."
+        ],
+        "notes": "Ortsadverb mit Präfix в-"
+      },
+      "example_ru": "Вдали́ уже́ ви́ден бе́рег и ста́рый мост.",
+      "example_de": "In der Ferne sind schon das Ufer und die alte Brücke zu sehen.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l35_d01",
+      "title_de": "Kurz vor der Abreise und am Telefon",
+      "title_ru": "Кто приходи́л и кто уже́ ушёл?",
+      "context_de": "Zwei Mitbewohner telefonieren nachmittags über Besuche, Lieferungen und das Verlassen der Wohnung.",
+      "lines": [
+        {
+          "speaker": "Ви́ктор",
+          "voice": "male",
+          "ru": "А́нна, ты ещё до́ма и́ли уже́ ушла́?",
+          "de": "Anna, bist du noch zu Hause oder schon weggegangen?",
+          "note_de": "ушла́ = Ergebnis (weg?)"
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Я то́лько что вы́шла из до́ма, иду́ к метро́. А что случи́лось?",
+          "de": "Ich bin gerade eben aus dem Haus gegangen, ich gehe zur Metro. Was ist passiert?",
+          "note_de": "вы́шла из до́ма (Akzent auf вы́-!)"
+        },
+        {
+          "speaker": "Ви́ктор",
+          "voice": "male",
+          "ru": "У́тром приходи́л курье́р и принёс посы́лку. Я оста́вил её в прихо́жей.",
+          "de": "Morgens war der Kurier kurz da und hat ein Paket gebracht. Ich habe es im Flur gelassen.",
+          "note_de": "приходи́л = war da und ist wieder weg!"
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Спаси́бо! А мои́ роди́тели во ско́лько приезжа́ют?",
+          "de": "Danke! Und um wie viel Uhr kommen meine Eltern an?",
+          "note_de": "приезжа́ют = Stamm -езжа́-"
+        },
+        {
+          "speaker": "Ви́ктор",
+          "voice": "male",
+          "ru": "По́езд прихо́дит в шесть, зна́чит, в семь они́ уже́ прие́дут к нам.",
+          "de": "Der Zug kommt um sechs an, also treffen sie um sieben schon bei uns ein.",
+          "note_de": "к + Dat. (zu Personen!)"
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Отли́чно! Когда́ я верну́сь, я вы́несу му́сор и встре́чу их у вхо́да.",
+          "de": "Super! Wenn ich zurückkomme, bringe ich den Müll raus und empfange sie am Eingang.",
+          "note_de": "вы́несу (pf., Akzent auf вы́-)"
+        },
+        {
+          "speaker": "Ви́ктор",
+          "voice": "male",
+          "ru": "Не забу́дь: из авто́буса выходи́ на коне́чной, там удо́бный перехо́д!",
+          "de": "Vergiss nicht: Steig aus dem Bus an der Endhaltestelle aus, dort gibt es eine bequeme Unterführung!",
+          "note_de": "выходи́ (impf. Imperativ)"
+        }
+      ]
+    },
+    {
+      "id": "ru_l35_d02",
+      "title_de": "Im vollen Bus und Einzug in die neue Wohnung",
+      "title_ru": "Вы выхо́дите?",
+      "context_de": "Kurzer Wortwechsel im Stadtbus vor einer Haltestelle mit anschließendem Gespräch.",
+      "lines": [
+        {
+          "speaker": "Пассажи́р",
+          "voice": "male",
+          "ru": "Извини́те, вы выхо́дите на сле́дующей остано́вке?",
+          "de": "Entschuldigen Sie, steigen Sie an der nächsten Haltestelle aus?",
+          "note_de": "typische Höflichkeitsfrage im ÖPNV"
+        },
+        {
+          "speaker": "Екатери́на",
+          "voice": "female",
+          "ru": "Нет, я е́ду до вокза́ла. Проходи́те, пожа́луйста!",
+          "de": "Nein, ich fahre bis zum Bahnhof. Gehen Sie bitte durch!"
+        },
+        {
+          "speaker": "Пассажи́р",
+          "voice": "male",
+          "ru": "Спаси́бо! А то мне ну́жно вы́йти из авто́буса с э́тим чемода́ном.",
+          "de": "Danke! Ich muss nämlich mit diesem Koffer aus dem Bus aussteigen.",
+          "note_de": "вы́йти из + Gen."
+        },
+        {
+          "speaker": "Екатери́на",
+          "voice": "female",
+          "ru": "Вы уезжа́ете куда́-то на выходны́е?",
+          "de": "Fahren Sie übers Wochenende irgendwohin weg?"
+        },
+        {
+          "speaker": "Пассажи́р",
+          "voice": "male",
+          "ru": "Да, я улета́ю к бра́ту. Он то́лько что въе́хал в но́вую кварти́ру!",
+          "de": "Ja, ich fliege zu meinem Bruder. Er ist gerade erst in eine neue Wohnung eingezogen!",
+          "note_de": "въе́хать с ъ!"
+        },
+        {
+          "speaker": "Екатери́на",
+          "voice": "female",
+          "ru": "Как здо́рово! Счастли́вого пути́!",
+          "de": "Wie toll! Gute Reise!"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l35_r01",
+    "title_de": "Ein turbulenter Umzugstag",
+    "title_ru": "День перее́зда",
+    "text_ru": "Вчера́ на́ша семья́ оконча́тельно въе́хала в но́вую кварти́ру. У́тром мы вы́ехали из ста́рого райо́на на грузовике́, что́бы успе́ть до про́бок. Когда́ мы прие́хали к но́вому до́му, шёл ме́лкий дождь, поэ́тому мы бы́стро внесли́ все коро́бки в подъе́зд. Че́рез час к нам прие́хали друзья́ из Москвы́ — они́ привезли́ пироги́ и цветы́. Ве́чером, когда́ го́сти ушли́, я вы́шел на балко́н, глубоко́ вдохну́л све́жий во́здух и поду́мал: «Мы наконе́ц прие́хали домо́й!»",
+    "translation_de": "Gestern ist unsere Familie endgültig in die neue Wohnung eingezogen. Morgens fuhren wir mit einem Lastwagen aus dem alten Viertel los, um noch vor den Staus anzukommen. Als wir beim neuen Haus ankamen, fiel feiner Regen, deshalb trugen wir alle Kartons schnell in den Hauseingang hinein. Eine Stunde später kamen Freunde aus Moskau zu uns — sie brachten Piroggen und Blumen mit. Abends, als die Gäste gegangen waren, trat ich auf den Balkon hinaus, atmete tief die frische Luft ein und dachte: „Endlich sind wir zu Hause angekommen!“",
+    "notes_de": "Achten Sie auf die Präpositionslogik: *въе́хала **в** кварти́ру* (hinein), *вы́ехали **из** райо́на* (heraus), *прие́хали **к** до́му* (bis zum Gebäude), *прие́хали **к** нам **из** Москвы́* (zu Personen, von einem Ort), *внесли́ **в** подъе́зд* (hineintragen), *вы́шел **на** балко́н* (hinaus auf eine Fläche)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l35_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das passende Verb für eine Ankunft mit dem Zug.",
+      "sentence_ru": "Мои́ роди́тели вчера́ ___ из Петербу́рга на ско́ром по́езде.",
+      "sentence_de": "Meine Eltern sind gestern mit dem Schnellzug aus Petersburg angekommen.",
+      "options": [
+        "прие́хали",
+        "пришли́",
+        "уе́хали",
+        "вы́шли"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Ankunft mit dem Zug → Fahrzeugverb + Präfix при-: прие́хали."
+    },
+    {
+      "id": "ru_l35_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Unterscheide zwischen „ist jetzt hier“ und „war kurz da und ist wieder weg“.",
+      "sentence_ru": "К тебе́ днём ___ сосе́дка, но ты был в университе́те.",
+      "sentence_de": "Tagsüber war die Nachbarin kurz bei dir, aber du warst an der Universität.",
+      "options": [
+        "приходи́ла",
+        "пришла́",
+        "ушла́",
+        "вы́шла"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Das Ergebnis ist aufgehoben (sie ist wieder weg) → imperfektives приходи́ла."
+    },
+    {
+      "id": "ru_l35_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Schreibung für „in den Hof hineinfahren“.",
+      "sentence_ru": "Грузови́к осто́рожно ___ во двор че́рез широ́кие воро́та.",
+      "sentence_de": "Der Lastwagen fuhr vorsichtig durch das breite Tor in den Hof hinein.",
+      "options": [
+        "въе́хал",
+        "ве́хал",
+        "вы́ехал",
+        "прие́хал"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Nach dem Konsonantenpräfix в- vor е muss das Härtezeichen ъ stehen: въе́хал."
+    },
+    {
+      "id": "ru_l35_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Präposition für den Weggang von einer Person.",
+      "sentence_ru": "Он ушёл ___ дру́га о́чень по́здно, уже́ по́сле полу́ночи.",
+      "sentence_de": "Er ging sehr spät von seinem Freund weg, schon nach Mitternacht.",
+      "options": [
+        "от",
+        "из",
+        "с",
+        "к"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Ausgangspunkt = Person → immer от + Genitiv (от дру́га). Gegenstück zu к + Dativ."
+    },
+    {
+      "id": "ru_l35_e05",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Imperfektiv-Form zu прие́хать.",
+      "sentence_ru": "Она́ ка́ждый год ___ к нам на Но́вый год.",
+      "sentence_de": "Sie kommt jedes Jahr zu Neujahr zu uns.",
+      "options": [
+        "приезжа́ет",
+        "прие́здит",
+        "прихо́дит",
+        "прие́дет"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Die imperfektive Partnerform zu прие́хать wird immer mit -езжа́ть gebildet: приезжа́ет."
+    },
+    {
+      "id": "ru_l35_e06",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und bestimme die genaue Bedeutung.",
+      "audio_text_ru": "Профе́ссор уже́ вы́шел из аудито́рии, а студе́нты ещё вхо́дят.",
+      "voice": "female",
+      "options": [
+        "Der Professor hat den Hörsaal bereits verlassen, während die Studenten noch eintreten.",
+        "Der Professor tritt gerade ein, und die Studenten verlassen den Raum.",
+        "Der Professor ist aus der Stadt gefahren, und die Studenten kommen morgen an.",
+        "Der Professor und die Studenten warten zusammen vor dem Ausgang."
+      ],
+      "correct_index": 0,
+      "explanation_de": "вы́шел из = ist hinausgegangen (pf.); вхо́дят = treten gerade hinein (impf.)."
+    },
+    {
+      "id": "ru_l35_e07",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage im Bus und wähle die natürliche Antwort.",
+      "audio_text_ru": "Извини́те, вы выхо́дите на сле́дующей остано́вке?",
+      "voice": "male",
+      "options": [
+        "Нет, проходи́те, пожа́луйста!",
+        "Да, я въезжа́ю в но́вую кварти́ру.",
+        "Нет, самолёт прилета́ет в шесть.",
+        "Счастли́вого пути́!"
+      ],
+      "correct_index": 0,
+      "explanation_de": "Wenn man nicht aussteigt, antwortet man höflich «Нет, проходи́те, пожа́луйста!» und lässt den Fahrgast vorbei."
+    },
+    {
+      "id": "ru_l35_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Wir sind um sechs Uhr morgens aus Moskau losgefahren.“",
+      "target_tokens": [
+        "Мы",
+        "вы́ехали",
+        "из",
+        "Москвы́",
+        "в",
+        "шесть",
+        "у́тра."
+      ],
+      "distractors": [
+        "въе́хали",
+        "от",
+        "Москву́"
+      ],
+      "translation_ru": "Мы вы́ехали из Москвы́ в шесть у́тра.",
+      "voice": "female",
+      "explanation_de": "вы́ехали (aus der Stadt hinausfahren) + из + Genitiv (из Москвы́)."
+    },
+    {
+      "id": "ru_l35_e09",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Bitte treten Sie ein und schließen Sie die Tür!“",
+      "target_tokens": [
+        "Пожа́луйста,",
+        "войди́те",
+        "и",
+        "закро́йте",
+        "дверь!"
+      ],
+      "distractors": [
+        "вы́йдите",
+        "приди́те",
+        "две́ри"
+      ],
+      "translation_ru": "Пожа́луйста, войди́те и закро́йте дверь!",
+      "voice": "male",
+      "explanation_de": "Höflicher Imperativ von войти́ lautet войди́те! (mit Fugenvokal -о-)."
+    },
+    {
+      "id": "ru_l35_e10",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Er hat mir Tee aus Indien mitgebracht.“",
+      "target_tokens": [
+        "Он",
+        "привёз",
+        "мне",
+        "чай",
+        "из",
+        "И́ндии."
+      ],
+      "distractors": [
+        "принёс",
+        "увёз",
+        "от"
+      ],
+      "translation_ru": "Он привёз мне чай из И́ндии.",
+      "voice": "male",
+      "explanation_de": "Von einer Reise aus einem anderen Land bringt man etwas mit einem Verkehrsmittel mit → привёз."
+    },
+    {
+      "id": "ru_l35_e11",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die kurze Nachricht und beantworte die Frage.",
+      "passage_ru": "Ди́ма, я вы́шла из о́фиса и уе́хала на вокза́л встреча́ть бра́та. Его́ по́езд прихо́дит в де́вять. Мы прие́дем домо́й о́коло де́сяти. Ключи́ оста́вила у сосе́дей!",
+      "question_de": "Wohin ist die Schreiberin gegangen und warum?",
+      "options": [
+        "Zum Bahnhof, um ihren Bruder abzuholen.",
+        "Zu den Nachbarn, um ihren Schlüssel zu suchen.",
+        "Ins Büro, um ein Paket entgegenzunehmen.",
+        "Zum Flughafen, um nach Hause zu fliegen."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Sie schreibt: «уе́хала на вокза́л встреча́ть бра́та»."
+    },
+    {
+      "id": "ru_l35_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? (hinein vs. hinaus)",
+      "audio_text_ru": "вы́ехал",
+      "voice": "male",
+      "phonetic_focus_de": "Betonung & Vokalqualität: въе́хал (hinein) vs. вы́ехал (hinaus)",
+      "options": [
+        {
+          "ru": "въе́хал",
+          "plain": "въехал",
+          "german": "fuhr hinein / zog ein"
+        },
+        {
+          "ru": "вы́ехал",
+          "plain": "выехал",
+          "german": "fuhr hinaus / los"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Der betonte Vokal ы in der ersten Silbe kennzeichnet eindeutig вы́ехал (hinausfahren)."
+    },
+    {
+      "id": "ru_l35_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welchen Aspekt hörst du? (Betonungswechsel bei вы-!)",
+      "audio_text_ru": "выхожу́",
+      "voice": "female",
+      "phonetic_focus_de": "Pf. Anfangsbetonung (вы́йду) vs. Impf. Endbetonung (выхожу́)",
+      "options": [
+        {
+          "ru": "вы́йду",
+          "plain": "выйду",
+          "german": "ich werde hinausgehen (pf.)"
+        },
+        {
+          "ru": "выхожу́",
+          "plain": "выхожу",
+          "german": "ich gehe hinaus (impf.)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Im Imperfektiv trägt выходи́ть nie die Anfangsbetonung: я выхожу́."
+    },
+    {
+      "id": "ru_l35_e14",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Präfixpaare und Substantive ihrer Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "прие́зд",
+          "right": "Ankunft / Anreise"
+        },
+        {
+          "left": "отъе́зд",
+          "right": "Abreise"
+        },
+        {
+          "left": "вход",
+          "right": "Eingang"
+        },
+        {
+          "left": "вы́ход",
+          "right": "Ausgang"
+        },
+        {
+          "left": "въезд",
+          "right": "Einfahrt"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Jedes Präfix bildet auch produktiv wichtige Alltagssubstantive rund um den Verkehr."
+    },
+    {
+      "id": "ru_l35_e15",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre genau hin und ordne jedes Audio dem richtigen Verb zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "пришла́",
+          "audio_ru": "пришла́"
+        },
+        {
+          "left": "Audio 2",
+          "right": "ушла́",
+          "audio_ru": "ушла́"
+        },
+        {
+          "left": "Audio 3",
+          "right": "вошла́",
+          "audio_ru": "вошла́"
+        },
+        {
+          "left": "Audio 4",
+          "right": "вы́шла",
+          "audio_ru": "вы́шла"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Achten Sie auf den klaren Akzentunterschied: bei пришла́, ушла́, вошла́ auf dem -а́, bei pf. вы́шла auf dem Präfix вы́-!"
+    }
+  ]
+}

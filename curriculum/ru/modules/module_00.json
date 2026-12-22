@@ -1,0 +1,146 @@
+{
+  "id": 0,
+  "language_code": "ru",
+  "slug": "kyrillisch-phonetik",
+  "title_de": "Kyrillisches Alphabet, Phonetik & Leseregeln",
+  "title_ru": "Кири́ллица и фоне́тика",
+  "level": "A0",
+  "summary_de": "Dieses Einführungsmodul legt das lautliche und schriftliche Fundament für den gesamten Russischkurs. Sie erlernen alle 33 Buchstaben der modernen russischen Kyrilliza in Druck- und Kursivform, durchschauen trügerische „falsche Freunde“ (В, Н, Р, С, У, Х), beherrschen die für das Russische zentrale Opposition von harten und weichen Konsonanten (Palatalisierung) inklusive Ъ und Ь und wenden die wichtigsten Aussprachegesetze – Vokalreduktion (Аканье / Иканье), Auslautverhärtung und bewegliche Wortbetonung – sicher an.",
+  "learning_goals": [
+    "Alle 33 Buchstaben der russischen Kyrilliza in Druck- und Kursivschrift fehlerfrei erkennen, echte von falschen Freunden (В, Н, Р, С, У, Х) unterscheiden und internationale Wörter sowie Schilder flüssig erlesen.",
+    "Harte und weiche Konsonantenpaare (т/ть, н/нь, л/ль, р/рь, с/сь, з/зь) akustisch und artikulatorisch trennen sowie die Funktion von Weichheitszeichen (Ь), Härtezeichen (Ъ) und Zischlauten (ж, ш, щ, ч) erklären.",
+    "Unbetonte Vokale nach den Regeln von Аканье (о → [а]) und Иканье (е, я → [и]) reduzieren, statt sie buchstabengetreu auszusprechen.",
+    "Die Auslautverhärtung stimmhafter Konsonanten (б, в, г, д, ж, з → [п, ф, к, т, ш, с]) erkennen und typische Betonungs-Homographen (z. B. за́мок vs. замо́к, му́ка vs. мука́) sicher auseinanderhalten.",
+    "Kurze alltagstypische Wörter, Straßen- und Metroschilder sowie einfache Dialoge auf A0-Niveau lesend und hörend erfassen."
+  ],
+  "lesson_ids": [1, 2, 3],
+  "reading_essay": {
+    "id": "ru_m00_essay",
+    "title_de": "Das kyrillische Alphabet: Von Kyrill und Method bis zum modernen Moskauer Straßenbild",
+    "title_ru": "Кири́ллица: от Кири́лла и Мефо́дия до совреме́нной Москвы́",
+    "theme": "Das kyrillische Alphabet: Von Kyrill und Method bis zum modernen Moskauer Straßenbild",
+    "text_ru": "Кири́ллица — э́то одна́ из са́мых изве́стных си́стем пи́сьменности в ми́ре. Её исто́рия нача́лась в девя́том ве́ке, когда́ византи́йские бра́тья Кири́лл и Мефо́дий созда́ли пе́рвую славя́нскую а́збуку — глаго́лицу — для перево́да свяще́нных те́кстов. По́зже их ученики́ разрабо́тали бо́лее просто́й и удо́бный алфави́т на осно́ве гре́ческого письма́ и назва́ли его́ в честь Кири́лла кири́ллицей.\n\nЗа ты́сячу лет ру́сское письмо́ не раз меня́лось. В нача́ле восемна́дцатого ве́ка царь Пётр Пе́рвый ввёл гражда́нский шрифт: он упрости́л фо́рму букв, что́бы кни́ги бы́ли похо́жи на европе́йские изда́ния. По́сле рефо́рмы ты́сяча девятьсо́т восемна́дцатого го́да из алфави́та исче́зли ли́шние ста́рые зна́ки. Сего́дня в совреме́нном ру́сском алфави́те три́дцать три бу́квы: де́сять гла́сных, два́дцать одна́ согла́сная и два специа́льных зна́ка — твёрдый и мя́гкий знак.\n\nДля иностра́нца пе́рвая прогу́лка по Москве́ похо́жа на интере́сный ре́бус. На вы́весках и указа́телях ря́дом с привы́чными лати́нскими бу́квами встреча́ются зна́ки, кото́рые звуча́т совсе́м ина́че. Наприме́р, сло́во «РЕСТОРА́Н» чита́ется почти́ без труда́, но бу́ква «Р» даёт звук [р], а не [п]. На ста́нции метро́ тури́ст ви́дит слова́ «ВХОД», «ВЫ́ХОД» и «ПЕРЕХО́Д». Че́рез не́сколько дней глаза́ привыка́ют, и го́род начина́ет говори́ть с го́стем поня́тно и ясно́.\n\nДа́же в эпо́ху смартфо́нов, навига́торов и англи́йских вы́весок кири́ллица остаётся живы́м си́мволом исто́рии и культу́ры. Апте́ка, бу́лочная, кни́жный магази́н, теа́тр и музе́й — ка́ждая табли́чка на у́лице храни́т тысячеле́тнюю тради́цию и открыва́ет дверь в ру́сский язы́к.",
+    "translation_de": "Die Kyrilliza ist eines der bekanntesten Schriftsysteme der Welt. Ihre Geschichte begann im neunten Jahrhundert, als die byzantinischen Brüder Kyrill und Method das erste slawische Alphabet – die Glagoliza – für die Übersetzung heiliger Texte schufen. Später entwickelten ihre Schüler auf der Grundlage der griechischen Schrift ein einfacheres und praktischeres Alphabet und benannten es zu Ehren Kyrills Kyrilliza.\n\nIm Laufe von tausend Jahren veränderte sich die russische Schrift mehrfach. Zu Beginn des achtzehnten Jahrhunderts führte Zar Peter der Große die bürgerliche Schrift (Grazhdanski schrift) ein: Er vereinfachte die Buchstabenformen, damit die Bücher europäischen Druckwerken ähnelten. Nach der Reform von 1918 verschwanden überflüssige alte Zeichen aus dem Alphabet. Heute zählt das moderne russische Alphabet dreiunddreißig Buchstaben: zehn Vokale, einundzwanzig Konsonanten und zwei Sonderzeichen – das Härte- und das Weichheitszeichen.\n\nFür einen Ausländer gleicht der erste Spaziergang durch Moskau einem spannenden Rätsel. Auf Ladenschildern und Wegweisern begegnen neben vertrauten lateinischen Formen Zeichen, die ganz anders klingen. Das Wort «РЕСТОРА́Н» liest sich beispielsweise fast mühelos, doch der Buchstabe «Р» steht für den Laut [r] und nicht für [p]. In der Metrostation sieht ein Tourist die Wörter «ВХОД» (Eingang), «ВЫ́ХОД» (Ausgang) und «ПЕРЕХО́Д» (Übergang/Umstieg). Nach wenigen Tagen gewöhnen sich die Augen daran, und die Stadt beginnt klar und verständlich mit ihrem Gast zu sprechen.\n\nSelbst im Zeitalter von Smartphones, Navigationsgeräten und englischen Schildern bleibt die Kyrilliza ein lebendiges Symbol für Geschichte und Kultur. Apotheke, Bäckerei, Buchhandlung, Theater und Museum – jedes Schild auf der Straße bewahrt eine tausendjährige Tradition und öffnet die Tür zur russischen Sprache.",
+    "cultural_context_de": "Das kyrillische Alphabet ist nicht nur ein praktisches Notationssystem, sondern auch identitätsstiftendes Kulturgut. Anders als die oft kolportierte Vereinfachung nahelegt, erfanden die Brüder Kyrill (Konstantin) und Method aus Thessaloniki im 9. Jahrhundert zunächst die Glagoliza, um das Altkirchenslawische im Großmährischen Reich zu verschriftlichen. Die heute gebräuchliche Kyrilliza entstand erst eine Generation später im Ersten Bulgarischen Reich (Preslawer Schule) aus griechischen Majuskeln, ergänzt um Zeichen für rein slawische Laute wie Ж, Ш, Щ, Ч und Ц.\n\nFür Deutschsprachige lohnt der Blick auf zwei historische Modernisierungsschübe: Die Schriftreform Peters des Großen (1708–1710) trennte die weltliche Druckschrift („гражда́нский шрифт“) von der kirchenslawischen Halbunziale und glich die Buchstabenkonturen an die lateinische Antiqua an – genau daraus resultieren viele der heutigen optischen Ähnlichkeiten (z. B. А, Е, К, М, О, Т), aber auch die berühmten „falschen Freunde“. Die Rechtschreibreform von 1918 beseitigte schließlich historisch gewordene Doppelzeichen wie ѣ (Jat), і und ѳ sowie das auslautende stumme ъ nach harten Konsonanten.\n\nIm heutigen Moskauer Stadtbild begegnet die Kyrilliza in bemerkenswerter typografischer Vielfalt: von den markanten serifenlosen Schildern der Moskauer Metro über neoklassizistische Leuchtschriftzüge an historischen „Бу́лочная“-Bäckereien bis hin zu zeitgenössischem Street-Design.",
+    "glossary": [
+      {
+        "word": "пи́сьменность",
+        "plain": "письменность",
+        "german": "Schrift, Schriftsystem",
+        "note": "f., Gen. пи́сьменности (III. Deklination)"
+      },
+      {
+        "word": "а́збука",
+        "plain": "азбука",
+        "german": "Alphabet, Fibel",
+        "note": "f., gebildet aus den alten Buchstabennamen азъ + буки"
+      },
+      {
+        "word": "глаго́лица",
+        "plain": "глаголица",
+        "german": "Glagoliza (ältestes slawisches Alphabet)",
+        "note": "f., historischer Fachbegriff"
+      },
+      {
+        "word": "учени́к",
+        "plain": "ученик",
+        "german": "Schüler, Jünger",
+        "note": "m., Pl. ученики́ (stammbetonte Endungsbetonung)"
+      },
+      {
+        "word": "гражда́нский шрифт",
+        "plain": "гражданский шрифт",
+        "german": "bürgerliche Schrift (Petrinische Reform 1708)",
+        "note": "m., eingeführt von Peter dem Großen"
+      },
+      {
+        "word": "гла́сный",
+        "plain": "гласный",
+        "german": "Vokal (Selbstlaut)",
+        "note": "m. / Adj., auch: гла́сная бу́ква"
+      },
+      {
+        "word": "согла́сный",
+        "plain": "согласный",
+        "german": "Konsonant (Mitlaut)",
+        "note": "m. / Adj., auch: согла́сная бу́ква"
+      },
+      {
+        "word": "вы́веска",
+        "plain": "вывеска",
+        "german": "Ladenschild, Aushängeschild",
+        "note": "f., Pl. вы́вески"
+      },
+      {
+        "word": "указа́тель",
+        "plain": "указатель",
+        "german": "Wegweiser, Hinweisschild",
+        "note": "m., Gen. указа́теля"
+      },
+      {
+        "word": "перехо́д",
+        "plain": "переход",
+        "german": "Übergang, Umstieg (in der Metro)",
+        "note": "m., Pl. перехо́ды"
+      },
+      {
+        "word": "бу́лочная",
+        "plain": "булочная",
+        "german": "Bäckerei",
+        "note": "f., substantiviertes Adjektiv; gesprochen meist [бу́лачная] oder älter [бу́лашная]"
+      },
+      {
+        "word": "табли́чка",
+        "plain": "табличка",
+        "german": "Schildchen, Tür-/Straßenschild",
+        "note": "f., Gen. табли́чки"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question_de": "Welches Alphabet schufen Kyrill und Method im 9. Jahrhundert laut Text unmittelbar selbst?",
+        "options": [
+          "Die Glagoliza",
+          "Die moderne bürgerliche Schrift (Гражда́нский шрифт)",
+          "Das griechische Alphabet",
+          "Das lateinische Alphabet"
+        ],
+        "correct_index": 0,
+        "explanation_de": "Im ersten Absatz heißt es ausdrücklich, dass Kyrill und Method die Glagoliza (глаго́лица) schufen; die Kyrilliza entwickelten erst ihre Schüler auf Grundlage der griechischen Schrift."
+      },
+      {
+        "question_de": "Welches Ziel verfolgte Zar Peter der Große mit der Einführung des „гражда́нский шрифт“?",
+        "options": [
+          "Er wollte die Anzahl der Vokale verdoppeln.",
+          "Er wollte die Buchstaben vereinfachen, damit Bücher europäischen Ausgaben glichen.",
+          "Er wollte das russische Alphabet durch das lateinische ersetzen.",
+          "Er wollte ausschließlich religiöse Texte neu drucken lassen."
+        ],
+        "correct_index": 1,
+        "explanation_de": "Der Text nennt das Motiv: „он упрости́л фо́рму букв, что́бы кни́ги бы́ли похо́жи на европе́йские изда́ния“."
+      },
+      {
+        "question_de": "Wie setzt sich das moderne russische Alphabet aus 33 Buchstaben zusammen?",
+        "options": [
+          "10 Vokale, 21 Konsonanten und 2 Sonderzeichen (Ъ, Ь)",
+          "8 Vokale, 22 Konsonanten und 3 Sonderzeichen",
+          "12 Vokale, 19 Konsonanten und 2 Sonderzeichen",
+          "10 Vokale, 20 Konsonanten und 3 Sonderzeichen"
+        ],
+        "correct_index": 0,
+        "explanation_de": "Im zweiten Absatz steht: „де́сять гла́сных, два́дцать одна́ согла́сная и два специа́льных зна́ка — твёрдый и мя́гкий знак“."
+      },
+      {
+        "question_de": "Warum nennt der Text den ersten Spaziergang eines Ausländers durch Moskau einen „interessanten Rebus“?",
+        "options": [
+          "Weil es in Moskau keine Straßenschilder gibt.",
+          "Weil alle Schilder nur auf Griechisch geschrieben sind.",
+          "Weil vertraut aussehende Buchstaben wie Р anders ausgesprochen werden als im Lateinischen.",
+          "Weil jedes Wort in Moskau rückwärts gelesen wird."
+        ],
+        "correct_index": 2,
+        "explanation_de": "Am Beispiel «РЕСТОРА́Н» erklärt der Text, dass der Buchstabe «Р» wie [r] klingt und nicht wie [p], weshalb manche Zeichen trotz bekannter Form anders lauten."
+      }
+    ]
+  }
+}

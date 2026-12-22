@@ -1,0 +1,1498 @@
+{
+  "id": 15,
+  "module_id": 3,
+  "language_code": "ru",
+  "title_de": "Genitiv Plural (Nullendungen & flüchtige Vokale), Einkaufen & Markt",
+  "title_ru": "Роди́тельный паде́ж мно́жественного числа́",
+  "subtitle_de": "Die drei Endungstypen (-ов/-ев, -ей, Nullendung) meistern und souverän auf dem Markt einkaufen",
+  "level": "A1",
+  "estimated_minutes": 35,
+  "xp_reward": 160,
+  "summary_de": "Der Genitiv Plural gilt oft als Stolperstein des Russischen — doch in Wahrheit folgt er drei klaren Endungstypen: -ов/-ев, -ей und der berühmten Nullendung (Ø). In dieser Abschlusslektion von Modul 3 ordnen Sie alle wichtigen Nominativ-Endungen eindeutig diesen drei Gruppen zu, knacken das Prinzip der flüchtigen Vokale (окно́ → о́кон, де́ньги → де́нег, ча́шка → ча́шек) und wenden Ihr Wissen direkt in lebendigen Marktszenen rund um Obst, Gemüse, Kräuter und Verpackungen an.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Die drei Endungstypen des Genitiv Plural im Überblick",
+      "body_md": "Anders als im Singular richten sich die Genitiv-Plural-Endungen **nicht primär nach dem Genus**, sondern nach dem **letzten Laut / Buchstaben des Nominativ Singular**. Genau drei Endungstypen decken über 95 % aller russischen Substantive ab:\n\n| Endungstyp | Nominativ Sg. / Pl. | Regel / Auslöser | Beispiele (Nom. Sg. → Gen. Pl.) |\n| :--- | :--- | :--- | :--- |\n| **-ов** | maskulin (harter Konsonant) | nach hartem Konsonanten (und **ц** betont) | помидо́р → помидо́р**ов** · огуре́ц → огурц**о́в** · гриб → гриб**о́в** · бана́н → бана́н**ов** |\n| **-ев** | maskulin auf **-й** / unbet. **-ц**; Pl. auf **-ья** | nach **й**, unbetontem **ц** oder **-ья** | музе́й → музе́**ев** · ме́сяц → ме́сяц**ев** · брат → бра́ть**ев** · друг → друз**е́й** *(Ausnahme!)* |\n| **-ей** | mask./fem. auf **-ь**, **ж, ч, ш, щ** | nach weichem Zeichen **-ь** und Zischlauten | рубль → рубл**е́й** · гость → гост**е́й** · ночь → ноч**е́й** · врач → врач**е́й** · ово́щ → овощ**е́й** |\n| **Nullendung (Ø)** | feminin auf **-а / -я**; neutral auf **-о / -е** | letzte Endung fällt komplett weg! | гру́ш**а** → **груш** · сли́в**а** → **слив** · кни́г**а** → **книг** · ме́ст**о** → **мест** · де́л**о** → **дел** |\n\n**Wichtige unregelmäßige / häufige Ausnahmen**:\n- **я́блоко → я́блок** (Nullendung beim Neutrum!)\n- **челове́к → челове́к** (nach Zahlen) vs. **лю́ди → люде́й** (sonst)\n- **ребёнок → дете́й** · **сосе́д → сосе́дей** · **глаз → глаз** (Nullendung) · **раз → раз** (Nullendung)",
+      "examples": [
+        {
+          "ru": "На ры́нке мно́го све́жих помидо́ров, огурцо́в и овоще́й.",
+          "de": "Auf dem Markt gibt es viele frische Tomaten, Gurken und Gemüse.",
+          "note_de": "-ов (помидо́ров, огурцо́в) neben -ей (овоще́й nach щ)",
+          "voice": "female"
+        },
+        {
+          "ru": "В корзи́не пять я́блок, три гру́ши и семь слив.",
+          "de": "Im Korb sind fünf Äpfel, drei Birnen und sieben Pflaumen.",
+          "note_de": "Nullendung (Ø) bei я́блок und слив; 3 → Gen. Sg. гру́ши",
+          "voice": "male"
+        },
+        {
+          "ru": "У меня́ мно́го хоро́ших друзе́й и сосе́дей.",
+          "de": "Ich habe viele gute Freunde und Nachbarn.",
+          "note_de": "Ausnahmen mit -ей: друзе́й, сосе́дей",
+          "voice": "female"
+        },
+        {
+          "ru": "Э́то сто́ит шестьсо́т рубле́й.",
+          "de": "Das kostet sechshundert Rubel.",
+          "note_de": "рубль endet auf -ь → Gen. Pl. рубле́й",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Nullendung & flüchtige Vokale (-о- / -е- / -ё-)",
+      "body_md": "Wenn bei Feminina auf **-а/-я**, Neutra auf **-о/-е** oder Pluralwörtern die Endung wegfällt (**Nullendung**), treffen am Wortende manchmal zwei oder drei Konsonanten aufeinander. Damit das Wort bequem aussprechbar bleibt, **schiebt das Russische einen flüchtigen Vokal (-о-, -е- oder -ё-) ein**.\n\n| Muster | Nom. Sg. (oder Pl.) | Genitiv Plural | Flüchtiger Vokal | Regel-Tipp |\n| :--- | :--- | :--- | :--- | :--- |\n| **-ка → -ок** | буты́л**ка** / таре́л**ка** / ви́л**ка** | буты́л**ок** / таре́л**ок** / ви́л**ок** | **-о-** | nach hartem Konsonanten + **к** |\n| **-ка → -ек** | ча́ш**ка** / ло́ж**ка** / ру́ч**ка** | ча́ш**ек** / ло́ж**ек** / ру́ч**ек** | **-е-** | nach **ж, ч, ш, щ** oder **й** (*копе́ек*) |\n| **-ка → -ек** | де́вуш**ка** / ба́буш**ка** | де́вуш**ек** / ба́буш**ек** | **-е-** | nach Zischlaut **ш** |\n| **-но / -мо → -он / -ем** | ок**но́** / пись**мо́** | о́к**он** / пи́с**ем** | **-о- / -е-** | Betonung springt nach vorne! |\n| **-ня → -ен** | ви́ш**ня** / пе́с**ня** | ви́ш**ен** / пе́с**ен** | **-е-** | **ohne** Weichheitszeichen am Ende! |\n| **-ра → -ёр** | сест**ра́** | сест**ёр** | **-ё-** | betontes flüchtiges **-ё-** |\n| **Pluralwort -ги → -ег** | де́нь**ги** | де́н**ег** | **-е-** | ь fällt aus, **-е-** tritt ein! |\n| **-цо → -иц** | яй**цо́** | я**и́ц** | **-и-** | Betonung auf **-и́-** |\n\nBeachten Sie den Unterschied bei **-ня**: *ви́шня → ви́шен* (ohne **ь**!), aber **ды́ня → дынь** und **неде́ля → неде́ль** (mit **ь**, da kein Konsonantenstau entsteht).",
+      "examples": [
+        {
+          "ru": "В на́шей но́вой кварти́ре пять больши́х о́кон.",
+          "de": "In unserer neuen Wohnung gibt es fünf große Fenster.",
+          "note_de": "окно́ → о́кон (flüchtiges -о-, Betonung auf erster Silbe)",
+          "voice": "male"
+        },
+        {
+          "ru": "У меня́ сего́дня ма́ло де́нег, я сниму́ нали́чные.",
+          "de": "Ich habe heute wenig Geld, ich hebe Bargeld ab.",
+          "note_de": "де́ньги → Gen. Pl. де́нег (flüchtiges -е-)",
+          "voice": "female"
+        },
+        {
+          "ru": "На столе́ нет чи́стых таре́лок, ви́лок и ча́шек.",
+          "de": "Auf dem Tisch gibt es keine sauberen Teller, Gabeln und Tassen.",
+          "note_de": "таре́лок (-о-), ви́лок (-о-), aber ча́шек (-е- nach ш!)",
+          "voice": "male"
+        },
+        {
+          "ru": "Ба́бушка привезла́ мно́го ви́шен и пи́сем от родны́х.",
+          "de": "Oma hat viele Kirschen und Briefe von Verwandten mitgebracht.",
+          "note_de": "ви́шня → ви́шен (ohne ь!), письмо́ → пи́сем",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Auf dem Markt einkaufen: Obst, Gemüse & Redemittel",
+      "body_md": "Auf dem **ры́нок** (Markt) vereinen sich **alle** Genitiv-Regeln aus Modul 3 in einem einzigen Einkaufsgespräch:\n\n| Deutsch | Russische Wendung | Genitiv-Typ |\n| :--- | :--- | :--- |\n| Wiegen Sie bitte … ab | **Взве́сьте, пожа́луйста, …** | + Akk./Gen. Menge |\n| ein Kilo Tomaten | килогра́мм помидо́р**ов** | Gen. Pl. **-ов** |\n| ein halbes Kilo Gurken | полкило́ огурц**о́в** | Gen. Pl. **-о́в** (flüchtiges -е- in огуре́ц!) |\n| ein Kilo Äpfel / Birnen | килогра́мм я́бл**ок** / **груш** | Nullendung **Ø** |\n| ein Bund Dill / Petersilie | пучо́к укро́п**а** / петру́шк**и** | Gen. Sg. (unzählbare Kräuter) |\n| ein Glas Honig / Schmand | ба́нка мёд**а** / смета́н**ы** | Gen. Sg. (Stoffnamen) |\n| Darf man probieren? | **Мо́жно попро́бовать?** | Höfliche Marktfrage |\n| Sonst noch etwas? | **Что-нибу́дь ещё?** | Frage des Verkäufers |\n\nAchten Sie auf **огуре́ц**: Im Nominativ Singular hat es ein **-е-**, das in *allen* anderen Formen verschwindet: *огурца́, огурцы́, огурцо́в*!",
+      "examples": [
+        {
+          "ru": "Взве́сьте, пожа́луйста, килогра́мм ро́зовых помидо́ров и полкило́ огурцо́в.",
+          "de": "Wiegen Sie bitte ein Kilogramm rosa Tomaten und ein halbes Kilogramm Gurken ab.",
+          "note_de": "помидо́ров (-ов); огурцо́в (-о́в, flüchtiges -е-)",
+          "voice": "female"
+        },
+        {
+          "ru": "Мо́жно попро́бовать одну́ сли́ву? — Коне́чно, на здоро́вье!",
+          "de": "Darf ich eine Pflaume probieren? — Natürlich, gerne!",
+          "note_de": "на здоро́вье = Wohl bekomm’s / gern geschehen",
+          "voice": "male"
+        },
+        {
+          "ru": "Да́йте мне, пожа́луйста, пучо́к све́жего укро́па и три лимо́на.",
+          "de": "Geben Sie mir bitte ein Bund frischen Dill und drei Zitronen.",
+          "note_de": "укро́п (unzählbar → Gen. Sg.), три лимо́на (2–4 → Gen. Sg.)",
+          "voice": "female"
+        },
+        {
+          "ru": "Ско́лько я́блок в э́том паке́те? — Во́семь, чуть бо́льше килогра́мма.",
+          "de": "Wie viele Äpfel sind in dieser Tüte? — Acht, etwas mehr als ein Kilo.",
+          "note_de": "я́блоко → Gen. Pl. я́блок (Nullendung)",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Adjektive im Genitiv Plural sind kinderleicht!",
+      "body_md": "Egal ob maskulin, feminin oder neutral — im Genitiv Plural haben **alle** Adjektive nur **eine einzige Endung**: hart **-ых**, weich / 7-Buchstaben-Regel **-их** (*све́жих помидо́ров, кра́сных я́блок, чи́стых таре́лок, больши́х о́кон*)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Obst & Gemüse: -ов vs. Nullendung!",
+      "body_md": "Viele populäre Früchte und Gemüse sind maskulin und enden auf **-ов** (*помидо́ров, огурцо́в, бана́нов, апельси́нов, мандари́нов, лимо́нов, баклажа́нов*). Feminine und neutrale Sorten verlieren dagegen ihre Endung: **я́блок, груш, слив, дынь, ви́шен, я́год**!"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Wann -ок, wann -ек bei der Nullendung?",
+      "body_md": "Steht vor **-ка** ein **ж, ч, ш, щ** oder **й**, schieben Sie ein **-е-** ein (*ча́шек, ло́жек, ру́чек, де́вушек, копе́ек*). Sonst fast immer ein **-о-** (*таре́лок, ви́лок, буты́лок, су́мок, коро́бок, ски́док*)."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Frische Kräuter und «ро́зовые помидо́ры»",
+      "body_md": "Auf russischen Märkten gelten **ро́зовые помидо́ры** (große, süße rosafarbene Fleischtomaten) und **пупы́рчатые огурцы́** (kleine, knackige Gurken mit Noppen) als Qualitätsmerkmal. Und ein **пучо́к** frischer Dill (**укро́п**) landet in fast jedem Salat und jeder Suppe."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Der russische «ры́нок» — Kulturraum zwischen Tradition und Moderne",
+    "body_md": "Vom historischen Moskauer Danilowski-Markt bis zu den kleinen Wochenendmärkten (**я́рмарки выходно́го дня**) in jedem Stadtteil ist der **ры́нок** weit mehr als eine Einkaufsstätte. Während Supermärkte für Grundbedarf und schnelle Besorgungen genutzt werden, kauft man Obst, Gemüse, Kräuter, Honig und Milchprodukte wie **творо́г** und **смета́на** mit Vorliebe auf dem Markt — oft direkt von Bauern aus dem Umland oder von Händlern aus dem Kaukasus und Zentralasien. Ein freundliches *«Спаси́бо, о́чень вку́сно!»* beim Probieren öffnet Türen, und Stammkunden bekommen häufig ein extra Bündel Kräuter oder eine besonders reife Frucht dazu."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l15_v01",
+      "word": "помидо́р",
+      "plain": "помидор",
+      "transliteration": "pomidor",
+      "german": "Tomate",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "помидо́ра",
+        "nominative_pl": "помидо́ры",
+        "animate": false,
+        "notes": "Gen. Pl. помидо́ров (Standardsprache)"
+      },
+      "example_ru": "Взве́сьте, пожа́луйста, килогра́мм ро́зовых помидо́ров.",
+      "example_de": "Wiegen Sie bitte ein Kilogramm rosa Tomaten ab.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v02",
+      "word": "огуре́ц",
+      "plain": "огурец",
+      "transliteration": "ogurets",
+      "german": "Gurke",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "огурца́",
+        "nominative_pl": "огурцы́",
+        "animate": false,
+        "notes": "flüchtiges -е-; Gen. Pl. огурцо́в"
+      },
+      "example_ru": "На ры́нке мно́го ма́леньких огурцо́в.",
+      "example_de": "Auf dem Markt gibt es viele kleine Gurken.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v03",
+      "word": "я́блоко",
+      "plain": "яблоко",
+      "transliteration": "yabloko",
+      "german": "Apfel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "я́блока",
+        "nominative_pl": "я́блоки",
+        "animate": false,
+        "notes": "Gen. Pl. я́блок (Nullendung!)"
+      },
+      "example_ru": "Мы купи́ли паке́т зелёных я́блок.",
+      "example_de": "Wir haben eine Tüte grüne Äpfel gekauft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v04",
+      "word": "гру́ша",
+      "plain": "груша",
+      "transliteration": "grusha",
+      "german": "Birne",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "гру́ши",
+        "nominative_pl": "гру́ши",
+        "animate": false,
+        "notes": "Gen. Pl. груш (Nullendung!)"
+      },
+      "example_ru": "Для пирога́ ну́жно пять спе́лых груш.",
+      "example_de": "Für den Kuchen braucht man fünf reife Birnen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v05",
+      "word": "сли́ва",
+      "plain": "слива",
+      "transliteration": "sliva",
+      "german": "Pflaume",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "сли́вы",
+        "nominative_pl": "сли́вы",
+        "animate": false,
+        "notes": "Gen. Pl. слив (Nullendung!)"
+      },
+      "example_ru": "Ба́бушка принесла́ полкило́ сла́дких слив.",
+      "example_de": "Oma hat ein halbes Kilo süße Pflaumen mitgebracht.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v06",
+      "word": "ви́шня",
+      "plain": "вишня",
+      "transliteration": "vishnya",
+      "german": "Sauerkirsche, Kirsche",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ви́шни",
+        "nominative_pl": "ви́шни",
+        "animate": false,
+        "notes": "Gen. Pl. ви́шен (flüchtiges -е-, ohne ь!)"
+      },
+      "example_ru": "В ию́ле на ры́нке мно́го све́жих ви́шен.",
+      "example_de": "Im Juli gibt es auf dem Markt viele frische Kirschen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v07",
+      "word": "ды́ня",
+      "plain": "дыня",
+      "transliteration": "dynya",
+      "german": "Honigmelone",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ды́ни",
+        "nominative_pl": "ды́ни",
+        "animate": false,
+        "notes": "Gen. Pl. дынь (Nullendung mit ь!)"
+      },
+      "example_ru": "У продавца́ оста́лось то́лько не́сколько дынь.",
+      "example_de": "Der Verkäufer hat nur noch einige Melonen übrig.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v08",
+      "word": "арбу́з",
+      "plain": "арбуз",
+      "transliteration": "arbuz",
+      "german": "Wassermelone",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "арбу́за",
+        "nominative_pl": "арбу́зы",
+        "animate": false,
+        "notes": "Gen. Pl. арбу́зов"
+      },
+      "example_ru": "В а́вгусте на ры́нке о́чень мно́го арбу́зов.",
+      "example_de": "Im August gibt es auf dem Markt sehr viele Wassermelonen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v09",
+      "word": "апельси́н",
+      "plain": "апельсин",
+      "transliteration": "apel'sin",
+      "german": "Orange",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "апельси́на",
+        "nominative_pl": "апельси́ны",
+        "animate": false,
+        "notes": "Gen. Pl. апельси́нов"
+      },
+      "example_ru": "Для со́ка мне ну́жно шесть апельси́нов.",
+      "example_de": "Für Saft brauche ich sechs Orangen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v10",
+      "word": "лимо́н",
+      "plain": "лимон",
+      "transliteration": "limon",
+      "german": "Zitrone",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "лимо́на",
+        "nominative_pl": "лимо́ны",
+        "animate": false,
+        "notes": "Gen. Pl. лимо́нов"
+      },
+      "example_ru": "Купи́, пожа́луйста, па́ру лимо́нов к ча́ю.",
+      "example_de": "Kauf bitte ein paar Zitronen zum Tee.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v11",
+      "word": "бана́н",
+      "plain": "банан",
+      "transliteration": "banan",
+      "german": "Banane",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "бана́на",
+        "nominative_pl": "бана́ны",
+        "animate": false,
+        "notes": "Gen. Pl. бана́нов"
+      },
+      "example_ru": "В паке́те пять спе́лых бана́нов.",
+      "example_de": "In der Tüte sind fünf reife Bananen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v12",
+      "word": "я́года",
+      "plain": "ягода",
+      "transliteration": "yagoda",
+      "german": "Beere",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "я́годы",
+        "nominative_pl": "я́годы",
+        "animate": false,
+        "notes": "Gen. Pl. я́год (Nullendung)"
+      },
+      "example_ru": "Ле́том мы ва́рим варе́нье из лесны́х я́год.",
+      "example_de": "Im Sommer kochen wir Marmelade aus Waldbeeren.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v13",
+      "word": "гриб",
+      "plain": "гриб",
+      "transliteration": "grib",
+      "german": "Pilz",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "гриба́",
+        "nominative_pl": "грибы́",
+        "animate": false,
+        "notes": "Gen. Pl. грибо́в"
+      },
+      "example_ru": "О́сенью в лесу́ мно́го грибо́в.",
+      "example_de": "Im Herbst gibt es im Wald viele Pilze.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v14",
+      "word": "оре́х",
+      "plain": "орех",
+      "transliteration": "orekh",
+      "german": "Nuss",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "оре́ха",
+        "nominative_pl": "оре́хи",
+        "animate": false,
+        "notes": "Gen. Pl. оре́хов"
+      },
+      "example_ru": "Возьми́ две́сти гра́ммов гре́цких оре́хов.",
+      "example_de": "Nimm zweihundert Gramm Walnüsse.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v15",
+      "word": "карто́фель",
+      "plain": "картофель",
+      "transliteration": "kartofel'",
+      "german": "Kartoffeln (Kollektiv, gehoben)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "карто́феля",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "im Alltag häufiger: карто́шка (f.)"
+      },
+      "example_ru": "На у́жин нам ну́жно килогра́мм карто́феля.",
+      "example_de": "Für das Abendessen brauchen wir ein Kilogramm Kartoffeln.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v16",
+      "word": "морко́вь",
+      "plain": "морковь",
+      "transliteration": "morkov'",
+      "german": "Karotte, Möhre",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "морко́ви",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "Kollektivum im Sg. (Alltag: морко́вка)"
+      },
+      "example_ru": "Для су́па не хвата́ет морко́ви и капу́сты.",
+      "example_de": "Für die Suppe fehlen Karotten und Kohl.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v17",
+      "word": "капу́ста",
+      "plain": "капуста",
+      "transliteration": "kapusta",
+      "german": "Kohl",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "капу́сты",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Мы де́лаем сала́т из све́жей капу́сты.",
+      "example_de": "Wir machen einen Salat aus frischem Kohl.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v18",
+      "word": "лук",
+      "plain": "лук",
+      "transliteration": "luk",
+      "german": "Zwiebel(n)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "лу́ка",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "unzählbares Kollektivum"
+      },
+      "example_ru": "Я не люблю́ сала́т без зелёного лу́ка.",
+      "example_de": "Ich mag keinen Salat ohne Frühlingszwiebeln.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v19",
+      "word": "чесно́к",
+      "plain": "чеснок",
+      "transliteration": "chesnok",
+      "german": "Knoblauch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "чеснока́",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Доба́вь немно́го чеснока́ в со́ус.",
+      "example_de": "Gib etwas Knoblauch in die Soße.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v20",
+      "word": "зе́лень",
+      "plain": "зелень",
+      "transliteration": "zelen'",
+      "german": "frische Kräuter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "зе́лени",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Без све́жей зе́лени борщ не тако́й вку́сный.",
+      "example_de": "Ohne frische Kräuter ist Borschtsch nicht so lecker.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v21",
+      "word": "укро́п",
+      "plain": "укроп",
+      "transliteration": "ukrop",
+      "german": "Dill",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "укро́па",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Да́йте, пожа́луйста, пучо́к укро́па.",
+      "example_de": "Geben Sie bitte ein Bund Dill.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v22",
+      "word": "петру́шка",
+      "plain": "петрушка",
+      "transliteration": "petrushka",
+      "german": "Petersilie",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "петру́шки",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "У вас есть све́жая петру́шка?",
+      "example_de": "Haben Sie frische Petersilie?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v23",
+      "word": "яйцо́",
+      "plain": "яйцо",
+      "transliteration": "yaytso",
+      "german": "Ei",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "яйца́",
+        "nominative_pl": "я́йца",
+        "animate": false,
+        "notes": "Gen. Pl. яи́ц (mit flüchtigem -и-!)"
+      },
+      "example_ru": "Для омле́та ну́жно пять яи́ц.",
+      "example_de": "Für das Omelett braucht man fünf Eier.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v24",
+      "word": "творо́г",
+      "plain": "творог",
+      "transliteration": "tvorog",
+      "german": "Quark",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "творога́",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "auch Stammbetonung тво́рог / тво́рога zulässig"
+      },
+      "example_ru": "Я покупа́ю дома́шний творо́г у ба́бушки.",
+      "example_de": "Ich kaufe hausgemachten Quark bei der Marktfrau.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v25",
+      "word": "смета́на",
+      "plain": "сметана",
+      "transliteration": "smetana",
+      "german": "Schmand, saure Sahne",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "смета́ны",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "К блина́м нужна́ ба́нка смета́ны.",
+      "example_de": "Zu den Pfannkuchen braucht man ein Glas Schmand.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v26",
+      "word": "сыр",
+      "plain": "сыр",
+      "transliteration": "syr",
+      "german": "Käse",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сы́ра",
+        "nominative_pl": "сыры́",
+        "animate": false,
+        "notes": "Gen. Pl. сыро́в"
+      },
+      "example_ru": "На ры́нке о́чень большо́й вы́бор сыро́в.",
+      "example_de": "Auf dem Markt gibt es eine sehr große Auswahl an Käsesorten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v27",
+      "word": "ры́нок",
+      "plain": "рынок",
+      "transliteration": "rynok",
+      "german": "Markt, Wochenmarkt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ры́нка",
+        "nominative_pl": "ры́нки",
+        "animate": false,
+        "notes": "flüchtiges -о-; Gen. Pl. ры́нков"
+      },
+      "example_ru": "По суббо́там мы хо́дим на ста́рый ры́нок.",
+      "example_de": "Samstags gehen wir auf den alten Markt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v28",
+      "word": "продаве́ц",
+      "plain": "продавец",
+      "transliteration": "prodavets",
+      "german": "Verkäufer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "продавца́",
+        "nominative_pl": "продавцы́",
+        "animate": true,
+        "notes": "flüchtiges -е-; Gen. Pl. продавцо́в"
+      },
+      "example_ru": "У продавцо́в све́жие фру́кты ка́ждый день.",
+      "example_de": "Die Verkäufer haben jeden Tag frisches Obst.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v29",
+      "word": "покупа́тель",
+      "plain": "покупатель",
+      "transliteration": "pokupatel'",
+      "german": "Kunde, Käufer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "покупа́теля",
+        "nominative_pl": "покупа́тели",
+        "animate": true,
+        "notes": "Gen. Pl. покупа́телей"
+      },
+      "example_ru": "В у́тренние часы́ на ры́нке мно́го покупа́телей.",
+      "example_de": "In den Morgenstunden sind auf dem Markt viele Kunden.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v30",
+      "word": "паке́т",
+      "plain": "пакет",
+      "transliteration": "paket",
+      "german": "Tüte, Beutel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "паке́та",
+        "nominative_pl": "паке́ты",
+        "animate": false,
+        "notes": "Gen. Pl. паке́тов"
+      },
+      "example_ru": "Вам ну́жен паке́т? — Нет, у меня́ своя́ су́мка.",
+      "example_de": "Brauchen Sie eine Tüte? — Nein, ich habe meine eigene Tasche.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v31",
+      "word": "ба́нка",
+      "plain": "банка",
+      "transliteration": "banka",
+      "german": "Glas (Einmach-/Honigglas), Dose",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ба́нки",
+        "nominative_pl": "ба́нки",
+        "animate": false,
+        "notes": "Gen. Pl. ба́нок (flüchtiges -о-)"
+      },
+      "example_ru": "В кладо́вке мно́го ба́нок с варе́ньем.",
+      "example_de": "In der Speisekammer stehen viele Gläser mit Marmelade.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v32",
+      "word": "пучо́к",
+      "plain": "пучок",
+      "transliteration": "puchok",
+      "german": "Bund (Kräuter, Radieschen)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пучка́",
+        "nominative_pl": "пучки́",
+        "animate": false,
+        "notes": "flüchtiges -о-; Gen. Pl. пучко́в"
+      },
+      "example_ru": "Я возьму́ два пучка́ реди́са.",
+      "example_de": "Ich nehme zwei Bund Radieschen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v33",
+      "word": "окно́",
+      "plain": "окно",
+      "transliteration": "okno",
+      "german": "Fenster",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "окна́",
+        "nominative_pl": "о́кна",
+        "animate": false,
+        "notes": "Musterbeispiel Gen. Pl.: о́кон (flüchtiges -о-!)"
+      },
+      "example_ru": "В э́том зале́ шесть больши́х о́кон.",
+      "example_de": "In diesem Saal sind sechs große Fenster.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v34",
+      "word": "письмо́",
+      "plain": "письмо",
+      "transliteration": "pis'mo",
+      "german": "Brief",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "письма́",
+        "nominative_pl": "пи́сьма",
+        "animate": false,
+        "notes": "Musterbeispiel Gen. Pl.: пи́сем (flüchtiges -е-!)"
+      },
+      "example_ru": "Я получи́л мно́го пи́сем от друзе́й.",
+      "example_de": "Ich habe viele Briefe von Freunden bekommen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v35",
+      "word": "де́ньги",
+      "plain": "деньги",
+      "transliteration": "den'gi",
+      "german": "Geld",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "-",
+        "nominative_pl": "де́ньги",
+        "animate": false,
+        "notes": "Pluralwort! Gen. Pl.: де́нег (flüchtiges -е-!)"
+      },
+      "example_ru": "У студе́нта ча́сто нет де́нег.",
+      "example_de": "Ein Student hat oft kein Geld.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v36",
+      "word": "таре́лка",
+      "plain": "тарелка",
+      "transliteration": "tarelka",
+      "german": "Teller",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "таре́лки",
+        "nominative_pl": "таре́лки",
+        "animate": false,
+        "notes": "Gen. Pl. таре́лок (flüchtiges -о-!)"
+      },
+      "example_ru": "В шкафу́ ма́ло чи́стых таре́лок.",
+      "example_de": "Im Schrank sind wenige saubere Teller.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v37",
+      "word": "ви́лка",
+      "plain": "вилка",
+      "transliteration": "vilka",
+      "german": "Gabel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ви́лки",
+        "nominative_pl": "ви́лки",
+        "animate": false,
+        "notes": "Gen. Pl. ви́лок (flüchtiges -о-!)"
+      },
+      "example_ru": "На столе́ пять ноже́й и пять ви́лок.",
+      "example_de": "Auf dem Tisch liegen fünf Messer und fünf Gabeln.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v38",
+      "word": "ло́жка",
+      "plain": "ложка",
+      "transliteration": "lozhka",
+      "german": "Löffel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ло́жки",
+        "nominative_pl": "ло́жки",
+        "animate": false,
+        "notes": "Gen. Pl. ло́жек (flüchtiges -е- nach ж!)"
+      },
+      "example_ru": "Положи́, пожа́луйста, не́сколько ча́йных ло́жек.",
+      "example_de": "Leg bitte einige Teelöffel hin.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v39",
+      "word": "взве́сить",
+      "plain": "взвесить",
+      "transliteration": "vzvesit'",
+      "german": "abwiegen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "взве́шивать",
+        "conjugation": "II",
+        "form_1sg": "взве́шу",
+        "form_3pl": "взве́сят",
+        "case_government": "что? (Akk./Gen. Menge)"
+      },
+      "example_ru": "Взве́сьте, пожа́луйста, полкило́ ви́шен.",
+      "example_de": "Wiegen Sie bitte ein halbes Kilo Kirschen ab.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v40",
+      "word": "попро́бовать",
+      "plain": "попробовать",
+      "transliteration": "poprobovat'",
+      "german": "probieren, kosten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "про́бовать",
+        "conjugation": "I",
+        "form_1sg": "попро́бую",
+        "form_3pl": "попро́буют",
+        "case_government": "что? / чего́? (Akk. oder partitiver Gen.)"
+      },
+      "example_ru": "Мо́жно попро́бовать э́ту ды́ню?",
+      "example_de": "Darf man diese Melone probieren?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v41",
+      "word": "све́жий",
+      "plain": "свежий",
+      "transliteration": "svezhiy",
+      "german": "frisch",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Gen. Pl. све́жих (weich / Zischlaut)"
+      },
+      "example_ru": "Мы всегда́ берём килогра́мм све́жих овоще́й.",
+      "example_de": "Wir nehmen immer ein Kilogramm frisches Gemüse.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v42",
+      "word": "спе́лый",
+      "plain": "спелый",
+      "transliteration": "spelyy",
+      "german": "reif",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Gen. Pl. спе́лых"
+      },
+      "example_ru": "Вы́берите пять спе́лых груш и два лимо́на.",
+      "example_de": "Wählen Sie fünf reife Birnen und zwei Zitronen aus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v43",
+      "word": "клубни́ка",
+      "plain": "клубника",
+      "transliteration": "klubnika",
+      "german": "Erdbeere(n)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "клубни́ки",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "Kollektivum (immer Singular), Gen. Sg. клубни́ки"
+      },
+      "example_ru": "Взве́сьте, пожа́луйста, килогра́мм све́жей клубни́ки.",
+      "example_de": "Wiegen Sie bitte ein Kilogramm frische Erdbeeren ab.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v44",
+      "word": "мали́на",
+      "plain": "малина",
+      "transliteration": "malina",
+      "german": "Himbeere(n)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "мали́ны",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "Kollektivum (immer Singular), Gen. Sg. мали́ны"
+      },
+      "example_ru": "На ры́нке сего́дня мно́го спе́лой мали́ны.",
+      "example_de": "Auf dem Markt gibt es heute viele reife Himbeeren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v45",
+      "word": "виногра́д",
+      "plain": "виноград",
+      "transliteration": "vinograd",
+      "german": "Weintrauben, Traube",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "виногра́да",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "Kollektivum (immer Singular), Gen. Sg. виногра́да"
+      },
+      "example_ru": "Мо́жно попро́бовать кусо́чек виногра́да?",
+      "example_de": "Darf ich ein Stück Traube probieren?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v46",
+      "word": "пе́рсик",
+      "plain": "персик",
+      "transliteration": "persik",
+      "german": "Pfirsich",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пе́рсика",
+        "nominative_pl": "пе́рсики",
+        "animate": false,
+        "notes": "Gen. Pl. пе́рсиков"
+      },
+      "example_ru": "Да́йте мне, пожа́луйста, пять спе́лых пе́рсиков.",
+      "example_de": "Geben Sie mir bitte fünf reife Pfirsiche.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v47",
+      "word": "пе́рец",
+      "plain": "перец",
+      "transliteration": "perec",
+      "german": "Paprika, Pfeffer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пе́рца",
+        "nominative_pl": "пе́рцы",
+        "animate": false,
+        "notes": "flüchtiges е; Gen. Pl. пе́рцев"
+      },
+      "example_ru": "Для сала́та на́до купи́ть три кра́сных пе́рца.",
+      "example_de": "Für den Salat muss man drei rote Paprikas kaufen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v48",
+      "word": "кабачо́к",
+      "plain": "кабачок",
+      "transliteration": "kabachok",
+      "german": "Zucchini",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "кабачка́",
+        "nominative_pl": "кабачки́",
+        "animate": false,
+        "notes": "flüchtiges о; Gen. Pl. кабачко́в"
+      },
+      "example_ru": "Ба́бушка купи́ла два килогра́мма кабачко́в.",
+      "example_de": "Oma hat zwei Kilogramm Zucchini gekauft.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l15_v49",
+      "word": "баклажа́н",
+      "plain": "баклажан",
+      "transliteration": "baklazhan",
+      "german": "Aubergine",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "баклажа́на",
+        "nominative_pl": "баклажа́ны",
+        "animate": false,
+        "notes": "Gen. Pl. баклажа́нов"
+      },
+      "example_ru": "Ско́лько сто́ит килогра́мм баклажа́нов?",
+      "example_de": "Wie viel kostet ein Kilogramm Auberginen?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l15_v50",
+      "word": "ты́ква",
+      "plain": "тыква",
+      "transliteration": "tykva",
+      "german": "Kürbis",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ты́квы",
+        "nominative_pl": "ты́квы",
+        "animate": false,
+        "notes": "Gen. Pl. тыкв (Nullendung)"
+      },
+      "example_ru": "О́сенью на ры́нке продаю́т мно́го тыкв.",
+      "example_de": "Im Herbst verkauft man auf dem Markt viele Kürbisse.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l15_d01",
+      "title_de": "Am Gemüsestand",
+      "title_ru": "У овощно́го прила́вка",
+      "context_de": "Darja kauft am Samstagvormittag Gemüse, Kräuter und Obst auf dem Markt ein und probiert vor dem Kauf.",
+      "lines": [
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Здра́вствуйте! Скажи́те, помидо́ры сего́дня све́жие?",
+          "de": "Guten Tag! Sagen Sie, sind die Tomaten heute frisch?",
+          "note_de": "höfliche Eröffnung auf dem Markt"
+        },
+        {
+          "speaker": "Продаве́ц",
+          "voice": "male",
+          "ru": "Коне́чно! У́тром привезли́ из Краснода́ра. Мо́жно попро́бовать.",
+          "de": "Natürlich! Morgens aus Krasnodar gebracht. Sie dürfen probieren.",
+          "note_de": "Herkunft mit из + Gen."
+        },
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Мм, о́чень сла́дкие! Взве́сьте, пожа́луйста, килогра́мм ро́зовых помидо́ров и полкило́ огурцо́в.",
+          "de": "Mm, sehr süß! Wiegen Sie bitte ein Kilogramm rosa Tomaten und ein halbes Kilo Gurken ab.",
+          "note_de": "Gen. Pl.: помидо́ров, огурцо́в"
+        },
+        {
+          "speaker": "Продаве́ц",
+          "voice": "male",
+          "ru": "Пожа́луйста. Что-нибу́дь ещё? У нас отли́чные я́блоки, гру́ши и сли́вы.",
+          "de": "Bitte. Sonst noch etwas? Wir haben ausgezeichnete Äpfel, Birnen und Pflaumen.",
+          "note_de": "Что-нибу́дь ещё? = Standardfrage des Verkäufers"
+        },
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Да́йте пять я́блок, шесть слив и пучо́к укро́па.",
+          "de": "Geben Sie mir fünf Äpfel, sechs Pflaumen und ein Bund Dill.",
+          "note_de": "Nullendungen: пять я́блок, шесть слив!"
+        },
+        {
+          "speaker": "Продаве́ц",
+          "voice": "male",
+          "ru": "Во́зьмите и петру́шку, сего́дня све́жая зе́лень.",
+          "de": "Nehmen Sie auch Petersilie, heute sind die Kräuter frisch.",
+          "note_de": "зе́лень ist Singular"
+        },
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Хорошо́, спаси́бо! Ско́лько с меня́?",
+          "de": "Gut, danke! Wie viel schulde ich Ihnen?",
+          "note_de": "Ско́лько с меня́? = typisch russisch für „Was macht das?“"
+        },
+        {
+          "speaker": "Продаве́ц",
+          "voice": "male",
+          "ru": "Четы́реста пятьдеся́т рубле́й. Паке́т ну́жен?",
+          "de": "Vierhundertfünfzig Rubel. Brauchen Sie eine Tüte?",
+          "note_de": "Gen. Pl.: рубле́й"
+        },
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Нет, спаси́бо, у меня́ своя́ су́мка. Вот ро́вно четы́реста пятьдеся́т.",
+          "de": "Nein danke, ich habe meine eigene Tasche. Hier sind genau vierhundertfünfzig.",
+          "note_de": "ро́вно = genau / passend"
+        },
+        {
+          "speaker": "Продаве́ц",
+          "voice": "male",
+          "ru": "Спаси́бо за поку́пку! Приходи́те ещё!",
+          "de": "Danke für Ihren Einkauf! Kommen Sie wieder!",
+          "note_de": "за поку́пку (für den Einkauf)"
+        }
+      ]
+    },
+    {
+      "id": "ru_l15_d02",
+      "title_de": "Picknickkorb packen",
+      "title_ru": "Собира́ем корзи́ну на пикни́к",
+      "context_de": "Nikita und Vera überprüfen vor dem Ausflug Geschirr und Proviant.",
+      "lines": [
+        {
+          "speaker": "Ники́та",
+          "voice": "male",
+          "ru": "Ве́ра, посмотри́: у нас хва́тит таре́лок и ви́лок?",
+          "de": "Wera, schau mal: Reichen unsere Teller und Gabeln?",
+          "note_de": "flüchtiges -о-: таре́лок, ви́лок"
+        },
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "Таре́лок мно́го, но нет ло́жек и ма́ло ча́шек.",
+          "de": "Teller sind viele da, aber es gibt keine Löffel und wenige Tassen.",
+          "note_de": "flüchtiges -е- nach ж/ш: ло́жек, ча́шек"
+        },
+        {
+          "speaker": "Ники́та",
+          "voice": "male",
+          "ru": "Ничего́, возьмём однора́зовые. А фру́кты?",
+          "de": "Macht nichts, wir nehmen Einwegbecher/-geschirr. Und Obst?",
+          "note_de": "Ничего́ = macht nichts"
+        },
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "У меня́ килогра́мм груш, пять бана́нов и не́сколько спе́лых слив.",
+          "de": "Ich habe ein Kilo Birnen, fünf Bananen und einige reife Pflaumen.",
+          "note_de": "Kontrast: груш / слив (Ø) vs. бана́нов (-ов)"
+        },
+        {
+          "speaker": "Ники́та",
+          "voice": "male",
+          "ru": "Отли́чно! Я доба́влю ба́нку оре́хов и деся́ток яи́ц.",
+          "de": "Großartig! Ich packe ein Glas Nüsse und zehn Eier dazu.",
+          "note_de": "оре́хов (-ов) vs. яи́ц (flüchtiges -и-)"
+        },
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "Не забу́дь нали́чные де́ньги — у кафе́ в па́рке нет термина́ла.",
+          "de": "Vergiss das Bargeld nicht — das Café im Park hat kein Terminal.",
+          "note_de": "нали́чные де́ньги"
+        },
+        {
+          "speaker": "Ники́та",
+          "voice": "male",
+          "ru": "Да, у меня́ есть де́ньги, а у тебя́?",
+          "de": "Ja, ich habe Geld, und du?",
+          "note_de": "де́ньги (Pluralwort)"
+        },
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "У меня́ почти́ нет де́нег, зато́ мно́го хоро́шего настрое́ния!",
+          "de": "Ich habe fast kein Geld, dafür aber viel gute Laune!",
+          "note_de": "де́ньги → Gen. Pl. де́нег"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l15_r01",
+    "title_de": "Saisonal kochen",
+    "title_ru": "Как гото́вить по сезо́ну",
+    "text_ru": "В ру́сской ку́хне о́чень лю́бят сезо́нные проду́кты. Весно́й на ры́нке появля́ется мно́го све́жей зе́лени: укро́па, петру́шки и лу́ка. Ле́том на стола́х нет пусты́х таре́лок — везде́ мно́го помидо́ров, огурцо́в, ви́шен, слив и арома́тных я́год. В а́вгусте прихо́дит вре́мя арбу́зов и дынь. О́сенью хозя́йки ва́рят супы́ из грибо́в, пеку́т пироги́ из я́блок и груш и закрыва́ют де́сятки ба́нок с варе́ньем. Зимо́й, когда́ на у́лице хо́лодно и ма́ло со́лнца, мы гото́вим борщ из капу́сты, морко́ви и карто́феля и покупа́ем мно́го апельси́нов, мандари́нов и оре́хов. Хоро́шая еда́ не тре́бует мно́го де́нег — гла́вное, вы́брать све́жие проду́кты!",
+    "translation_de": "In der russischen Küche liebt man saisonale Produkte sehr. Im Frühling erscheint auf dem Markt viel frische Kräuterware: Dill, Petersilie und Zwiebeln. Im Sommer stehen auf den Tischen keine leeren Teller — überall gibt es viele Tomaten, Gurken, Kirschen, Pflaumen und aromatische Beeren. Im August kommt die Zeit der Wassermelonen und Honigmelonen. Im Herbst kochen die Gastgeberinnen Suppen aus Pilzen, backen Kuchen aus Äpfeln und Birnen und machen Dutzende Gläser Marmelade ein. Im Winter, wenn es draußen kalt ist und wenig Sonne scheint, kochen wir Borschtsch aus Kohl, Karotten und Kartoffeln und kaufen viele Orangen, Mandarinen und Nüsse. Gutes Essen verlangt nicht viel Geld — die Hauptsache ist, frische Produkte auszuwählen!",
+    "notes_de": "Schauen Sie sich die dichte Reihe an Genitiv-Plural-Formen an: **таре́лок** (flüchtiges -о-), **помидо́ров / огурцо́в / арбу́зов / грибо́в / апельси́нов / мандари́нов / оре́хов** (-ов), **ви́шен** (flüchtiges -е-, ohne ь), **дынь** (mit ь), **слив / я́год / я́блок / груш** (Nullendung!), **ба́нок** (flüchtiges -о-) und **де́нег** (flüchtiges -е-)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l15_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle den korrekten Genitiv Plural mit Nullendung.",
+      "sentence_ru": "В корзи́не пять кра́сных ___.",
+      "sentence_de": "Im Korb sind fünf rote Äpfel.",
+      "options": [
+        "я́блок",
+        "я́блоков",
+        "я́блоки",
+        "я́блокей"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "я́блоко ist eine wichtige Neutrum-Ausnahme mit Nullendung im Genitiv Plural: пять я́блок (nicht *я́блоков!)."
+    },
+    {
+      "id": "ru_l15_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Flüchtiger Vokal! Wähle den korrekten Genitiv Plural von «окно́».",
+      "sentence_ru": "В на́шем но́вом о́фисе де́сять больши́х ___.",
+      "sentence_de": "In unserem neuen Büro gibt es zehn große Fenster.",
+      "options": [
+        "окн",
+        "окно́в",
+        "о́кон",
+        "о́кен"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "Beim Neutrum окно́ fällt die Endung weg und zwischen к und н tritt ein flüchtiges -о- ein: о́кон (Betonung vorne!)."
+    },
+    {
+      "id": "ru_l15_e03",
+      "type": "matching_pairs",
+      "mode": "nom_case",
+      "prompt_de": "Ordne jedem Wort seinen korrekten Genitiv Plural zu (flüchtige Vokale & Nullendung).",
+      "pairs": [
+        {
+          "left": "де́ньги",
+          "right": "де́нег"
+        },
+        {
+          "left": "письмо́",
+          "right": "пи́сем"
+        },
+        {
+          "left": "ча́шка",
+          "right": "ча́шек"
+        },
+        {
+          "left": "таре́лка",
+          "right": "таре́лок"
+        },
+        {
+          "left": "ви́шня",
+          "right": "ви́шен"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Alle fünf Beispiele lösen Konsonantenhäufungen mit flüchtigem -о- oder -е- auf: де́нег, пи́сем, ча́шек (nach ш), таре́лок, ви́шен (ohne ь)."
+    },
+    {
+      "id": "ru_l15_e04",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Wiegen Sie bitte ein Kilo Tomaten und ein halbes Kilo Gurken ab.“",
+      "target_tokens": [
+        "Взве́сьте,",
+        "пожа́луйста,",
+        "килогра́мм",
+        "помидо́ров",
+        "и",
+        "полкило́",
+        "огурцо́в."
+      ],
+      "distractors": [
+        "помидо́ра",
+        "огуре́ц.",
+        "огурцы́"
+      ],
+      "translation_ru": "Взве́сьте, пожа́луйста, килогра́мм помидо́ров и полкило́ огурцо́в.",
+      "voice": "male",
+      "explanation_de": "Beide zählbaren Gemüsesorten stehen nach Mengenangaben im Genitiv Plural: помидо́ров und огурцо́в (flüchtiges -е- in огуре́ц!)."
+    },
+    {
+      "id": "ru_l15_e05",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die richtige deutsche Bedeutung.",
+      "audio_text_ru": "У меня́ сего́дня совсе́м нет де́нег, а на́до купи́ть я́блок и груш.",
+      "voice": "female",
+      "options": [
+        "Ich habe heute viel Geld und kaufe Äpfel und Birnen.",
+        "Ich habe heute überhaupt kein Geld, aber ich muss Äpfel und Birnen kaufen.",
+        "Der Verkäufer hat heute keine Äpfel und keine Birnen.",
+        "Auf dem Markt kosten Äpfel und Birnen genauso viel wie gestern."
+      ],
+      "correct_index": 1,
+      "explanation_de": "«совсе́м нет де́нег» = überhaupt kein Geld; я́блок und груш sind Genitiv-Plural-Nullendungen."
+    },
+    {
+      "id": "ru_l15_e06",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Genitiv-Plural-Form nach «ма́ло».",
+      "sentence_ru": "На столе́ о́чень ма́ло чи́стых ___.",
+      "sentence_de": "Auf dem Tisch sind sehr wenige saubere Löffel.",
+      "options": [
+        "ло́жек",
+        "ло́жок",
+        "ло́жки",
+        "ло́жков"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Nach dem Zischlaut ж wird das flüchtige Vokalzeichen -е- eingesetzt (nicht -о-!): ло́жка → ло́жек."
+    },
+    {
+      "id": "ru_l15_e07",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "дынь",
+      "voice": "male",
+      "phonetic_focus_de": "Harter vs. weicher Auslaut im Gen. Pl.: дынь vs. ды́ни",
+      "options": [
+        {
+          "ru": "ды́ни",
+          "plain": "дыни",
+          "german": "Melonen (Nom. Pl.) / der Melone (Gen. Sg.)"
+        },
+        {
+          "ru": "дынь",
+          "plain": "дынь",
+          "german": "Melonen (Gen. Pl. mit ь!)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Im Genitiv Plural verliert ды́ня das -я und behält die Weichheit als -ь: пять дынь."
+    },
+    {
+      "id": "ru_l15_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „In der Küche gibt es keine Gabeln und keine Teller.“",
+      "target_tokens": [
+        "На",
+        "ку́хне",
+        "нет",
+        "ви́лок",
+        "и",
+        "нет",
+        "таре́лок."
+      ],
+      "distractors": [
+        "ви́лка",
+        "ви́лек",
+        "таре́лки."
+      ],
+      "translation_ru": "На ку́хне нет ви́лок и нет таре́лок.",
+      "voice": "female",
+      "explanation_de": "Nach den harten Konsonanten л steht jeweils das flüchtige -о-: ви́лок und таре́лок."
+    },
+    {
+      "id": "ru_l15_e09",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den Marktbericht und beantworte die Frage.",
+      "passage_ru": "В суббо́ту мы купи́ли на ры́нке два килогра́мма я́блок, полкило́ ви́шен, пучо́к укро́па и ба́нку смета́ны. Бана́нов сего́дня не бы́ло, зато́ продаве́ц дал нам три спе́лые сли́вы в пода́рок.",
+      "question_de": "Was gab es am Samstag auf dem Markt NICHT?",
+      "options": [
+        "Dill",
+        "Kirschen",
+        "Bananen",
+        "Pflaumen"
+      ],
+      "correct_index": 2,
+      "explanation_de": "Im zweiten Satz steht ausdrücklich: «Бана́нов сего́дня не бы́ло» (Bananen gab es heute nicht)."
+    },
+    {
+      "id": "ru_l15_e10",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre die Audio-Wörter und ordne sie dem richtigen russischen Marktbegriff zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "огуре́ц",
+          "audio_ru": "огуре́ц"
+        },
+        {
+          "left": "Audio 2",
+          "right": "укро́п",
+          "audio_ru": "укро́п"
+        },
+        {
+          "left": "Audio 3",
+          "right": "чесно́к",
+          "audio_ru": "чесно́к"
+        },
+        {
+          "left": "Audio 4",
+          "right": "смета́на",
+          "audio_ru": "смета́на"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Merken Sie sich die korrekten Betonungen: огуре́ц, укро́п, чесно́к, смета́на."
+    },
+    {
+      "id": "ru_l15_e11",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle den richtigen Genitiv Plural für «яйцо́».",
+      "sentence_ru": "Для э́того то́рта ну́жно шесть ___.",
+      "sentence_de": "Für diese Torte braucht man sechs Eier.",
+      "options": [
+        "яйцо́в",
+        "яи́ц",
+        "я́йца",
+        "я́йцей"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "яйцо́ bildet den Genitiv Plural unregelmäßig mit eingeschobenem betontem -и-: шесть яи́ц, деся́ток яи́ц."
+    },
+    {
+      "id": "ru_l15_e12",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage des Verkäufers und wähle die passende Antwort.",
+      "audio_text_ru": "Что-нибу́дь ещё? Мо́жет быть, ба́нку смета́ны?",
+      "voice": "male",
+      "options": [
+        "Да, и ещё пучо́к укро́па, пожа́луйста.",
+        "Я прие́хал из Берли́на вчера́.",
+        "Э́то сви́тер из ше́рсти.",
+        "Мы живём о́коло метро́."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Auf «Что-нибу́дь ещё?» („Sonst noch etwas?“) ergänzt man höflich den Einkaufswunsch."
+    },
+    {
+      "id": "ru_l15_e13",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne jedem Genitiv Plural seine deutsche Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "груш",
+          "right": "der Birnen"
+        },
+        {
+          "left": "слив",
+          "right": "der Pflaumen"
+        },
+        {
+          "left": "огурцо́в",
+          "right": "der Gurken"
+        },
+        {
+          "left": "оре́хов",
+          "right": "der Nüsse"
+        },
+        {
+          "left": "ба́нок",
+          "right": "der Gläser / Dosen"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Vergleichen Sie die drei Gruppen: Nullendung (груш, слив), -ов (огурцо́в, оре́хов) und Nullendung mit flüchtigem -о- (ба́нок)."
+    },
+    {
+      "id": "ru_l15_e14",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "ви́шен",
+      "voice": "female",
+      "phonetic_focus_de": "Unterschied Nom. Pl. vs. Gen. Pl.: ви́шни vs. ви́шен",
+      "options": [
+        {
+          "ru": "ви́шни",
+          "plain": "вишни",
+          "german": "Kirschen (Nom. Pl.)"
+        },
+        {
+          "ru": "ви́шен",
+          "plain": "вишен",
+          "german": "der Kirschen (Gen. Pl. mit flüchtigem -е-)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Im Genitiv Plural öffnet sich die Gruppe шн durch ein flüchtiges -е- zu ви́шен (ohne Weichheitszeichen!)."
+    },
+    {
+      "id": "ru_l15_e15",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Darf ich eine Pflaume probieren?“",
+      "target_tokens": [
+        "Мо́жно",
+        "попро́бовать",
+        "одну́",
+        "сли́ву?"
+      ],
+      "distractors": [
+        "слив?",
+        "оди́н",
+        "взве́сить"
+      ],
+      "translation_ru": "Мо́жно попро́бовать одну́ сли́ву?",
+      "voice": "female",
+      "explanation_de": "Die typische Marktfrage lautet Мо́жно попро́бовать + Akkusativ Singular (одну́ сли́ву)."
+    },
+    {
+      "id": "ru_l15_e16",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den Satz und wähle die genaue russische Verschriftung.",
+      "audio_text_ru": "На ры́нке мно́го све́жих овоще́й и спе́лых груш.",
+      "voice": "male",
+      "options": [
+        "На ры́нке мно́го све́жих овоще́й и спе́лых груш.",
+        "На ры́нке ма́ло све́жих овоще́й и спе́лых груш.",
+        "На ры́нке мно́го све́жих фру́ктов и спе́лых слив.",
+        "На ры́нке мно́го ста́рых овоще́й и спе́лых груш."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Achten Sie auf мно́го („viele“), све́жих („frische“), овоще́й (-ей nach щ) und груш (Nullendung)."
+    }
+  ]
+}

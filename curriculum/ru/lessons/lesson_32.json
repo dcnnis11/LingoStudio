@@ -1,0 +1,1145 @@
+{
+  "id": 32,
+  "module_id": 7,
+  "language_code": "ru",
+  "title_de": "Erzählen im Kontext & historische Meilensteine Russlands",
+  "title_ru": "Расска́з в проше́дшем и исто́рия Росси́и",
+  "subtitle_de": "Aspektrelief in Erzählungen (Hintergrund НСВ vs. Handlungskette СВ), Erzählkonnektoren sowie Schlüsselwortschatz zu vier Epochen der russischen Geschichte",
+  "level": "B1",
+  "estimated_minutes": 40,
+  "xp_reward": 185,
+  "summary_de": "In der Abschlusslektion des Kernmoduls fügen Sie alle bisherigen Werkzeuge — Präteritum, Ausnahmen, Aspektfunktionen, Aspektbildung und Zeitangaben — zu flüssigem Erzählen zusammen. Sie üben das sogenannte Aspektrelief (Hintergrund im НСВ vs. vordere Ereigniskette im СВ), souveräne Textkonnektoren (сна́чала, пото́м, тем вре́менем, вскоре, в результа́те) und erschließen den zentralen historischen Wortschatz zu vier prägenden Epochen Russlands: der Kiewer Rus, den Reformen Peters des Großen, dem Goldenen Zeitalter der Literatur und dem Aufbruch ins Weltall.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Das Aspektrelief in zusammenhängenden Erzählungen",
+      "body_md": "Sobald Sie mehr als einen Satz erzählen, wirkt der russische Verbalaspekt wie eine **Bühnenbeleuchtung** (Relief):\n\n| Ebene im Text | Aspekt | Typische Aufgaben beim Erzählen |\n|---|---|---|\n| **Hintergrund (Kulisse)** | **НСВ** | Zustand, Atmosphäre, Wetter, parallele Abläufe (*свети́ло со́лнце*, *развива́лась культу́ра*, *лю́ди жи́ли*) |\n| **Vordergrund (Plot / Wende)** | **СВ** | Fortschreitende Handlung, Wendepunkt, Gründung, Durchbruch (*при́нял*, *основа́л*, *откры́лась*, *соверши́л*) |\n| **Rückblende / Ursache** | **СВ** (oft mit Kontext) | Abgeschlossene Voraussetzung (*он **написа́л** рома́н, кото́рый перевели́*) |\n| **Historisches Präsens** | **НСВ** (Präsens!) | Verlebendigung großer Ereignisse im Stil von Chroniken/Essays (*В 1703 году́ Пётр **осно́вывает** Петербу́рг.*) |\n\nBeachten Sie den **unterschiedlichen Eindruck** bei Satzpaaren in Geschichtstexten: *В XVIII ве́ке открыва́лись университе́ты* (wiederholt / über Jahrzehnte, НСВ) vs. *В 1755 году́ откры́лся Моско́вский университе́т* (einmaliges Datum, СВ!).",
+      "examples": [
+        {
+          "ru": "На Неве́ шуме́ли во́лны и стоя́л тума́н, когда́ Пётр Пе́рвый основа́л но́вую столи́цу.",
+          "de": "Auf der Newa rauschten die Wellen und es lag Nebel, als Peter der Große die neue Hauptstadt gründete.",
+          "note_de": "Kulisse: шуме́ли, стоя́л (НСВ) → Wendepunkt: основа́л (СВ)!",
+          "voice": "male"
+        },
+        {
+          "ru": "В девятна́дцатом ве́ке чита́тели горячо́ обсужда́ли рома́ны Толсто́го и Достое́вского.",
+          "de": "Im 19. Jahrhundert diskutierten die Leser leidenschaftlich die Romane Tolstois und Dostojewskis.",
+          "note_de": "Länger anhaltender Epochenprozess → обсужда́ли (НСВ)",
+          "voice": "female"
+        },
+        {
+          "ru": "Сна́чала раке́та оторвала́сь от земли́, пото́м вы́шла на орби́ту и че́рез час с небольши́м верну́лась.",
+          "de": "Zuerst hob die Rakete von der Erde ab, dann gelangte sie in den Orbit und kehrte nach gut einer Stunde zurück.",
+          "note_de": "Ereigniskette → durchgehend СВ!",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Textkonnektoren für historische & biografische Texte",
+      "body_md": "Mit präzisen Konnektoren gliedern Sie Erzählungen natürlich und steuern den Aspekt Ihres Verbs gleich mit:\n\n| Funktion | Konnektor | Typischer Aspekt |\n|---|---|---|\n| **Auftakt** | **сна́чала** (anfangs, zunächst), **в на́чале + Gen.** (zu Beginn von), **не́когда** (einst) | СВ oder НСВ (Zustand) |\n| **Fortschreiten** | **пото́м / зате́м** (danach, anschließend), **по́сле э́того** (danach), **вско́ре** (bald darauf) | **СВ** (nächster Schritt!) |\n| **Gleichzeitigkeit** | **тем вре́менем** (unterdessen), **пока́** (während), **в то вре́мя как** (während) | **НСВ** (paralleler Hintergrund!) |\n| **Überraschende Wende** | **вдруг / неожи́данно** (plötzlich), **одна́ко** (jedoch) | **СВ** |\n| **Folge / Abschluss** | **в результа́те / в ито́ге** (im Ergebnis, schließlich), **наконе́ц** (endlich), **с тех пор** (seitdem) | **СВ** (Ergebnis) / **НСВ** (Dauer ab *с тех пор*!) |\n\nMerke zu **с тех пор** („seitdem“): Der Zustand oder die Tradition, die seit einem historischen Moment bis heute andauert, steht im **Präsens/Präteritum НСВ**: *С тех пор э́тот день **отмеча́ют** как пра́здник.*",
+      "examples": [
+        {
+          "ru": "В на́чале восемна́дцатого ве́ка страна́ пережива́ла тру́дный пери́од, но вско́ре начали́сь рефо́рмы.",
+          "de": "Zu Beginn des 18. Jahrhunderts durchlebte das Land eine schwierige Phase, doch bald darauf begannen die Reformen.",
+          "note_de": "пережива́ла (НСВ Zustand) → вско́ре нача́лись (СВ Wende!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Тем вре́менем в Евро́пе издава́лись пе́рвые перево́ды «Войны́ и ми́ра».",
+          "de": "Unterdessen wurden in Europa die ersten Übersetzungen von „Krieg und Frieden“ herausgegeben.",
+          "note_de": "тем вре́менем + НСВ (издава́лись) = paralleler Hintergrund",
+          "voice": "male"
+        },
+        {
+          "ru": "С тех пор двена́дцатое апре́ля ка́ждый год отмеча́ют как День космона́втики.",
+          "de": "Seitdem wird der zwölfte April jedes Jahr als Tag der Kosmonautik begangen.",
+          "note_de": "с тех пор + ка́ждый год → отмеча́ют (НСВ)!",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Passive/unpersönliche Formen mit они́ & -ся in der Geschichte",
+      "body_md": "Russische Geschichtstexte vermeiden häufig das deutsche *„wurde …“* und verwenden stattdessen zwei elegante Konstruktionen:\n\n1. **Unbestimmt-persönliches они́ (ohne Subjektpronomen!):**\n   *Э́тот собо́р **постро́или** в XVI ве́ке.* (Diese Kathedrale **wurde** im 16. Jh. gebaut.)\n   *В 1755 году́ **откры́ли** университе́т.* (1755 **wurde** die Universität eröffnet.)\n\n2. **Reflexives Passiv auf -ся/-сь:**\n   *Го́род **основа́лся** / **стро́ился** в на́чале ве́ка.* (Die Stadt wurde … errichtet.)\n   *Тексты **переводи́лись** на мно́гие языки́.* (Die Texte wurden in viele Sprachen übersetzt.)",
+      "examples": [
+        {
+          "ru": "Пе́рвые ле́тописи сохрани́лись до на́ших дней в монастыря́х.",
+          "de": "Die ersten Chroniken sind bis in unsere Tage in Klöstern erhalten geblieben.",
+          "note_de": "сохрани́лись (СВ, -сь nach Vokal)",
+          "voice": "male"
+        },
+        {
+          "ru": "Зи́мний дворе́ц постро́или в сере́дине восемна́дцатого ве́ка.",
+          "de": "Der Winterpalast wurde Mitte des 18. Jahrhunderts erbaut.",
+          "note_de": "Unbestimmt-persönliche 3. Pl. Prät. (постро́или)",
+          "voice": "female"
+        },
+        {
+          "ru": "В пе́рвые го́ды косми́ческой э́ры за́пуски раке́т трансли́ровали по ра́дио.",
+          "de": "In den ersten Jahren der Raumfahrtära wurden Raketenstarts im Radio übertragen.",
+          "note_de": "трансли́ровали (НСВ, wiederholt, unpersönlich)",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Das Erzähl-Tandem: Kulisse (НСВ) vs. Ereignis (СВ)",
+      "body_md": "Schau dir bei jedem Geschichtssatz zwei Fragen an: Zeichnet das Verb nur die **Landschaft/Epoche/Gewohnheit**? Dann **НСВ** (*жи́ли, развива́лась, обсужда́ли*). Bewegt es die **Geschichte um einen Schritt weiter**? Dann **СВ** (*при́нял, основа́л, созда́л, соверши́л*)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Kein „wurde“ nachbauen!",
+      "body_md": "Statt komplizierter Passivkonstruktionen nutzt das Russische im Alltag und in populärwissenschaftlichen Texten einfach die **3. Person Plural ohne они́**: *Кни́гу **перевели́** на два́дцать языко́в* (Das Buch wurde in zwanzig Sprachen übersetzt). Das ist idiomatisch und präzise!"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Die vier Epochen-Anker Russlands",
+      "body_md": "Merke dir vier Jahreszahlen als Gedächtnisgerüst für Kulturgespräche: **988** (Креще́ние Руси́ — Kiewer Rus), **1703** (основа́ние Санкт-Петербу́рга — Peter I.), **XIX век** (золото́й век литерату́ры — Puschkin, Tolstoi, Dostojewski, Tschechow), **1961** (полёт Гага́рина — Raumfahrt)."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Wie man Jahrhunderte auf Russisch zählt",
+      "body_md": "Jahrhunderte werden mit römischen Ziffern und **Ordnungszahlen im Präpositiv** geschrieben: *в IX ве́ке* (9. Jh.), *в XVIII ве́ке* (в восемна́дцатом ве́ке), *в XIX ве́ке* (в девятна́дцатом ве́ке), *в XX ве́ке* (в двадца́том ве́ке). Der Ausdruck *на рубеже́ веко́в* bedeutet „an der Jahrhundertwende“."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Das literarische Erbe und der „День космона́втики“ im heutigen Alltag",
+    "body_md": "Die vier Stationen dieser Lektion sind in Russland nicht bloß Schulstoff, sondern lebendige Alltagskultur. Im Zentrum fast jeder russischen Stadt gibt es eine *у́лица Пу́шкина* oder *у́лица Гага́рина*. Am **12. April** (День космона́втики) finden in Schulen, Museen und Planetarien Ausstellungen statt; der Ausspruch **«Пое́хали!»** wird sogar humorvoll im Alltag benutzt, wenn man ein neues Projekt startet oder gemeinsam losfährt. Und die **росси́йская ле́топись** (Chronistik) — allen voran die *По́весть временны́х лет* („Erzählung der vergangenen Jahre“) — prägte bis ins 19. Jahrhundert das russische Bewusstsein, Geschichte als zusammenhängende moralische Erzählung zu begreifen."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l32_v01",
+      "word": "век",
+      "plain": "век",
+      "transliteration": "vek",
+      "german": "Jahrhundert; Zeitalter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ве́ка",
+        "nominative_pl": "века́",
+        "animate": false
+      },
+      "example_ru": "В восемна́дцатом ве́ке Росси́я вы́шла к Балти́йскому мо́рю.",
+      "example_de": "Im 18. Jahrhundert stieß Russland bis zur Ostsee vor.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v02",
+      "word": "столе́тие",
+      "plain": "столетие",
+      "transliteration": "stoletiye",
+      "german": "Jahrhundert, Säkulum",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "столе́тия",
+        "nominative_pl": "столе́тия",
+        "animate": false
+      },
+      "example_ru": "Эти хра́мы стоя́т уже́ мно́го столе́тий.",
+      "example_de": "Diese Gotteshäuser stehen schon seit vielen Jahrhunderten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v03",
+      "word": "госуда́рство",
+      "plain": "государство",
+      "transliteration": "gosudarstvo",
+      "german": "Staat",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "госуда́рства",
+        "nominative_pl": "госуда́рства",
+        "animate": false
+      },
+      "example_ru": "Ки́евская Русь была́ кру́пным средневеко́вым госуда́рством.",
+      "example_de": "Die Kiewer Rus war ein bedeutender mittelalterlicher Staat.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v04",
+      "word": "импе́рия",
+      "plain": "империя",
+      "transliteration": "imperiya",
+      "german": "Imperium, Kaiserreich",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "импе́рии",
+        "nominative_pl": "импе́рии",
+        "animate": false
+      },
+      "example_ru": "При Петре́ Пе́рвом Росси́я ста́ла импе́рией.",
+      "example_de": "Unter Peter dem Großen wurde Russland zum Kaiserreich.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v05",
+      "word": "царь",
+      "plain": "царь",
+      "transliteration": "tsar'",
+      "german": "Zar",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "царя́",
+        "nominative_pl": "цари́",
+        "animate": true
+      },
+      "example_ru": "Царь Пётр сам учи́лся стро́ить корабли́ в Евро́пе.",
+      "example_de": "Zar Peter lernte in Europa selbst, Schiffe zu bauen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v06",
+      "word": "рефо́рма",
+      "plain": "реформа",
+      "transliteration": "reforma",
+      "german": "Reform",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "рефо́рмы",
+        "nominative_pl": "рефо́рмы",
+        "animate": false
+      },
+      "example_ru": "Рефо́рмы измени́ли а́рмию, флот и образова́ние.",
+      "example_de": "Die Reformen veränderten Armee, Flotte und Bildungswesen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v07",
+      "word": "флот",
+      "plain": "флот",
+      "transliteration": "flot",
+      "german": "Flotte, Marine",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "фло́та",
+        "nominative_pl": "фло́ты",
+        "animate": false
+      },
+      "example_ru": "Пе́рвый ру́сский флот созда́ли в конце́ семна́дцатого ве́ка.",
+      "example_de": "Die erste russische Flotte wurde Ende des 17. Jahrhunderts aufgebaut.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v08",
+      "word": "столи́ца",
+      "plain": "столица",
+      "transliteration": "stolitsa",
+      "german": "Hauptstadt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "столи́цы",
+        "nominative_pl": "столи́цы",
+        "animate": false
+      },
+      "example_ru": "В ты́сяча семьсо́т двена́дцатом году́ столи́ца перее́хала в Петербу́рг.",
+      "example_de": "Im Jahr 1712 zog die Hauptstadt nach Petersburg um.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v09",
+      "word": "и́конопись",
+      "plain": "иконопись",
+      "transliteration": "ikonopis'",
+      "german": "Ikonenmalerei",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "и́конописи",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Дре́вняя ру́сская и́конопись сла́вится во всём ми́ре.",
+      "example_de": "Die altrussische Ikonenmalerei ist in der ganzen Welt berühmt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v10",
+      "word": "мона́х",
+      "plain": "монах",
+      "transliteration": "monakh",
+      "german": "Mönch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "мона́ха",
+        "nominative_pl": "мона́хи",
+        "animate": true
+      },
+      "example_ru": "Мона́х Не́стор написа́л знамени́тую ле́топись.",
+      "example_de": "Der Mönch Nestor verfasste die berühmte Chronik.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v11",
+      "word": "насле́дие",
+      "plain": "наследие",
+      "transliteration": "naslediye",
+      "german": "Erbe, Kulturerbe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "насле́дия",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Литерату́рное насле́дие девятна́дцатого ве́ка до сих пор актуа́льно.",
+      "example_de": "Das literarische Erbe des 19. Jahrhunderts ist bis heute aktuell.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v12",
+      "word": "кла́ссик",
+      "plain": "классик",
+      "transliteration": "klassik",
+      "german": "Klassiker (Autor)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "кла́ссика",
+        "nominative_pl": "кла́ссики",
+        "animate": true
+      },
+      "example_ru": "В шко́ле изуча́ют рома́ны ру́сских кла́ссиков.",
+      "example_de": "In der Schule liest man die Romane russischer Klassiker.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v13",
+      "word": "по́двиг",
+      "plain": "подвиг",
+      "transliteration": "podvig",
+      "german": "Heldentat, Großtat",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "по́двига",
+        "nominative_pl": "по́двиги",
+        "animate": false
+      },
+      "example_ru": "Полёт Гага́рина стал настоя́щим по́двигом нау́ки и му́жества.",
+      "example_de": "Gagarins Flug wurde zu einer echten Großtat der Wissenschaft und des Mutes.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v14",
+      "word": "достиже́ние",
+      "plain": "достижение",
+      "transliteration": "dostizheniye",
+      "german": "Errungenschaft, Leistung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "достиже́ния",
+        "nominative_pl": "достиже́ния",
+        "animate": false
+      },
+      "example_ru": "Вы́ход в ко́смос стал важне́йшим достиже́нием эпо́хи.",
+      "example_de": "Der Vorstoß in den Weltraum wurde zur wichtigsten Errungenschaft der Epoche.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v15",
+      "word": "космона́вт",
+      "plain": "космонавт",
+      "transliteration": "kosmonavt",
+      "german": "Kosmonaut, Raumfahrer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "космона́вта",
+        "nominative_pl": "космона́вты",
+        "animate": true
+      },
+      "example_ru": "Пе́рвого космона́вта встре́тили как геро́я.",
+      "example_de": "Den ersten Kosmonauten empfing man wie einen Helden.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v16",
+      "word": "раке́та",
+      "plain": "ракета",
+      "transliteration": "raketa",
+      "german": "Rakete",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "раке́ты",
+        "nominative_pl": "раке́ты",
+        "animate": false
+      },
+      "example_ru": "Раке́та «Восто́к-1» стартова́ла у́тром двена́дцатого апре́ля.",
+      "example_de": "Die Rakete „Wostok-1“ startete am Morgen des zwölften April.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v17",
+      "word": "орби́та",
+      "plain": "орбита",
+      "transliteration": "orbita",
+      "german": "Umlaufbahn, Orbit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "орби́ты",
+        "nominative_pl": "орби́ты",
+        "animate": false
+      },
+      "example_ru": "Кора́бль вы́шел на орби́ту и сде́лал оборо́т вокру́г Земли́.",
+      "example_de": "Das Raumschiff erreichte die Umlaufbahn und umkreiste die Erde einmal.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v18",
+      "word": "ко́смос",
+      "plain": "космос",
+      "transliteration": "kosmos",
+      "german": "Weltraum, Kosmos",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ко́смоса",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "В ты́сяча девятьсо́т пятьдеся́т седьмо́м году́ запу́стили пе́рвый спу́тник в ко́смос.",
+      "example_de": "Im Jahr 1957 startete man den ersten Satelliten ins All.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v19",
+      "word": "основа́ть",
+      "plain": "основать",
+      "transliteration": "osnovat'",
+      "german": "gründen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "осно́вывать",
+        "conjugation": "I",
+        "form_1sg": "осну́ю",
+        "form_3pl": "осну́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Ломоно́сов помо́г основа́ть Моско́вский университе́т.",
+      "example_de": "Lomonossow half, die Moskauer Universität zu gründen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v20",
+      "word": "созда́ть",
+      "plain": "создать",
+      "transliteration": "sozdat'",
+      "german": "erschaffen, schaffen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "создава́ть",
+        "conjugation": "irreg",
+        "form_1sg": "созда́м",
+        "form_3pl": "создаду́т",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Алекса́ндр Пу́шкин созда́л совреме́нный литерату́рный язы́к.",
+      "example_de": "Alexander Puschkin schuf die moderne Literatursprache.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v21",
+      "word": "измени́ть",
+      "plain": "изменить",
+      "transliteration": "izmenit'",
+      "german": "verändern, umgestalten (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "изменя́ть",
+        "conjugation": "II",
+        "form_1sg": "изменю́",
+        "form_3pl": "изме́нят",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Эти откры́тия измени́ли представле́ния люде́й о ми́ре.",
+      "example_de": "Diese Entdeckungen veränderten die Vorstellungen der Menschen von der Welt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v22",
+      "word": "соверши́ть",
+      "plain": "совершить",
+      "transliteration": "sovershit'",
+      "german": "vollbringen, durchführen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "соверша́ть",
+        "conjugation": "II",
+        "form_1sg": "совершу́",
+        "form_3pl": "соверша́т",
+        "case_government": "что? (Akk.: полёт, по́двиг, откры́тие)"
+      },
+      "example_ru": "Он соверши́л пе́рвый пилоти́руемый полёт вокру́г Земли́.",
+      "example_de": "Er vollbrachte den ersten bemannten Flug um die Erde.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v23",
+      "word": "провести́",
+      "plain": "провести",
+      "transliteration": "provesti",
+      "german": "durchführen; verbringen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "проводи́ть",
+        "conjugation": "I",
+        "form_1sg": "проведу́",
+        "form_3pl": "проведу́т",
+        "case_government": "что? (Akk.: рефо́рму, вре́мя)"
+      },
+      "example_ru": "Царь провёл реши́тельные рефо́рмы в нача́ле ве́ка.",
+      "example_de": "Der Zar führte zu Beginn des Jahrhunderts entschlossene Reformen durch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v24",
+      "word": "приня́ть",
+      "plain": "принять",
+      "transliteration": "prinyat'",
+      "german": "annehmen, empfangen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "принима́ть",
+        "conjugation": "I",
+        "form_1sg": "приму́",
+        "form_3pl": "при́мут",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "В девятсо́т во́семьдесят восьмо́м году́ Русь приняла́ христиа́нство.",
+      "example_de": "Im Jahr 988 nahm die Rus das Christentum an.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v25",
+      "word": "развива́ться",
+      "plain": "развиваться",
+      "transliteration": "razvivat'sya",
+      "german": "sich entwickeln (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "разви́ться",
+        "conjugation": "I",
+        "form_1sg": "развива́юсь",
+        "form_3pl": "развива́ются",
+        "case_government": "где? (в + Präp.)"
+      },
+      "example_ru": "В то вре́мя бы́стро развива́лись торго́вля и ремёсла.",
+      "example_de": "Zu jener Zeit entwickelten sich Handel und Handwerk rasch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v26",
+      "word": "сохрани́ться",
+      "plain": "сохраниться",
+      "transliteration": "sokhranit'sya",
+      "german": "erhalten bleiben (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "сохраня́ться",
+        "conjugation": "II",
+        "form_1sg": "сохраню́сь",
+        "form_3pl": "сохраня́тся",
+        "case_government": "где? (в + Präp.)"
+      },
+      "example_ru": "Не́которые руко́писи сохрани́лись в монастыря́х.",
+      "example_de": "Einige Handschriften blieben in Klöstern erhalten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v27",
+      "word": "отмеча́ть",
+      "plain": "отмечать",
+      "transliteration": "otmechat'",
+      "german": "feiern, begehen; vermerken (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "отме́тить",
+        "conjugation": "I",
+        "form_1sg": "отмеча́ю",
+        "form_3pl": "отмеча́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Две́надцатое апре́ля ка́ждый год отмеча́ют как День космона́втики.",
+      "example_de": "Den zwölften April feiert man jedes Jahr als Tag der Kosmonautik.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v28",
+      "word": "верну́ться",
+      "plain": "вернуться",
+      "transliteration": "vernut'sya",
+      "german": "zurückkehren (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "возвраща́ться",
+        "conjugation": "I",
+        "form_1sg": "верну́сь",
+        "form_3pl": "верну́тся",
+        "case_government": "отку́да? (из/с + Gen.); куда́? (в/на + Akk.)"
+      },
+      "example_ru": "Космона́вт благополу́чно верну́лся на Зе́млю.",
+      "example_de": "Der Kosmonaut kehrte wohlbehalten zur Erde zurück.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v29",
+      "word": "появи́ться",
+      "plain": "появиться",
+      "transliteration": "poyavit'sya",
+      "german": "erscheinen, entstehen, auftauchen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "появля́ться",
+        "conjugation": "II",
+        "form_1sg": "появлю́сь",
+        "form_3pl": "поя́вятся",
+        "case_government": "где? (в/на + Präp.)"
+      },
+      "example_ru": "По́сле рефо́рм в стране́ появи́лась пе́рвая газе́та.",
+      "example_de": "Nach den Reformen erschien im Land die erste Zeitung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v30",
+      "word": "пережива́ть",
+      "plain": "переживать",
+      "transliteration": "perezhivat'",
+      "german": "durchleben; sich sorgen (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пережи́ть",
+        "conjugation": "I",
+        "form_1sg": "пережива́ю",
+        "form_3pl": "пережива́ют",
+        "case_government": "что? (Akk.) / за кого́? (Akk.)"
+      },
+      "example_ru": "В девятна́дцатом ве́ке литерату́ра пережива́ла расцве́т.",
+      "example_de": "Im 19. Jahrhundert erlebte die Literatur eine Blütezeit.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v31",
+      "word": "дре́вний",
+      "plain": "древний",
+      "transliteration": "drevniy",
+      "german": "alt, antik, altertümlich",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Weicher Stamm: дре́вняя, дре́внее, дре́вние"
+      },
+      "example_ru": "Дре́вняя исто́рия Руси́ полна́ зага́док.",
+      "example_de": "Die alte Geschichte der Rus ist voller Rätsel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v32",
+      "word": "знамени́тый",
+      "plain": "знаменитый",
+      "transliteration": "znamenityy",
+      "german": "berühmt, namhaft",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "oft: знамени́тый на весь мир"
+      },
+      "example_ru": "Знамени́тый рома́н перевели́ на со́рок языко́в.",
+      "example_de": "Der berühmte Roman wurde in vierzig Sprachen übersetzt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v33",
+      "word": "сна́чала",
+      "plain": "сначала",
+      "transliteration": "snachala",
+      "german": "zuerst, anfangs, zunächst",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Erzählkonnektor (Auftakt)"
+      },
+      "example_ru": "Сна́чала они́ жи́ли в Твери́, а зате́м перее́хали в Москву́.",
+      "example_de": "Zuerst lebten sie in Twer, und dann zogen sie nach Moskau.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v34",
+      "word": "зате́м",
+      "plain": "затем",
+      "transliteration": "zatem",
+      "german": "danach, anschließend, daraufhin",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Erzählkonnektor (schriftsprachlicher als пото́м)"
+      },
+      "example_ru": "Сна́чала запусти́ли спу́тник, а зате́м — пилоти́руемый кора́бль.",
+      "example_de": "Zuerst startete man einen Satelliten, und anschließend ein bemanntes Raumschiff.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v35",
+      "word": "вско́ре",
+      "plain": "вскоре",
+      "transliteration": "vskore",
+      "german": "bald darauf, kurz danach",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Erzählkonnektor (fast immer mit СВ!)"
+      },
+      "example_ru": "Вско́ре по́сле э́того откры́лась Акаде́мия нау́к.",
+      "example_de": "Kurz darauf wurde die Akademie der Wissenschaften eröffnet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v36",
+      "word": "тем вре́менем",
+      "plain": "тем временем",
+      "transliteration": "tem vremenem",
+      "german": "unterdessen, inzwischen",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Gleichzeitigkeitskonnektor (meist mit НСВ!)"
+      },
+      "example_ru": "Тем вре́менем строи́тельство но́вого го́рода продолжа́лось.",
+      "example_de": "Unterdessen ging der Bau der neuen Stadt weiter.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v37",
+      "word": "в результа́те",
+      "plain": "в результате",
+      "transliteration": "v rezul'tate",
+      "german": "infolgedessen, im Ergebnis",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Folgekonnektor (meist mit СВ!)"
+      },
+      "example_ru": "В результа́те э́тих рефо́рм появи́лась но́вая систе́ма школ.",
+      "example_de": "Infolge dieser Reformen entstand ein neues Schulsystem.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v38",
+      "word": "в ито́ге",
+      "plain": "в итоге",
+      "transliteration": "v itoge",
+      "german": "letztlich, am Ende, im Endeffekt",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Abschlusskonnektor"
+      },
+      "example_ru": "В ито́ге экспеди́ция зако́нчилась по́лным успе́хом.",
+      "example_de": "Am Ende endete die Expedition mit vollem Erfolg.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l32_v39",
+      "word": "с тех пор",
+      "plain": "с тех пор",
+      "transliteration": "s tekh por",
+      "german": "seitdem, seither",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "oft mit Präsens/Präteritum НСВ (andauernde Wirkung)"
+      },
+      "example_ru": "С тех пор прошло́ бо́лее шести́десяти лет.",
+      "example_de": "Seitdem sind mehr als sechzig Jahre vergangen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l32_v40",
+      "word": "не́когда",
+      "plain": "некогда",
+      "transliteration": "nekogda",
+      "german": "einst, vor langer Zeit (auch: keine Zeit)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "gehobener Auftaktkonnektor für historische Texte"
+      },
+      "example_ru": "Не́когда здесь стоя́ла кре́пость, защища́вшая торго́вый путь.",
+      "example_de": "Einst stand hier eine Festung, die den Handelsweg schützte.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l32_d01",
+      "title_de": "Im Geschichtsmuseum von Sankt Petersburg",
+      "title_ru": "В музе́е исто́рии Санкт-Петербу́рга",
+      "context_de": "Zwei Studenten gehen durch eine Ausstellung und verbinden Fakten zur russischen Geschichte.",
+      "lines": [
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "Посмотри́, кака́я ста́рая ка́рта! Когда́ основа́ли Санкт-Петербу́рг?",
+          "de": "Schau mal, was für eine alte Karte! Wann wurde Sankt Petersburg gegründet?",
+          "note_de": "основа́ли = unbestimmt-persönliches Passiv (3. Pl. Prät. СВ)"
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "В ты́сяча семьсо́т тре́тьем году́! Тогда́ здесь бы́ли боло́та и шуме́л ве́тер, а Пётр Пе́рвый на́чал строи́тельство кре́пости.",
+          "de": "Im Jahr 1703! Damals gab es hier Sümpfe und der Wind rauschte, doch Peter der Große begann mit dem Bau der Festung.",
+          "note_de": "бы́ли, шуме́л (Kulisse НСВ) → на́чал (Wende СВ)"
+        },
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "А вско́ре сюда́ перенесли́ и столи́цу, да?",
+          "de": "Und bald darauf wurde auch die Hauptstadt hierher verlegt, stimmt’s?",
+          "note_de": "вско́ре + перенесли́ (СВ, 3. Pl.)"
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "Да, че́рез девять лет! В результа́те рефо́рм появи́лась Акаде́мия нау́к и но́вые шко́лы.",
+          "de": "Ja, neun Jahre später! Infolge der Reformen entstanden die Akademie der Wissenschaften und neue Schulen.",
+          "note_de": "в результа́те + появи́лась (СВ)"
+        },
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "И́менно э́тот го́род описа́ли мно́гие кла́ссики девятна́дцатого ве́ка!",
+          "de": "Genau diesen Ort beschrieben viele Klassiker des 19. Jahrhunderts!",
+          "note_de": "описа́ли (СВ: abgeschlossene literarische Werke)"
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "То́чно! Тем вре́менем на ю́ге и в Москве́ расцвета́ла театра́льная жизнь, а по́зже в двадца́том ве́ке наступи́ла э́ра ко́смоса.",
+          "de": "Genau! Unterdessen blühte im Süden und in Moskau das Theaterleben auf, und später im 20. Jahrhundert brach die Ära der Raumfahrt an.",
+          "note_de": "тем вре́менем + расцвета́ла (НСВ) vs. наступи́ла (СВ)"
+        },
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "Удиви́тельно, как бы́стро смени́лись эпо́хи! С тех пор мы ка́ждый год вспомина́ем э́ти собы́тия.",
+          "de": "Erstaunlich, wie schnell sich die Epochen abwechselten! Seitdem erinnern wir uns jedes Jahr an diese Ereignisse.",
+          "note_de": "с тех пор + ка́ждый год → вспомина́ем (НСВ)"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l32_r01",
+    "title_de": "Der zwölfte April 1961",
+    "title_ru": "Две́надцатое апре́ля ты́сяча девятьсо́т шестьдеся́т пе́рвого го́да",
+    "text_ru": "Ра́нним у́тром две́надцатого апре́ля ты́сяча девятьсо́т шестьдеся́т пе́рвого го́да на космодро́ме стоя́ла я́сная пого́да. Ты́сячи люде́й в стране́ ещё спа́ли, а инжене́ры проверя́ли после́дние расчёты. В де́вять часо́в семь мину́т раке́та «Восто́к-1» с Ю́рием Гага́риным на борту́ оторвала́сь от земли́. Пе́рвый космона́вт споко́йно произнёс своё знамени́тое «Пое́хали!». Кора́бль вы́шел на орби́ту, сде́лал оди́н оборо́т вокру́г Земли́ и че́рез сто во́семь мину́т благополу́чно верну́лся. Вско́ре об э́том по́двиге узна́л весь мир. С тех пор ка́ждый год э́тот день отмеча́ют как День космона́втики.",
+    "translation_de": "Am frühen Morgen des zwölften April 1961 herrschte auf dem Kosmodrom klares Wetter. Tausende Menschen im Land schliefen noch, während die Ingenieure die letzten Berechnungen überprüften. Um neun Uhr sieben Minuten hob die Rakete „Wostok-1“ mit Juri Gagarin an Bord von der Erde ab. Der erste Kosmonaut sprach ruhig sein berühmtes „Пое́хали!“ („Los geht’s!“) aus. Das Raumschiff erreichte die Umlaufbahn, umkreiste die Erde einmal und kehrte nach einhundertacht Minuten wohlbehalten zurück. Bald darauf erfuhr die ganze Welt von dieser Großtat. Seitdem wird dieser Tag jedes Jahr als Tag der Kosmonautik begangen.",
+    "notes_de": "Achten Sie auf die Lehrbuch-Struktur der Erzählung: drei Hintergrundsätze im НСВ (стоя́ла, спа́ли, проверя́ли), dann sechs rasche Handlungsschritte im СВ (оторвала́сь, произнёс, вы́шел, сде́лал, верну́лся, узна́л) und schließlich der Abschluss im Präsens НСВ mit «с тех пор» (отмеча́ют)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l32_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das passende Aspekt-Tandem: Hintergrundkulisse vs. historischer Wendepunkt.",
+      "sentence_ru": "В на́чале ве́ка страна́ ___ рефо́рм, когда́ царь ___ Петербу́рг.",
+      "sentence_de": "Zu Beginn des Jahrhunderts erwartete das Land Reformen, als der Zar Petersburg gründete.",
+      "options": [
+        "ждала́ … основа́л",
+        "подожда́ла … осно́вывал",
+        "ждала́ … осно́вывает",
+        "подожда́ла … основа́л"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Der andauernde Hintergrundzustand verlangt НСВ (ждала́), das punktuelle Gründungsereignis dagegen СВ (основа́л)."
+    },
+    {
+      "id": "ru_l32_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die idiomatische russische Form für „wurde im 19. Jahrhundert übersetzt“.",
+      "sentence_ru": "Э́тот рома́н ___ на мно́гие европе́йские языки́.",
+      "sentence_de": "Dieser Roman wurde in viele europäische Sprachen übersetzt.",
+      "options": [
+        "перевёл",
+        "перевели́",
+        "перево́дит",
+        "бу́дет перевести́"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Für ein unpersönliches Passiv der Vergangenheit verwendet das Russische die 3. Person Plural ohne они́: перевели́."
+    },
+    {
+      "id": "ru_l32_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle den passenden Konnektor für zwei gleichzeitige historische Prozesse.",
+      "sentence_ru": "Пока́ в Евро́пе чита́ли Толсто́го, ___ в Росси́и развива́лся теа́тр.",
+      "sentence_de": "Während man in Europa Tolstoi las, entwickelte sich unterdessen in Russland das Theater.",
+      "options": [
+        "наконе́ц",
+        "вско́ре",
+        "тем вре́менем",
+        "в ито́ге"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "тем вре́менем („unterdessen“) drückt Gleichzeitigkeit aus und passt perfekt zum НСВ-Verb развива́лся."
+    },
+    {
+      "id": "ru_l32_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle den richtigen Aspekt nach „с тех пор ка́ждый год“.",
+      "sentence_ru": "С тех пор ка́ждый год две́надцатое апре́ля ___ как пра́здник.",
+      "sentence_de": "Seitdem wird der zwölfte April jedes Jahr als Feiertag begangen.",
+      "options": [
+        "отме́тят",
+        "отмети́ли бы",
+        "отме́тили",
+        "отмеча́ют"
+      ],
+      "correct_index": 3,
+      "voice": "female",
+      "explanation_de": "Eine seit einem historischen Datum bis heute wiederkehrende Tradition steht im Präsens НСВ: отмеча́ют."
+    },
+    {
+      "id": "ru_l32_e05",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Präteritumform von приня́ть (annehmen) mit femininem Subjekt (Русь).",
+      "sentence_ru": "В девятсо́т во́семьдесят восьмо́м году́ Ки́евская Русь ___ христиа́нство.",
+      "sentence_de": "Im Jahr 988 nahm die Kiewer Rus das Christentum an.",
+      "options": [
+        "приняла́",
+        "принима́ла",
+        "при́няли",
+        "при́нял"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Русь ist feminin → Endbetonung im Präteritum СВ: приняла́ (vs. m. при́нял, Pl. при́няли)."
+    },
+    {
+      "id": "ru_l32_e06",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den historischen Satz und wähle die korrekte deutsche Übersetzung.",
+      "audio_text_ru": "В результа́те рефо́рм в стране́ появи́лись но́вый флот и Акаде́мия нау́к.",
+      "voice": "female",
+      "options": [
+        "Vor den Reformen besaß das Land bereits eine moderne Akademie der Wissenschaften.",
+        "Infolge der Reformen entstanden im Land eine neue Flotte und die Akademie der Wissenschaften.",
+        "Nach der Reise des Zaren wurden alle Schulen und Schiffe geschlossen.",
+        "Trotz der Reformen entwickelte sich im Land keinerlei Wissenschaft."
+      ],
+      "correct_index": 1,
+      "explanation_de": "в результа́те рефо́рм = infolge der Reformen; появи́лись = entstanden/erschienen (СВ Plural)."
+    },
+    {
+      "id": "ru_l32_e07",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den Satz genau und wähle die exakt richtige russische Version.",
+      "audio_text_ru": "Он соверши́л пе́рвый полёт вокру́г Земли́ и благополу́чно верну́лся.",
+      "voice": "male",
+      "options": [
+        "Они́ соверши́ли пе́рвый полёт вокру́г Земли́ и благополу́чно верну́лись.",
+        "Он соверша́л пе́рвый полёт вокру́г Земли́ и благополу́чно возвраща́лся.",
+        "Он соверши́л пе́рвый полёт вокру́г Земли́ и благополу́чно верну́лся.",
+        "Он соверши́т пе́рвый полёт вокру́г Земли́ и благополу́чно вернётся."
+      ],
+      "correct_index": 2,
+      "explanation_de": "Im Audio stehen die beiden vollendeten Präteritumformen im Maskulinum Singular: соверши́л und верну́лся."
+    },
+    {
+      "id": "ru_l32_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Peter der Große gründete Sankt Petersburg.“",
+      "target_tokens": [
+        "Пётр",
+        "Пе́рвый",
+        "основа́л",
+        "Санкт-Петербу́рг."
+      ],
+      "distractors": [
+        "осно́вывал",
+        "основа́ла",
+        "Петербу́рге"
+      ],
+      "translation_ru": "Пётр Пе́рвый основа́л Санкт-Петербу́рг.",
+      "voice": "male",
+      "explanation_de": "Historisches Gründungsereignis (Punkt) → СВ Maskulinum: основа́л. Akkusativ = Nominativ bei unbelebtem Maskulinum."
+    },
+    {
+      "id": "ru_l32_e09",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Bald darauf erfuhr die ganze Welt von dieser Großtat.“",
+      "target_tokens": [
+        "Вско́ре",
+        "об",
+        "э́том",
+        "по́двиге",
+        "узна́л",
+        "весь",
+        "мир."
+      ],
+      "distractors": [
+        "о",
+        "узнава́л",
+        "по́двиг"
+      ],
+      "translation_ru": "Вско́ре об э́том по́двиге узна́л весь мир.",
+      "voice": "female",
+      "explanation_de": "вско́ре steuert den СВ (узна́л). Vor э́том steht об (+ Präpositiv: об э́том по́двиге)."
+    },
+    {
+      "id": "ru_l32_e10",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Erzählkonnektoren ihren deutschen Bedeutungen zu.",
+      "pairs": [
+        {
+          "left": "сна́чала",
+          "right": "zuerst, anfangs"
+        },
+        {
+          "left": "тем вре́менем",
+          "right": "unterdessen"
+        },
+        {
+          "left": "вско́ре",
+          "right": "bald darauf"
+        },
+        {
+          "left": "в результа́те",
+          "right": "infolgedessen"
+        },
+        {
+          "left": "с тех пор",
+          "right": "seitdem"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Diese fünf Konnektoren gliedern jede Erzählung in Auftakt, Gleichzeitigkeit, Fortschreiten, Folge und Nachwirkung."
+    },
+    {
+      "id": "ru_l32_e11",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre die vier Schlüsselwörter der russischen Geschichte und ordne sie richtig zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "ле́топись",
+          "audio_ru": "ле́топись"
+        },
+        {
+          "left": "Audio 2",
+          "right": "и́конопись",
+          "audio_ru": "и́конопись"
+        },
+        {
+          "left": "Audio 3",
+          "right": "достиже́ние",
+          "audio_ru": "достиже́ние"
+        },
+        {
+          "left": "Audio 4",
+          "right": "насле́дие",
+          "audio_ru": "насле́дие"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Achte auf die Anfangsbetonung bei ле́топись und и́конопись gegenüber der Stammbetonung bei достиже́ние und насле́дие."
+    },
+    {
+      "id": "ru_l32_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Höre genau hin: Wurde die Form im СВ (einmalig) oder НСВ (Verlauf/wiederholt) gesprochen?",
+      "audio_text_ru": "созда́ли",
+      "voice": "male",
+      "phonetic_focus_de": "Aspektpaar mit Suffixwechsel: создава́ли (НСВ) vs. созда́ли (СВ)",
+      "options": [
+        {
+          "ru": "создава́ли",
+          "plain": "создавали",
+          "german": "schufen (Verlauf, НСВ)"
+        },
+        {
+          "ru": "созда́ли",
+          "plain": "создали",
+          "german": "erschufen (Resultat, СВ)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "созда́ли (von созда́ть, СВ) markiert das fertige Schaffen eines Werkes oder einer Institution."
+    },
+    {
+      "id": "ru_l32_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Höre genau hin: Welche Form von „annehmen“ wird ausgesprochen?",
+      "audio_text_ru": "приняла́",
+      "voice": "female",
+      "phonetic_focus_de": "Bewegliche Betonung im Präteritum: при́нял (m.) vs. приняла́ (f.)",
+      "options": [
+        {
+          "ru": "при́нял",
+          "plain": "принял",
+          "german": "er nahm an"
+        },
+        {
+          "ru": "приняла́",
+          "plain": "приняла",
+          "german": "sie nahm an"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "приняла́ (f. Sg.) trägt die Betonung auf der Endung -ла́; sie passt etwa zu Русь (Ки́евская Русь приняла́ христиа́нство)."
+    },
+    {
+      "id": "ru_l32_e14",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den Abschnitt über die Kiewer Rus und beantworte die Frage.",
+      "passage_ru": "Не́когда Ки́евская Русь объединя́ла мно́гие земли́ Восто́чной Евро́пы. В девятсо́т во́семьдесят восьмо́м году́ князь Влади́мир при́нял христиа́нство. Вско́ре в монастыря́х ста́ли писа́ть пе́рвые ле́тописи, а в города́х расцвела́ и́конопись.",
+      "question_de": "Warum steht „объединя́ла“ im НСВ, während „при́нял“ und „расцвела́“ im СВ stehen?",
+      "options": [
+        "Weil „объединя́ла“ ein Futurverb ist.",
+        "Weil nach „не́когда“ immer ein vollendetes Verb verboten ist und der Text über die Zukunft spricht.",
+        "Weil „при́нял“ im Plural steht.",
+        "Weil „объединя́ла“ einen dauerhaften historischen Zustand beschreibt, „при́нял“ und „расцвела́“ dagegen Wendepunkte."
+      ],
+      "correct_index": 3,
+      "explanation_de": "Das Aspektrelief trennt klar: объединя́ла (НСВ = Hintergrund/dauerhafter Zustand) vs. при́нял und расцвела́ (СВ = geschichtlicher Wendepunkt/Resultat)."
+    },
+    {
+      "id": "ru_l32_e15",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Form für das unvollendete Verb bei parallelem Hintergrund.",
+      "sentence_ru": "Пока́ инжене́ры ___ после́дние расчёты, раке́та стоя́ла на ста́рте.",
+      "sentence_de": "Während die Ingenieure die letzten Berechnungen überprüften, stand die Rakete auf der Startrampe.",
+      "options": [
+        "проверя́ли",
+        "прове́рят",
+        "прове́рить",
+        "прове́рили"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "пока́ verbindet zwei gleichzeitige Abläufe im Präteritum → beide Verben stehen im НСВ: проверя́ли und стоя́ла."
+    }
+  ]
+}

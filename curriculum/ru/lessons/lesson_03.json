@@ -1,0 +1,925 @@
+{
+  "id": 3,
+  "module_id": 0,
+  "language_code": "ru",
+  "title_de": "Vokalreduktion (Аканье / Иканье), Auslautverhärtung & Betonung",
+  "title_ru": "Реду́кция гла́сных и ударе́ние",
+  "subtitle_de": "Warum молоко́ wie [məlɐˈko] klingt, wieso aus друг [druk] wird und wie die Betonung Bedeutungen trennt",
+  "level": "A0",
+  "estimated_minutes": 30,
+  "xp_reward": 130,
+  "summary_de": "Wer russische Wörter buchstabengetreu ausspricht, verrät sofort einen fremden Akzent – und versteht Muttersprachler im schnellen Gespräch kaum. In dieser Lektion meistern Sie die drei wichtigsten prosodischen Gesetze des Russischen: die Vokalreduktion unbetonter Vokale (Аканье und Иканье), die Auslautverhärtung stimmhafter Konsonanten (б/п, в/ф, г/к, д/т, ж/ш, з/с) und die freie, bedeutungsunterscheidende Wortbetonung (ударе́ние).",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Vokalreduktion: Аканье (о → [а]) und Иканье (е, я → [и])",
+      "body_md": "Im Russischen ist die **betonte Silbe** deutlich länger, lauter und präziser artikuliert als alle unbetonten Silben. Unbetonte Vokale werden abgeschwächt (**reduziert**) – und verändern dabei ihre Klangfarbe!\n\n| Phänomen | Regel | Position | Beispiel (Schreibung → reale Aussprache) |\n| :--- | :--- | :--- | :--- |\n| **А́канье** | Unbetontes **о** wird wie kurzes **[a]** (1. Silbe vor Betonung) bzw. murmelndes **[ə]** (*Schwa*) gesprochen. | Nach harten Konsonanten & im Wortanlaut | **молоко́** → [mə-la-ˈko] · **хорошо́** → [chə-ra-ˈscho] · **спаси́бо** → [spa-ˈsi-bə] |\n| **И́канье** | Unbetontes **е** und **я** werden wie ein kurzes, abgeschwächtes **[i/ɪ]** gesprochen. | Nach weichen Konsonanten (und im Anlaut von *язы́к*) | **сестра́** → [si-ˈstra] · **река́** → [ri-ˈka] · **язы́к** → [ji-ˈzɨk] · **часы́** → [tschi-ˈsɨ] |\n\n> **Goldene Regel für die Aussprache:** Suchen Sie in jedem neuen russischen Wort **zuerst den Akzent (`\u0301`)**! Nur der betonte Vokal (sowie **ё**) erklingt in voller, reiner Qualität. Alle anderen **о, е, я** fallen sofort zusammen.",
+      "examples": [
+        {
+          "ru": "Э́то хоро́шее молоко́.",
+          "de": "Das ist gute Milch.",
+          "note_de": "In молоко́ erklingt nur das letzte о als klares [o]: [məlɐˈko].",
+          "voice": "female"
+        },
+        {
+          "ru": "Моя́ сестра́ живёт у реки́.",
+          "de": "Meine Schwester wohnt am Fluss.",
+          "note_de": "Unbetontes е in сестра́ wird zu kurzem [i]; im Plural/Genitiv springt der Akzent (река́ → у реки́).",
+          "voice": "male"
+        },
+        {
+          "ru": "Большо́е спаси́бо за пого́ду!",
+          "de": "Vielen Dank für das Wetter!",
+          "note_de": "Unbetontes о am Wortende von спаси́бо klingt wie kurzes [a/ə].",
+          "voice": "female"
+        },
+        {
+          "ru": "Ру́сский язы́к о́чень мелоди́чный.",
+          "de": "Die russische Sprache ist sehr melodisch.",
+          "note_de": "Иканье im Anlaut: язы́к → [jɪˈzɨk].",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Auslautverhärtung und Assimilation der Konsonanten",
+      "body_md": "Genau wie im Deutschen (*Rad* → [raːt], *Tag* → [taːk]) werden im Russischen **alle sechs stimmhaften Geräuschkonsonanten** am **Wortende** stimmlos ausgesprochen. Dies nennt man **Auslautverhärtung** (*оглуше́ние*):\n\n| Stimmhaft (Schreibung) | → Stimmlos (Auslaut) | Beispiel | Reale Aussprache | Vergleichsform (Gen. Sg. mit Vokal) |\n| :--- | :--- | :--- | :--- | :--- |\n| **б** | → **[п]** | **хлеб**, **зуб** | [chlep], [zup] | хле́ба, зу́ба |\n| **в** | → **[ф]** | **о́стров** | [ˈostrəf] | о́строва |\n| **г** | → **[к]** | **друг**, **снег** | [druk], [snʲek] | дру́га, сне́га |\n| **д** | → **[т]** | **го́род**, **по́езд**, **сад** | [ˈgorət], [ˈpojɪst], [sat] | го́рода, по́езда, са́да |\n| **ж** | → **[ш]** | **эта́ж**, **нож**, **гара́ж** | [ɪˈtasch], [nosch], [gaˈrasch] | этажа́, ножа́, гаража́ |\n| **з** | → **[с]** | **глаз**, **моро́з** | [glas], [maˈros] | гла́за, моро́за |\n\n> **Prüftrick für die Rechtschreibung:** Wenn Sie nicht sicher sind, ob ein Wort am Ende auf *г* oder *к* bzw. *д* oder *т* endet, bilden Sie einfach eine Form mit Vokal dahinter (**друг → дру́га**, **сад → са́да**, **нож → ножа́**) – dort kehrt der stimmhafte Laut sofort zurück!",
+      "examples": [
+        {
+          "ru": "Мой друг живёт на пя́том этаже́.",
+          "de": "Mein Freund wohnt im fünften Stock.",
+          "note_de": "друг → [druk] (Auslaut), aber этаже́ mit Vokal dahinter bleibt stimmhaft [ʒ].",
+          "voice": "male"
+        },
+        {
+          "ru": "В го́роде идёт си́льный снег.",
+          "de": "In der Stadt fällt starker Schnee.",
+          "note_de": "снег → [snʲek]; го́род wäre [ˈgorət], aber vor е in го́роде bleibt д stimmhaft.",
+          "voice": "female"
+        },
+        {
+          "ru": "На столе́ лежи́т све́жий хлеб и нож.",
+          "de": "Auf dem Tisch liegen frisches Brot und ein Messer.",
+          "note_de": "хлеб → [chlʲep], нож → [nosch].",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Die freie, bewegliche Wortbetonung (Ударе́ние)",
+      "body_md": "Anders als im Deutschen (meist Erstsilbenbetonung), Französischen (Endsilbe) oder Polnischen (vorletzte Silbe) ist die russische Betonung **frei und beweglich**: Sie kann auf jeder Silbe liegen und sogar innerhalb der Deklination wandern (`окно́` → Pl. `о́кна`, `го́род` → Pl. `города́`, `рука́` → Akk. `ру́ку`).\n\nNoch wichtiger: Ein verschobener Akzent kann **völlig verschiedene Wörter** (*Homographen*) erzeugen:\n\n| Schreibung ohne Akzent | Variante 1 | Bedeutung 1 | Variante 2 | Bedeutung 2 |\n| :--- | :--- | :--- | :--- | :--- |\n| **замок** | **за́мок** | Schloss, Burg | **замо́к** | Vorhängeschloss, Türschloss |\n| **мука** | **му́ка** | Qual, Pein | **мука́** | Mehl |\n| **атлас** | **а́тлас** | Atlas (Kartenwerk) | **атла́с** | Satin (Seidenstoff) |\n| **плачу** | **пла́чу** | ich weine | **плачу́** | ich bezahle |\n| **стоит** | **сто́ит** | kostet / lohnt sich | **стои́т** | steht |",
+      "examples": [
+        {
+          "ru": "На двери́ ста́рого за́мка виси́т большо́й замо́к.",
+          "de": "An der Tür der alten Burg hängt ein großes Schloss.",
+          "note_de": "Klassisches Homograph: за́мок (Burg) vs. замо́к (Türschloss).",
+          "voice": "female"
+        },
+        {
+          "ru": "Бе́лая мука́ ну́жна для хле́ба, а без неё — му́ка!",
+          "de": "Weißes Mehl braucht man fürs Brot, und ohne es ist es eine Qual!",
+          "note_de": "мука́ (Mehl) vs. му́ка (Qual).",
+          "voice": "male"
+        },
+        {
+          "ru": "Ско́лько сто́ит э́тот а́тлас?",
+          "de": "Wie viel kostet dieser Atlas?",
+          "note_de": "сто́ит (kostet) vs. стои́т (steht); а́тлас (Kartenwerk).",
+          "voice": "female"
+        },
+        {
+          "ru": "Я не пла́чу — я плачу́ за ко́фе!",
+          "de": "Ich weine nicht – ich bezahle für den Kaffee!",
+          "note_de": "Scherzhaftes Minimalpaar: пла́чу (weinen) vs. плачу́ (bezahlen).",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Ohne Akzent kein echtes Russisch",
+      "body_md": "Lernen Sie jedes neue russische Wort **immer gemeinsam mit seiner Betonung**. Wer `молоко́` auf der ersten Silbe betont (*мо́локо*), ist für russische Ohren oft kaum verständlich – denn genau der Akzent bestimmt, welche Vokale zu **[a]** oder **[i]** reduziert werden."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Auslautverhärtung gilt auch für Ж und В!",
+      "body_md": "Im Deutschen kennen wir *b→p, d→t, g→k*, aber **v→f** und **ž→š** sind ebenso strikt im Russischen: **о́стров** klingt *[ˈostrəf]*, **эта́ж** klingt *[ɪˈtasch]*, **гара́ж** klingt *[gaˈrasch]* und **глаз** klingt *[glas]*. Außerdem gibt es regressive Stimmassimilation im Wortinneren (*авто́бус* → [aftobus])."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Das Akzent-Paar за́мок / замо́к",
+      "body_md": "Der **за́мок** (die Burg) ist stolz und erhebt den Kopf – Akzent **vorn**! Der **замо́к** (das Schloss) hängt schwer nach unten am Tor – Akzent **hinten**!"
+    },
+    {
+      "kind": "kultur",
+      "title_de": "А́канье (Moskau) vs. О́канье (Nordrussland)",
+      "body_md": "Die Reduktion von unbetontem *o* zu *a* (**А́канье**) ist das Erkennungszeichen der Moskauer Standardsprache. In einigen nordrussischen Dialekten (z. B. rund um Wologda) spricht man dagegen noch das traditionelle **О́канье** und artikuliert jedes unbetonte *o* hörbar als *o*."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Warum russische Bücher keine Akzentzeichen drucken",
+    "body_md": "Vielleicht haben Sie sich gefragt, warum in russischen Zeitungen, Romanen und Straßenschildern keine Akzentzeichen (`\u0301`) stehen. Muttersprachler erkennen die richtige Betonung instinktiv aus dem Wortschatz und dem Satzzusammenhang – selbst bei Homographen wie **за́мок** und **замо́к**. Akzentzeichen werden in Russland traditionell nur in drei Kontexten verwendet: in Lehrbüchern für Deutsch-/Fremdsprachige (wie hier in LingoStudio), in Erstlesefibeln für Kinder sowie zur Vermeidung echter Missverständnisse in Gesetzestexten oder Überschriften."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l03_v01",
+      "word": "молоко́",
+      "plain": "молоко",
+      "transliteration": "moloko",
+      "german": "Milch",
+      "pos": "noun",
+      "grammar": { "gender": "n", "genitive_sg": "молока́", "nominative_pl": "-", "animate": false },
+      "example_ru": "Я пью тёплое молоко́ ка́ждое у́тро.",
+      "example_de": "Ich trinke jeden Morgen warme Milch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v02",
+      "word": "хорошо́",
+      "plain": "хорошо",
+      "transliteration": "khorosho",
+      "german": "gut (Adv.)",
+      "pos": "adverb",
+      "grammar": { "notes": "Klassisches Beispiel für Аканье: [chəraˈscho]" },
+      "example_ru": "Ты уже́ хорошо́ чита́ешь по-ру́сски!",
+      "example_de": "Du liest schon gut auf Russisch!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v03",
+      "word": "спаси́бо",
+      "plain": "спасибо",
+      "transliteration": "spasibo",
+      "german": "danke",
+      "pos": "particle",
+      "grammar": { "notes": "Ursprünglich aus спаси́ Бог (Gott rette)" },
+      "example_ru": "Большо́е спаси́бо за по́мощь!",
+      "example_de": "Vielen Dank für die Hilfe!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v04",
+      "word": "вода́",
+      "plain": "вода",
+      "transliteration": "voda",
+      "german": "Wasser",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "воды́", "nominative_pl": "во́ды", "animate": false },
+      "example_ru": "Холо́дная вода́ о́чень освежа́ет.",
+      "example_de": "Kaltes Wasser ist sehr erfrischend.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v05",
+      "word": "окно́",
+      "plain": "окно",
+      "transliteration": "okno",
+      "german": "Fenster",
+      "pos": "noun",
+      "grammar": { "gender": "n", "genitive_sg": "окна́", "nominative_pl": "о́кна", "animate": false },
+      "example_ru": "Откро́йте, пожа́луйста, окно́.",
+      "example_de": "Öffnen Sie bitte das Fenster.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v06",
+      "word": "го́род",
+      "plain": "город",
+      "transliteration": "gorod",
+      "german": "Stadt",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "го́рода", "nominative_pl": "города́", "animate": false },
+      "example_ru": "Э́тот ста́рый го́род о́чень краси́вый.",
+      "example_de": "Diese alte Stadt ist sehr schön.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v07",
+      "word": "доро́га",
+      "plain": "дорога",
+      "transliteration": "doroga",
+      "german": "Straße, Weg",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "доро́ги", "nominative_pl": "доро́ги", "animate": false },
+      "example_ru": "Доро́га к о́зеру идёт че́рез лес.",
+      "example_de": "Der Weg zum See führt durch den Wald.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v08",
+      "word": "соба́ка",
+      "plain": "собака",
+      "transliteration": "sobaka",
+      "german": "Hund",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "соба́ки", "nominative_pl": "соба́ки", "animate": true },
+      "example_ru": "На́ша соба́ка лю́бит гуля́ть в саду́.",
+      "example_de": "Unser Hund geht gern im Garten spazieren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v09",
+      "word": "пого́да",
+      "plain": "погода",
+      "transliteration": "pogoda",
+      "german": "Wetter",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "пого́ды", "nominative_pl": "-", "animate": false },
+      "example_ru": "Сего́дня прекра́сная пого́да!",
+      "example_de": "Heute ist herrliches Wetter!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v10",
+      "word": "о́блако",
+      "plain": "облако",
+      "transliteration": "oblako",
+      "german": "Wolke",
+      "pos": "noun",
+      "grammar": { "gender": "n", "genitive_sg": "о́блака", "nominative_pl": "облака́", "animate": false },
+      "example_ru": "На не́бе плывёт бе́лое о́блако.",
+      "example_de": "Am Himmel zieht eine weiße Wolke vorbei.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v11",
+      "word": "сестра́",
+      "plain": "сестра",
+      "transliteration": "sestra",
+      "german": "Schwester",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "сестры́", "nominative_pl": "сёстры", "animate": true },
+      "example_ru": "Моя́ мла́дшая сестра́ у́чится в университе́те.",
+      "example_de": "Meine jüngere Schwester studiert an der Universität.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v12",
+      "word": "река́",
+      "plain": "река",
+      "transliteration": "reka",
+      "german": "Fluss",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "реки́", "nominative_pl": "ре́ки", "animate": false },
+      "example_ru": "Широ́кая река́ течёт споко́йно.",
+      "example_de": "Der breite Fluss fließt ruhig.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v13",
+      "word": "лес",
+      "plain": "лес",
+      "transliteration": "les",
+      "german": "Wald",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "ле́са", "nominative_pl": "леса́", "animate": false },
+      "example_ru": "В Росси́и огро́мные густы́е леса́.",
+      "example_de": "In Russland gibt es riesige dichte Wälder.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v14",
+      "word": "весна́",
+      "plain": "весна",
+      "transliteration": "vesna",
+      "german": "Frühling",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "весны́", "nominative_pl": "вёсны", "animate": false },
+      "example_ru": "Весна́ в э́том году́ ра́нняя.",
+      "example_de": "Der Frühling ist dieses Jahr früh.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v15",
+      "word": "язы́к",
+      "plain": "язык",
+      "transliteration": "yazyk",
+      "german": "Sprache; Zunge",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "языка́", "nominative_pl": "языки́", "animate": false },
+      "example_ru": "Како́й язы́к вы изуча́ете?",
+      "example_de": "Welche Sprache lernen Sie?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v16",
+      "word": "часы́",
+      "plain": "часы",
+      "transliteration": "chasy",
+      "german": "Uhr (Pluraletantum)",
+      "pos": "noun",
+      "grammar": { "gender": "pl", "genitive_sg": "часо́в", "nominative_pl": "часы́", "animate": false },
+      "example_ru": "Мои́ часы́ иду́т о́чень то́чно.",
+      "example_de": "Meine Uhr geht sehr genau.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v17",
+      "word": "тяжёлый",
+      "plain": "тяжёлый",
+      "transliteration": "tyazhyolyy",
+      "german": "schwer (Gewicht, Aufgabe)",
+      "pos": "adjective",
+      "grammar": { "notes": "Иканье in erster Silbe: unbetontes я → [ɪ]" },
+      "example_ru": "Э́тот чемода́н о́чень тяжёлый.",
+      "example_de": "Dieser Koffer ist sehr schwer.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v18",
+      "word": "пятна́дцать",
+      "plain": "пятнадцать",
+      "transliteration": "pyatnadtsat'",
+      "german": "fünfzehn",
+      "pos": "numeral",
+      "grammar": { "cases": ["Gen. Pl. beim gezählten Substantiv"], "notes": "unbetontes я → [ɪ]" },
+      "example_ru": "Уро́к начина́ется че́рез пятна́дцать мину́т.",
+      "example_de": "Der Unterricht beginnt in fünfzehn Minuten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v19",
+      "word": "хлеб",
+      "plain": "хлеб",
+      "transliteration": "khleb",
+      "german": "Brot",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "хле́ба", "nominative_pl": "хлеба́", "animate": false },
+      "example_ru": "В бу́лочной све́жий чёрный хлеб.",
+      "example_de": "In der Bäckerei gibt es frisches Schwarzbrot.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v20",
+      "word": "зуб",
+      "plain": "зуб",
+      "transliteration": "zub",
+      "german": "Zahn",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "зу́ба", "nominative_pl": "зу́бы", "animate": false },
+      "example_ru": "У меня́ боли́т зуб, на́до к врачу́.",
+      "example_de": "Mir tut ein Zahn weh, ich muss zum Arzt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v21",
+      "word": "о́стров",
+      "plain": "остров",
+      "transliteration": "ostrov",
+      "german": "Insel",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "о́строва", "nominative_pl": "острова́", "animate": false },
+      "example_ru": "Э́тот зелёный о́стров нахо́дится на се́вере.",
+      "example_de": "Diese grüne Insel liegt im Norden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v22",
+      "word": "друг",
+      "plain": "друг",
+      "transliteration": "drug",
+      "german": "Freund",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "дру́га", "nominative_pl": "друзья́", "animate": true },
+      "example_ru": "Мой лу́чший друг живёт в Берли́не.",
+      "example_de": "Mein bester Freund wohnt in Berlin.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v23",
+      "word": "снег",
+      "plain": "снег",
+      "transliteration": "sneg",
+      "german": "Schnee",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "сне́га", "nominative_pl": "снега́", "animate": false },
+      "example_ru": "Зимо́й выпада́ет мно́го сне́га.",
+      "example_de": "Im Winter fällt viel Schnee.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v24",
+      "word": "сад",
+      "plain": "сад",
+      "transliteration": "sad",
+      "german": "Garten",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "са́да", "nominative_pl": "сады́", "animate": false },
+      "example_ru": "Весно́й сад цветёт бе́лыми цвета́ми.",
+      "example_de": "Im Frühling blüht der Garten mit weißen Blüten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v25",
+      "word": "по́езд",
+      "plain": "поезд",
+      "transliteration": "poezd",
+      "german": "Zug",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "по́езда", "nominative_pl": "поезда́", "animate": false },
+      "example_ru": "Ночно́й по́езд ухо́дит в де́сять часо́в.",
+      "example_de": "Der Nachtzug fährt um zehn Uhr ab.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v26",
+      "word": "эта́ж",
+      "plain": "этаж",
+      "transliteration": "etazh",
+      "german": "Stockwerk, Etage",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "этажа́", "nominative_pl": "этажи́", "animate": false },
+      "example_ru": "Како́й э́то эта́ж — тре́тий и́ли четвёртый?",
+      "example_de": "Welches Stockwerk ist das – das dritte oder das vierte?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v27",
+      "word": "нож",
+      "plain": "нож",
+      "transliteration": "nozh",
+      "german": "Messer",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "ножа́", "nominative_pl": "ножи́", "animate": false },
+      "example_ru": "Э́тот о́стрый нож лежи́т на ку́хне.",
+      "example_de": "Dieses scharfe Messer liegt in der Küche.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v28",
+      "word": "глаз",
+      "plain": "глаз",
+      "transliteration": "glaz",
+      "german": "Auge",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "гла́за", "nominative_pl": "глаза́", "animate": false },
+      "example_ru": "У неё краси́вые зелёные глаза́.",
+      "example_de": "Sie hat schöne grüne Augen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v29",
+      "word": "моро́з",
+      "plain": "мороз",
+      "transliteration": "moroz",
+      "german": "Frost, strenge Kälte",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "моро́за", "nominative_pl": "моро́зы", "animate": false },
+      "example_ru": "На у́лице си́льный моро́з!",
+      "example_de": "Draußen herrscht strenger Frost!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v30",
+      "word": "гара́ж",
+      "plain": "гараж",
+      "transliteration": "garazh",
+      "german": "Garage",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "гаража́", "nominative_pl": "гаражи́", "animate": false },
+      "example_ru": "Маши́на стои́т в гараже́.",
+      "example_de": "Das Auto steht in der Garage.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v31",
+      "word": "ударе́ние",
+      "plain": "ударение",
+      "transliteration": "udarenie",
+      "german": "Betonung, Akzent",
+      "pos": "noun",
+      "grammar": { "gender": "n", "genitive_sg": "ударе́ния", "nominative_pl": "ударе́ния", "animate": false },
+      "example_ru": "Поста́вьте ударе́ние в ка́ждом сло́ве.",
+      "example_de": "Setzen Sie die Betonung in jedem Wort.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v32",
+      "word": "за́мок",
+      "plain": "замок",
+      "transliteration": "zamok",
+      "german": "Schloss, Burg",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "за́мка", "nominative_pl": "за́мки", "animate": false },
+      "example_ru": "На горе́ стои́т средневеко́вый за́мок.",
+      "example_de": "Auf dem Berg steht eine mittelalterliche Burg.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v33",
+      "word": "замо́к",
+      "plain": "замок",
+      "transliteration": "zamok",
+      "german": "Schloss, Vorhängeschloss",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "замка́", "nominative_pl": "замки́", "animate": false },
+      "example_ru": "Мы купи́ли но́вый замо́к на дверь.",
+      "example_de": "Wir haben ein neues Schloss für die Tür gekauft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v34",
+      "word": "му́ка",
+      "plain": "мука",
+      "transliteration": "muka",
+      "german": "Qual, Pein",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "му́ки", "nominative_pl": "му́ки", "animate": false },
+      "example_ru": "Ждать авто́бус на моро́зе — настоя́щая му́ка.",
+      "example_de": "Bei Frost auf den Bus zu warten ist eine echte Qual.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v35",
+      "word": "мука́",
+      "plain": "мука",
+      "transliteration": "muka",
+      "german": "Mehl",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "муки́", "nominative_pl": "-", "animate": false },
+      "example_ru": "Для пирога́ нужна́ бе́лая мука́.",
+      "example_de": "Für den Kuchen braucht man weißes Mehl.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v36",
+      "word": "сто́ить",
+      "plain": "стоить",
+      "transliteration": "stoit'",
+      "german": "kosten; wert sein",
+      "pos": "verb",
+      "grammar": { "aspect": "impf", "aspect_pair": "-", "conjugation": "II", "form_1sg": "-", "form_3pl": "сто́ят", "case_government": "ско́лько? (Akk.)" },
+      "example_ru": "Ско́лько сто́ит э́тот слова́рь?",
+      "example_de": "Wie viel kostet dieses Wörterbuch?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v37",
+      "word": "стоя́ть",
+      "plain": "стоять",
+      "transliteration": "stoyat'",
+      "german": "stehen",
+      "pos": "verb",
+      "grammar": { "aspect": "impf", "aspect_pair": "постоя́ть", "conjugation": "II", "form_1sg": "стою́", "form_3pl": "стоя́т", "case_government": "где? (Präp.)" },
+      "example_ru": "Такси́ стои́т пря́мо у вы́хода.",
+      "example_de": "Das Taxi steht direkt am Ausgang.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v38",
+      "word": "а́тлас",
+      "plain": "атлас",
+      "transliteration": "atlas",
+      "german": "Atlas (Kartenwerk)",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "а́тласа", "nominative_pl": "а́тласы", "animate": false },
+      "example_ru": "На по́лке лежи́т ста́рый а́тлас ми́ра.",
+      "example_de": "Auf dem Regal liegt ein alter Weltatlas.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l03_v39",
+      "word": "рука́",
+      "plain": "рука",
+      "transliteration": "ruka",
+      "german": "Hand, Arm",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "руки́", "nominative_pl": "ру́ки", "animate": false },
+      "example_ru": "В пра́вой руке́ она́ держи́т ча́шку.",
+      "example_de": "In der rechten Hand hält sie eine Tasse.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l03_v40",
+      "word": "голова́",
+      "plain": "голова",
+      "transliteration": "golova",
+      "german": "Kopf",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "головы́", "nominative_pl": "го́ловы", "animate": false },
+      "example_ru": "У него́ боли́т голова́ от шу́ма.",
+      "example_de": "Ihm tut der Kopf vom Lärm weh.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l03_d01",
+      "title_de": "Warum klingt молоко́ wie [malako]?",
+      "title_ru": "Как звучи́т «молоко́»?",
+      "context_de": "Nina erklärt Paul im Café die Reduktion unbetonter Vokale und die Auslautverhärtung.",
+      "lines": [
+        {
+          "speaker": "Па́уль",
+          "voice": "male",
+          "ru": "Ни́на, я всегда́ слы́шу «малако́», а пи́шут «молоко́». Почему́?",
+          "de": "Nina, ich höre immer „malako“, aber man schreibt „moloko“. Warum?",
+          "note_de": "Klassische Einsteigerfrage zum Аканье"
+        },
+        {
+          "speaker": "Ни́на",
+          "voice": "female",
+          "ru": "Э́то а́канье! Ударе́ние па́дает на после́днее «о», поэ́тому пе́рвые два «о» звуча́т как «а».",
+          "de": "Das ist Akanje! Die Betonung fällt auf das letzte „o“, deshalb klingen die ersten beiden „o“ wie „a“.",
+          "note_de": "па́дать на = fallen auf (+ Akk.)"
+        },
+        {
+          "speaker": "Па́уль",
+          "voice": "male",
+          "ru": "Зна́чит, и «хорошо́» произно́сится как «харашо́»?",
+          "de": "Das heißt, auch „хорошо́“ wird wie „charascho“ ausgesprochen?",
+          "note_de": "Perfekte Übertragung der Regel"
+        },
+        {
+          "speaker": "Ни́на",
+          "voice": "female",
+          "ru": "Да, то́чно! И ещё: в конце́ сло́ва «друг» слы́шно «к», а в сло́ве «го́род» — «т».",
+          "de": "Ja, genau! Und noch etwas: Am Ende des Wortes „друг“ hört man „k“, und im Wort „го́род“ – „t“.",
+          "note_de": "Auslautverhärtung: г → [к], д → [т]"
+        },
+        {
+          "speaker": "Па́уль",
+          "voice": "male",
+          "ru": "Как в неме́цком! «Tag» и «Rad»!",
+          "de": "Genau wie im Deutschen! „Tag“ und „Rad“!",
+          "note_de": "Positive Interferenz zwischen Deutsch und Russisch"
+        },
+        {
+          "speaker": "Ни́на",
+          "voice": "female",
+          "ru": "И́менно! Спаси́бо, что так бы́стро запомина́ешь!",
+          "de": "Ganz genau! Danke, dass du dir das so schnell merkst!",
+          "note_de": "Спаси́бо = [spaˈsibə] (Аканье am Ende!)"
+        }
+      ]
+    },
+    {
+      "id": "ru_l03_d02",
+      "title_de": "Ein kleiner Scherz mit der Betonung",
+      "title_ru": "Осторо́жно с ударе́нием!",
+      "context_de": "Im Souvenirgeschäft verwechselt David zwei Betonungshomographen.",
+      "lines": [
+        {
+          "speaker": "Дави́д",
+          "voice": "male",
+          "ru": "Скажи́те, пожа́луйста, ско́лько стои́т э́тот а́тлас?",
+          "de": "Sagen Sie bitte, wie viel „steht“ dieser Atlas?",
+          "note_de": "Fehler: стои́т (steht) statt сто́ит (kostet)!"
+        },
+        {
+          "speaker": "Продавщи́ца",
+          "voice": "female",
+          "ru": "Он стои́т на по́лке, а сто́ит ты́сячу рубле́й!",
+          "de": "Er steht auf dem Regal, und er kostet tausend Rubel!",
+          "note_de": "Charmanter Wortwitz mit стои́т vs. сто́ит"
+        },
+        {
+          "speaker": "Дави́д",
+          "voice": "male",
+          "ru": "Ой, извини́те! Я ещё пу́таю ударе́ние — как «за́мок» и «замо́к»!",
+          "de": "Oh, entschuldigen Sie! Ich verwechsle die Betonung noch – wie „за́мок“ und „замо́к“!",
+          "note_de": "пу́тать = verwechseln"
+        },
+        {
+          "speaker": "Продавщи́ца",
+          "voice": "female",
+          "ru": "Ничего́ стра́шного! У нас в ла́вке есть да́же откры́тка со ста́рым за́мком.",
+          "de": "Nicht so schlimm! Wir haben im Laden sogar eine Postkarte mit einer alten Burg.",
+          "note_de": "Ничего́ стра́шного! = Macht gar nichts / Nicht so schlimm!"
+        },
+        {
+          "speaker": "Дави́д",
+          "voice": "male",
+          "ru": "Отли́чно, я беру́ и а́тлас, и откры́тку. Хорошо́, я плачу́ ка́ртой!",
+          "de": "Ausgezeichnet, ich nehme sowohl den Atlas als auch die Postkarte. Gut, ich bezahle mit Karte!",
+          "note_de": "Hier stimmt плачу́ (ich bezahle, Endungsbetonung)!"
+        },
+        {
+          "speaker": "Продавщи́ца",
+          "voice": "female",
+          "ru": "Замеча́тельно! Спаси́бо и хоро́шего дня!",
+          "de": "Wunderbar! Danke und einen schönen Tag!",
+          "note_de": "хоро́шего дня = Genitiv-Wunschformel"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l03_r01",
+    "title_de": "Ein Wintermorgen in der alten Stadt",
+    "title_ru": "Зи́мнее у́тро в ста́ром го́роде",
+    "text_ru": "Ра́но у́тром в го́роде стои́т ти́хий моро́з. Снег лежи́т в ста́ром саду́ и на доро́ге к реке́. Я смотрю́ в окно́ и пью тёплое молоко́. На столе́ уже́ лежи́т све́жий хлеб и о́стрый нож, а ря́дом в мешке́ стои́т бе́лая мука́ для пирога́. Ско́ро ко мне прие́дет мой друг: его́ ночно́й по́езд прихо́дит в де́вять часо́в. Моя́ сестра́ то́же ждёт го́стя. Мы пойдём смотре́ть ста́рый за́мок на о́строве и не забу́дем тёплые ве́щи и а́тлас. Хорошо́, когда́ пого́да я́сная и со́лнце све́тит в глаза́! Спаси́бо зиме́ за таку́ю красоту́!",
+    "translation_de": "Früh am Morgen liegt stiller Frost über der Stadt. Schnee liegt im alten Garten und auf dem Weg zum Fluss. Ich schaue aus dem Fenster und trinke warme Milch. Auf dem Tisch liegen schon frisches Brot und ein scharfes Messer, und daneben steht im Sack weißes Mehl für den Kuchen. Bald kommt mein Freund zu mir: Sein Nachtzug kommt um neun Uhr an. Meine Schwester wartet auch auf den Gast. Wir werden die alte Burg auf der Insel besichtigen und warme Sachen sowie den Atlas nicht vergessen. Schön, wenn das Wetter klar ist und die Sonne in die Augen scheint! Danke an den Winter für solche Schönheit!",
+    "notes_de": "Üben Sie an diesem Text gezielt zwei Techniken: (1) Reduzieren Sie jedes unbetonte **о** in `молоко́`, `хорошо́`, `доро́ге`, `пого́да`, `моро́з`, `го́роде`, `спаси́бо`. (2) Verhärten Sie jeden stimmhaften Auslaut in `моро́з` [s], `снег` [k], `хлеб` [p], `нож` [sch], `друг` [k], `по́езд` [t]."
+  },
+  "exercises": [
+    {
+      "id": "ru_l03_e01",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte genau auf die Position der Betonung!",
+      "audio_text_ru": "замо́к",
+      "voice": "male",
+      "phonetic_focus_de": "Betonungs-Homograph: за́мок (Burg) vs. замо́к (Schloss)",
+      "options": [
+        { "ru": "за́мок", "plain": "замок", "german": "Schloss, Burg" },
+        { "ru": "замо́к", "plain": "замок", "german": "Tür-/Vorhängeschloss" }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Bei `замо́к` liegt der Akzent auf der zweiten Silbe – das unbetonte `а` wird verkürzt, das `о` erklingt klar und voll."
+    },
+    {
+      "id": "ru_l03_e02",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Unterscheide die Bedeutung über den Wortakzent!",
+      "audio_text_ru": "му́ка",
+      "voice": "female",
+      "phonetic_focus_de": "Betonungs-Homograph: му́ка (Qual) vs. мука́ (Mehl)",
+      "options": [
+        { "ru": "му́ка", "plain": "мука", "german": "Qual, Pein" },
+        { "ru": "мука́", "plain": "мука", "german": "Mehl" }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Anfangsbetonung (`му́ка`) bedeutet „Qual, Pein“; Endbetonung (`мука́`) bedeutet „Mehl“."
+    },
+    {
+      "id": "ru_l03_e03",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf die Verbform mit unterschiedlicher Betonung.",
+      "audio_text_ru": "сто́ит",
+      "voice": "male",
+      "phonetic_focus_de": "Betonungs-Homograph: сто́ит (kostet) vs. стои́т (steht)",
+      "options": [
+        { "ru": "сто́ит", "plain": "стоит", "german": "kostet / lohnt sich" },
+        { "ru": "стои́т", "plain": "стоит", "german": "steht" }
+      ],
+      "correct_index": 0,
+      "explanation_de": "In `сто́ит` („kostet“) ist das **о** betont und klar hörbar; in `стои́т` („steht“) wird es durch Аканье zu [а] reduziert!"
+    },
+    {
+      "id": "ru_l03_e04",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf die Betonung in der Ich-Form.",
+      "audio_text_ru": "плачу́",
+      "voice": "female",
+      "phonetic_focus_de": "Betonungs-Homograph: пла́чу (ich weine) vs. плачу́ (ich bezahle)",
+      "options": [
+        { "ru": "пла́чу", "plain": "плачу", "german": "ich weine" },
+        { "ru": "плачу́", "plain": "плачу", "german": "ich bezahle" }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Auf der Endung betont (`плачу́`) bedeutet das Verb „ich bezahle“ (von *плати́ть*); stammbetont (`пла́чу`) bedeutet es „ich weine“ (von *пла́кать*)."
+    },
+    {
+      "id": "ru_l03_e05",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf die Auslautverhärtung (д → [т]).",
+      "audio_text_ru": "сад",
+      "voice": "male",
+      "phonetic_focus_de": "Auslautverhärtung: stimmhaftes д klingt im Auslaut wie [т]",
+      "options": [
+        { "ru": "сад", "plain": "сад", "german": "Garten" },
+        { "ru": "сам", "plain": "сам", "german": "selbst" }
+      ],
+      "correct_index": 0,
+      "explanation_de": "`сад` wird im Auslaut *[sat]* ausgesprochen – die Stimmhaftigkeit von `д` kehrt erst im Genitiv `са́да` zurück."
+    },
+    {
+      "id": "ru_l03_e06",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre das Wort (achte auf das Аканье!) und wähle die richtige deutsche Bedeutung.",
+      "audio_text_ru": "молоко́",
+      "voice": "female",
+      "options": ["Milch", "Wasser", "Brot", "Mehl"],
+      "correct_index": 0,
+      "explanation_de": "Trotz der Aussprache *[məlɐˈko]* schreibt man `молоко́` („Milch“) mit drei `о`."
+    },
+    {
+      "id": "ru_l03_e07",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den Satz und wähle die korrekte Schreibung mit Akzentzeichen.",
+      "audio_text_ru": "Э́тот ста́рый за́мок стои́т на о́строве.",
+      "voice": "male",
+      "options": [
+        "Э́тот ста́рый за́мок стои́т на о́строве.",
+        "Э́тот ста́рый замо́к сто́ит на о́строве.",
+        "Э́тот ста́рый за́мок сто́ит на о́строве.",
+        "Э́тот ста́рый замо́к стои́т на о́строве."
+      ],
+      "correct_index": 0,
+      "explanation_de": "`за́мок` (Burg, Anfangsbetonung) und `стои́т` (steht, Endbetonung) geben dem Satz Sinn."
+    },
+    {
+      "id": "ru_l03_e08",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage im Geschäft und wähle die passende Antwort.",
+      "audio_text_ru": "Ско́лько сто́ит э́тот а́тлас?",
+      "voice": "female",
+      "options": [
+        "Он сто́ит ты́сячу рубле́й.",
+        "Он стои́т в гараже́.",
+        "Снег идёт в саду́.",
+        "Сестра́ чита́ет письмо́."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Die Preisfrage mit `сто́ит` („kostet“) erfordert eine Preisangabe (`ты́сячу рубле́й`)."
+    },
+    {
+      "id": "ru_l03_e09",
+      "type": "grammar_cloze",
+      "prompt_de": "Welcher Laut entsteht durch Auslautverhärtung am Ende des Wortes «друг»?",
+      "sentence_ru": "В сло́ве «друг» бу́ква «г» на конце́ звучи́т как ___.",
+      "sentence_de": "Im Wort „друг“ klingt der Buchstabe „г“ am Ende wie [k].",
+      "options": ["[k]", "[g]", "[ch]", "[t]"],
+      "correct_index": 0,
+      "explanation_de": "Durch die Auslautverhärtung wird stimmhaftes `г` am Wortende zu stimmlosem **`[k]`** (`друг` → *[druk]*)."
+    },
+    {
+      "id": "ru_l03_e10",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das richtige Verb für den Kontext.",
+      "sentence_ru": "Такси́ ___ пря́мо у вы́хода из метро́.",
+      "sentence_de": "Das Taxi steht direkt am Ausgang der Metro.",
+      "options": ["стои́т", "сто́ит", "пла́чет", "пла́тит"],
+      "correct_index": 0,
+      "explanation_de": "Für „steht“ nutzt man die endungsbetonte Form **`стои́т`** (von *стоя́ть*); `сто́ит` bedeutet „kostet“."
+    },
+    {
+      "id": "ru_l03_e11",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Aussprachebeschreibung für unbetontes о.",
+      "sentence_ru": "В сло́ве «хорошо́» пе́рвые две бу́квы «о» звуча́т редуци́рованно — почти́ как ___.",
+      "sentence_de": "Im Wort „хорошо́“ klingen die ersten beiden „o“ reduziert – fast wie [a]/[ə].",
+      "options": ["[a] / [ə]", "[u]", "[i]", "[oː]"],
+      "correct_index": 0,
+      "explanation_de": "Das Gesetz des **Аканье** reduziert unbetontes `о` zu kurzem `[a]` bzw. Murmelvokal `[ə]`."
+    },
+    {
+      "id": "ru_l03_e12",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Mein Freund wohnt im fünften Stock.“",
+      "target_tokens": ["Мой", "друг", "живёт", "на", "пя́том", "этаже́."],
+      "distractors": ["эта́ж", "дру́га", "в"],
+      "translation_ru": "Мой друг живёт на пя́том этаже́.",
+      "voice": "male",
+      "explanation_de": "Beachte die Präposition `на` für Stockwerke: `на пя́том этаже́` (Präpositiv)."
+    },
+    {
+      "id": "ru_l03_e13",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Auf dem Tisch liegen frisches Brot und ein Messer.“",
+      "target_tokens": ["На", "столе́", "лежи́т", "све́жий", "хлеб", "и", "нож."],
+      "distractors": ["хле́ба", "ножа́", "молоко́"],
+      "translation_ru": "На столе́ лежи́т све́жий хлеб и нож.",
+      "voice": "female",
+      "explanation_de": "`хлеб` → [chlʲep] und `нож` → [nosch]: zwei Paradebeispiele für die Auslautverhärtung (б→п, ж→ш)."
+    },
+    {
+      "id": "ru_l03_e14",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den Textabschnitt und beantworte die Frage.",
+      "passage_ru": "Я смотрю́ в окно́ и пью тёплое молоко́. На столе́ уже́ лежи́т све́жий хлеб и о́стрый нож. Ско́ро ко мне прие́дет мой друг: его́ ночно́й по́езд прихо́дит в де́вять часо́в.",
+      "question_de": "Wann kommt der Nachtzug des Freundes an?",
+      "options": [
+        "Um neun Uhr",
+        "Um fünf Uhr",
+        "Um zehn Uhr",
+        "Um zwölf Uhr"
+      ],
+      "correct_index": 0,
+      "explanation_de": "Im letzten Satz steht: `его́ ночно́й по́езд прихо́дит в де́вять часо́в` („um neun Uhr“)."
+    },
+    {
+      "id": "ru_l03_e15",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Auslautverhärtungs-Wörter ihren deutschen Bedeutungen zu.",
+      "pairs": [
+        { "left": "о́стров", "right": "Insel ([f] am Ende)" },
+        { "left": "по́езд", "right": "Zug ([t] am Ende)" },
+        { "left": "эта́ж", "right": "Stockwerk ([sch] am Ende)" },
+        { "left": "моро́з", "right": "Frost ([s] am Ende)" },
+        { "left": "хлеб", "right": "Brot ([p] am Ende)" }
+      ],
+      "voice": "female",
+      "explanation_de": "Alle fünf Wörter enden auf einen stimmhaften Konsonanten, der stimmlos gesprochen wird."
+    },
+    {
+      "id": "ru_l03_e16",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre auf Betonung und Vokalreduktion und ordne jedes Audio richtig zu.",
+      "pairs": [
+        { "left": "Audio 1", "right": "молоко́", "audio_ru": "молоко́" },
+        { "left": "Audio 2", "right": "сестра́", "audio_ru": "сестра́" },
+        { "left": "Audio 3", "right": "за́мок", "audio_ru": "за́мок" },
+        { "left": "Audio 4", "right": "замо́к", "audio_ru": "замо́к" }
+      ],
+      "voice": "male",
+      "explanation_de": "Vergleichen Sie Аканье (`молоко́`), Иканье (`сестра́`) und das Betonungspaar `за́мок` vs. `замо́к`."
+    }
+  ]
+}

@@ -1,0 +1,1245 @@
+{
+  "id": 6,
+  "module_id": 1,
+  "language_code": "ru",
+  "title_de": "Grammatisches Geschlecht & Possessivpronomen",
+  "title_ru": "Род существи́тельных и притяжа́тельные местоиме́ния",
+  "subtitle_de": "Maskulinum, Femininum, Neutrum, Ausnahmen auf -ь/-а und mein/dein/unser/euer",
+  "level": "A1",
+  "estimated_minutes": 32,
+  "xp_reward": 150,
+  "summary_de": "Anders als im Deutschen brauchst du im Russischen keinen Artikel auswendig zu lernen — das grammatische Geschlecht (Genus) liest du fast immer direkt am letzten Buchstaben des Wortes ab. In dieser Lektion meisterst du die Genus-Regeln einschließlich wichtiger Ausnahmen (maskuline -а/-я-Nomen wie па́па und дя́дя sowie Substantive auf -ь) und verbindest sie sicher mit allen Possessivpronomen.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Das grammatische Geschlecht am Wortende erkennen",
+      "body_md": "Das Russische kennt drei Genera: **Maskulinum (`он`)**, **Femininum (`она́`)** und **Neutrum (`оно́`)**. Fast immer verrät der letzte Buchstabe im Nominativ Singular das Geschlecht:\n\n| Genus | Typische Endungen | Beispiele | Pronomen |\n|---|---|---|---|\n| **Maskulinum** (`мужско́й род`) | Konsonant, **`-й`**, Teil von **`-ь`** | стол, музе́й, слова́рь, учи́тель | **он** |\n| **Femininum** (`же́нский род`) | **`-а`**, **`-я`**, **`-ия`**, Teil von **`-ь`** | кни́га, семья́, ста́нция, ночь, тетра́дь | **она́** |\n| **Neutrum** (`сре́дний род`) | **`-о`**, **`-е`**, **`-ие`**, **`-мя`** | окно́, мо́ре, зда́ние, вре́мя | **оно́** |\n\n### Zwei wichtige Sondergruppen\n1. **Natürliches Geschlecht schlägt Endung!** Wörter auf `-а / -я`, die männliche Personen bezeichnen, sind **maskulin**: `па́па`, `дя́дя`, `де́душка`, `мужчи́на`, `ю́ноша`, `колле́га` (kann m. oder f. sein!).\n2. **Substantive auf `-ь` (Weichheitszeichen)**: Sie können maskulin oder feminin sein. Faustregel: Wörter auf **`-тель` / `-арь`** sowie Monate (`янва́рь`, `февра́ль` …) sind **maskulin** (`учи́тель`, `слова́рь`); Wörter auf **`-ость / -есть`**, **`-жь / -шь / -чь / -щь`** sind **feminin** (`но́вость`, `ра́дость`, `ночь`, `вещь`).",
+      "examples": [
+        {
+          "ru": "Мой па́па — врач, а мой дя́дя — води́тель.",
+          "de": "Mein Papa ist Arzt, und mein Onkel ist Fahrer.",
+          "note_de": "па́па und дя́дя sind trotz -а/-я maskulin → мой!",
+          "voice": "male"
+        },
+        {
+          "ru": "Э́то моя́ но́вая тетра́дь и мой слова́рь.",
+          "de": "Das ist mein neues Heft und mein Wörterbuch.",
+          "note_de": "тетра́дь (f.) vs. слова́рь (m.) — beide enden auf -ь",
+          "voice": "female"
+        },
+        {
+          "ru": "У неё нет свобо́дного вре́мени.",
+          "de": "Sie hat keine freie Zeit.",
+          "note_de": "вре́мя gehört zur kleinen -мя-Gruppe (alle Neutrum!)",
+          "voice": "male"
+        },
+        {
+          "ru": "Ко́фе о́чень вку́сный.",
+          "de": "Der Kaffee ist sehr lecker.",
+          "note_de": "Wichtige Ausnahme: ко́фе ist klassisch maskulin!",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Die Possessivpronomen (Притяжа́тельные местоиме́ния)",
+      "body_md": "Die Possessivpronomen der 1. und 2. Person (**мой**, **твой**, **наш**, **ваш**) sowie das Fragewort **чей** (*wessen?*) richten sich in **Genus und Numerus** nach dem Besitzobjekt.\n\n| Besitzer | Maskulinum (`он`) | Femininum (`она́`) | Neutrum (`оно́`) | Plural (`они́`) |\n|---|---|---|---|---|\n| ich (`я`) | **мой** | **моя́** | **моё** | **мои́** |\n| du (`ты`) | **твой** | **твоя́** | **твоё** | **твои́** |\n| wir (`мы`) | **наш** | **на́ша** | **на́ше** | **на́ши** |\n| ihr / Sie (`вы`) | **ваш** | **ва́ша** | **ва́ше** | **ва́ши** |\n| wessen? (`чей`) | **чей** | **чья** | **чьё** | **чьи** |\n\n### Die unveränderlichen Formen der 3. Person\nGanz einfach: **`его́`** (*sein*), **`её`** (*ihr* Sg.) und **`их`** (*ihr* Pl.) ändern sich **nie**! Egal ob das Substantiv maskulin, feminin, neutrum oder plural ist:\n- `его́ дом` / `его́ маши́на` / `его́ окно́` / `его́ кни́ги`\n- `её брат` / `её семья́` / `её письмо́` / `её ключи́`\n- `их учи́тель` / `их ко́мната` / `их пла́ны`",
+      "examples": [
+        {
+          "ru": "Чья э́то тетра́дь? — Э́то моя́ тетра́дь.",
+          "de": "Wessen Heft ist das? — Das ist mein Heft.",
+          "note_de": "тетра́дь ist feminin → чья / моя́",
+          "voice": "female"
+        },
+        {
+          "ru": "Где на́ше окно́? Вот оно́.",
+          "de": "Wo ist unser Fenster? Hier ist es.",
+          "note_de": "окно́ ist neutrum → на́ше",
+          "voice": "male"
+        },
+        {
+          "ru": "Её па́па и её ма́ма живу́т в Тве́ри.",
+          "de": "Ihr Papa und ihre Mama wohnen in Twer.",
+          "note_de": "её bleibt immer unverändert",
+          "voice": "female"
+        },
+        {
+          "ru": "Э́то их но́вый музе́й.",
+          "de": "Das ist ihr neues Museum.",
+          "note_de": "их bleibt unverändert; музе́й ist maskulin",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Das Pronomen folgt dem Besitz, nicht dem Besitzer!",
+      "body_md": "Anders als im Deutschen bei *sein/ihr* entscheidet bei **`мой/моя́/моё`**, **`наш/на́ша/на́ше`** und **`чей/чья/чьё`** ausschließlich das Genus des folgenden Substantivs: auch eine Frau sagt `мой дом` (weil `дом` maskulin ist), und auch ein Mann sagt `моя́ кни́га` (weil `кни́га` feminin ist)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Maskuline Männer auf -а / -я!",
+      "body_md": "Viele Lernende sagen aus Reflex `*моя́ па́па` oder `*моя́ дя́дя`. Falsch! Weil es sich um männliche Personen handelt, gilt **natürliches Geschlecht**: **`мой па́па`**, **`мой дя́дя`**, **`мой де́душка`**, **`наш мужчи́на`**."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Die 10 -мя-Wörter sind alle Neutrum!",
+      "body_md": "Obwohl **`вре́мя`** (*Zeit*), **`и́мя`** (*Name*), **`зна́мя`** (*Fahne*) und **`пла́мя`** (*Flamme*) auf `-я` enden, sind alle zehn russischen Substantive auf **`-мя`** **Neutrum** (`моё и́мя`, `на́ше вре́мя`)."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Verwandtschaftsbezeichnungen im russischen Alltag",
+      "body_md": "In Russland redet man auch ältere Nachbarn oder fremde ältere Menschen umgangssprachlich manchmal respektvoll-herzlich mit **`тётя`** (*Tante*) und **`дя́дя`** (*Onkel*) an — vor allem Kinder tun das (`тётя А́ня`, `дя́дя Ми́ша`). Im neutralen Erwachsenenalltag bleibt man jedoch bei `и́мя-о́тчество`."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Warum das Russische keinen Artikel braucht — und wie es Bestimmtheit ausdrückt",
+    "body_md": "Viele Deutschsprachige atmen erleichtert auf, wenn sie erfahren, dass es im Russischen weder *der/die/das* noch *ein/eine* gibt. Dafür nutzt das Russische **Wortstellung und Demonstrativa**: Was bereits bekannt ist, steht tendenziell am Satzanfang (`Кни́га на столе́` = *Das Buch liegt auf dem Tisch*), was neu ist, am Satzende (`На столе́ кни́га` = *Auf dem Tisch liegt ein Buch*). Die Possessivpronomen (`мой`, `твой`, `наш`, `ваш`) werden im Russischen zudem seltener verwendet als im Deutschen — bei eindeutigem Familienbezug sagt man oft schlicht `Я иду́ к ма́ме` statt `к мое́й ма́ме`."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l06_v01",
+      "word": "мой",
+      "plain": "мой",
+      "transliteration": "moj",
+      "german": "mein (m.)",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "f. моя́, n. моё, pl. мои́"
+      },
+      "example_ru": "Э́то мой но́вый ключ от кварти́ры.",
+      "example_de": "Das ist mein neuer Wohnungsschlüssel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v02",
+      "word": "твой",
+      "plain": "твой",
+      "transliteration": "tvoj",
+      "german": "dein (m.)",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "f. твоя́, n. твоё, pl. твои́"
+      },
+      "example_ru": "Где твой слова́рь?",
+      "example_de": "Wo ist dein Wörterbuch?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v03",
+      "word": "наш",
+      "plain": "наш",
+      "transliteration": "nash",
+      "german": "unser (m.)",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "f. на́ша, n. на́ше, pl. на́ши"
+      },
+      "example_ru": "На́ша аудито́рия на второ́м этаже́.",
+      "example_de": "Unser Hörsaal ist im zweiten Stock.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v04",
+      "word": "ваш",
+      "plain": "ваш",
+      "transliteration": "vash",
+      "german": "euer; Ihr (m.)",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "f. ва́ша, n. ва́ше, pl. ва́ши"
+      },
+      "example_ru": "Скажи́те, э́то ваш чемода́н?",
+      "example_de": "Sagen Sie, ist das Ihr Koffer?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v05",
+      "word": "чей",
+      "plain": "чей",
+      "transliteration": "chej",
+      "german": "wessen (m.)",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "f. чья, n. чьё, pl. чьи"
+      },
+      "example_ru": "Чей э́то рюкза́к? — Мой!",
+      "example_de": "Wessen Rucksack ist das? — Meiner!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v06",
+      "word": "его́",
+      "plain": "его",
+      "transliteration": "jego",
+      "german": "sein (unveränderlich)",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "Possessiv 3. Pers. Sg. m./n.; Aussprache [jewó]"
+      },
+      "example_ru": "Его́ сестра́ рабо́тает в апте́ке.",
+      "example_de": "Seine Schwester arbeitet in der Apotheke.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v07",
+      "word": "её",
+      "plain": "её",
+      "transliteration": "jejo",
+      "german": "ihr (Sg. f., unveränderlich)",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "Possessiv 3. Pers. Sg. f."
+      },
+      "example_ru": "Её пи́сьма всегда́ о́чень тёплые.",
+      "example_de": "Ihre Briefe sind immer sehr herzlich.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v08",
+      "word": "их",
+      "plain": "их",
+      "transliteration": "ikh",
+      "german": "ihr (Pl., unveränderlich)",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "Possessiv 3. Pers. Pl."
+      },
+      "example_ru": "Их кварти́ра о́коло па́рка.",
+      "example_de": "Ihre Wohnung ist in der Nähe des Parks.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v09",
+      "word": "па́па",
+      "plain": "папа",
+      "transliteration": "papa",
+      "german": "Papa, Vater (m.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "па́пы",
+        "nominative_pl": "па́пы",
+        "animate": true
+      },
+      "example_ru": "Мой па́па прекра́сно гото́вит.",
+      "example_de": "Mein Papa kocht wunderbar.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v10",
+      "word": "дя́дя",
+      "plain": "дядя",
+      "transliteration": "djadja",
+      "german": "Onkel (m.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "дя́ди",
+        "nominative_pl": "дя́ди",
+        "animate": true
+      },
+      "example_ru": "Наш дя́дя живёт на Ура́ле.",
+      "example_de": "Unser Onkel wohnt im Ural.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v11",
+      "word": "де́душка",
+      "plain": "дедушка",
+      "transliteration": "dedushka",
+      "german": "Großvater, Opa (m.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "де́душки",
+        "nominative_pl": "де́душки",
+        "animate": true
+      },
+      "example_ru": "Мой де́душка лю́бит ша́хматы.",
+      "example_de": "Mein Opa liebt Schach.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v12",
+      "word": "мужчи́на",
+      "plain": "мужчина",
+      "transliteration": "muzhchina",
+      "german": "Mann (m.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "мужчи́ны",
+        "nominative_pl": "мужчи́ны",
+        "animate": true
+      },
+      "example_ru": "Э́тот мужчи́на — наш но́вый дире́ктор.",
+      "example_de": "Dieser Mann ist unser neuer Direktor.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v13",
+      "word": "ю́ноша",
+      "plain": "юноша",
+      "transliteration": "junosha",
+      "german": "junger Mann, Jüngling (m.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ю́ноши",
+        "nominative_pl": "ю́ноши",
+        "animate": true
+      },
+      "example_ru": "Э́тот ю́ноша у́чится в консервато́рии.",
+      "example_de": "Dieser junge Mann studiert am Konservatorium.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v14",
+      "word": "тётя",
+      "plain": "тётя",
+      "transliteration": "tjotja",
+      "german": "Tante",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "тёти",
+        "nominative_pl": "тёти",
+        "animate": true
+      },
+      "example_ru": "Моя́ тётя — замеча́тельный архите́ктор.",
+      "example_de": "Meine Tante ist eine wunderbare Architektin.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v15",
+      "word": "семья́",
+      "plain": "семья",
+      "transliteration": "sem'ja",
+      "german": "Familie",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "семьи́",
+        "nominative_pl": "се́мьи",
+        "animate": false
+      },
+      "example_ru": "У нас больша́я и дру́жная семья́.",
+      "example_de": "Wir haben eine große und herzliche Familie.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v16",
+      "word": "слова́рь",
+      "plain": "словарь",
+      "transliteration": "slovar'",
+      "german": "Wörterbuch (m.!)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "словаря́",
+        "nominative_pl": "словари́",
+        "animate": false
+      },
+      "example_ru": "Где мой ру́сско-неме́цкий слова́рь?",
+      "example_de": "Wo ist mein russisch-deutsches Wörterbuch?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v17",
+      "word": "тетра́дь",
+      "plain": "тетрадь",
+      "transliteration": "tetrad'",
+      "german": "Heft (f.!)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "тетра́ди",
+        "nominative_pl": "тетра́ди",
+        "animate": false
+      },
+      "example_ru": "Откро́йте, пожа́луйста, ва́шу тетра́дь.",
+      "example_de": "Öffnen Sie bitte Ihr Heft.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v18",
+      "word": "пло́щадь",
+      "plain": "площадь",
+      "transliteration": "ploshchad'",
+      "german": "Platz; Fläche (f.!)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "пло́щади",
+        "nominative_pl": "пло́щади",
+        "animate": false
+      },
+      "example_ru": "Кра́сная пло́щадь нахо́дится в це́нтре Москвы́.",
+      "example_de": "Der Rote Platz liegt im Zentrum Moskaus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v19",
+      "word": "дверь",
+      "plain": "дверь",
+      "transliteration": "dver'",
+      "german": "Tür (f.!)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "две́ри",
+        "nominative_pl": "две́ри",
+        "animate": false
+      },
+      "example_ru": "Закро́й, пожа́луйста, дверь.",
+      "example_de": "Schließ bitte die Tür.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v20",
+      "word": "ночь",
+      "plain": "ночь",
+      "transliteration": "noch'",
+      "german": "Nacht (f.!)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "но́чи",
+        "nominative_pl": "но́чи",
+        "animate": false
+      },
+      "example_ru": "Бе́лые но́чи в Петербу́рге о́чень краси́вые.",
+      "example_de": "Die weißen Nächte in Petersburg sind sehr schön.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v21",
+      "word": "вещь",
+      "plain": "вещь",
+      "transliteration": "veshch'",
+      "german": "Sache, Ding (f.!)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ве́щи",
+        "nominative_pl": "ве́щи",
+        "animate": false
+      },
+      "example_ru": "Э́то твоя́ вещь и́ли моя́?",
+      "example_de": "Ist das deine Sache oder meine?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v22",
+      "word": "учи́тель",
+      "plain": "учитель",
+      "transliteration": "uchitel'",
+      "german": "Lehrer (m.!)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "учи́теля",
+        "nominative_pl": "учителя́",
+        "animate": true
+      },
+      "example_ru": "Наш учи́тель объясня́ет о́чень поня́тно.",
+      "example_de": "Unser Lehrer erklärt sehr verständlich.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v23",
+      "word": "календа́рь",
+      "plain": "календарь",
+      "transliteration": "kalendar'",
+      "german": "Kalender (m.!)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "календаря́",
+        "nominative_pl": "календари́",
+        "animate": false
+      },
+      "example_ru": "На стене́ виси́т но́вый календа́рь.",
+      "example_de": "An der Wand hängt ein neuer Kalender.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v24",
+      "word": "дождь",
+      "plain": "дождь",
+      "transliteration": "dozhd'",
+      "german": "Regen (m.!)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "дождя́",
+        "nominative_pl": "дожди́",
+        "animate": false
+      },
+      "example_ru": "Сего́дня на у́лице си́льный дождь.",
+      "example_de": "Heute regnet es draußen stark.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v25",
+      "word": "рубль",
+      "plain": "рубль",
+      "transliteration": "rubl'",
+      "german": "Rubel (m.!)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "рубля́",
+        "nominative_pl": "рубли́",
+        "animate": false
+      },
+      "example_ru": "Э́та ча́шка сто́ит три́ста рубле́й.",
+      "example_de": "Diese Tasse kostet dreihundert Rubel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v26",
+      "word": "писа́тель",
+      "plain": "писатель",
+      "transliteration": "pisatel'",
+      "german": "Schriftsteller (m.!)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "писа́теля",
+        "nominative_pl": "писа́тели",
+        "animate": true
+      },
+      "example_ru": "Че́хов — мой люби́мый писа́тель.",
+      "example_de": "Tschechow ist mein Lieblingsschriftsteller.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v27",
+      "word": "но́вость",
+      "plain": "новость",
+      "transliteration": "novost'",
+      "german": "Nachricht, Neuigkeit (f.!)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "но́вости",
+        "nominative_pl": "но́вости",
+        "animate": false
+      },
+      "example_ru": "У меня́ для тебя́ отли́чная но́вость!",
+      "example_de": "Ich habe eine tolle Neuigkeit für dich!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v28",
+      "word": "музе́й",
+      "plain": "музей",
+      "transliteration": "muzej",
+      "german": "Museum",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "музе́я",
+        "nominative_pl": "музе́и",
+        "animate": false
+      },
+      "example_ru": "Эрмита́ж — о́чень изве́стный музе́й.",
+      "example_de": "Die Eremitage ist ein sehr berühmtes Museum.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v29",
+      "word": "трамва́й",
+      "plain": "трамвай",
+      "transliteration": "tramvaj",
+      "german": "Straßenbahn",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "трамва́я",
+        "nominative_pl": "трамва́и",
+        "animate": false
+      },
+      "example_ru": "Вот идёт наш трамва́й!",
+      "example_de": "Da kommt unsere Straßenbahn!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v30",
+      "word": "аудито́рия",
+      "plain": "аудитория",
+      "transliteration": "auditorija",
+      "german": "Hörsaal; Publikum",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "аудито́рии",
+        "nominative_pl": "аудито́рии",
+        "animate": false
+      },
+      "example_ru": "Э́то све́тлая и просто́рная аудито́рия.",
+      "example_de": "Das ist ein heller und geräumiger Hörsaal.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v31",
+      "word": "ста́нция",
+      "plain": "станция",
+      "transliteration": "stantsija",
+      "german": "Station, Bahnhof (f.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ста́нции",
+        "nominative_pl": "ста́нции",
+        "animate": false
+      },
+      "example_ru": "Моя́ ста́нция метро́ сле́дующая.",
+      "example_de": "Meine Metrostation ist die nächste.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v32",
+      "word": "окно́",
+      "plain": "окно",
+      "transliteration": "okno",
+      "german": "Fenster",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "окна́",
+        "nominative_pl": "о́кна",
+        "animate": false
+      },
+      "example_ru": "В ко́мнате одно́ большо́е окно́.",
+      "example_de": "Im Zimmer ist ein großes Fenster.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v33",
+      "word": "мо́ре",
+      "plain": "море",
+      "transliteration": "more",
+      "german": "Meer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "мо́ря",
+        "nominative_pl": "моря́",
+        "animate": false
+      },
+      "example_ru": "Балти́йское мо́ре нахо́дится на се́вере.",
+      "example_de": "Die Ostsee liegt im Norden.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v34",
+      "word": "зда́ние",
+      "plain": "здание",
+      "transliteration": "zdanije",
+      "german": "Gebäude",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "зда́ния",
+        "nominative_pl": "зда́ния",
+        "animate": false
+      },
+      "example_ru": "Э́то истори́ческое зда́ние университе́та.",
+      "example_de": "Das ist ein historisches Universitätsgebäude.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v35",
+      "word": "письмо́",
+      "plain": "письмо",
+      "transliteration": "pis'mo",
+      "german": "Brief",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "письма́",
+        "nominative_pl": "пи́сьма",
+        "animate": false
+      },
+      "example_ru": "Я чита́ю твоё письмо́.",
+      "example_de": "Ich lese deinen Brief.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v36",
+      "word": "вре́мя",
+      "plain": "время",
+      "transliteration": "vremja",
+      "german": "Zeit (n.!)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "вре́мени",
+        "nominative_pl": "времена́",
+        "animate": false
+      },
+      "example_ru": "У меня́ сего́дня есть свобо́дное вре́мя.",
+      "example_de": "Ich habe heute freie Zeit.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v37",
+      "word": "ко́фе",
+      "plain": "кофе",
+      "transliteration": "kofe",
+      "german": "Kaffee (m.!)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ко́фе",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Ваш чёрный ко́фе уже́ гото́в.",
+      "example_de": "Ihr schwarzer Kaffee ist schon fertig.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v38",
+      "word": "чемода́н",
+      "plain": "чемодан",
+      "transliteration": "chemodan",
+      "german": "Koffer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "чемода́на",
+        "nominative_pl": "чемода́ны",
+        "animate": false
+      },
+      "example_ru": "Э́то не мой чемода́н, а его́.",
+      "example_de": "Das ist nicht mein Koffer, sondern seiner.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v39",
+      "word": "рюкза́к",
+      "plain": "рюкзак",
+      "transliteration": "rjukzak",
+      "german": "Rucksack",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "рюкзака́",
+        "nominative_pl": "рюкзаки́",
+        "animate": false
+      },
+      "example_ru": "В рюкзаке́ лежа́т тетра́дь и слова́рь.",
+      "example_de": "Im Rucksack liegen ein Heft und ein Wörterbuch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v40",
+      "word": "кварти́ра",
+      "plain": "квартира",
+      "transliteration": "kvartira",
+      "german": "Wohnung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "кварти́ры",
+        "nominative_pl": "кварти́ры",
+        "animate": false
+      },
+      "example_ru": "На́ша кварти́ра све́тлая и ую́тная.",
+      "example_de": "Unsere Wohnung ist hell und gemütlich.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v41",
+      "word": "ла́мпа",
+      "plain": "лампа",
+      "transliteration": "lampa",
+      "german": "Lampe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ла́мпы",
+        "nominative_pl": "ла́мпы",
+        "animate": false
+      },
+      "example_ru": "На столе́ стои́т моя́ но́вая ла́мпа.",
+      "example_de": "Auf dem Tisch steht meine neue Lampe.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v42",
+      "word": "поду́шка",
+      "plain": "подушка",
+      "transliteration": "podushka",
+      "german": "Kissen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "поду́шки",
+        "nominative_pl": "поду́шки",
+        "animate": false
+      },
+      "example_ru": "Э́та поду́шка о́чень мя́гкая и удо́бная.",
+      "example_de": "Dieses Kissen ist sehr weich und bequem.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v43",
+      "word": "одея́ло",
+      "plain": "одеяло",
+      "transliteration": "odejalo",
+      "german": "Bettdecke, Decke",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "одея́ла",
+        "nominative_pl": "одея́ла",
+        "animate": false
+      },
+      "example_ru": "Моё тёплое одея́ло лежи́т на крова́ти.",
+      "example_de": "Meine warme Bettdecke liegt auf dem Bett.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v44",
+      "word": "што́ра",
+      "plain": "штора",
+      "transliteration": "shtora",
+      "german": "Vorhang, Gardine",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "што́ры",
+        "nominative_pl": "што́ры",
+        "animate": false
+      },
+      "example_ru": "В спа́льне виси́т све́тлая што́ра.",
+      "example_de": "Im Schlafzimmer hängt ein heller Vorhang.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v45",
+      "word": "ме́бель",
+      "plain": "мебель",
+      "transliteration": "mebel'",
+      "german": "Möbel (Kollektivum)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ме́бели",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "Singularetantum (immer Singular), auf -ь feminin"
+      },
+      "example_ru": "Ва́ша но́вая ме́бель о́чень краси́вая.",
+      "example_de": "Eure neuen Möbel sind sehr schön.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v46",
+      "word": "ко́шка",
+      "plain": "кошка",
+      "transliteration": "koshka",
+      "german": "Katze",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ко́шки",
+        "nominative_pl": "ко́шки",
+        "animate": true
+      },
+      "example_ru": "На́ша ко́шка спит на дива́не.",
+      "example_de": "Unsere Katze schläft auf dem Sofa.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l06_v47",
+      "word": "ведро́",
+      "plain": "ведро",
+      "transliteration": "vedro",
+      "german": "Eimer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "ведра́",
+        "nominative_pl": "вёдра",
+        "animate": false,
+        "notes": "Plural mit Stammwechsel е → ё"
+      },
+      "example_ru": "Э́то ведро́ стои́т в ва́нной.",
+      "example_de": "Dieser Eimer steht im Badezimmer.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l06_v48",
+      "word": "цвето́к",
+      "plain": "цветок",
+      "transliteration": "cvetok",
+      "german": "Blume",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "цветка́",
+        "nominative_pl": "цветы́",
+        "animate": false,
+        "notes": "flüchtiges о im Sg.; unregelmäßiger Plural цветы́"
+      },
+      "example_ru": "На окне́ стои́т краси́вый цвето́к.",
+      "example_de": "Am Fenster steht eine schöne Blume.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l06_d01",
+      "title_de": "Im Sprachkurs: Wessen Sachen sind das?",
+      "title_ru": "На уро́ке ру́сского языка́",
+      "context_de": "Nach der Stunde suchen die Kursteilnehmer ihre Sachen zusammen.",
+      "lines": [
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "А́нна, скажи́, пожа́луйста, чья э́то тетра́дь?",
+          "de": "Anna, sag bitte, wessen Heft ist das?",
+          "note_de": "тетра́дь ist feminin → чья."
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Нет, э́то не моя́ тетра́дь. Моя́ в рюкзаке́. Мо́жет быть, э́то её тетра́дь?",
+          "de": "Nein, das ist nicht mein Heft. Meines ist im Rucksack. Vielleicht ist das ihr Heft?",
+          "note_de": "её bleibt unverändert."
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "А чей э́то си́ний слова́рь?",
+          "de": "Und wessen blaues Wörterbuch ist das?",
+          "note_de": "слова́рь ist maskulin → чей!"
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Э́то мой слова́рь! Спаси́бо, что нашёл.",
+          "de": "Das ist mein Wörterbuch! Danke, dass du es gefunden hast.",
+          "note_de": "мой слова́рь (m.), nicht *моя́."
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "Не́ за что! А чьё э́то письмо́ на столе́?",
+          "de": "Keine Ursache! Und wessen Brief liegt da auf dem Tisch?",
+          "note_de": "пи́сьмо ist neutrum → чьё."
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Ка́жется, э́то на́ше расписа́ние, а письмо́ — его́, на́шего преподава́теля.",
+          "de": "Es scheint, das ist unser Stundenplan, und der Brief ist seiner — von unserem Dozenten.",
+          "note_de": "расписа́ние (n.) → на́ше; его́ bleibt unverändert."
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l06_r01",
+    "title_de": "Meine Familie und unsere Wohnung",
+    "title_ru": "Моя́ семья́ и на́ша кварти́ра",
+    "text_ru": "Вот фотогра́фия. Э́то моя́ семья́. Ря́дом со мной мой па́па и моя́ ма́ма. Мой па́па — учи́тель исто́рии, а ма́ма — врач. Сле́ва стои́т мой дя́дя и его́ жена́, моя́ тётя О́льга. Их дом нахо́дится о́коло мо́ря. А спра́ва наш де́душка — он изве́стный писа́тель. У нас све́тлая кварти́ра в це́нтре. Вот на́ше большо́е окно́, там ря́дом мой стол, слова́рь и си́няя тетра́дь. Ка́ждое у́тро па́па пьёт горя́чий ко́фе, а я чита́ю све́жие но́вости. Я о́чень люблю́ своё вре́мя с семьёй!",
+    "translation_de": "Hier ist ein Foto. Das ist meine Familie. Neben mir sind mein Papa und meine Mama. Mein Papa ist Geschichtslehrer, und Mama ist Ärztin. Links stehen mein Onkel und seine Frau, meine Tante Olga. Ihr Haus liegt in der Nähe des Meeres. Und rechts steht unser Opa — er ist ein bekannter Schriftsteller. Wir haben eine helle Wohnung im Zentrum. Hier ist unser großes Fenster, dort daneben sind mein Tisch, das Wörterbuch und das blaue Heft. Jeden Morgen trinkt Papa heißen Kaffee, und ich lese die neuesten Nachrichten. Ich liebe meine Zeit mit der Familie sehr!",
+    "notes_de": "Achte auf die markierten Genus-Fallen im Text: `мой па́па`, `мой дя́дя`, `наш де́душка` (maskuline -а/-я-Nomen!), `мой слова́рь` und `горя́чий ко́фе` (maskulin!) gegenüber `си́няя тетра́дь` (feminin auf `-ь`), `на́ше окно́` und `своё вре́мя` (Neutrum, inklusive `-мя`-Gruppe)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l06_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das korrekte Possessivpronomen.",
+      "sentence_ru": "Э́то ___ па́па. Он рабо́тает в шко́ле.",
+      "sentence_de": "Das ist mein Papa. Er arbeitet in der Schule.",
+      "options": [
+        "мой",
+        "моя́",
+        "моё",
+        "мои́"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Trotz der Endung `-а` bezeichnet `па́па` eine männliche Person und ist daher **maskulin** → **`мой па́па`**."
+    },
+    {
+      "id": "ru_l06_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das passende Possessivpronomen für ein Substantiv auf -ь.",
+      "sentence_ru": "Где ___ тетра́дь? Она́ на столе́.",
+      "sentence_de": "Wo ist dein Heft? Es liegt auf dem Tisch.",
+      "options": [
+        "твой",
+        "твоя́",
+        "твоё",
+        "твои́"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "`тетра́дь` ist **feminin** (erkennbar auch am Pronomen `она́` im zweiten Satz). Deshalb steht **`твоя́ тетра́дь`**."
+    },
+    {
+      "id": "ru_l06_e03",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Wessen Wörterbuch ist das?“",
+      "target_tokens": [
+        "Чей",
+        "э́то",
+        "слова́рь?"
+      ],
+      "distractors": [
+        "Чья",
+        "Чьё",
+        "тетра́дь"
+      ],
+      "translation_ru": "Чей э́то слова́рь?",
+      "voice": "male",
+      "explanation_de": "Substantive auf `-арь` wie `слова́рь` sind **maskulin** → **`чей`**."
+    },
+    {
+      "id": "ru_l06_e04",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Possessivpronomen ihren korrekten Bedeutungen zu.",
+      "pairs": [
+        {
+          "left": "на́ше окно́",
+          "right": "unser Fenster (n.)"
+        },
+        {
+          "left": "мой дя́дя",
+          "right": "mein Onkel (m.)"
+        },
+        {
+          "left": "твоя́ вещь",
+          "right": "deine Sache (f.)"
+        },
+        {
+          "left": "их кварти́ра",
+          "right": "ihre Wohnung (Pl.-Besitzer)"
+        },
+        {
+          "left": "её слова́рь",
+          "right": "ihr Wörterbuch (f.-Besitzer)"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "`её` und `их` bleiben immer unverändert; `мой/твоя́/на́ше` richten sich nach dem Genus des Substantivs."
+    },
+    {
+      "id": "ru_l06_e05",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die korrekte Übersetzung.",
+      "audio_text_ru": "Чьё э́то письмо́ на столе́? — Э́то на́ше письмо́.",
+      "voice": "female",
+      "options": [
+        "Wessen Wörterbuch ist das? — Das ist meines.",
+        "Wessen Brief liegt da auf dem Tisch? — Das ist unser Brief.",
+        "Wo ist unser Heft? — Es liegt neben dem Brief.",
+        "Wessen Zeitung ist das? — Das ist ihre Zeitung."
+      ],
+      "correct_index": 1,
+      "explanation_de": "`письмо́` (*Brief*) ist Neutrum, daher `чьё` (*wessen*) und `на́ше` (*unser*)."
+    },
+    {
+      "id": "ru_l06_e06",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Form für das Neutrum auf -мя.",
+      "sentence_ru": "Э́то ___ свобо́дное вре́мя.",
+      "sentence_de": "Das ist meine freie Zeit.",
+      "options": [
+        "мой",
+        "моя́",
+        "моё",
+        "мои́"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "Alle Substantive auf `-мя` (wie `вре́мя` und `и́мя`) sind **Neutrum** → **`моё вре́мя`**."
+    },
+    {
+      "id": "ru_l06_e07",
+      "type": "minimal_pair",
+      "prompt_de": "Höre genau hin: Welche Genusform von «наш» wird gesprochen?",
+      "audio_text_ru": "на́ше",
+      "voice": "female",
+      "phonetic_focus_de": "Feminin -а vs. Neutrum -е: на́ша / на́ше",
+      "options": [
+        {
+          "ru": "на́ша",
+          "plain": "наша",
+          "german": "unsere (f.)"
+        },
+        {
+          "ru": "на́ше",
+          "plain": "наше",
+          "german": "unser (n.)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Die unbetonte Endung **`-е`** klingt heller und höher als das dunklere unbetonte `-а` in `на́ша`."
+    },
+    {
+      "id": "ru_l06_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Unser Kaffee ist schon fertig.“",
+      "target_tokens": [
+        "Наш",
+        "ко́фе",
+        "уже́",
+        "гото́в."
+      ],
+      "distractors": [
+        "На́ше",
+        "На́ша",
+        "гото́во"
+      ],
+      "translation_ru": "Наш ко́фе уже́ гото́в.",
+      "voice": "male",
+      "explanation_de": "`ко́фе` ist klassisch **maskulin** → `наш ко́фе` und die maskuline Kurzform `гото́в`."
+    },
+    {
+      "id": "ru_l06_e09",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den Satz und beantworte die Frage.",
+      "passage_ru": "В аудито́рии на столе́ лежа́т: си́ний слова́рь, бе́лая тетра́дь, ста́рый календа́рь и кра́сный чемода́н. Все э́ти ве́щи принадлежа́т на́шему де́душке.",
+      "question_de": "Welches der genannten Substantive ist feminin?",
+      "options": [
+        "слова́рь",
+        "тетра́дь",
+        "календа́рь",
+        "де́душка"
+      ],
+      "correct_index": 1,
+      "explanation_de": "`тетра́дь` ist feminin (erkennbar auch an `бе́лая`). `слова́рь`, `календа́рь` (beide auf `-арь`) und `де́душка` (männliche Person) sind alle maskulin."
+    },
+    {
+      "id": "ru_l06_e10",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre das Wort und ordne es der passenden kyrillischen Schreibung zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "пло́щадь",
+          "audio_ru": "пло́щадь"
+        },
+        {
+          "left": "Audio 2",
+          "right": "дождь",
+          "audio_ru": "дождь"
+        },
+        {
+          "left": "Audio 3",
+          "right": "семья́",
+          "audio_ru": "семья́"
+        },
+        {
+          "left": "Audio 4",
+          "right": "музе́й",
+          "audio_ru": "музе́й"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Achte auf die Betonung und den weichen Auslaut bei `пло́щадь` (f.) und `дождь` (m.)."
+    },
+    {
+      "id": "ru_l06_e11",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte unveränderliche Possessivform.",
+      "sentence_ru": "Э́то А́нна. А вот ___ брат и ___ роди́тели.",
+      "sentence_de": "Das ist Anna. Und hier sind ihr Bruder und ihre Eltern.",
+      "options": [
+        "его́ … его́",
+        "её … её",
+        "её … их",
+        "она́ … её"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Die Besitzerin ist Anna (Sg. f.). Das Possessivpronomen **`её`** bleibt sowohl vor `брат` (m.) als auch vor `роди́тели` (Pl.) unverändert."
+    },
+    {
+      "id": "ru_l06_e12",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Das ist unsere neue Nachricht!“",
+      "target_tokens": [
+        "Э́то",
+        "на́ша",
+        "но́вая",
+        "но́вость!"
+      ],
+      "distractors": [
+        "наш",
+        "но́вый",
+        "на́ше"
+      ],
+      "translation_ru": "Э́то на́ша но́вая но́вость!",
+      "voice": "female",
+      "explanation_de": "Alle Substantive auf **`-ость`** sind feminin (`но́вость`) → `на́ша но́вая но́вость`."
+    },
+    {
+      "id": "ru_l06_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Fragewort hörst du?",
+      "audio_text_ru": "чья",
+      "voice": "male",
+      "phonetic_focus_de": "Feminin чья vs. Neutrum чьё",
+      "options": [
+        {
+          "ru": "чья",
+          "plain": "чья",
+          "german": "wessen (f.)"
+        },
+        {
+          "ru": "чьё",
+          "plain": "чьё",
+          "german": "wessen (n.)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "`чья` endet auf ein offenes betontes **`я`** [ja], `чьё` dagegen auf ein gerundetes **`ё`** [jo]."
+    },
+    {
+      "id": "ru_l06_e14",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den Ausdruck und wähle die korrekte Schreibung.",
+      "audio_text_ru": "Его́ ста́рый музе́й нахо́дится ря́дом.",
+      "voice": "male",
+      "options": [
+        "Ево́ ста́рый музе́й нахо́дится ря́дом.",
+        "Его́ ста́рый музе́й нахо́дится ря́дом.",
+        "Её ста́рый музе́й нахо́дится ря́дом.",
+        "Его́ ста́рая музе́й нахо́дится ря́дом."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Das Possessivpronomen wird **`его́`** geschrieben (obwohl [jewó] gesprochen!), und `музе́й` ist maskulin (`ста́рый`)."
+    },
+    {
+      "id": "ru_l06_e15",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den kurzen Text und beantworte die Frage.",
+      "passage_ru": "Наш учи́тель и на́ша тётя живу́т в одно́м до́ме. У учи́теля есть больша́я кни́га и ста́рый рубль из колле́кции, а у тёти — краси́вая дверь и све́тлая кварти́ра с ви́дом на мо́ре.",
+      "question_de": "Welches Substantiv aus dem Text ist Neutrum?",
+      "options": [
+        "дверь",
+        "рубль",
+        "мо́ре",
+        "тётя"
+      ],
+      "correct_index": 2,
+      "explanation_de": "`мо́ре` endet auf `-е` und ist **Neutrum** (`оно́`). `дверь` und `тётя` sind feminin, `рубль` ist maskulin."
+    }
+  ]
+}

@@ -1,0 +1,1380 @@
+{
+  "id": 12,
+  "module_id": 3,
+  "language_code": "ru",
+  "title_de": "Besitz (у меня́ есть) & Verneinung (нет + Genitiv)",
+  "title_ru": "У меня́ есть и нет + роди́тельный паде́ж",
+  "subtitle_de": "Über Eigentum, Zeit, Kontakte und das Fehlen von Dingen oder Personen sprechen",
+  "level": "A1",
+  "estimated_minutes": 30,
+  "xp_reward": 140,
+  "summary_de": "Anders als das Deutsche verwendet das Russische für alltäglichen Besitz kaum ein Verb wie «haben», sondern die räumliche Formel «у + Genitiv + есть» (wörtlich: „bei mir ist …“). Wird das Vorhandensein oder der Besitz verneint, tritt «нет» an die Stelle von «есть», und das fehlende Nomen bzw. Pronomen steht zwingend im Genitiv. In dieser Lektion lernen Sie alle Personalpronomen im Genitiv, die regulären Endungen des Genitiv Singular einschließlich der 7-Buchstaben-Regel sowie unentbehrliche Verneinungsausdrücke wie «нет вре́мени», «никого́ нет» und «меня́ нет до́ма».",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Besitz ausdrücken: у + Genitiv + есть",
+      "body_md": "Um auszudrücken, dass jemand etwas besitzt, verwendet das Russische die Konstruktion **у + Besitzer (Genitiv) + есть + Sache (Nominativ)**. Das Wort **есть** bedeutet wörtlich „ist/existiert“ und bleibt für Singular und Plural unverändert. Bei den Pronomen der 3. Person wird nach der Präposition **у** ein euphonisches **н-** vorangestellt (**него́, неё, них**).\n\n| Deutsch | Nominativ | Nach **у** (Genitiv) | Beispiel |\n| :--- | :--- | :--- | :--- |\n| ich habe | я | **у меня́** | У меня́ есть ноутбу́к. |\n| du hast | ты | **у тебя́** | У тебя́ есть заря́дка? |\n| er / es hat | он / оно́ | **у него́** | У него́ есть велосипе́д. |\n| sie hat | она́ | **у неё** | У неё есть ко́шка. |\n| wir haben | мы | **у нас** | У нас есть вопро́с. |\n| ihr / Sie haben | вы | **у вас** | У вас есть биле́т? |\n| sie (Pl.) haben | они́ | **у них** | У них есть маши́на. |\n\nWann entfällt **есть**? Wenn die *Existenz* des Gegenstands nicht mehr neu ist, sondern nur eine **Eigenschaft** oder **Menge** beschrieben wird (z. B. Augenfarbe, Charakter, akute Zustände), lässt man **есть** meist weg: *У неё голубы́е глаза́.* (Sie hat blaue Augen.) · *У меня́ сего́дня ва́жная встре́ча.* (Ich habe heute ein wichtiges Treffen.)",
+      "examples": [
+        {
+          "ru": "У меня́ есть но́вый смартфо́н и хоро́шие нау́шники.",
+          "de": "Ich habe ein neues Smartphone und gute Kopfhörer.",
+          "note_de": "есть betont das Vorhandensein; beide Objekte im Nominativ",
+          "voice": "female"
+        },
+        {
+          "ru": "У него́ есть ключ от кварти́ры, а у неё — нет.",
+          "de": "Er hat den Wohnungsschlüssel, und sie nicht.",
+          "note_de": "euphonisches н- in него́ und неё nach Präposition у",
+          "voice": "male"
+        },
+        {
+          "ru": "У нас сего́дня хоро́шая пого́да.",
+          "de": "Wir haben heute gutes Wetter.",
+          "note_de": "Eigenschaft/Zustand → ohne есть",
+          "voice": "female"
+        },
+        {
+          "ru": "У вас есть вопро́сы?",
+          "de": "Haben Sie Fragen?",
+          "note_de": "Standardfrage im Unterricht und Gespräch",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Verneinung mit нет + Genitiv Singular",
+      "body_md": "Das Gegenteil von **есть** lautet im Präsens **нет** („es gibt nicht / kein“). Nach **нет** steht das verneinte Substantiv — egal ob Person oder Sache — **immer im Genitiv**! Im Deutschen entspricht das meist „kein/keine/keinen“.\n\n| Genus | Nominativ Sg. | Genitiv Sg. | Endung | Beispiel mit **нет** |\n| :--- | :--- | :--- | :--- | :--- |\n| maskulin (hart) | телефо́н | телефо́н**а** | **-а** | У меня́ нет телефо́н**а**. |\n| maskulin (weich / -ь / -й) | ключ / музе́й | ключ**а́** / музе́**я** | **-а / -я** | У него́ нет ключ**а́**. |\n| neutral (hart / weich) | ме́сто / мо́ре | ме́ст**а** / мо́р**я** | **-а / -я** | Здесь нет ме́ст**а**. |\n| neutral auf -мя | вре́мя | вре́мен**и** | **-ени** | У меня́ нет вре́мен**и**. |\n| feminin (hart) | маши́на | маши́н**ы** | **-ы** | У нас нет маши́н**ы**. |\n| feminin (weich / -ь) | неде́ля / тетра́дь | неде́л**и** / тетра́д**и** | **-и** | У тебя́ нет тетра́д**и**. |\n| feminin nach **г, к, х, ж, ч, ш, щ** | су́мка / ру́чка | су́мк**и** / ру́чк**и** | **-и** (7-Buchstaben-Regel!) | У неё нет ру́чк**и**. |\n\nBeachten Sie außerdem den **flüchtigen Vokal** bei einzelnen maskulinen Nomen: **па́спорт → па́спорта**, aber **кошелёк → кошелька́** (das **ё** fällt weg!) und **зонт → зонта́**.",
+      "examples": [
+        {
+          "ru": "Извини́те, у меня́ сейча́с нет вре́мени.",
+          "de": "Entschuldigen Sie, ich habe jetzt keine Zeit.",
+          "note_de": "вре́мя gehört zur -мя-Gruppe → Gen. Sg. вре́мени",
+          "voice": "male"
+        },
+        {
+          "ru": "У неё нет су́мки и нет зонта́.",
+          "de": "Sie hat keine Tasche und keinen Schirm.",
+          "note_de": "су́мка → су́мки (7-Buchstaben-Regel: к + и)",
+          "voice": "female"
+        },
+        {
+          "ru": "В э́той ко́мнате нет телеви́зора.",
+          "de": "In diesem Zimmer gibt es keinen Fernseher.",
+          "note_de": "unpersönliche Existenzverneinung ohne у меня́",
+          "voice": "male"
+        },
+        {
+          "ru": "У тебя́ есть ру́чка? — Нет, у меня́ нет ру́чки.",
+          "de": "Hast du einen Stift? — Nein, ich habe keinen Stift.",
+          "note_de": "Wechsel Nominativ (ру́чка) → Genitiv (ру́чки)",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Abwesenheit von Personen & feste Ausdrücke mit нет",
+      "body_md": "Mit **нет + Genitiv** drückt man auch aus, dass **jemand nicht da ist**. Das Deutsche benutzt hier das Subjekt im Nominativ („Anna ist nicht zu Hause“), das Russische jedoch den **Genitiv**!\n\n| Deutsch | Russisch | Hinweis |\n| :--- | :--- | :--- |\n| Ich bin nicht zu Hause. | **Меня́** нет до́ма. | Pronomen im Genitiv! |\n| Anna ist nicht da. | **А́нны** нет. | Name im Genitiv! |\n| Niemand ist da. | **Никого́** нет. | verneintes Pronomen кто → никого́ |\n| Es gibt nichts. / Ich habe nichts. | **Ничего́** нет. | что → ничего́ (Aussprache: *nitschewó*) |\n| Kein Problem! | Нет **пробле́м**. | Genitiv Plural |\n| Ich habe kein Geld. | У меня́ нет **де́нег**. | де́ньги → Gen. Pl. де́нег |\n| Es hat keinen Sinn. | Нет **смы́сла**. | abstrakter Genitiv Singular |\n\nDie Verneinungswörter **никого́** (niemand) und **ничего́** (nichts) bilden eine obligatorische doppelte Verneinung zusammen mit **нет**: Man sagt niemals *никого́ есть*, sondern immer **никого́ нет**.",
+      "examples": [
+        {
+          "ru": "Сего́дня до́ма никого́ нет.",
+          "de": "Heute ist niemand zu Hause.",
+          "note_de": "doppelte Verneinung: никого́ + нет",
+          "voice": "female"
+        },
+        {
+          "ru": "Анто́на сейча́с нет в о́фисе, он на встре́че.",
+          "de": "Anton ist gerade nicht im Büro, er ist in einer Besprechung.",
+          "note_de": "abwesende Person zwingend im Genitiv: Анто́на нет",
+          "voice": "male"
+        },
+        {
+          "ru": "В холоди́льнике ничего́ нет, на́до идти́ в магази́н.",
+          "de": "Im Kühlschrank ist nichts, wir müssen in den Laden gehen.",
+          "note_de": "что → ничего́ (gesprochen: [nitschewó])",
+          "voice": "female"
+        },
+        {
+          "ru": "Ты опозда́л? — Ничего́, нет пробле́м!",
+          "de": "Hast du dich verspätet? — Macht nichts, kein Problem!",
+          "note_de": "sehr häufige beruhigende Alltagsreaktion",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Das n-Gesetz nach Präpositionen",
+      "body_md": "Nach einfachen Präpositionen wie **у** erhalten die Pronomen der 3. Person ein verbindendes **н-**: он → **у него́**, она́ → **у неё**, они́ → **у них**. Aber Achtung: Bei possessiven Bedeutungen (*bei seinem Bruder*) entfällt das н-: **у его́ бра́та**!"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Die 7-Buchstaben-Regel im Genitiv Singular",
+      "body_md": "Nach den Konsonanten **г, к, х, ж, ч, ш, щ** darf im Russischen niemals ein **ы** stehen! Feminina wie *кни́га, ру́чка, су́мка, ко́шка* bilden ihren Genitiv Singular daher mit **-и**: *нет кни́г**и**, нет ру́чк**и**, нет су́мк**и**, нет ко́шк**и***."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Denken Sie räumlich: „Bei mir ist …“",
+      "body_md": "Übersetzen Sie **у меня́ есть** innerlich als *„bei mir existiert …“* und **у меня́ нет** als *„bei mir fehlt es an …“*. So wird sofort klar, warum das deutsche Akkusativobjekt (*einen Schlüssel*) im Russischen bei Bejahung im **Nominativ** (*ключ*) und bei Verneinung im **Genitiv** (*ключа́*) steht."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Das magische Wort «ничего́»",
+      "body_md": "Das Genitiv-Pronomen **ничего́** (*nichts*, gesprochen *nitschewó*) ist im russischen Alltag ein echtes Schweizer Taschenmesser: Es bedeutet je nach Tonfall *„Macht nichts!“*, *„Schon gut“*, *„Ganz ordentlich / es geht“* (auf *Как дела́?*) oder *„Nichts Besonderes“*."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Besitz, das Verb «име́ть» und die Pragmatik von «у меня́ есть»",
+    "body_md": "Obwohl es im Russischen das Verb **име́ть** („besitzen, haben“) gibt, klingt es in normalen Alltagssätzen wie *«Я име́ю маши́ну»* für Muttersprachler steif oder wie eine schlechte Übersetzung aus dem Deutschen bzw. Englischen. Im natürlichen Russisch wird **име́ть** fast ausschließlich in abstrakten oder formellen Wendungen verwendet, etwa *име́ть пра́во* (das Recht haben), *име́ть значе́ние* (Bedeutung haben) oder *име́ть в виду́* (meinen, im Sinn haben). Wenn ein russischsprachiger Gastgeber fragt *«У тебя́ всё есть?»*, ist das zudem nicht bloß eine sachliche Bestandsaufnahme, sondern eine herzliche Geste der Fürsorge."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l12_v01",
+      "word": "телефо́н",
+      "plain": "телефон",
+      "transliteration": "telefon",
+      "german": "Telefon, Handy",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "телефо́на",
+        "nominative_pl": "телефо́ны",
+        "animate": false
+      },
+      "example_ru": "У меня́ нет твоего́ но́мера телефо́на.",
+      "example_de": "Ich habe deine Telefonnummer nicht.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v02",
+      "word": "смартфо́н",
+      "plain": "смартфон",
+      "transliteration": "smartfon",
+      "german": "Smartphone",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "смартфо́на",
+        "nominative_pl": "смартфо́ны",
+        "animate": false
+      },
+      "example_ru": "У неё ста́рый смартфо́н, но хоро́шая ка́мера.",
+      "example_de": "Sie hat ein altes Smartphone, aber eine gute Kamera.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v03",
+      "word": "ноутбу́к",
+      "plain": "ноутбук",
+      "transliteration": "noutbuk",
+      "german": "Laptop, Notebook",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ноутбу́ка",
+        "nominative_pl": "ноутбу́ки",
+        "animate": false
+      },
+      "example_ru": "Без ноутбу́ка я не могу́ рабо́тать из до́ма.",
+      "example_de": "Ohne Laptop kann ich nicht von zu Hause arbeiten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v04",
+      "word": "заря́дка",
+      "plain": "зарядка",
+      "transliteration": "zaryadka",
+      "german": "Ladegerät (umgangsspr.), Aufladung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "заря́дки",
+        "nominative_pl": "заря́дки",
+        "animate": false
+      },
+      "example_ru": "У тебя́ есть заря́дка для телефо́на?",
+      "example_de": "Hast du ein Ladegerät fürs Handy?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v05",
+      "word": "нау́шники",
+      "plain": "наушники",
+      "transliteration": "naushniki",
+      "german": "Kopfhörer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "-",
+        "nominative_pl": "нау́шники",
+        "animate": false,
+        "notes": "meist Plural; Gen. Pl. нау́шников"
+      },
+      "example_ru": "У меня́ в су́мке всегда́ есть нау́шники.",
+      "example_de": "Ich habe in meiner Tasche immer Kopfhörer.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v06",
+      "word": "па́роль",
+      "plain": "пароль",
+      "transliteration": "parol'",
+      "german": "Passwort",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "паро́ля",
+        "nominative_pl": "паро́ли",
+        "animate": false
+      },
+      "example_ru": "У вас есть паро́ль от вайфа́я?",
+      "example_de": "Haben Sie das WLAN-Passwort?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v07",
+      "word": "ключ",
+      "plain": "ключ",
+      "transliteration": "klyuch",
+      "german": "Schlüssel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ключа́",
+        "nominative_pl": "ключи́",
+        "animate": false
+      },
+      "example_ru": "Где ключ? У меня́ его́ нет!",
+      "example_de": "Wo ist der Schlüssel? Ich habe ihn nicht!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v08",
+      "word": "кошелёк",
+      "plain": "кошелёк",
+      "transliteration": "koshelyok",
+      "german": "Portemonnaie, Geldbeutel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "кошелька́",
+        "nominative_pl": "кошельки́",
+        "animate": false,
+        "notes": "flüchtiges -ё-"
+      },
+      "example_ru": "У него́ в карма́не нет кошелька́.",
+      "example_de": "Er hat keinen Geldbeutel in der Tasche.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v09",
+      "word": "па́спорт",
+      "plain": "паспорт",
+      "transliteration": "pasport",
+      "german": "Reisepass, Ausweis",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "па́спорта",
+        "nominative_pl": "паспорта́",
+        "animate": false
+      },
+      "example_ru": "У меня́ сего́дня с собо́й нет па́спорта.",
+      "example_de": "Ich habe heute meinen Ausweis nicht dabei.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v10",
+      "word": "биле́т",
+      "plain": "билет",
+      "transliteration": "bilet",
+      "german": "Fahrschein, Ticket, Eintrittskarte",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "биле́та",
+        "nominative_pl": "биле́ты",
+        "animate": false
+      },
+      "example_ru": "У нас ещё нет биле́та на по́езд.",
+      "example_de": "Wir haben noch kein Zugticket.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v11",
+      "word": "ка́рта",
+      "plain": "карта",
+      "transliteration": "karta",
+      "german": "Bankkarte; Landkarte",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ка́рты",
+        "nominative_pl": "ка́рты",
+        "animate": false
+      },
+      "example_ru": "У тебя́ есть ба́нковская ка́рта?",
+      "example_de": "Hast du eine Bankkarte?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v12",
+      "word": "су́мка",
+      "plain": "сумка",
+      "transliteration": "sumka",
+      "german": "Tasche, Handtasche",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "су́мки",
+        "nominative_pl": "су́мки",
+        "animate": false
+      },
+      "example_ru": "В маши́не нет мое́й су́мки.",
+      "example_de": "Meine Tasche ist nicht im Auto.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v13",
+      "word": "рюкза́к",
+      "plain": "рюкзак",
+      "transliteration": "ryukzak",
+      "german": "Rucksack",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "рюкзака́",
+        "nominative_pl": "рюкзаки́",
+        "animate": false
+      },
+      "example_ru": "У студе́нта есть чёрный рюкза́к.",
+      "example_de": "Der Student hat einen schwarzen Rucksack.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v14",
+      "word": "зонт",
+      "plain": "зонт",
+      "transliteration": "zont",
+      "german": "Regenschirm",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "зонта́",
+        "nominative_pl": "зонты́",
+        "animate": false
+      },
+      "example_ru": "Идёт дождь, а у меня́ нет зонта́.",
+      "example_de": "Es regnet, und ich habe keinen Schirm.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v15",
+      "word": "очки́",
+      "plain": "очки",
+      "transliteration": "ochki",
+      "german": "Brille",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "-",
+        "nominative_pl": "очки́",
+        "animate": false,
+        "notes": "Pluralwort; Gen. Pl. очко́в"
+      },
+      "example_ru": "У де́душки есть очки́ для чте́ния.",
+      "example_de": "Opa hat eine Lesebrille.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v16",
+      "word": "часы́",
+      "plain": "часы",
+      "transliteration": "chasy",
+      "german": "Uhr (Armband-/Wanduhr)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "-",
+        "nominative_pl": "часы́",
+        "animate": false,
+        "notes": "Pluralwort; Gen. Pl. часо́в"
+      },
+      "example_ru": "У него́ на руке́ нет часо́в.",
+      "example_de": "Er trägt keine Uhr am Handgelenk.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v17",
+      "word": "велосипе́д",
+      "plain": "велосипед",
+      "transliteration": "velosiped",
+      "german": "Fahrrad",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "велосипе́да",
+        "nominative_pl": "велосипе́ды",
+        "animate": false
+      },
+      "example_ru": "У мое́й сестры́ есть велосипе́д.",
+      "example_de": "Meine Schwester hat ein Fahrrad.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v18",
+      "word": "маши́на",
+      "plain": "машина",
+      "transliteration": "mashina",
+      "german": "Auto",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "маши́ны",
+        "nominative_pl": "маши́ны",
+        "animate": false
+      },
+      "example_ru": "У нас нет маши́ны, мы е́здим на метро́.",
+      "example_de": "Wir haben kein Auto, wir fahren mit der Metro.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v19",
+      "word": "кварти́ра",
+      "plain": "квартира",
+      "transliteration": "kvartira",
+      "german": "Wohnung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "кварти́ры",
+        "nominative_pl": "кварти́ры",
+        "animate": false
+      },
+      "example_ru": "У них есть све́тлая кварти́ра в це́нтре.",
+      "example_de": "Sie haben eine helle Wohnung im Zentrum.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v20",
+      "word": "телеви́зор",
+      "plain": "телевизор",
+      "transliteration": "televizor",
+      "german": "Fernseher",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "телеви́зора",
+        "nominative_pl": "телеви́зоры",
+        "animate": false
+      },
+      "example_ru": "У нас до́ма нет телеви́зора.",
+      "example_de": "Wir haben zu Hause keinen Fernseher.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v21",
+      "word": "планше́т",
+      "plain": "планшет",
+      "transliteration": "planshet",
+      "german": "Tablet",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "планше́та",
+        "nominative_pl": "планше́ты",
+        "animate": false
+      },
+      "example_ru": "У тебя́ есть планше́т для доро́ги?",
+      "example_de": "Hast du ein Tablet für unterwegs?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v22",
+      "word": "ка́бель",
+      "plain": "кабель",
+      "transliteration": "kabel'",
+      "german": "Kabel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ка́беля",
+        "nominative_pl": "ка́бели",
+        "animate": false
+      },
+      "example_ru": "У тебя́ нет дли́нного ка́беля?",
+      "example_de": "Hast du kein langes Kabel?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v23",
+      "word": "розе́тка",
+      "plain": "розетка",
+      "transliteration": "rozetka",
+      "german": "Steckdose",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "розе́тки",
+        "nominative_pl": "розе́тки",
+        "animate": false
+      },
+      "example_ru": "О́коло стола́ нет розе́тки.",
+      "example_de": "Neben dem Tisch gibt es keine Steckdose.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v24",
+      "word": "интерне́т",
+      "plain": "интернет",
+      "transliteration": "internet",
+      "german": "Internet",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "интерне́та",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "В метро́ ча́сто нет интерне́та.",
+      "example_de": "In der Metro gibt es oft kein Internet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v25",
+      "word": "вре́мя",
+      "plain": "время",
+      "transliteration": "vremya",
+      "german": "Zeit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "вре́мени",
+        "nominative_pl": "времена́",
+        "animate": false,
+        "notes": "unregelmäßiges Neutrum auf -мя"
+      },
+      "example_ru": "Извини́, сего́дня у меня́ нет вре́мени.",
+      "example_de": "Entschuldige, heute habe ich keine Zeit.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v26",
+      "word": "ме́сто",
+      "plain": "место",
+      "transliteration": "mesto",
+      "german": "Platz, Ort, Sitzplatz",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "ме́ста",
+        "nominative_pl": "места́",
+        "animate": false
+      },
+      "example_ru": "В кафе́ сейча́с нет свобо́дного ме́ста.",
+      "example_de": "Im Café gibt es gerade keinen freien Platz.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v27",
+      "word": "смысл",
+      "plain": "смысл",
+      "transliteration": "smysl",
+      "german": "Sinn, Bedeutung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "смы́сла",
+        "nominative_pl": "смы́слы",
+        "animate": false
+      },
+      "example_ru": "Спо́рить сейча́с нет смы́сла.",
+      "example_de": "Es hat keinen Sinn, jetzt zu streiten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v28",
+      "word": "си́ла",
+      "plain": "сила",
+      "transliteration": "sila",
+      "german": "Kraft, Energie",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "си́лы",
+        "nominative_pl": "си́лы",
+        "animate": false
+      },
+      "example_ru": "По́сле рабо́ты у меня́ совсе́м нет сил.",
+      "example_de": "Nach der Arbeit habe ich überhaupt keine Kraft mehr.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v29",
+      "word": "иде́я",
+      "plain": "идея",
+      "transliteration": "ideya",
+      "german": "Idee",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "иде́и",
+        "nominative_pl": "иде́и",
+        "animate": false
+      },
+      "example_ru": "У меня́ есть отли́чная иде́я на вы́ходные!",
+      "example_de": "Ich habe eine ausgezeichnete Idee fürs Wochenende!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v30",
+      "word": "вопро́с",
+      "plain": "вопрос",
+      "transliteration": "vopros",
+      "german": "Frage",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "вопро́са",
+        "nominative_pl": "вопро́сы",
+        "animate": false
+      },
+      "example_ru": "У тебя́ нет вопро́са по э́той те́ме?",
+      "example_de": "Hast du keine Frage zu diesem Thema?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v31",
+      "word": "ру́чка",
+      "plain": "ручка",
+      "transliteration": "ruchka",
+      "german": "Kugelschreiber, Stift",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ру́чки",
+        "nominative_pl": "ру́чки",
+        "animate": false
+      },
+      "example_ru": "У меня́ нет си́ней ру́чки, есть то́лько чёрная.",
+      "example_de": "Ich habe keinen blauen Stift, nur einen schwarzen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v32",
+      "word": "докуме́нт",
+      "plain": "документ",
+      "transliteration": "dokument",
+      "german": "Dokument, Unterlage",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "докуме́нта",
+        "nominative_pl": "докуме́нты",
+        "animate": false
+      },
+      "example_ru": "Где э́тот докуме́нт? Его́ нет на столе́.",
+      "example_de": "Wo ist dieses Dokument? Es ist nicht auf dem Tisch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v33",
+      "word": "никто́",
+      "plain": "никто",
+      "transliteration": "nikto",
+      "german": "niemand",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "Genitiv/Akkusativ: никого́ (immer mit не/нет)"
+      },
+      "example_ru": "Я звони́л, но никого́ нет до́ма.",
+      "example_de": "Ich habe angerufen, aber niemand ist zu Hause.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v34",
+      "word": "ничто́",
+      "plain": "ничто",
+      "transliteration": "nichto",
+      "german": "nichts",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "Genitiv: ничего́ (Alltagsform: *nitschewó*)"
+      },
+      "example_ru": "Не волну́йся, в су́мке ничего́ нет.",
+      "example_de": "Mach dir keine Sorgen, in der Tasche ist nichts.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v35",
+      "word": "име́ть",
+      "plain": "иметь",
+      "transliteration": "imet'",
+      "german": "haben, besitzen (gehoben/abstrakt)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "-",
+        "conjugation": "I",
+        "form_1sg": "име́ю",
+        "form_3pl": "име́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Э́то пра́вило име́ет большо́е значе́ние.",
+      "example_de": "Diese Regel hat große Bedeutung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v36",
+      "word": "иска́ть",
+      "plain": "искать",
+      "transliteration": "iskat'",
+      "german": "suchen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поиска́ть",
+        "conjugation": "I",
+        "form_1sg": "ищу́",
+        "form_3pl": "и́щут",
+        "case_government": "кого́? что? (Akk.)"
+      },
+      "example_ru": "Я ищу́ заря́дку, её нигде́ нет.",
+      "example_de": "Ich suche das Ladegerät, es ist nirgends.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v37",
+      "word": "теря́ть",
+      "plain": "терять",
+      "transliteration": "teryat'",
+      "german": "verlieren",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "потеря́ть",
+        "conjugation": "I",
+        "form_1sg": "теря́ю",
+        "form_3pl": "теря́ют",
+        "case_government": "кого́? что? (Akk.)"
+      },
+      "example_ru": "Я ча́сто теря́ю ключи́ и перча́тки.",
+      "example_de": "Ich verliere oft Schlüssel und Handschuhe.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v38",
+      "word": "находи́ть",
+      "plain": "находить",
+      "transliteration": "nakhodit'",
+      "german": "finden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "найти́",
+        "conjugation": "II",
+        "form_1sg": "нахожу́",
+        "form_3pl": "нахо́дят",
+        "case_government": "кого́? что? (Akk.)"
+      },
+      "example_ru": "Я никогда́ не нахожу́ ру́чку в рюкзаке́.",
+      "example_de": "Ich finde im Rucksack nie einen Stift.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v39",
+      "word": "с собо́й",
+      "plain": "с собой",
+      "transliteration": "s soboy",
+      "german": "bei sich, dabei",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "reflexive Verbindung mit Instrumental"
+      },
+      "example_ru": "У тебя́ есть с собо́й па́спорт?",
+      "example_de": "Hast du deinen Ausweis dabei?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v40",
+      "word": "нигде́",
+      "plain": "нигде",
+      "transliteration": "nigde",
+      "german": "nirgends, nirgendwo",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "verlangt doppelte Verneinung (нет / не)"
+      },
+      "example_ru": "Свобо́дной розе́тки нигде́ нет.",
+      "example_de": "Eine freie Steckdose gibt es nirgends.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v41",
+      "word": "ми́ска",
+      "plain": "миска",
+      "transliteration": "miska",
+      "german": "Schüssel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ми́ски",
+        "nominative_pl": "ми́ски",
+        "animate": false
+      },
+      "example_ru": "У меня́ нет большо́й ми́ски для сала́та.",
+      "example_de": "Ich habe keine große Schüssel für den Salat.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v42",
+      "word": "доска́",
+      "plain": "доска",
+      "transliteration": "doska",
+      "german": "Brett, Schneidebrett, Tafel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "доски́",
+        "nominative_pl": "до́ски",
+        "animate": false,
+        "notes": "Akzentwechsel im Plural"
+      },
+      "example_ru": "На ку́хне есть деревя́нная доска́?",
+      "example_de": "Gibt es in der Küche ein Holzbrett?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v43",
+      "word": "кры́шка",
+      "plain": "крышка",
+      "transliteration": "kryshka",
+      "german": "Deckel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "кры́шки",
+        "nominative_pl": "кры́шки",
+        "animate": false
+      },
+      "example_ru": "Я не могу́ найти́ кры́шку от кастрю́ли.",
+      "example_de": "Ich kann den Deckel vom Topf nicht finden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v44",
+      "word": "блю́дце",
+      "plain": "блюдце",
+      "transliteration": "blyudce",
+      "german": "Untertasse",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "блю́дца",
+        "nominative_pl": "блю́дца",
+        "animate": false
+      },
+      "example_ru": "У нас есть ча́шки, но нет блю́дец.",
+      "example_de": "Wir haben Tassen, aber keine Untertassen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v45",
+      "word": "тёрка",
+      "plain": "тёрка",
+      "transliteration": "tyorka",
+      "german": "Reibe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "тёрки",
+        "nominative_pl": "тёрки",
+        "animate": false,
+        "notes": "ohne Akzent auf ё"
+      },
+      "example_ru": "У тебя́ есть тёрка для сы́ра?",
+      "example_de": "Hast du eine Käsereibe?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v46",
+      "word": "плато́к",
+      "plain": "платок",
+      "transliteration": "platok",
+      "german": "Tuch, Taschentuch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "платка́",
+        "nominative_pl": "платки́",
+        "animate": false,
+        "notes": "flüchtiges о in allen obliquen Formen"
+      },
+      "example_ru": "У меня́ с собо́й нет бума́жного платка́.",
+      "example_de": "Ich habe kein Papiertaschentuch dabei.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l12_v47",
+      "word": "кольцо́",
+      "plain": "кольцо",
+      "transliteration": "kol'co",
+      "german": "Ring",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "кольца́",
+        "nominative_pl": "ко́льца",
+        "animate": false,
+        "notes": "Akzentwechsel im Plural"
+      },
+      "example_ru": "У сестры́ есть краси́вое сере́бряное кольцо́.",
+      "example_de": "Die Schwester hat einen schönen silbernen Ring.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l12_v48",
+      "word": "свобо́дный",
+      "plain": "свободный",
+      "transliteration": "svobodnyy",
+      "german": "frei",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "m. свобо́дный, f. свобо́дная, n. свобо́дное, pl. свобо́дные; Kurzform: свобо́ден, свобо́дна"
+      },
+      "example_ru": "У меня́ нет свобо́дного вре́мени сего́дня ве́чером.",
+      "example_de": "Ich habe heute Abend keine freie Zeit.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l12_d01",
+      "title_de": "Im Büro vor der Besprechung",
+      "title_ru": "В о́фисе пе́ред встре́чей",
+      "context_de": "Marina bereitet sich auf ein Online-Meeting vor und merkt, dass ihr ein paar Dinge fehlen. Ihr Kollege Dmitri hilft aus.",
+      "lines": [
+        {
+          "speaker": "Мари́на",
+          "voice": "female",
+          "ru": "Ди́ма, у тебя́ есть заря́дка для ноутбу́ка?",
+          "de": "Dima, hast du ein Ladegerät für den Laptop?",
+          "note_de": "у тебя́ есть + Nom. (заря́дка)"
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "К сожале́нию, нет. У меня́ сего́дня нет ноутбу́ка и нет заря́дки.",
+          "de": "Leider nicht. Ich habe heute keinen Laptop und kein Ladegerät.",
+          "note_de": "Verneinung → Gen. Sg.: ноутбу́ка, заря́дки"
+        },
+        {
+          "speaker": "Мари́на",
+          "voice": "female",
+          "ru": "А у О́ли? Её сейча́с нет в о́фисе?",
+          "de": "Und Olja? Sie ist jetzt nicht im Büro?",
+          "note_de": "abwesende Person im Gen.: её нет"
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "Да, её нет. Но у меня́ есть ка́бель и свобо́дный планше́т.",
+          "de": "Ja, sie ist nicht da. Aber ich habe ein Kabel und ein freies Tablet.",
+          "note_de": "Bejahung → Nom.: ка́бель, планше́т"
+        },
+        {
+          "speaker": "Мари́на",
+          "voice": "female",
+          "ru": "Отли́чно! А у нас здесь есть вайфа́й? У меня́ нет паро́ля.",
+          "de": "Großartig! Und haben wir hier WLAN? Ich habe das Passwort nicht.",
+          "note_de": "паро́ль → Gen. Sg. паро́ля"
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "Коне́чно, сейча́с запишу́. И у тебя́ ещё есть де́сять мину́т до встре́чи.",
+          "de": "Natürlich, ich schreibe es gleich auf. Und du hast noch zehn Minuten bis zum Treffen.",
+          "note_de": "до встре́чи (Ausblick auf Lektion 13)"
+        },
+        {
+          "speaker": "Мари́на",
+          "voice": "female",
+          "ru": "Спаси́бо огро́мное! Без тебя́ у меня́ ничего́ не рабо́тает.",
+          "de": "Vielen Dank! Ohne dich funktioniert bei mir nichts.",
+          "note_de": "ничего́ + не: doppelte Verneinung"
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "Ничего́, нет пробле́м! Е́сли что, я ря́дом.",
+          "de": "Macht nichts, kein Problem! Falls etwas ist, bin ich nebenan.",
+          "note_de": "устойчивое выражение: если что = falls etwas sein sollte"
+        }
+      ]
+    },
+    {
+      "id": "ru_l12_d02",
+      "title_de": "Morgens vor dem Aufbruch",
+      "title_ru": "У́тром пе́ред вы́ходом",
+      "context_de": "Zwei Mitbewohner eilen aus der Wohnung und suchen hektisch ihre Sachen.",
+      "lines": [
+        {
+          "speaker": "Оле́г",
+          "voice": "male",
+          "ru": "Ка́тя, ты не ви́дишь ключ от маши́ны? Его́ нигде́ нет!",
+          "de": "Katja, siehst du den Autoschlüssel? Er ist nirgends!",
+          "note_de": "его́ нет: verneinte Anwesenheit einer Sache"
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "Посмотри́ в рюкзаке́. А я ищу́ нау́шники — их то́же нет на столе́.",
+          "de": "Schau im Rucksack nach. Und ich suche die Kopfhörer — sie sind auch nicht auf dem Tisch.",
+          "note_de": "Pluralpronomen im Genitiv: их нет"
+        },
+        {
+          "speaker": "Оле́г",
+          "voice": "male",
+          "ru": "Ой, у меня́ и кошелька́ нет с собо́й! Всё оста́лось на ку́хне.",
+          "de": "Oh, ich habe auch das Portemonnaie nicht dabei! Alles ist in der Küche geblieben.",
+          "note_de": "кошелёк → кошелька́ (flüchtiges -ё-)"
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "У нас сего́дня совсе́м нет вре́мени. На́до быстре́е!",
+          "de": "Wir haben heute überhaupt keine Zeit. Es muss schneller gehen!",
+          "note_de": "вре́мя → вре́мени"
+        },
+        {
+          "speaker": "Оле́г",
+          "voice": "male",
+          "ru": "Есть! Нашёл ключ, кошелёк и твои́ нау́шники.",
+          "de": "Hab’s! Ich habe den Schlüssel, das Portemonnaie und deine Kopfhörer gefunden.",
+          "note_de": "Есть! als freudiger Ausruf: „Geschafft / Da ist es!“"
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "А зонт? На у́лице дождь, а у меня́ нет зонта́.",
+          "de": "Und der Schirm? Draußen regnet es, und ich habe keinen Schirm.",
+          "note_de": "зонт → зонта́ (endbetont)"
+        },
+        {
+          "speaker": "Оле́г",
+          "voice": "male",
+          "ru": "Бери́ мой, у меня́ есть второ́й в маши́не.",
+          "de": "Nimm meinen, ich habe einen zweiten im Auto.",
+          "note_de": "у меня́ есть + Nom."
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "Спаси́бо! Тепе́рь у нас всё есть, пое́хали.",
+          "de": "Danke! Jetzt haben wir alles, fahren wir los.",
+          "note_de": "у нас всё есть = wir haben alles"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l12_r01",
+    "title_de": "Ein Tag ohne Handy",
+    "title_ru": "Один день без телефо́на",
+    "text_ru": "У́тром в понеде́льник я выхожу́ из до́ма и вдруг понима́ю: у меня́ с собо́й нет телефо́на. На столе́ до́ма есть мой ноутбу́к, заря́дка и ста́рый телефо́н, а в су́мке — то́лько па́спорт, ключ и ру́чка. Снача́ла мне ка́жется, что э́то пробле́ма. У меня́ нет ка́рты го́рода, нет биле́та в приложе́нии и нет часо́в на руке́. В метро́ я не могу́ слу́шать му́зыку, потому́ что без смартфо́на нет смы́сла брать нау́шники. Но че́рез полчаса́ я замеча́ю стра́нную вещь: у меня́ вдруг есть вре́мя! Я чита́ю кни́гу, смотрю́ на люде́й и споко́йно ду́маю. На рабо́те никто́ не отвлека́ет меня́ сообще́ниями. Ве́чером я возвраща́юсь домо́й — до́ма никого́ нет, тишина́ и поко́й. Иногда́ хорошо́, когда́ чего́-то нет.",
+    "translation_de": "Am Montagmorgen gehe ich aus dem Haus und merke plötzlich: Ich habe kein Handy dabei. Zu Hause auf dem Tisch liegen mein Laptop, das Ladegerät und das alte Telefon, aber in der Tasche habe ich nur den Ausweis, den Schlüssel und einen Stift. Zuerst kommt es mir vor, als sei das ein Problem. Ich habe keinen Stadtplan, kein Ticket in der App und keine Uhr am Handgelenk. In der Metro kann ich keine Musik hören, weil es ohne Smartphone keinen Sinn hat, Kopfhörer mitzunehmen. Doch nach einer halben Stunde bemerke ich etwas Seltsames: Ich habe plötzlich Zeit! Ich lese ein Buch, schaue mir die Menschen an und denke in Ruhe nach. Auf der Arbeit lenkt mich niemand mit Nachrichten ab. Abends kehre ich nach Hause zurück — zu Hause ist niemand da, Stille und Ruhe. Manchmal ist es gut, wenn etwas nicht da ist.",
+    "notes_de": "Achten Sie auf den ständigen Kontrast zwischen **есть / у меня́ есть** (Nominativ: *ноутбу́к, заря́дка, па́спорт, ключ, ру́чка, вре́мя*) und **нет** (Genitiv: *нет телефо́на, нет ка́рты, нет биле́та, нет часо́в, нет смы́сла, никого́ нет*). Auch das letzte Wort **чего́-то** („irgendetwas“) steht wegen **нет** im Genitiv."
+  },
+  "exercises": [
+    {
+      "id": "ru_l12_e01",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die richtige deutsche Bedeutung.",
+      "audio_text_ru": "Извини́, у меня́ сего́дня совсе́м нет вре́мени.",
+      "voice": "female",
+      "options": [
+        "Entschuldige, ich habe heute überhaupt keine Zeit.",
+        "Entschuldige, ich habe heute sehr viel Zeit.",
+        "Entschuldige, wir haben morgen keine Termine.",
+        "Entschuldige, mein Telefon ist heute nicht dabei."
+      ],
+      "correct_index": 0,
+      "explanation_de": "«совсе́м нет вре́мени» bedeutet „überhaupt keine Zeit“ (Gen. Sg. von вре́мя)."
+    },
+    {
+      "id": "ru_l12_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Form nach «нет».",
+      "sentence_ru": "У неё нет ___.",
+      "sentence_de": "Sie hat keine Tasche.",
+      "options": [
+        "су́мка",
+        "су́мку",
+        "су́мки",
+        "су́мке"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Nach нет steht der Genitiv. Wegen der 7-Buchstaben-Regel (nach к kein ы!) lautet der Gen. Sg. von су́мка → су́мки."
+    },
+    {
+      "id": "ru_l12_e03",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Er hat einen neuen Laptop.“",
+      "target_tokens": [
+        "У",
+        "него́",
+        "есть",
+        "но́вый",
+        "ноутбу́к."
+      ],
+      "distractors": [
+        "его́",
+        "нет",
+        "ноутбу́ка."
+      ],
+      "translation_ru": "У него́ есть но́вый ноутбу́к.",
+      "voice": "male",
+      "explanation_de": "Nach der Präposition у erhält он ein euphonisches н- (у него́). Bei Bejahung mit есть steht das Objekt im Nominativ (но́вый ноутбу́к)."
+    },
+    {
+      "id": "ru_l12_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Setze das richtige Pronomen mit Präposition ein.",
+      "sentence_ru": "___ сейча́с нет маши́ны, мы е́дем на автобу́се.",
+      "sentence_de": "Wir haben jetzt kein Auto, wir fahren mit dem Bus.",
+      "options": [
+        "У нас",
+        "У меня́",
+        "У них",
+        "У вас"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Im zweiten Satzteil steht мы („wir“), daher passt nur у нас."
+    },
+    {
+      "id": "ru_l12_e05",
+      "type": "matching_pairs",
+      "mode": "nom_case",
+      "prompt_de": "Ordne jedem Nominativ den korrekten Genitiv Singular nach «нет» zu.",
+      "pairs": [
+        {
+          "left": "вре́мя",
+          "right": "нет вре́мени"
+        },
+        {
+          "left": "ключ",
+          "right": "нет ключа́"
+        },
+        {
+          "left": "кошелёк",
+          "right": "нет кошелька́"
+        },
+        {
+          "left": "ру́чка",
+          "right": "нет ру́чки"
+        },
+        {
+          "left": "зонт",
+          "right": "нет зонта́"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Merken Sie sich die Besonderheiten: вре́мя → вре́мени (-мя-Gruppe), кошелёк → кошелька́ (flüchtiges -ё-) und ру́чка → ру́чки (7-Buchstaben-Regel)."
+    },
+    {
+      "id": "ru_l12_e06",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die logischste Antwort.",
+      "audio_text_ru": "У тебя́ есть с собо́й заря́дка?",
+      "voice": "male",
+      "options": [
+        "Я иду́ домо́й на метро́.",
+        "Извини́, нет, у меня́ нет заря́дки.",
+        "Его́ зову́т Дми́трий.",
+        "Спаси́бо, о́чень вку́сно."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Die Frage lautet „Hast du ein Ladegerät dabei?“. Nur „Entschuldige, nein, ich habe kein Ladegerät.“ antwortet passend."
+    },
+    {
+      "id": "ru_l12_e07",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "нет",
+      "voice": "female",
+      "phonetic_focus_de": "Kurzer e-Vokal vs. palatale Verbindung: нет / не",
+      "options": [
+        {
+          "ru": "не",
+          "plain": "не",
+          "german": "nicht (Verneinungspartikel)"
+        },
+        {
+          "ru": "нет",
+          "plain": "нет",
+          "german": "nein; es gibt kein"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Das deutliche auslautende -т am Ende unterscheidet нет (Verneinung der Existenz) von der Partikel не."
+    },
+    {
+      "id": "ru_l12_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Heute ist niemand zu Hause.“",
+      "target_tokens": [
+        "Сего́дня",
+        "до́ма",
+        "никого́",
+        "нет."
+      ],
+      "distractors": [
+        "никто́",
+        "есть.",
+        "ничего́"
+      ],
+      "translation_ru": "Сего́дня до́ма никого́ нет.",
+      "voice": "female",
+      "explanation_de": "Bei Abwesenheit von Personen verlangt нет den Genitiv. Aus кто/никто́ wird daher никого́ (doppelte Verneinung mit нет)."
+    },
+    {
+      "id": "ru_l12_e09",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Verneinungsform für „nichts“.",
+      "sentence_ru": "В холоди́льнике ___ нет, на́до купи́ть еды́.",
+      "sentence_de": "Im Kühlschrank ist nichts, wir müssen Essen kaufen.",
+      "options": [
+        "никого́",
+        "ничего́",
+        "никто́",
+        "нигде́"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Für unbelebte Dinge („nichts“) verwendet man den Genitiv von ничто́ → ничего́ (gesprochen [nitschewó])."
+    },
+    {
+      "id": "ru_l12_e10",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den kurzen Text und beantworte die Frage.",
+      "passage_ru": "У Оле́га есть маши́на, велосипе́д и но́вый ноутбу́к. Но у него́ сейча́с нет вре́мени на спорт и нет па́спорта, потому́ что па́спорт ещё в посо́льстве. Зато́ у его́ сестры́ А́нны всё гото́во к пое́здке: у неё есть биле́т, па́спорт и больша́я су́мка.",
+      "question_de": "Was fehlt Oleg im Moment?",
+      "options": [
+        "Ein Auto und ein Fahrrad",
+        "Zeit für Sport und der Reisepass",
+        "Ein Ticket und eine große Tasche",
+        "Ein neuer Laptop"
+      ],
+      "correct_index": 1,
+      "explanation_de": "Im Text steht: «у него́ сейча́с нет вре́мени на спорт и нет па́спорта»."
+    },
+    {
+      "id": "ru_l12_e11",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre die Audio-Begriffe und ordne sie dem richtigen russischen Wort zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "заря́дка",
+          "audio_ru": "заря́дка"
+        },
+        {
+          "left": "Audio 2",
+          "right": "кошелёк",
+          "audio_ru": "кошелёк"
+        },
+        {
+          "left": "Audio 3",
+          "right": "нау́шники",
+          "audio_ru": "нау́шники"
+        },
+        {
+          "left": "Audio 4",
+          "right": "розе́тка",
+          "audio_ru": "розе́тка"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Achten Sie auf die Wortbetonung: заря́дка, кошелёк (ё betont), нау́шники, розе́тка."
+    },
+    {
+      "id": "ru_l12_e12",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die passende Form für die abwesende Person.",
+      "sentence_ru": "___ сейча́с нет в о́фисе, он на обе́де.",
+      "sentence_de": "Er ist gerade nicht im Büro, er ist beim Mittagessen.",
+      "options": [
+        "Он",
+        "Его́",
+        "У него́",
+        "У неё"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Ohne Präposition у steht das Pronomen bei Abwesenheit im direkten Genitiv: Его́ нет (Er ist nicht da)."
+    },
+    {
+      "id": "ru_l12_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "никого́",
+      "voice": "male",
+      "phonetic_focus_de": "Wichtiger Bedeutungsunterschied: никого́ (niemand) vs. ничего́ (nichts)",
+      "options": [
+        {
+          "ru": "никого́",
+          "plain": "никого",
+          "german": "niemand (Gen./Akk.)"
+        },
+        {
+          "ru": "ничего́",
+          "plain": "ничего",
+          "german": "nichts (Gen.)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "никого́ [nikowó] bezieht sich auf Personen („niemand“), ничего́ [nitschewó] auf Sachen („nichts“). Beide г werden wie [w] gesprochen."
+    },
+    {
+      "id": "ru_l12_e14",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den Satz und wähle die genaue russische Verschriftung.",
+      "audio_text_ru": "У неё нет зонта́ и нет па́спорта.",
+      "voice": "female",
+      "options": [
+        "У него́ нет зонта́ и нет па́спорта.",
+        "У неё есть зонт и есть па́спорт.",
+        "У неё нет зонта́ и нет па́спорта.",
+        "У них нет зонто́в и нет паспорто́в."
+      ],
+      "correct_index": 2,
+      "explanation_de": "Hören Sie genau auf das weibliche Pronomen неё (mit ё!) und die beiden Genitivformen зонта́ und па́спорта."
+    },
+    {
+      "id": "ru_l12_e15",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Hast du eine Bankkarte?“",
+      "target_tokens": [
+        "У",
+        "тебя́",
+        "есть",
+        "ба́нковская",
+        "ка́рта?"
+      ],
+      "distractors": [
+        "ты",
+        "нет",
+        "ка́рты?"
+      ],
+      "translation_ru": "У тебя́ есть ба́нковская ка́рта?",
+      "voice": "female",
+      "explanation_de": "Im Russischen wird die Besitzfrage durch у тебя́ есть + Nominativ (ба́нковская ка́рта) mit steigender Satzintonation gebildet."
+    }
+  ]
+}

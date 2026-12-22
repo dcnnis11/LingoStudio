@@ -1,0 +1,1408 @@
+{
+  "id": 19,
+  "module_id": 4,
+  "language_code": "ru",
+  "title_de": "Arbeit, Studium, Sprachen & Über-Themen sprechen",
+  "title_ru": "Рабо́та, учёба и разгово́ры о...",
+  "subtitle_de": "Die Präpositionsvarianten о/об/обо, Personalpronomen im Präpositiv, Kommunikationsverben sowie Sprachen und Medien",
+  "level": "A2",
+  "estimated_minutes": 35,
+  "xp_reward": 150,
+  "summary_de": "Der zweite große Einsatzbereich des Präpositivs ist das Thema einer Aussage: worüber und über wen man spricht, nachdenkt, träumt oder liest. In dieser Lektion beherrschen Sie die phonetische Verteilung von о, об und обо, die Formen der Personalpronomen (обо мне, о тебе́, о нём, о ней, о нас, о вас, о них), die Rektion zentraler Uni-, Berufs- und Medienbegriffe sowie den Ausdruck von Sprachen (на ру́сском языке́) und Musikinstrumenten (на гита́ре).",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Wann о, wann об und wann обо?",
+      "body_md": "Um Vokalkollisionen im Redefluss zu vermeiden, erscheint die Präposition „über“ in drei lautlich geregelten Formen:\n\n| Form | Wann verwendet? | Beispiele |\n|---|---|---|\n| **о** | vor **Konsonanten** sowie vor den **jotierten Vokalen е, ё, ю, я** (weil sie mit dem Konsonanten /j/ beginnen!) | о рабо́те, о прое́кте, о но́востях, **о Еле́не**, **о Евро́пе**, **о ю́ге**, **о языке́** |\n| **об** | vor den **nicht-jotierten Vokalen а, и, о, у, э** | **об учёбе**, **об университе́те**, **об экза́мене**, **об исто́рии**, **об о́тпуске**, **об эконо́мике** |\n| **обо** | vor bestimmten Konsonantengruppen: **мне, всём, всех** | **обо мне**, **обо всём**, **обо всех** |\n\nWichtig: Nach **о/об** entfällt die Lokativ-Ausnahme auf -у́/-ю́: *в лесу́*, aber *о ле́се*; *в аэропорту́*, aber *об аэропо́рте*.",
+      "examples": [
+        {
+          "ru": "Мы до́лго говори́ли об учёбе, об экза́менах и о бу́дущей рабо́те.",
+          "de": "Wir sprachen lange über das Studium, über Prüfungen und über die zukünftige Arbeit.",
+          "note_de": "об vor у/э; о vor Konsonant",
+          "voice": "female"
+        },
+        {
+          "ru": "Она́ рассказа́ла мне обо всём, что случи́лось на совеща́нии.",
+          "de": "Sie hat mir alles erzählt, was bei der Besprechung passiert ist.",
+          "note_de": "обо всём (immer обо vor всём/всех/мне!)",
+          "voice": "male"
+        },
+        {
+          "ru": "В э́той статье́ пи́шут о Евро́пе и об исто́рии иску́сства.",
+          "de": "In diesem Artikel schreibt man über Europa und über die Kunstgeschichte.",
+          "note_de": "о Евро́пе (jotiertes е = /j/!), aber об исто́рии (и!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Не забыва́й обо мне, когда́ бу́дешь в командиро́вке!",
+          "de": "Vergiss mich nicht, wenn du auf Dienstreise bist!",
+          "note_de": "обо мне",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Personal- und Fragepronomen nach о/об/обо (о ком? о чём?)",
+      "body_md": "Nach einer Präposition erhalten die Pronomen der 3. Person im Russischen das historische **н-** (*нём, ней, них*):\n\n| Nominativ | Präpositiv (nach о/обо) | Übersetzung |\n|---|---|---|\n| кто? / что? | **о ком? / о чём?** | über wen? / worüber? |\n| я | **обо мне** | über mich |\n| ты | **о тебе́** | über dich |\n| он / оно́ | **о нём** | über ihn / über es |\n| она́ | **о ней** | über sie |\n| мы | **о нас** | über uns |\n| вы | **о вас** | über euch / über Sie |\n| они́ | **о них** | über sie (Pl.) |\n| *(reflexiv)* | **о себе́** | über sich (selbst) |\n\nTypische Verben mit **о + Präpositiv**: *говори́ть*, *расска́зывать / рассказа́ть*, *ду́мать / поду́мать*, *мечта́ть*, *спра́шивать / спроси́ть*, *писа́ть / написа́ть*, *чита́ть / прочита́ть*, *спо́рить / поспо́рить*, *вспомина́ть / вспо́мнить*, *забо́титься / позабо́титься*.",
+      "examples": [
+        {
+          "ru": "О ком ты ду́маешь? — О тебе́!",
+          "de": "An wen denkst du? — An dich!",
+          "note_de": "ду́мать о ком? (Person)",
+          "voice": "female"
+        },
+        {
+          "ru": "Профе́ссор расска́зывал о нём как о тала́нтливом студе́нте.",
+          "de": "Der Professor erzählte über ihn als talentierten Studenten.",
+          "note_de": "он → о нём (mit н- und ё ohne Akzent)",
+          "voice": "male"
+        },
+        {
+          "ru": "Мы ча́сто вспомина́ем о них и о на́ших студе́нческих года́х.",
+          "de": "Wir erinnern uns oft an sie und an unsere Studienjahre.",
+          "note_de": "они́ → о них; в/о года́х (Präp. Pl.)",
+          "voice": "female"
+        },
+        {
+          "ru": "Колле́ги до́лго спо́рили о но́вом прое́кте и о зарпла́те.",
+          "de": "Die Kollegen stritten lange über das neue Projekt und über das Gehalt.",
+          "note_de": "спо́рить о чём?",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Sprachen, Musikinstrumente & Medien mit в / на",
+      "body_md": "Rund um Bildung, Beruf und Kultur begegnen drei sehr produktive Präpositiv-Muster:\n\n| Kontext | Präposition & Struktur | Beispiele |\n|---|---|---|\n| **Sprache (als System)** | **на + Präpositiv** (+ *языке́*) | говори́ть **на ру́сском языке́**, чита́ть **на неме́цком языке́** *(vs. Adverb: по-ру́сски)* |\n| **Musikinstrumente** | **игра́ть на + Präpositiv** | игра́ть **на гита́ре**, **на пиани́но**, **на скри́пке** *(vs. Spiele/Sport: игра́ть в + Akk.: в футбо́л!)* |\n| **Medien & Plattformen** | **в / на + Präpositiv** | **в газе́те**, **в журна́ле**, **в статье́**, **в новостя́х**, **в интерне́те**, **на ра́дио**, **на телеви́дении** |\n| **Studien- & Arbeitskontexte** | **в / на + Präpositiv** | **в университе́те**, **на факульте́те**, **на ка́федре**, **в аудито́рии**, **на семина́ре**, **на стажиро́вке**, **на удалёнке** |",
+      "examples": [
+        {
+          "ru": "Наш сотру́дник свобо́дно говори́т на англи́йском и ру́сском языка́х.",
+          "de": "Unser Mitarbeiter spricht fließend Englisch und Russisch.",
+          "note_de": "на ... языка́х (Präp. Pl.)",
+          "voice": "female"
+        },
+        {
+          "ru": "Вчера́ в новостя́х и на ра́дио говори́ли об э́том откры́тии.",
+          "de": "Gestern sprach man in den Nachrichten und im Radio über diese Entdeckung.",
+          "note_de": "в новостя́х (Präp. Pl.) vs. на ра́дио (undekl.)",
+          "voice": "male"
+        },
+        {
+          "ru": "По́сле семе́стра он бу́дет рабо́тать на стажиро́вке в кру́пной компа́нии.",
+          "de": "Nach dem Semester wird er ein Praktikum in einem großen Unternehmen machen.",
+          "note_de": "на стажиро́вке (immer на!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Сестра́ игра́ет на гита́ре, а брат — в ша́хматы.",
+          "de": "Die Schwester spielt Gitarre und der Bruder Schach.",
+          "note_de": "Instrument = на + Präp.; Spiel = в + Akk.!",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Jotierte Vokale zählen wie Konsonanten!",
+      "body_md": "Viele Lernende schreiben fälschlich ~~об Европе~~ oder ~~об языке~~. Falsch! Die Buchstaben **е, ё, ю, я** beginnen lautlich mit **/j/** (einem Konsonanten!). Deshalb heißt es immer **о Евро́пе**, **о Еле́не**, **о ю́ге**, **о языке́**."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Игра́ть на (Präp.) vs. игра́ть в (Akk.) & жени́ться на",
+      "body_md": "Merke dir den feinen Kasusunterschied beim Verb *игра́ть*: Musikinstrumente stehen mit **на + Präpositiv** (*на гита́ре*, *на скри́пке*), Spiele und Sportarten mit **в + Akkusativ** (*в футбо́л*, *в те́ннис*). Und bei der Heirat gilt für Männer: **жени́ться на + Präpositiv** (*он жени́лся на А́нне*)."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Das große обо-Trio",
+      "body_md": "Das kleine angehängte **-о** bei **обо** brauchst du im Alltag praktisch nur vor drei Wörtern: **обо мне**, **обо всём**, **обо всех**. Alles andere entscheidet sich einfach zwischen *о* und *об*."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Зачёт, экза́мен und на удалёнке",
+      "body_md": "An russischen Hochschulen gibt es neben der benoteten Prüfung (**экза́мен**) den **зачёт** (Leistungsnachweis / bestanden–nicht bestanden). Das Wort **на удалёнке** (im Homeoffice / remote, abgeleitet von *удалённая рабо́та*) hat sich seit 2020 als ganz selbstverständlicher Alltagsbegriff etabliert."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "«Поговори́м по душа́м»: Gespräche über Themen, Pläne und das Leben",
+    "body_md": "Russische Gespräche zwischen Freunden und Kollegen drehen sich schnell und direkt um persönliche Ziele, Studium, Weltgeschehen und große Fragen (*говори́ть о жи́зни*, *мечта́ть о бу́дущем*, *спо́рить о поли́тике и иску́сстве*). Das Verb **ду́мать о...** übernimmt dabei oft sowohl „denken über“ als auch „denken an“. Im Hochschul- und Berufsalltag prägen Begriffe wie **факульте́т**, **ка́федра** (Lehrstuhl), **курсова́я** (Seminar-/Hausarbeit) und **командиро́вка** (Dienstreise) den Wortschatz — fast alle stehen im örtlichen bzw. thematischen Zusammenhang mit **в** oder **на**."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l19_v01",
+      "word": "учёба",
+      "plain": "учёба",
+      "transliteration": "uchyoba",
+      "german": "Studium, Lernen, Schulzeit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "учёбы",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Мы мно́го говори́м об учёбе в Москве́.",
+      "example_de": "Wir sprechen viel über das Studium in Moskau.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v02",
+      "word": "факульте́т",
+      "plain": "факультет",
+      "transliteration": "fakul'tet",
+      "german": "Fakultät",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "факульте́та",
+        "nominative_pl": "факульте́ты",
+        "animate": false
+      },
+      "example_ru": "Он у́чится на истори́ческом факульте́те.",
+      "example_de": "Er studiert an der historischen Fakultät.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v03",
+      "word": "ка́федра",
+      "plain": "кафедра",
+      "transliteration": "kafedra",
+      "german": "Lehrstuhl, Institutsabteilung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ка́федры",
+        "nominative_pl": "ка́федры",
+        "animate": false
+      },
+      "example_ru": "Встре́ча пройдёт на ка́федре ру́сского языка́.",
+      "example_de": "Das Treffen findet am Lehrstuhl für russische Sprache statt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v04",
+      "word": "аудито́рия",
+      "plain": "аудитория",
+      "transliteration": "auditoriya",
+      "german": "Hörsaal, Seminarraum",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "аудито́рии",
+        "nominative_pl": "аудито́рии",
+        "animate": false
+      },
+      "example_ru": "Студе́нты уже́ сидя́т в тре́тьей аудито́рии.",
+      "example_de": "Die Studenten sitzen schon im dritten Hörsaal.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v05",
+      "word": "семина́р",
+      "plain": "семинар",
+      "transliteration": "seminar",
+      "german": "Seminar",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "семина́ра",
+        "nominative_pl": "семина́ры",
+        "animate": false
+      },
+      "example_ru": "На семина́ре мы обсужда́ли но́вый прое́кт.",
+      "example_de": "Im Seminar haben wir das neue Projekt besprochen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v06",
+      "word": "ле́кция",
+      "plain": "лекция",
+      "transliteration": "lektsiya",
+      "german": "Vorlesung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ле́кции",
+        "nominative_pl": "ле́кции",
+        "animate": false
+      },
+      "example_ru": "Сего́дня я был на интере́сной ле́кции.",
+      "example_de": "Heute war ich in einer interessanten Vorlesung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v07",
+      "word": "экза́мен",
+      "plain": "экзамен",
+      "transliteration": "ekzamen",
+      "german": "Prüfung, Examen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "экза́мена",
+        "nominative_pl": "экза́мены",
+        "animate": false
+      },
+      "example_ru": "Я постоя́нно ду́маю об экза́мене по исто́рии.",
+      "example_de": "Ich denke ständig an die Geschichtsprüfung.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v08",
+      "word": "зачёт",
+      "plain": "зачёт",
+      "transliteration": "zachyot",
+      "german": "Leistungsnachweis (bestanden/nicht bestanden)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "зачёта",
+        "nominative_pl": "зачёты",
+        "animate": false
+      },
+      "example_ru": "На э́том зачёте спра́шивают о грамма́тике.",
+      "example_de": "Bei diesem Leistungsnachweis wird nach Grammatik gefragt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v09",
+      "word": "дипло́м",
+      "plain": "диплом",
+      "transliteration": "diplom",
+      "german": "Abschlussarbeit, Diplom",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "дипло́ма",
+        "nominative_pl": "дипло́мы",
+        "animate": false
+      },
+      "example_ru": "В своём дипло́ме она́ пи́шет об эконо́мике.",
+      "example_de": "In ihrer Abschlussarbeit schreibt sie über Wirtschaft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v10",
+      "word": "курсова́я",
+      "plain": "курсовая",
+      "transliteration": "kursovaya",
+      "german": "Hausarbeit, Seminararbeit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "курсово́й",
+        "nominative_pl": "курсовы́е",
+        "animate": false,
+        "notes": "Adjektivische Deklination"
+      },
+      "example_ru": "В курсово́й я сравни́ваю два языка́.",
+      "example_de": "In der Hausarbeit vergleiche ich zwei Sprachen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v11",
+      "word": "иссле́дование",
+      "plain": "исследование",
+      "transliteration": "issledovanie",
+      "german": "Forschung, Studie",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "иссле́дования",
+        "nominative_pl": "иссле́дования",
+        "animate": false
+      },
+      "example_ru": "В э́том иссле́довании мно́го но́вых фа́ктов.",
+      "example_de": "In dieser Studie gibt es viele neue Fakten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v12",
+      "word": "нау́ка",
+      "plain": "наука",
+      "transliteration": "nauka",
+      "german": "Wissenschaft",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "нау́ки",
+        "nominative_pl": "нау́ки",
+        "animate": false
+      },
+      "example_ru": "Он мечта́ет о карье́ре в нау́ке.",
+      "example_de": "Er träumt von einer Karriere in der Wissenschaft.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v13",
+      "word": "иску́сство",
+      "plain": "искусство",
+      "transliteration": "iskusstvo",
+      "german": "Kunst",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "иску́сства",
+        "nominative_pl": "иску́сства",
+        "animate": false
+      },
+      "example_ru": "Мы до́лго спо́рили об иску́сстве и кино́.",
+      "example_de": "Wir stritten lange über Kunst und Kino.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v14",
+      "word": "исто́рия",
+      "plain": "история",
+      "transliteration": "istoriya",
+      "german": "Geschichte",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "исто́рии",
+        "nominative_pl": "исто́рии",
+        "animate": false
+      },
+      "example_ru": "Э́та кни́га расска́зывает об исто́рии го́рода.",
+      "example_de": "Dieses Buch erzählt von der Geschichte der Stadt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v15",
+      "word": "эконо́мика",
+      "plain": "экономика",
+      "transliteration": "ekonomika",
+      "german": "Wirtschaft, Ökonomie",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "эконо́мики",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "В газе́те мно́го пи́шут об эконо́мике.",
+      "example_de": "In der Zeitung wird viel über die Wirtschaft geschrieben.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v16",
+      "word": "профе́ссия",
+      "plain": "профессия",
+      "transliteration": "professiya",
+      "german": "Beruf",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "профе́ссии",
+        "nominative_pl": "профе́ссии",
+        "animate": false
+      },
+      "example_ru": "Он расска́зывал о свое́й но́вой профе́ссии.",
+      "example_de": "Er erzählte von seinem neuen Beruf.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v17",
+      "word": "карье́ра",
+      "plain": "карьера",
+      "transliteration": "kar'yera",
+      "german": "Karriere",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "карье́ры",
+        "nominative_pl": "карье́ры",
+        "animate": false
+      },
+      "example_ru": "Сейча́с она́ ду́мает то́лько о карье́ре.",
+      "example_de": "Momentan denkt sie nur an die Karriere.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v18",
+      "word": "зарпла́та",
+      "plain": "зарплата",
+      "transliteration": "zarplata",
+      "german": "Gehalt, Lohn",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "зарпла́ты",
+        "nominative_pl": "зарпла́ты",
+        "animate": false
+      },
+      "example_ru": "На встре́че говори́ли о зарпла́те и пла́нах.",
+      "example_de": "Beim Treffen sprach man über das Gehalt und die Pläne.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v19",
+      "word": "о́тпуск",
+      "plain": "отпуск",
+      "transliteration": "otpusk",
+      "german": "Urlaub (Berufsurlaub)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "о́тпуска",
+        "nominative_pl": "отпуска́",
+        "animate": false
+      },
+      "example_ru": "Все колле́ги уже́ мечта́ют об о́тпуске.",
+      "example_de": "Alle Kollegen träumen schon vom Urlaub.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v20",
+      "word": "командиро́вка",
+      "plain": "командировка",
+      "transliteration": "komandirovka",
+      "german": "Dienstreise",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "командиро́вки",
+        "nominative_pl": "командиро́вки",
+        "animate": false
+      },
+      "example_ru": "Нача́льник сейча́с в командиро́вке в Каза́ни.",
+      "example_de": "Der Chef ist gerade auf Dienstreise in Kasan.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v21",
+      "word": "совеща́ние",
+      "plain": "совещание",
+      "transliteration": "soveshchanie",
+      "german": "Besprechung, Meeting",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "совеща́ния",
+        "nominative_pl": "совеща́ния",
+        "animate": false
+      },
+      "example_ru": "Мы ещё на совеща́нии, позвоню́ по́зже.",
+      "example_de": "Wir sind noch in einer Besprechung, ich rufe später an.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v22",
+      "word": "прое́кт",
+      "plain": "проект",
+      "transliteration": "proyekt",
+      "german": "Projekt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "прое́кта",
+        "nominative_pl": "прое́кты",
+        "animate": false
+      },
+      "example_ru": "Кома́нда рабо́тает над но́вым прое́ктом.",
+      "example_de": "Das Team arbeitet an einem neuen Projekt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v23",
+      "word": "компа́ния",
+      "plain": "компания",
+      "transliteration": "kompaniya",
+      "german": "Unternehmen, Firma",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "компа́нии",
+        "nominative_pl": "компа́нии",
+        "animate": false
+      },
+      "example_ru": "Мой брат рабо́тает в кру́пной компа́нии.",
+      "example_de": "Mein Bruder arbeitet in einem großen Unternehmen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v24",
+      "word": "стажиро́вка",
+      "plain": "стажировка",
+      "transliteration": "stazhirovka",
+      "german": "Praktikum, Weiterbildung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "стажиро́вки",
+        "nominative_pl": "стажиро́вки",
+        "animate": false
+      },
+      "example_ru": "О́сенью я бу́ду на стажиро́вке в Берли́не.",
+      "example_de": "Im Herbst werde ich auf einem Praktikum in Berlin sein.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v25",
+      "word": "удалёнка",
+      "plain": "удалёнка",
+      "transliteration": "udalyonka",
+      "german": "Homeoffice, Remote-Arbeit (ugs.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "удалёнки",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "Immer mit на: на удалёнке"
+      },
+      "example_ru": "По пя́тницам я рабо́таю на удалёнке.",
+      "example_de": "Freitags arbeite ich im Homeoffice.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v26",
+      "word": "но́вость",
+      "plain": "новость",
+      "transliteration": "novost'",
+      "german": "Nachricht, Neuigkeit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "но́вости",
+        "nominative_pl": "но́вости",
+        "animate": false
+      },
+      "example_ru": "Об э́том уже́ говоря́т в новостя́х!",
+      "example_de": "Darüber spricht man schon in den Nachrichten!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v27",
+      "word": "статья́",
+      "plain": "статья",
+      "transliteration": "stat'ya",
+      "german": "Artikel (Zeitungs-, Fachartikel)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "статьи́",
+        "nominative_pl": "ста́тьи",
+        "animate": false
+      },
+      "example_ru": "В э́той статье́ я чита́л об архитекту́ре.",
+      "example_de": "In diesem Artikel habe ich über Architektur gelesen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v28",
+      "word": "газе́та",
+      "plain": "газета",
+      "transliteration": "gazeta",
+      "german": "Zeitung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "газе́ты",
+        "nominative_pl": "газе́ты",
+        "animate": false
+      },
+      "example_ru": "Об э́том писа́ли в у́тренней газе́те.",
+      "example_de": "Darüber stand etwas in der Morgenzeitung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v29",
+      "word": "журна́л",
+      "plain": "журнал",
+      "transliteration": "zhurnal",
+      "german": "Zeitschrift, Magazin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "журна́ла",
+        "nominative_pl": "журна́лы",
+        "animate": false
+      },
+      "example_ru": "Интервью́ вы́шло в нау́чном журна́ле.",
+      "example_de": "Das Interview erschien in einer Fachzeitschrift.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v30",
+      "word": "интервью́",
+      "plain": "интервью",
+      "transliteration": "interv'yu",
+      "german": "Interview",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "интервью́",
+        "nominative_pl": "интервью́",
+        "animate": false,
+        "notes": "undeklinierbar"
+      },
+      "example_ru": "В интервью́ она́ рассказа́ла о свое́й жи́зни.",
+      "example_de": "Im Interview erzählte sie von ihrem Leben.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v31",
+      "word": "сотру́дник",
+      "plain": "сотрудник",
+      "transliteration": "sotrudnik",
+      "german": "Mitarbeiter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сотру́дника",
+        "nominative_pl": "сотру́дники",
+        "animate": true
+      },
+      "example_ru": "Мы забо́тимся о ка́ждом сотру́днике.",
+      "example_de": "Wir kümmern uns um jeden Mitarbeiter.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v32",
+      "word": "нача́льник",
+      "plain": "начальник",
+      "transliteration": "nachal'nik",
+      "german": "Chef, Vorgesetzter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "нача́льника",
+        "nominative_pl": "нача́льники",
+        "animate": true
+      },
+      "example_ru": "Колле́ги спра́шивали о но́вом нача́льнике.",
+      "example_de": "Die Kollegen fragten nach dem neuen Chef.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v33",
+      "word": "колле́га",
+      "plain": "коллега",
+      "transliteration": "kollega",
+      "german": "Kollege / Kollegin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "колле́ги",
+        "nominative_pl": "колле́ги",
+        "animate": true,
+        "notes": "Genus communis (m./f.)"
+      },
+      "example_ru": "Я говори́л об э́том с колле́гой.",
+      "example_de": "Ich habe darüber mit einem Kollegen gesprochen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v34",
+      "word": "язы́к",
+      "plain": "язык",
+      "transliteration": "yazyk",
+      "german": "Sprache; Zunge",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "языка́",
+        "nominative_pl": "языки́",
+        "animate": false
+      },
+      "example_ru": "Мы перепи́сываемся на ру́сском языке́.",
+      "example_de": "Wir schreiben uns auf Russisch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v35",
+      "word": "мечта́ть",
+      "plain": "мечтать",
+      "transliteration": "mechtat'",
+      "german": "träumen (von)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "помечта́ть",
+        "conjugation": "I",
+        "form_1sg": "мечта́ю",
+        "form_3pl": "мечта́ют",
+        "case_government": "о ком? о чём? (Präp.)"
+      },
+      "example_ru": "Я мечта́ю о пое́здке в Петербу́рг.",
+      "example_de": "Ich träume von einer Reise nach Petersburg.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v36",
+      "word": "расска́зывать",
+      "plain": "рассказывать",
+      "transliteration": "rasskazyvat'",
+      "german": "erzählen (von)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "рассказа́ть",
+        "conjugation": "I",
+        "form_1sg": "расска́зываю",
+        "form_3pl": "расска́зывают",
+        "case_government": "о ком? о чём? (Präp.)"
+      },
+      "example_ru": "Он ча́сто расска́зывает о свое́й рабо́те.",
+      "example_de": "Er erzählt oft von seiner Arbeit.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v37",
+      "word": "спо́рить",
+      "plain": "спорить",
+      "transliteration": "sporit'",
+      "german": "streiten, diskutieren (über)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поспо́рить",
+        "conjugation": "II",
+        "form_1sg": "спо́рю",
+        "form_3pl": "спо́рят",
+        "case_government": "о чём? (Präp.)"
+      },
+      "example_ru": "Друзья́ спо́рили о поли́тике и му́зыке.",
+      "example_de": "Die Freunde diskutierten über Politik und Musik.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v38",
+      "word": "вспомина́ть",
+      "plain": "вспоминать",
+      "transliteration": "vspominat'",
+      "german": "sich erinnern (an)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "вспо́мнить",
+        "conjugation": "I",
+        "form_1sg": "вспомина́ю",
+        "form_3pl": "вспомина́ют",
+        "case_government": "о ком? о чём? (Präp.)"
+      },
+      "example_ru": "Мы ча́сто вспомина́ем о на́шем ле́те.",
+      "example_de": "Wir erinnern uns oft an unseren Sommer.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v39",
+      "word": "забо́титься",
+      "plain": "заботиться",
+      "transliteration": "zabotit'sya",
+      "german": "sich kümmern (um), sorgen (für)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "позабо́титься",
+        "conjugation": "II",
+        "form_1sg": "забо́чусь",
+        "form_3pl": "забо́тятся",
+        "case_government": "о ком? о чём? (Präp.)"
+      },
+      "example_ru": "Роди́тели всегда́ забо́тятся о де́тях.",
+      "example_de": "Die Eltern sorgen sich immer um die Kinder.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v40",
+      "word": "спра́шивать",
+      "plain": "спрашивать",
+      "transliteration": "sprashivat'",
+      "german": "fragen (nach)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "спроси́ть",
+        "conjugation": "I",
+        "form_1sg": "спра́шиваю",
+        "form_3pl": "спра́шивают",
+        "case_government": "кого́? (Akk.) о ком?/чём? (Präp.)"
+      },
+      "example_ru": "Колле́га спра́шивал о тебе́ и о прое́кте.",
+      "example_de": "Der Kollege hat nach dir und nach dem Projekt gefragt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v41",
+      "word": "декана́т",
+      "plain": "деканат",
+      "transliteration": "dekanat",
+      "german": "Dekanat",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "декана́та",
+        "nominative_pl": "декана́ты",
+        "animate": false,
+        "notes": "Präp. Sg.: в декана́те"
+      },
+      "example_ru": "Спра́вку об учёбе мо́жно получи́ть в декана́те.",
+      "example_de": "Die Studienbescheinigung kann man im Dekanat bekommen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v42",
+      "word": "общежи́тие",
+      "plain": "общежитие",
+      "transliteration": "obshchezhitiye",
+      "german": "Studentenwohnheim",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "общежи́тия",
+        "nominative_pl": "общежи́тия",
+        "animate": false,
+        "notes": "Präp. Sg.: в общежи́тии (-ии); ugs. обща́га"
+      },
+      "example_ru": "Сейча́с он живёт в общежи́тии о́коло университе́та.",
+      "example_de": "Zurzeit wohnt er im Studentenwohnheim nahe der Universität.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v43",
+      "word": "стипе́ндия",
+      "plain": "стипендия",
+      "transliteration": "stipendiya",
+      "german": "Stipendium",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "стипе́ндии",
+        "nominative_pl": "стипе́ндии",
+        "animate": false,
+        "notes": "Präp. Sg.: о стипе́ндии (-ии)"
+      },
+      "example_ru": "Сестра́ расска́зывала о но́вой стипе́ндии для студе́нтов.",
+      "example_de": "Meine Schwester hat von einem neuen Stipendium für Studierende erzählt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v44",
+      "word": "конспе́кт",
+      "plain": "конспект",
+      "transliteration": "konspekt",
+      "german": "Mitschrift, Vorlesungsnotiz",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "конспе́кта",
+        "nominative_pl": "конспе́кты",
+        "animate": false,
+        "notes": "Präp. Sg.: в конспе́кте"
+      },
+      "example_ru": "Пе́ред экза́меном я внима́тельно чита́ю все конспе́кты.",
+      "example_de": "Vor der Prüfung lese ich aufmerksam alle Mitschriften.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v45",
+      "word": "докла́д",
+      "plain": "доклад",
+      "transliteration": "doklad",
+      "german": "Vortrag, Referat",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "докла́да",
+        "nominative_pl": "докла́ды",
+        "animate": false,
+        "notes": "докла́д о + Präp. (Vortrag über)"
+      },
+      "example_ru": "В четве́рг у меня́ докла́д об исто́рии архитекту́ры.",
+      "example_de": "Am Donnerstag habe ich ein Referat über Architekturgeschichte.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v46",
+      "word": "собесе́дование",
+      "plain": "собеседование",
+      "transliteration": "sobesedovaniye",
+      "german": "Vorstellungsgespräch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "собесе́дования",
+        "nominative_pl": "собесе́дования",
+        "animate": false,
+        "notes": "Präp. Sg.: на собесе́довании (-ии)"
+      },
+      "example_ru": "На собесе́довании меня́ спра́шивали о про́шлых прое́ктах.",
+      "example_de": "Im Vorstellungsgespräch fragte man mich nach früheren Projekten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l19_v47",
+      "word": "резюме́",
+      "plain": "резюме",
+      "transliteration": "rezyume",
+      "german": "Lebenslauf",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "резюме́",
+        "nominative_pl": "резюме́",
+        "animate": false,
+        "notes": "undeklinierbar (несклоня́емое)"
+      },
+      "example_ru": "В резюме́ ну́жно ко́ротко написа́ть об о́пыте рабо́ты.",
+      "example_de": "Im Lebenslauf muss man kurz über die Berufserfahrung schreiben.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l19_v48",
+      "word": "вака́нсия",
+      "plain": "вакансия",
+      "transliteration": "vakansiya",
+      "german": "Stellenangebot, freie Stelle",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "вака́нсии",
+        "nominative_pl": "вака́нсии",
+        "animate": false,
+        "notes": "Präp. Sg.: о вака́нсии (-ии)"
+      },
+      "example_ru": "Мы узна́ли об э́той вака́нсии на са́йте компа́нии.",
+      "example_de": "Wir haben von dieser offenen Stelle auf der Website der Firma erfahren.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l19_d01",
+      "title_de": "Neuigkeiten von der Uni",
+      "title_ru": "Но́вости из университе́та",
+      "context_de": "Zwei Freunde treffen sich nach dem Seminar auf einen Kaffee und sprechen über Prüfungen und Praktika.",
+      "lines": [
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "Илья́, приве́т! Как дела́? Я ду́мала о тебе́ вчера́.",
+          "de": "Ilja, hallo! Wie geht's? Ich habe gestern an dich gedacht.",
+          "note_de": "ду́мать о тебе́"
+        },
+        {
+          "speaker": "Илья́",
+          "voice": "male",
+          "ru": "Приве́т! Всё хорошо́, то́лько весь день гото́влюсь к экза́мену.",
+          "de": "Hallo! Alles gut, nur bereite ich mich den ganzen Tag auf die Prüfung vor.",
+          "note_de": ""
+        },
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "А о чём экза́мен? Об исто́рии и́ли об эконо́мике?",
+          "de": "Und worüber ist die Prüfung? Über Geschichte oder über Wirtschaft?",
+          "note_de": "об vor и/э"
+        },
+        {
+          "speaker": "Илья́",
+          "voice": "male",
+          "ru": "Об исто́рии Евро́пы! А ещё в пя́тницу зачёт на ка́федре.",
+          "de": "Über die Geschichte Europas! Und am Freitag ist noch ein Leistungsnachweis am Lehrstuhl.",
+          "note_de": "на ка́федре (Präp.)"
+        },
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "Ого́! А ты уже́ слы́шал о стажиро́вке в Берли́не?",
+          "de": "Oho! Hast du schon von dem Praktikum in Berlin gehört?",
+          "note_de": ""
+        },
+        {
+          "speaker": "Илья́",
+          "voice": "male",
+          "ru": "Да, чита́л об э́том в статье́. Но там ну́жно говори́ть на неме́цком языке́.",
+          "de": "Ja, ich habe darüber in einem Artikel gelesen. Aber dort muss man Deutsch sprechen.",
+          "note_de": "на неме́цком языке́"
+        },
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "Так мы же зна́ем неме́цкий! Расскажи́ мне обо всём по́сле зачёта.",
+          "de": "Aber wir können doch Deutsch! Erzähl mir nach dem Leistungsnachweis alles.",
+          "note_de": "обо всём"
+        },
+        {
+          "speaker": "Илья́",
+          "voice": "male",
+          "ru": "Договори́лись! Заодно́ поговори́м о на́ших пла́нах на ле́то.",
+          "de": "Abgemacht! Gleichzeitig sprechen wir über unsere Sommerpläne.",
+          "note_de": "о пла́нах (Präp. Pl.)"
+        }
+      ]
+    },
+    {
+      "id": "ru_l19_d02",
+      "title_de": "Homeoffice und Meetings",
+      "title_ru": "На удалёнке и на совеща́нии",
+      "context_de": "Zwei Kollegen telefonieren über ein laufendes Projekt.",
+      "lines": [
+        {
+          "speaker": "Андре́й",
+          "voice": "male",
+          "ru": "Мари́на, ты сего́дня в о́фисе и́ли на удалёнке?",
+          "de": "Marina, bist du heute im Büro oder im Homeoffice?",
+          "note_de": "на удалёнке (ugs.)"
+        },
+        {
+          "speaker": "Мари́на",
+          "voice": "female",
+          "ru": "На удалёнке! Кста́ти, нача́льник спра́шивал о тебе́ на совеща́нии.",
+          "de": "Im Homeoffice! Übrigens hat der Chef in der Besprechung nach dir gefragt.",
+          "note_de": "спра́шивать о + Präp."
+        },
+        {
+          "speaker": "Андре́й",
+          "voice": "male",
+          "ru": "Пря́мо обо мне? Заче́м?",
+          "de": "Direkt nach mir? Warum?",
+          "note_de": "обо мне"
+        },
+        {
+          "speaker": "Мари́на",
+          "voice": "female",
+          "ru": "Он хоте́л спроси́ть о но́вом прое́кте и о командиро́вке.",
+          "de": "Er wollte nach dem neuen Projekt und nach der Dienstreise fragen.",
+          "note_de": ""
+        },
+        {
+          "speaker": "Андре́й",
+          "voice": "male",
+          "ru": "По́нял, спаси́бо! Напишу́ ему́ на англи́йском языке́, пото́м расскажу́ о них колле́гам.",
+          "de": "Verstanden, danke! Ich schreibe ihm auf Englisch und erzähle danach den Kollegen davon.",
+          "note_de": "о них (Präp. Pl.)"
+        },
+        {
+          "speaker": "Мари́на",
+          "voice": "female",
+          "ru": "Отли́чно, и не забыва́й об о́тпуске!",
+          "de": "Super, und vergiss den Urlaub nicht!",
+          "note_de": "об о́тпуске"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l19_r01",
+    "title_de": "Ein Interview über zwei Sprachen",
+    "title_ru": "Интервью́ о двух языка́х",
+    "text_ru": "Вчера́ я прочита́л интере́сную статью́ в нау́чном журна́ле. Журнали́ст взял интервью́ у молодо́го профе́ссора, кото́рый преподаёт на факульте́те иностра́нных языко́в. В интервью́ профе́ссор мно́го расска́зывал об учёбе в Росси́и и в Герма́нии, о своём пе́рвом иссле́довании и об иску́сстве.\n\nКолле́ги ча́сто спра́шивают его́ о том, как научи́ться свобо́дно говори́ть на ру́сском и неме́цком языка́х. Он отвеча́ет, что гла́вное — не боя́ться оши́бок, слу́шать но́вости на ра́дио и ду́мать о жи́зни на изуча́емом языке́. А ве́чером, когда́ он устаёт от совеща́ний и ле́кций, он игра́ет на гита́ре и мечта́ет об о́тпуске у мо́ря.",
+    "translation_de": "Gestern habe ich einen interessanten Artikel in einer Fachzeitschrift gelesen. Ein Journalist interviewte einen jungen Professor, der an der Fakultät für Fremdsprachen unterrichtet. Im Interview erzählte der Professor viel über das Studium in Russland und Deutschland, über seine erste Forschungsarbeit und über Kunst.\n\nDie Kollegen fragen ihn oft danach, wie man lernt, fließend Russisch und Deutsch zu sprechen. Er antwortet, dass das Wichtigste sei, keine Angst vor Fehlern zu haben, Nachrichten im Radio zu hören und in der gelernten Sprache über das Leben zu denken. Und abends, wenn er von Besprechungen und Vorlesungen müde ist, spielt er Gitarre und träumt von einem Urlaub am Meer.",
+    "notes_de": "Beachten Sie die Vielfalt der Präpositiv-Muster im Text: «в нау́чном журна́ле», «на факульте́те», «об учёбе», «об иску́сстве», «на ру́сском и неме́цком языка́х», «на ра́дио», «о жи́зни», «игра́ет на гита́ре» und «об о́тпуске»."
+  },
+  "exercises": [
+    {
+      "id": "ru_l19_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die phonetisch korrekte Variante von о / об / обо.",
+      "sentence_ru": "Мы до́лго говори́ли ___ учёбе и пла́нах на ле́то.",
+      "sentence_de": "Wir sprachen lange über das Studium und die Sommerpläne.",
+      "options": [
+        "о",
+        "об",
+        "обо",
+        "в"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Vor dem nicht-jotierten Vokal у (учёба) steht immer об: об учёбе."
+    },
+    {
+      "id": "ru_l19_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Vorsicht vor dem jotierten Vokal е!",
+      "sentence_ru": "Э́та кни́га расска́зывает ___ Евро́пе в XIX ве́ке.",
+      "sentence_de": "Dieses Buch erzählt über Europa im 19. Jahrhundert.",
+      "options": [
+        "о",
+        "об",
+        "обо",
+        "на"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Евро́па beginnt lautlich mit /j/ (jotiertes е), das wie ein Konsonant zählt! Deshalb heißt es о Евро́пе."
+    },
+    {
+      "id": "ru_l19_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Form des Personalpronomens nach о/об/обо.",
+      "sentence_ru": "Не забыва́й ___ мне, когда́ бу́дешь в командиро́вке!",
+      "sentence_de": "Vergiss mich nicht, wenn du auf Dienstreise bist!",
+      "options": [
+        "о",
+        "об",
+        "обо",
+        "про"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Vor мне steht im Russischen immer обо: обо мне (ebenso обо всём, обо всех)."
+    },
+    {
+      "id": "ru_l19_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Präpositivform von он.",
+      "sentence_ru": "Мы вчера́ до́лго спо́рили о ___ на семина́ре.",
+      "sentence_de": "Wir haben gestern im Seminar lange über ihn diskutiert.",
+      "options": [
+        "ём",
+        "нём",
+        "его́",
+        "им"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Nach Präpositionen erhalten die Pronomen der 3. Person ein vorgeschaltetes н-: он → о нём."
+    },
+    {
+      "id": "ru_l19_e05",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Wir träumen von einem Urlaub am Meer.“",
+      "target_tokens": [
+        "Мы",
+        "мечта́ем",
+        "об",
+        "о́тпуске",
+        "на",
+        "мо́ре."
+      ],
+      "distractors": [
+        "о",
+        "о́тпуск",
+        "обо"
+      ],
+      "translation_ru": "Мы мечта́ем об о́тпуске на мо́ре.",
+      "voice": "female",
+      "explanation_de": "мечта́ть regiert о/об + Präpositiv; vor о (о́тпуск) steht об → об о́тпуске."
+    },
+    {
+      "id": "ru_l19_e06",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Er spricht gut auf Russisch.“",
+      "target_tokens": [
+        "Он",
+        "хорошо́",
+        "говори́т",
+        "на",
+        "ру́сском",
+        "языке́."
+      ],
+      "distractors": [
+        "в",
+        "ру́сский",
+        "язы́к"
+      ],
+      "translation_ru": "Он хорошо́ говори́т на ру́сском языке́.",
+      "voice": "male",
+      "explanation_de": "Mit dem Substantiv язы́к verwendet man immer на + Präpositiv: на ру́сском языке́."
+    },
+    {
+      "id": "ru_l19_e07",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz genau und wähle die richtige Bedeutung.",
+      "audio_text_ru": "В статье́ пи́шут об эконо́мике, а на ра́дио — о нау́ке и иску́сстве.",
+      "voice": "female",
+      "options": [
+        "Im Artikel schreibt man über Wirtschaft, und im Radio spricht man über Wissenschaft und Kunst.",
+        "In der Zeitung schreibt man über Geschichte, und im Fernsehen über Politik.",
+        "Im Interview erzählt sie von ihrem Beruf und ihrer Familie.",
+        "In der Zeitschrift steht ein Artikel über Architektur in Europa."
+      ],
+      "correct_index": 0,
+      "explanation_de": "статья́ = Artikel, эконо́мика = Wirtschaft, нау́ка = Wissenschaft, иску́сство = Kunst."
+    },
+    {
+      "id": "ru_l19_e08",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die passende Antwort.",
+      "audio_text_ru": "О ком вы то́лько что говори́ли?",
+      "voice": "male",
+      "options": [
+        "О на́шем но́вом нача́льнике.",
+        "Об экза́мене по исто́рии.",
+        "В аудито́рии но́мер пять.",
+        "На ру́сском языке́."
+      ],
+      "correct_index": 0,
+      "explanation_de": "О ком? fragt nach einer Person → О на́шем но́вом нача́льнике (über unseren neuen Chef)."
+    },
+    {
+      "id": "ru_l19_e09",
+      "type": "matching_pairs",
+      "mode": "nom_case",
+      "prompt_de": "Ordne dem Wort die korrekte Verbindung mit о / об / обо zu.",
+      "pairs": [
+        {
+          "left": "учёба",
+          "right": "об учёбе"
+        },
+        {
+          "left": "Евро́па",
+          "right": "о Евро́пе"
+        },
+        {
+          "left": "мне / я",
+          "right": "обо мне"
+        },
+        {
+          "left": "они́",
+          "right": "о них"
+        },
+        {
+          "left": "исто́рия",
+          "right": "об исто́рии"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Achte auf об vor у/и, о vor jotiertem е, обо vor мне und das н- bei о них."
+    },
+    {
+      "id": "ru_l19_e10",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre den Begriff aus Studium und Beruf und ordne ihn zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "факульте́т",
+          "audio_ru": "факульте́т"
+        },
+        {
+          "left": "Audio 2",
+          "right": "совеща́ние",
+          "audio_ru": "совеща́ние"
+        },
+        {
+          "left": "Audio 3",
+          "right": "командиро́вка",
+          "audio_ru": "командиро́вка"
+        },
+        {
+          "left": "Audio 4",
+          "right": "зачёт",
+          "audio_ru": "зачёт"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Diese vier Wörter gehören zum zentralen Universitäts- und Büroalltag."
+    },
+    {
+      "id": "ru_l19_e11",
+      "type": "minimal_pair",
+      "prompt_de": "Welchen Ausdruck hörst du?",
+      "audio_text_ru": "о нём",
+      "voice": "female",
+      "phonetic_focus_de": "о нём (über ihn) vs. о ней (über sie)",
+      "options": [
+        {
+          "ru": "о нём",
+          "plain": "о нём",
+          "german": "über ihn"
+        },
+        {
+          "ru": "о ней",
+          "plain": "о ней",
+          "german": "über sie (Sg.)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Höre auf den Auslaut: bilabiales [m] in о нём vs. halbvokalisches [j] in о ней."
+    },
+    {
+      "id": "ru_l19_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "зачёт",
+      "voice": "male",
+      "phonetic_focus_de": "Stammwechsel und Vokal: зачёт vs. отчёт",
+      "options": [
+        {
+          "ru": "зачёт",
+          "plain": "зачёт",
+          "german": "Leistungsnachweis (Uni)"
+        },
+        {
+          "ru": "отчёт",
+          "plain": "отчёт",
+          "german": "Bericht (Büro)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Beide enthalten die Wurzel -чёт-, unterscheiden sich aber klar am Präfix: за- vs. от-."
+    },
+    {
+      "id": "ru_l19_e13",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die kurze Nachricht und beantworte die Frage.",
+      "passage_ru": "Колле́ги! В пя́тницу у нас бу́дет совеща́ние о но́вом прое́кте. Нача́льник сейча́с в командиро́вке, но он подклю́чится из гости́ницы. Кто рабо́тает на удалёнке, пиши́те о свои́х вопро́сах в чат.",
+      "question_de": "Wo befindet sich der Chef am Freitag während der Besprechung?",
+      "options": [
+        "Im Hörsaal an der Fakultät.",
+        "Auf einer Dienstreise im Hotel.",
+        "Im Urlaub auf der Datscha.",
+        "Zu Hause im Homeoffice."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Im Text steht: «Нача́льник сейча́с в командиро́вке, но он подклю́чится из гости́ницы.»"
+    },
+    {
+      "id": "ru_l19_e14",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Meine Schwester spielt Gitarre und denkt an die Prüfung.“",
+      "target_tokens": [
+        "Сестра́",
+        "игра́ет",
+        "на",
+        "гита́ре",
+        "и",
+        "ду́мает",
+        "об",
+        "экза́мене."
+      ],
+      "distractors": [
+        "в",
+        "гита́ру",
+        "о"
+      ],
+      "translation_ru": "Сестра́ игра́ет на гита́ре и ду́мает об экза́мене.",
+      "voice": "female",
+      "explanation_de": "Musikinstrument: на гита́ре (Präp.); vor э (экза́мен) steht об → об экза́мене."
+    },
+    {
+      "id": "ru_l19_e15",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Verben mit Präpositiv-Rektion ihrer Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "мечта́ть о...",
+          "right": "träumen von..."
+        },
+        {
+          "left": "спо́рить о...",
+          "right": "streiten / diskutieren über..."
+        },
+        {
+          "left": "вспомина́ть о...",
+          "right": "sich erinnern an..."
+        },
+        {
+          "left": "забо́титься о...",
+          "right": "sich kümmern um..."
+        },
+        {
+          "left": "расска́зывать о...",
+          "right": "erzählen von..."
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Alle fünf Verben verlangen zur Themen- oder Personenangabe die Präposition о/об/обо + Präpositiv."
+    }
+  ]
+}

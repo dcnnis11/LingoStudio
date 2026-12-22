@@ -1,0 +1,92 @@
+{
+  "language_code": "ru",
+  "name_de": "Russisch",
+  "native_name": "Русский язык",
+  "level_range": "A0 → B1",
+  "voices": {
+    "male": "ru-RU-DmitryNeural",
+    "female": "ru-RU-SvetlanaNeural"
+  },
+  "modules": [
+    {
+      "id": 0,
+      "slug": "kyrillisch-phonetik",
+      "title_de": "Kyrillisches Alphabet, Phonetik & Leseregeln",
+      "title_ru": "Кири́ллица и фоне́тика",
+      "level": "A0",
+      "lesson_ids": [1, 2, 3]
+    },
+    {
+      "id": 1,
+      "slug": "erste-kontakte-grundstrukturen",
+      "title_de": "Erste Kontakte, Identität & Grundstrukturen",
+      "title_ru": "Пе́рвые конта́кты и осно́вы",
+      "level": "A0–A1",
+      "lesson_ids": [4, 5, 6, 7]
+    },
+    {
+      "id": 2,
+      "slug": "alltag-praesens-akkusativ",
+      "title_de": "Alltag, Präsens-Konjugation & Akkusativ",
+      "title_ru": "Повседне́вная жизнь и вини́тельный паде́ж",
+      "level": "A1",
+      "lesson_ids": [8, 9, 10, 11]
+    },
+    {
+      "id": 3,
+      "slug": "besitz-herkunft-genitiv",
+      "title_de": "Besitz, Herkunft, Mengen & Genitiv",
+      "title_ru": "Принадле́жность, коли́чество и роди́тельный паде́ж",
+      "level": "A1",
+      "lesson_ids": [12, 13, 14, 15]
+    },
+    {
+      "id": 4,
+      "slug": "orte-zustaende-praepositiv",
+      "title_de": "Orte, Zustände & Präpositiv",
+      "title_ru": "Места́, состоя́ния и предло́жный паде́ж",
+      "level": "A1–A2",
+      "lesson_ids": [16, 17, 18, 19]
+    },
+    {
+      "id": 5,
+      "slug": "ziele-gefuehle-dativ",
+      "title_de": "Ziele, Gefühle, Alter & Dativ",
+      "title_ru": "Це́ли, чу́вства, во́зраст и да́тельный паде́ж",
+      "level": "A2",
+      "lesson_ids": [20, 21, 22, 23]
+    },
+    {
+      "id": 6,
+      "slug": "mittel-beruf-instrumental",
+      "title_de": "Mittel, Begleitung, Beruf & Instrumental",
+      "title_ru": "Сре́дства, профе́ссии и твори́тельный паде́ж",
+      "level": "A2",
+      "lesson_ids": [24, 25, 26, 27]
+    },
+    {
+      "id": 7,
+      "slug": "zeit-vergangenheit-aspekt",
+      "title_de": "Zeit, Vergangenheit & Verbalaspekt",
+      "title_ru": "Вре́мя, проше́дшее вре́мя и вид глаго́ла",
+      "level": "A2–B1",
+      "lesson_ids": [28, 29, 30, 31, 32]
+    },
+    {
+      "id": 8,
+      "slug": "fortbewegung-praefixe-wortbildung",
+      "title_de": "Fortbewegung, Präfixe & Wortbildung",
+      "title_ru": "Глаго́лы движе́ния и словообразова́ние",
+      "level": "B1",
+      "lesson_ids": [33, 34, 35, 36, 37]
+    },
+    {
+      "id": 9,
+      "slug": "alltagsgespraeche-umgangssprache",
+      "title_de": "Echte Alltagsgespräche & Umgangssprache",
+      "title_ru": "Жива́я речь и сло́жные предложе́ния",
+      "level": "B1",
+      "lesson_ids": [38, 39, 40, 41, 42]
+    }
+  ]
+}

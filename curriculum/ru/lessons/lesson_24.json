@@ -1,0 +1,1376 @@
+{
+  "id": 24,
+  "module_id": 6,
+  "language_code": "ru",
+  "title_de": "Instrumental Singular & Plural, Begleitung (с) & Mittel",
+  "title_ru": "Твори́тельный паде́ж: с кем? чем?",
+  "subtitle_de": "Endungen im Singular und Plural, Begleitung mit с/со, Werkzeuge und Verkehrsmittel ohne Präposition",
+  "level": "A2",
+  "estimated_minutes": 35,
+  "xp_reward": 150,
+  "summary_de": "Der Instrumental (твори́тельный паде́ж) beantwortet die Fragen кем? чем? (mit wem? womit?). In dieser Lektion lernen Sie alle Endungen im Singular und Plural (inklusive der 5-Buchstaben-Regel, der Feminina auf -ь und unregelmäßiger Pluralformen wie людьми́ und детьми́), unterscheiden präzise zwischen Begleitung (с/со + Instrumental) und reinem Mittel oder Werkzeug (ohne Präposition) und beherrschen typische Ausdrücke rund um Schreibgeräte, Besteck, Beilagen und Verkehrsmittel.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Formen des Instrumentals im Singular und Plural",
+      "body_md": "Der Instrumental wird im Russischen über klare Stammauslaut-Regeln gebildet. Beachten Sie unbedingt die **5-Buchstaben-Regel**: Nach **ж, ш, щ, ч, ц** schreibt man unbetont **-ем** (statt -ом) bzw. **-ей** (statt -ой)!\n\n| Genus / Zahl | Nominativ-Typ | Endung | Beispiele (Nom. → Instr.) |\n|---|---|---|---|\n| **Maskulinum** | hart | **-ом** | стол → **столо́м**, друг → **дру́гом**, нож → **ножо́м** *(betont!)* |\n| **Maskulinum** | weich / -й | **-ем / -ём** | музе́й → **музе́ем**, учи́тель → **учи́телем**, слова́рь → **словарём** |\n| **Maskulinum** | nach ж, ш, щ, ч, ц (unbet.) | **-ем** | каранда́ш → *карандашо́м (bet.)*, но душ → **ду́шем**, ме́сяц → **ме́сяцем** |\n| **Neutrum** | hart (-о) | **-ом** | молоко́ → **молоко́м**, ма́сло → **ма́слом**, письмо́ → **письмо́м** |\n| **Neutrum** | weich (-е / -ие) | **-ем** | мо́ре → **мо́рем**, полоте́нце → **полоте́нцем**, зда́ние → **зда́нием** |\n| **Femininum** | hart (-а) | **-ой** *(selten -ою)* | ру́чка → **ру́чкой**, ло́жка → **ло́жкой**, ви́лка → **ви́лкой** |\n| **Femininum** | weich (-я / -ия) & Zischlaut (unbet.) | **-ей** | неде́ля → **неде́лей**, ка́ша → **ка́шей**, ча́ша → **ча́шей** |\n| **Femininum** | auf **-ь** | **-ью** | тетра́дь → **тетра́дью**, соль → **со́лью**, ночь → **но́чью**, дверь → **две́рью** |\n| **Plural (alle)** | hart | **-ами** | ру́чками, ло́жками, ножа́ми, стола́ми |\n| **Plural (alle)** | weich / -ь | **-ями** | словаря́ми, тетра́дями, дру́зьями |\n\n**Wichtige unregelmäßige Instrumentalformen:**\n- **лю́ди → людьми́** (mit Menschen), **де́ти → детьми́** (mit Kindern), **дочь → до́черью** (Pl. **дочерьми́**), **мать → ма́терью** (Pl. **матеря́ми**), **путь → путём** (m., auf dem Weg).\n- **Personalpronomen (mit с/со):** **со мной**, **с тобо́й**, **с ним**, **с ней**, **с на́ми**, **с ва́ми**, **с ни́ми**, reflexiv **с собо́й** (mit sich / dabei). Ohne Präposition: **мной, тобо́й, им, ей, на́ми, ва́ми, и́ми**.",
+      "examples": [
+        {
+          "ru": "Я пишу́ письмо́ си́ней ру́чкой и́ли просты́м карандашо́м.",
+          "de": "Ich schreibe den Brief mit einem blauen Kugelschreiber oder mit einem Bleistift.",
+          "note_de": "Werkzeug ohne Präposition: ру́чкой (-ой), карандашо́м (-о́м betont nach ш!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Суп едя́т ло́жкой, а мя́со ре́жут ножо́м и ви́лкой.",
+          "de": "Suppe isst man mit dem Löffel, und Fleisch schneidet man mit Messer und Gabel.",
+          "note_de": "нож → ножо́м (betont nach ж); ло́жка → ло́жкой; ви́лка → ви́лкой",
+          "voice": "male"
+        },
+        {
+          "ru": "Она́ всегда́ берёт с собо́й буты́лку с водо́й и блокно́т с ру́чкой.",
+          "de": "Sie nimmt immer eine Flasche mit Wasser und ein Notizbuch mit Kugelschreiber mit.",
+          "note_de": "с собо́й = bei sich / mit sich",
+          "voice": "female"
+        },
+        {
+          "ru": "Ве́чером мы гуля́ем с детьми́ и с на́шими бли́зкими дру́зьями.",
+          "de": "Abends gehen wir mit den Kindern und mit unseren engen Freunden spazieren.",
+          "note_de": "детьми́ (unregelmäßig!) und дру́зьями",
+          "voice": "male"
+        },
+        {
+          "ru": "Врач посове́товал пить чай с со́лью? Нет, то́лько с мёдом и лимо́ном!",
+          "de": "Hat der Arzt geraten, Tee mit Salz zu trinken? Nein, nur mit Honig und Zitrone!",
+          "note_de": "соль (f. auf -ь) → со́лью; мёд → мёдом; лимо́н → лимо́ном",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Begleitung mit с / со (und das Gegenstück без + Genitiv)",
+      "body_md": "Sobald eine **Begleitung**, eine **Beilage** oder ein **gemeinsames Handeln** ausgedrückt wird, steht die Präposition **с** (+ Instrumental):\n\n- **с** vor den meisten Konsonanten und Vokalen: **с дру́гом**, **с сестро́й**, **с молоко́м**, **с сы́ром**.\n- **со** vor Konsonantengruppen mit **с/з/ш/ж + Konsonant** sowie vor **мной / всём / всеми**: **со мной**, **со ста́рым дру́гом**, **со студе́нтами**, **со сковородко́й**, **со смета́ной**, **со все́ми**.\n- **Typisch russische Konstruktion `мы с + Instrumental`:** Im Deutschen heißt es „mein Freund und ich“, im Russischen fast immer **мы с дру́гом** (wörtlich: „wir mit dem Freund“), entsprechend **вы с А́нной** = „Sie/ihr und Anna“!\n- **Gegenteil von с (+ Instr.) ist без (+ Genitiv):**\n\n| Mit Beilage / Begleitung (`с` + Instr.) | Ohne Beilage / Begleitung (`без` + Gen.) |\n|---|---|\n| ко́фе **с молоко́м** и **са́харом** | ко́фе **без молока́** и **са́хара** |\n| бутербро́д **с сы́ром** | бутербро́д **без сы́ра** |\n| чай **с лимо́ном** | чай **без лимо́на** |\n| борщ **со смета́ной** | борщ **без смета́ны** |",
+      "examples": [
+        {
+          "ru": "Мы с бра́том за́втракаем бутербро́дами с сы́ром и пьём ко́фе с молоко́м.",
+          "de": "Mein Bruder und ich frühstücken Käsebrote und trinken Kaffee mit Milch.",
+          "note_de": "мы с бра́том = mein Bruder und ich",
+          "voice": "male"
+        },
+        {
+          "ru": "Вы пойдёте со мной на ры́нок за овоща́ми?",
+          "de": "Gehen Sie mit mir auf den Markt, um Gemüse zu holen?",
+          "note_de": "со мной (immer со vor мной!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Принеси́те, пожа́луйста, чёрный чай без са́хара, но с лимо́ном.",
+          "de": "Bringen Sie bitte schwarzen Tee ohne Zucker, aber mit Zitrone.",
+          "note_de": "Kontrast: без + Gen. (са́хара) vs. с + Instr. (лимо́ном)",
+          "voice": "male"
+        },
+        {
+          "ru": "Учи́тельница разгова́ривала со все́ми ученика́ми о но́вом прое́кте.",
+          "de": "Die Lehrerin sprach mit allen Schülern über das neue Projekt.",
+          "note_de": "со все́ми (Präpositionsform со vor все́ми)",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Werkzeug, Mittel & Verkehrsmittel (ohne Präposition!)",
+      "body_md": "Wenn etwas das **Instrument / Mittel** einer Handlung ist, steht der Instrumental **OHNE Präposition** — im Gegensatz zum Deutschen („mit dem Stift“, „mit dem Zug“), wo wir „mit“ sagen!\n\n- **Werkzeuge & Geräte:** писа́ть **ру́чкой**, ре́зать **но́жницами** (Pl.), чи́стить **щёткой**, открыва́ть **ключо́м**, забива́ть гвоздь **молотко́м**, плати́ть **ка́ртой** (oder **нали́чными**).\n- **Verkehrsmittel:** Im Russischen existieren **zwei gleichwertige Varianten** — mit Ausnahme der indeklinablen Fremdwörter!\n\n| Verkehrsmittel | Instrumental (ohne Präp.) | Alternative mit `на` + Präpositiv |\n|---|---|---|\n| Zug (`по́езд`) | е́хать **по́ездом** | е́хать **на по́езде** |\n| Flugzeug (`самолёт`) | лете́ть **самолётом** | лете́ть **на самолёте** |\n| Bus (`авто́бус`) | е́хать **авто́бусом** | е́хать **на авто́бусе** |\n| Straßenbahn (`трамва́й`) | е́хать **трамва́ем** | е́хать **на трамва́е** |\n| Auto (`маши́на`) | е́хать **маши́ной** | е́хать **на маши́не** |\n| U-Bahn (`метро́`) | *(indeklinabel!)* | **то́лько на метро́** |\n| Taxi (`такси́`) | *(indeklinabel!)* | **то́лько на такси́** |\n\n*Hinweis:* Die Instrumental-Form (`по́ездом`, `самолётом`) klingt oft etwas kompakter und schriftsprachlicher, `на по́езде` / `на авто́бусе` ist im Alltag sehr verbreitet. Bei **метро́** und **такси́** (Fremdwörter auf -о/-и) gibt es keine gebeugte Instrumentalform — hier steht immer **на метро́** und **на такси́**!",
+      "examples": [
+        {
+          "ru": "В Москву́ мы пое́дем ночны́м по́ездом, а обра́тно полети́м самолётом.",
+          "de": "Nach Moskau fahren wir mit dem Nachtzug, und zurück fliegen wir mit dem Flugzeug.",
+          "note_de": "Verkehrsmittel als Mittel ohne Präposition: по́ездом, самолётом",
+          "voice": "male"
+        },
+        {
+          "ru": "Я всегда́ плачу́ в магази́не банковско́й ка́ртой, ре́дко нали́чными.",
+          "de": "Ich bezahle im Geschäft immer mit der Bankkarte, selten bar.",
+          "note_de": "ка́ртой (f. Instr.), нали́чными (substantiviertes Adj. Pl.)",
+          "voice": "female"
+        },
+        {
+          "ru": "Откро́й, пожа́луйста, входну́ю дверь э́тим сере́бряным ключо́м.",
+          "de": "Öffne bitte die Eingangstür mit diesem silbernen Schlüssel.",
+          "note_de": "ключ → ключо́м (Endungsbetonung!)",
+          "voice": "male"
+        },
+        {
+          "ru": "В центр го́рода быстре́е дое́хать на метро́ и́ли на такси́.",
+          "de": "Ins Stadtzentrum kommt man schneller mit der U-Bahn oder mit dem Taxi.",
+          "note_de": "метро́ und такси́ sind undeklinierbar → immer mit на!",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Goldene Regel: Werkzeug OHNE с, Begleitung MIT с!",
+      "body_md": "Vermeide den klassischen Germanismus *«писать с ручкой»*! Ein Werkzeug oder Mittel steht **immer ohne Präposition**: **писа́ть ру́чкой** (mit dem Stift schreiben), **есть ло́жкой** (mit dem Löffel essen), **ре́зать ножо́м** (mit dem Messer schneiden). Sagst du *«с ручкой»*, klingt es, als hieltest du den Stift bei einer Person als Begleiter fest — etwa *«челове́к с ру́чкой»* (ein Mensch mit einem Stift)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "5-Buchstaben-Regel & Betonung nach Zischlauten",
+      "body_md": "Nach **ж, ш, щ, ч, ц** ist die Endung nur dann **-ом / -ой**, wenn sie **betont** ist: **ножо́м**, **ключо́м**, **карандашо́м**, **отцо́м**. Ist die Endung **unbetont**, steht zwingend **-ем / -ей**: **ду́шем**, **ме́сяцем**, **ка́шей**, **полоте́нцем**."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Мы с дру́гом — „wir“ statt „ich und ...“",
+      "body_md": "Statt umständlich *«я и мой друг»* zu sagen, bündelt das Russische zwei Personen mit **мы + с + Instrumental**: **мы с дру́гом** (mein Freund und ich), **мы с тобо́й** (du und ich), **мы с жено́й** (meine Frau und ich). Das Verb steht immer im **Plural**: *Мы с ма́мой гото́вим обе́д.*"
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Ко́фе с молоко́м, чай с лимо́ном и варе́ньем",
+      "body_md": "Wer in Russland **чай с лимо́ном** bestellt, bekommt klassisch eine Zitronenscheibe in heißen schwarzen Tee — Zucker rührt man nach Geschmack mit dem Teelöffel (**ча́йной ло́жкой**) ein. Zu Hause reicht man dazu statt Marmelade oft **варе́нье** (eingekochte ganze Früchte oder Beeren) oder **мёд**."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Werkzeuge, Küche und Alltags-Instrumental in Russland",
+    "body_md": "Die russische Alltagssprache liebt den Instrumental nicht nur bei Werkzeugen und Begleitern, sondern auch in kleinen Höflichkeits- und Bestellformeln: **«Мне, пожа́луйста, ко́фе с молоко́м и круасса́н с шокола́дом»** oder **«Опла́та ка́ртой и́ли нали́чными?»** (Zahlung mit Karte oder bar?). An Bahnhöfen und in der Metro begegnen Ihnen täglich **е́хать на метро́**, aber bei Fernreisen **е́хать по́ездом** (häufig über Nacht im Schlafwagen *плацка́рт* oder *купе́* — auch hier stehen Getränke im charakteristischen Metallhalter *подстака́нник*, natürlich **чай с лимо́ном**)."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l24_v01",
+      "word": "ру́чка",
+      "plain": "ручка",
+      "transliteration": "ruchka",
+      "german": "Kugelschreiber, Stift; Griff",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ру́чки",
+        "nominative_pl": "ру́чки",
+        "animate": false
+      },
+      "example_ru": "Подпиши́те докуме́нт си́ней ру́чкой.",
+      "example_de": "Unterschreiben Sie das Dokument mit einem blauen Kugelschreiber.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v02",
+      "word": "каранда́ш",
+      "plain": "карандаш",
+      "transliteration": "karandash",
+      "german": "Bleistift",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "карандаша́",
+        "nominative_pl": "карандаши́",
+        "animate": false
+      },
+      "example_ru": "Диза́йнер рису́ет схе́му просты́м карандашо́м.",
+      "example_de": "Der Designer zeichnet die Skizze mit einem Bleistift.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v03",
+      "word": "ла́стик",
+      "plain": "ластик",
+      "transliteration": "lastik",
+      "german": "Radiergummi",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ла́стика",
+        "nominative_pl": "ла́стики",
+        "animate": false
+      },
+      "example_ru": "Э́ту оши́бку ле́гко убра́ть ла́стиком.",
+      "example_de": "Diesen Fehler kann man leicht mit dem Radiergummi entfernen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v04",
+      "word": "лине́йка",
+      "plain": "линейка",
+      "transliteration": "lineyka",
+      "german": "Lineal",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "лине́йки",
+        "nominative_pl": "лине́йки",
+        "animate": false
+      },
+      "example_ru": "Проведи́ ли́нию под лине́йку, пожа́луйста.",
+      "example_de": "Zieh die Linie bitte mit dem Lineal.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v05",
+      "word": "тетра́дь",
+      "plain": "тетрадь",
+      "transliteration": "tetrad'",
+      "german": "Heft, Schulheft",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "тетра́ди",
+        "nominative_pl": "тетра́ди",
+        "animate": false
+      },
+      "example_ru": "Учени́к по́льзуется ново́й тетра́дью в кле́тку.",
+      "example_de": "Der Schüler benutzt ein neues kariertes Heft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v06",
+      "word": "но́жницы",
+      "plain": "ножницы",
+      "transliteration": "nozhnitsy",
+      "german": "Schere",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "но́жниц",
+        "nominative_pl": "но́жницы",
+        "animate": false
+      },
+      "example_ru": "Она́ разре́зает бума́гу о́стрыми но́жницами.",
+      "example_de": "Sie schneidet das Papier mit einer scharfen Schere.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v07",
+      "word": "клей",
+      "plain": "клей",
+      "transliteration": "kley",
+      "german": "Kleber, Klebstoff",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "кле́я",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Мы закле́или конве́рт обы́чным кле́ем.",
+      "example_de": "Wir haben den Umschlag mit normalem Kleber zugeklebt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v08",
+      "word": "ки́сточка",
+      "plain": "кисточка",
+      "transliteration": "kistochka",
+      "german": "Pinsel (klein)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ки́сточки",
+        "nominative_pl": "ки́сточки",
+        "animate": false
+      },
+      "example_ru": "Худо́жник рису́ет не́бо то́нкой ки́сточкой.",
+      "example_de": "Der Maler malt den Himmel mit einem dünnen Pinsel.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v09",
+      "word": "ло́жка",
+      "plain": "ложка",
+      "transliteration": "lozhka",
+      "german": "Löffel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ло́жки",
+        "nominative_pl": "ло́жки",
+        "animate": false
+      },
+      "example_ru": "Ка́шу и суп обы́чно едя́т ло́жкой.",
+      "example_de": "Brei und Suppe isst man normalerweise mit dem Löffel.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v10",
+      "word": "ви́лка",
+      "plain": "вилка",
+      "transliteration": "vilka",
+      "german": "Gabel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ви́лки",
+        "nominative_pl": "ви́лки",
+        "animate": false
+      },
+      "example_ru": "Я ем сала́т и макаро́ны ви́лкой.",
+      "example_de": "Ich esse Salat und Nudeln mit der Gabel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v11",
+      "word": "нож",
+      "plain": "нож",
+      "transliteration": "nozh",
+      "german": "Messer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ножа́",
+        "nominative_pl": "ножи́",
+        "animate": false
+      },
+      "example_ru": "Осторо́жно, не поре́жься э́тим ножо́м!",
+      "example_de": "Vorsicht, schneid dich nicht an diesem Messer!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v12",
+      "word": "таре́лка",
+      "plain": "тарелка",
+      "transliteration": "tarelka",
+      "german": "Teller",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "таре́лки",
+        "nominative_pl": "таре́лки",
+        "animate": false
+      },
+      "example_ru": "Официа́нт принёс подно́с с глубо́кими таре́лками.",
+      "example_de": "Der Kellner brachte ein Tablett mit tiefen Tellern.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v13",
+      "word": "сковорода́",
+      "plain": "сковорода",
+      "transliteration": "skovoroda",
+      "german": "Bratpfanne",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "сковороды́",
+        "nominative_pl": "ско́вороды",
+        "animate": false
+      },
+      "example_ru": "Пе́ред жа́ркой сма́жь сковороду́ ма́слом.",
+      "example_de": "Bestreiche die Pfanne vor dem Braten mit Öl.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v14",
+      "word": "кастрю́ля",
+      "plain": "кастрюля",
+      "transliteration": "kastryulya",
+      "german": "Kochtopf",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "кастрю́ли",
+        "nominative_pl": "кастрю́ли",
+        "animate": false
+      },
+      "example_ru": "На плите́ стои́т больша́я кастрю́ля с су́пом.",
+      "example_de": "Auf dem Herd steht ein großer Topf mit Suppe.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v15",
+      "word": "салфе́тка",
+      "plain": "салфетка",
+      "transliteration": "salfetka",
+      "german": "Serviette, Papiertuch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "салфе́тки",
+        "nominative_pl": "салфе́тки",
+        "animate": false
+      },
+      "example_ru": "Вы́три ру́ки бума́жной салфе́ткой.",
+      "example_de": "Wisch dir die Hände mit einer Papierserviette ab.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v16",
+      "word": "поварско́й нож",
+      "plain": "поварской нож",
+      "transliteration": "povarskoy nozh",
+      "german": "Kochmesser",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Instr.: поварски́м ножо́м (m.)"
+      },
+      "example_ru": "Шеф бы́стро наре́зал лук поварски́м ножо́м.",
+      "example_de": "Der Koch hat die Zwiebel schnell mit dem Kochmesser geschnitten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v17",
+      "word": "молото́к",
+      "plain": "молоток",
+      "transliteration": "molotok",
+      "german": "Hammer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "молотка́",
+        "nominative_pl": "молотки́",
+        "animate": false
+      },
+      "example_ru": "Оте́ц заби́л гвоздь в сте́ну молотко́м.",
+      "example_de": "Der Vater hat den Nagel mit dem Hammer in die Wand geschlagen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v18",
+      "word": "отвёртка",
+      "plain": "отвёртка",
+      "transliteration": "otvyortka",
+      "german": "Schraubenzieher",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "отвёртки",
+        "nominative_pl": "отвёртки",
+        "animate": false
+      },
+      "example_ru": "Чтобы собра́ть шкаф, ну́жно порабо́тать отвёрткой.",
+      "example_de": "Um den Schrank aufzubauen, muss man mit dem Schraubenzieher arbeiten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v19",
+      "word": "пила́",
+      "plain": "пила",
+      "transliteration": "pila",
+      "german": "Säge",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "пилы́",
+        "nominative_pl": "пи́лы",
+        "animate": false
+      },
+      "example_ru": "Де́рево на да́че пи́лят пило́й.",
+      "example_de": "Auf der Datscha sägt man Holz mit der Säge.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v20",
+      "word": "инструме́нт",
+      "plain": "инструмент",
+      "transliteration": "instrument",
+      "german": "Werkzeug; Musikinstrument",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "инструме́нта",
+        "nominative_pl": "инструме́нты",
+        "animate": false
+      },
+      "example_ru": "В гараже́ лежа́т я́щики с инструме́нтами.",
+      "example_de": "In der Garage liegen Kisten mit Werkzeugen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v21",
+      "word": "щётка",
+      "plain": "щётка",
+      "transliteration": "shchyotka",
+      "german": "Bürste (Zahnbürste, Kleiderbürste)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "щётки",
+        "nominative_pl": "щётки",
+        "animate": false
+      },
+      "example_ru": "У́тром я чи́щу зу́бы зубно́й щёткой.",
+      "example_de": "Morgens putze ich mir die Zähne mit der Zahnbürste.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v22",
+      "word": "расчёска",
+      "plain": "расчёска",
+      "transliteration": "raschyoska",
+      "german": "Kamm, Haarbürste",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "расчёски",
+        "nominative_pl": "расчёски",
+        "animate": false
+      },
+      "example_ru": "Она́ расчеса́ла во́лосы деревя́нной расчёской.",
+      "example_de": "Sie hat sich die Haare mit einer Holzbürste gekämmt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v23",
+      "word": "мы́ло",
+      "plain": "мыло",
+      "transliteration": "mylo",
+      "german": "Seife",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "мы́ла",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Пе́ред обе́дом вы́мой ру́ки с мы́лом.",
+      "example_de": "Wasch dir vor dem Mittagessen die Hände mit Seife.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v24",
+      "word": "полоте́нце",
+      "plain": "полотенце",
+      "transliteration": "polotentse",
+      "german": "Handtuch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "полоте́нца",
+        "nominative_pl": "полоте́нца",
+        "animate": false
+      },
+      "example_ru": "По́сле ду́ша он вы́терся мя́гким полоте́нцем.",
+      "example_de": "Nach der Dusche trocknete er sich mit einem weichen Handtuch ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v25",
+      "word": "мёд",
+      "plain": "мёд",
+      "transliteration": "myod",
+      "german": "Honig",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "мёда",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Зимо́й я люблю́ горя́чий чай с мёдом.",
+      "example_de": "Im Winter mag ich heißen Tee mit Honig.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v26",
+      "word": "лимо́н",
+      "plain": "лимон",
+      "transliteration": "limon",
+      "german": "Zitrone",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "лимо́на",
+        "nominative_pl": "лимо́ны",
+        "animate": false
+      },
+      "example_ru": "В на́шем кафе́ всегда́ подаю́т чай с лимо́ном.",
+      "example_de": "In unserem Café serviert man immer Tee mit Zitrone.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v27",
+      "word": "ма́сло",
+      "plain": "масло",
+      "transliteration": "maslo",
+      "german": "Butter; Öl",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "ма́сла",
+        "nominative_pl": "масла́",
+        "animate": false
+      },
+      "example_ru": "На за́втрак я съем хлеб с ма́слом и сы́ром.",
+      "example_de": "Zum Frühstück esse ich Brot mit Butter und Käse.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v28",
+      "word": "са́хар",
+      "plain": "сахар",
+      "transliteration": "sakhar",
+      "german": "Zucker",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "са́хара",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Вы пьёте ко́фе с са́харом и́ли без са́хара?",
+      "example_de": "Trinken Sie Kaffee mit Zucker oder ohne Zucker?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v29",
+      "word": "соль",
+      "plain": "соль",
+      "transliteration": "sol'",
+      "german": "Salz",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "со́ли",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Э́то блю́до подаю́т с морско́й со́лью.",
+      "example_de": "Dieses Gericht wird mit Meersalz serviert.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v30",
+      "word": "нали́чные",
+      "plain": "наличные",
+      "transliteration": "nalichnye",
+      "german": "Bargeld",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "нали́чных",
+        "nominative_pl": "нали́чные",
+        "animate": false
+      },
+      "example_ru": "В э́том кио́ске мо́жно плати́ть то́лько нали́чными.",
+      "example_de": "An diesem Kiosk kann man nur bar bezahlen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v31",
+      "word": "ба́нковская ка́рта",
+      "plain": "банковская карта",
+      "transliteration": "bankovskaya karta",
+      "german": "Bankkarte, Geldkarte",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Instr.: ба́нковской ка́ртой (f.)"
+      },
+      "example_ru": "Сего́дня почти́ все опла́чивают поку́пки ба́нковской ка́ртой.",
+      "example_de": "Heute bezahlen fast alle Einkäufe mit der Bankkarte.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v32",
+      "word": "ключ",
+      "plain": "ключ",
+      "transliteration": "klyuch",
+      "german": "Schlüssel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ключа́",
+        "nominative_pl": "ключи́",
+        "animate": false
+      },
+      "example_ru": "Сто́рож закры́л воро́та тяжёлым ключо́м.",
+      "example_de": "Der Wächter schloss das Tor mit einem schweren Schlüssel ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v33",
+      "word": "па́ссажир",
+      "plain": "пассажир",
+      "transliteration": "passazhir",
+      "german": "Fahrgast, Passagier",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пассажи́ра",
+        "nominative_pl": "пассажи́ры",
+        "animate": true
+      },
+      "example_ru": "По́езд отправля́ется с пассажи́рами че́рез пять мину́т.",
+      "example_de": "Der Zug fährt mit den Passagieren in fünf Minuten ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v34",
+      "word": "ре́зать",
+      "plain": "резать",
+      "transliteration": "rezat'",
+      "german": "schneiden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "наре́зать",
+        "conjugation": "I",
+        "form_1sg": "ре́жу",
+        "form_3pl": "ре́жут",
+        "case_government": "что? (Akk.) чем? (Instr.)"
+      },
+      "example_ru": "Он аккура́тно ре́жет хлеб дли́нным ножо́м.",
+      "example_de": "Er schneidet das Brot sorgfältig mit einem langen Messer.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v35",
+      "word": "подпи́сывать",
+      "plain": "подписывать",
+      "transliteration": "podpisyvat'",
+      "german": "unterschreiben, unterzeichnen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "подписа́ть",
+        "conjugation": "I",
+        "form_1sg": "подпи́сываю",
+        "form_3pl": "подпи́сывают",
+        "case_government": "что? (Akk.) чем? (Instr.)"
+      },
+      "example_ru": "Дире́ктор подпи́сывает догово́р чёрной ру́чкой.",
+      "example_de": "Der Direktor unterschreibt den Vertrag mit einem schwarzen Stift.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v36",
+      "word": "плати́ть",
+      "plain": "платить",
+      "transliteration": "platit'",
+      "german": "bezahlen, zahlen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "заплати́ть",
+        "conjugation": "II",
+        "form_1sg": "плачу́",
+        "form_3pl": "пла́тят",
+        "case_government": "чем? (Instr.) за что? (Akk.)"
+      },
+      "example_ru": "За биле́т удо́бно плати́ть ка́ртой.",
+      "example_de": "Das Ticket bezahlt man bequem mit Karte.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v37",
+      "word": "рисова́ть",
+      "plain": "рисовать",
+      "transliteration": "risovat'",
+      "german": "zeichnen, malen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "нарисова́ть",
+        "conjugation": "I",
+        "form_1sg": "рису́ю",
+        "form_3pl": "рису́ют",
+        "case_government": "что? (Akk.) чем? (Instr.)"
+      },
+      "example_ru": "Ребёнок рису́ет до́мик цветны́ми карандаша́ми.",
+      "example_de": "Das Kind zeichnet ein Häuschen mit Buntstiften.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v38",
+      "word": "с / со",
+      "plain": "с / со",
+      "transliteration": "s / so",
+      "german": "mit (Begleitung, Beilage)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Instr."
+        ],
+        "notes": "со vor мной, всём/все́ми und Konsonantengruppen (с/з/ш/ж + Kons.)"
+      },
+      "example_ru": "Мы с сестро́й идём в кафе́ за ча́ем с лимо́ном.",
+      "example_de": "Meine Schwester und ich gehen ins Café auf einen Tee mit Zitrone.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v39",
+      "word": "с собо́й",
+      "plain": "с собой",
+      "transliteration": "s soboy",
+      "german": "mit sich, dabei",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Reflexivpronomen себе́ im Instrumental nach с"
+      },
+      "example_ru": "Ты взял с собо́й зонт и па́спорт?",
+      "example_de": "Hast du einen Regenschirm und den Pass mitgenommen?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v40",
+      "word": "мы с дру́гом",
+      "plain": "мы с другом",
+      "transliteration": "my s drugom",
+      "german": "mein Freund und ich",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Verb steht immer im Plural: мы с + Instr."
+      },
+      "example_ru": "Мы с дру́гом е́дем в Петербу́рг ночны́м по́ездом.",
+      "example_de": "Mein Freund und ich fahren mit dem Nachtzug nach Petersburg.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v41",
+      "word": "сте́плер",
+      "plain": "степлер",
+      "transliteration": "stepler",
+      "german": "Tacker, Heftgerät",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сте́плера",
+        "nominative_pl": "сте́плеры",
+        "animate": false,
+        "notes": "Instr. Sg.: сте́плером"
+      },
+      "example_ru": "Я скрепи́л все страни́цы догово́ра сте́плером.",
+      "example_de": "Ich habe alle Seiten des Vertrags mit dem Tacker zusammengeheftet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v42",
+      "word": "скре́пка",
+      "plain": "скрепка",
+      "transliteration": "skrepka",
+      "german": "Büroklammer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "скре́пки",
+        "nominative_pl": "скре́пки",
+        "animate": false,
+        "notes": "Gen. Pl.: скре́пок; Instr. Sg.: скре́пкой"
+      },
+      "example_ru": "Удо́бнее соедини́ть э́ти два листа́ скре́пкой.",
+      "example_de": "Es ist praktischer, diese zwei Blätter mit einer Büroklammer zu verbinden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v43",
+      "word": "блокно́т",
+      "plain": "блокнот",
+      "transliteration": "bloknot",
+      "german": "Notizblock, Notizbuch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "блокно́та",
+        "nominative_pl": "блокно́ты",
+        "animate": false,
+        "notes": "Instr. Sg.: блокно́том"
+      },
+      "example_ru": "Он всегда́ но́сит с собо́й ма́ленький блокно́т и ру́чку.",
+      "example_de": "Er trägt immer einen kleinen Notizblock und einen Stift bei sich.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v44",
+      "word": "па́пка",
+      "plain": "папка",
+      "transliteration": "papka",
+      "german": "Ordner, Mappe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "па́пки",
+        "nominative_pl": "па́пки",
+        "animate": false,
+        "notes": "Gen. Pl.: па́пок; auch: Computer-Ordner"
+      },
+      "example_ru": "Колле́га пришла́ на встре́чу с па́пкой докуме́нтов.",
+      "example_de": "Die Kollegin kam mit einer Mappe voller Dokumente zum Treffen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v45",
+      "word": "ма́ркер",
+      "plain": "маркер",
+      "transliteration": "marker",
+      "german": "Marker, Textmarker",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ма́ркера",
+        "nominative_pl": "ма́ркеры",
+        "animate": false,
+        "notes": "Instr. Sg.: ма́ркером"
+      },
+      "example_ru": "Ва́жные слова́ я выделя́ю жёлтым ма́ркером.",
+      "example_de": "Wichtige Wörter markiere ich mit einem gelben Textmarker.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v46",
+      "word": "дрель",
+      "plain": "дрель",
+      "transliteration": "drel'",
+      "german": "Bohrmaschine",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "дре́ли",
+        "nominative_pl": "дре́ли",
+        "animate": false,
+        "notes": "3. Deklination; Instr. Sg.: дре́лью"
+      },
+      "example_ru": "Ма́стер сверли́т сте́ну но́вой электри́ческой дре́лью.",
+      "example_de": "Der Handwerker bohrt die Wand mit einer neuen elektrischen Bohrmaschine.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l24_v47",
+      "word": "лён",
+      "plain": "лён",
+      "transliteration": "lyon",
+      "german": "Leinen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "льна",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "flüchtiges -ё-; Instr. Sg.: льном; из льна = aus Leinen"
+      },
+      "example_ru": "Ле́том о́чень удо́бно носи́ть руба́шку изо льна.",
+      "example_de": "Im Sommer ist es sehr angenehm, ein Hemd aus Leinen zu tragen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l24_v48",
+      "word": "шёлк",
+      "plain": "шёлк",
+      "transliteration": "shyolk",
+      "german": "Seide",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "шёлка",
+        "nominative_pl": "шелка́",
+        "animate": false,
+        "notes": "Instr. Sg.: шёлком; из шёлка = aus Seide"
+      },
+      "example_ru": "Э́тот шарф сшит из натура́льного шёлка.",
+      "example_de": "Dieser Schal ist aus echter Seide genäht.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l24_d01",
+      "title_de": "Im Café: mit Milch, ohne Zucker, mit Karte",
+      "title_ru": "В кафе́: с молоко́м, без са́хара, ка́ртой",
+      "context_de": "Alina und Maxim bestellen am Nachmittag Kaffee und Tee in einem Moskauer Café.",
+      "lines": [
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Али́на, мы с тобо́й уже́ полчаса́ гуля́ем! Дава́й зайдём в э́то кафе́.",
+          "de": "Alina, wir beide spazieren schon eine halbe Stunde! Lass uns in dieses Café gehen.",
+          "note_de": "мы с тобо́й = du und ich (immer Pluralverb!)"
+        },
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "С удово́льствием! Я замёрзла и хочу́ горя́чий чай с лимо́ном и мёдом.",
+          "de": "Sehr gerne! Ich friere und möchte einen heißen Tee mit Zitrone und Honig.",
+          "note_de": "Beilagen mit с + Instr."
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "А я возьму́ ко́фе с молоко́м, но без са́хара. И два бутербро́да с сы́ром!",
+          "de": "Und ich nehme Kaffee mit Milch, aber ohne Zucker. Und zwei Käsebrote!",
+          "note_de": "Kontrast: с молоко́м (Instr.) vs. без са́хара (Gen.)"
+        },
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "Отли́чно. То́лько скажи́, у тебя́ есть с собо́й нали́чные? Моя́ ка́рта оста́лась до́ма.",
+          "de": "Super. Sag nur, hast du Bargeld dabei? Meine Karte ist zu Hause geblieben.",
+          "note_de": "с собо́й = bei sich"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Не пережива́й, я заплачу́ ба́нковской ка́ртой. Э́то здесь возмо́жно.",
+          "de": "Mach dir keine Sorgen, ich bezahle mit der Bankkarte. Das geht hier.",
+          "note_de": "плати́ть + Instr. ohne Präposition!"
+        },
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "Спаси́бо! Ой, у нас на столе́ нет салфе́ток и ча́йной ло́жки для мёда.",
+          "de": "Danke! Oh, wir haben auf dem Tisch keine Servietten und keinen Teelöffel für den Honig.",
+          "note_de": "нет + Gen. (салфе́ток, ло́жки)"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Сейча́с попрошу́ у официа́нта. А пото́м как пое́дем домо́й — авто́бусом и́ли на метро́?",
+          "de": "Ich frage gleich beim Kellner nach. Und wie fahren wir danach nach Hause — mit dem Bus oder mit der Metro?",
+          "note_de": "авто́бусом (Instr.) vs. на метро́ (indekl.!)"
+        },
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "Лу́чше на метро́, в це́нтре сейча́с про́бки!",
+          "de": "Lieber mit der Metro, im Zentrum gibt es gerade Staus!",
+          "note_de": "метро́ ist unveränderlich"
+        }
+      ]
+    },
+    {
+      "id": "ru_l24_d02",
+      "title_de": "Im Büro: womit unterschreiben?",
+      "title_ru": "В о́фисе: чем подписа́ть?",
+      "context_de": "Kollegen bereiten vor dem Termin einen Vertrag vor.",
+      "lines": [
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Дми́трий, ты не ви́дел мою́ си́нюю ру́чку? Мне ну́жно подписа́ть догово́р.",
+          "de": "Dmitrij, hast du meinen blauen Kugelschreiber gesehen? Ich muss den Vertrag unterschreiben.",
+          "note_de": "подписа́ть + Akk. чем? (Instr.)"
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "Вот, возьми́ мою́. То́лько не подпи́сывай карандашо́м — не при́мут!",
+          "de": "Hier, nimm meinen. Unterschreib nur nicht mit Bleistift — das wird nicht akzeptiert!",
+          "note_de": "карандашо́м (betont nach ш → -о́м)"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Коне́чно, я знаю. А э́ти докуме́нты ну́жно разре́зать но́жницами?",
+          "de": "Natürlich, das weiß ich. Und muss man diese Dokumente mit der Schere auseinanderschneiden?",
+          "note_de": "но́жницы = Pl. → но́жницами"
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "Да, и пото́м закле́й конве́рт кле́ем. Ты пое́дешь к клие́нту с Ива́ном?",
+          "de": "Ja, und kleb danach den Umschlag mit Kleber zu. Fährst du mit Iwan zum Kunden?",
+          "note_de": "клей → кле́ем; с Ива́ном (Begleitung)"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Нет, мы с на́шей нача́льницей пое́дем на такси́. На́м так быстре́е.",
+          "de": "Nein, meine Chefin und ich fahren mit dem Taxi. So sind wir schneller.",
+          "note_de": "мы с нача́льницей (weiblich, -ей nach ц unbetont!)"
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "Уда́чи вам! Не забу́дьте взя́ть ключи́ от маши́ны и тетра́дь с заме́тками.",
+          "de": "Viel Erfolg euch! Vergesst nicht, die Autoschlüssel und das Notizheft mitzunehmen.",
+          "note_de": "с заме́тками (Instr. Pl.)"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l24_r01",
+    "title_de": "Ein Samstagmorgen mit Werkzeug und Tee",
+    "title_ru": "Суббо́тнее у́тро с инструме́нтами и ча́ем",
+    "text_ru": "В суббо́ту мы с бра́том реши́ли отремонти́ровать ста́рую по́лку на ку́хне. Сна́чала мы вы́пили ко́фе с молоко́м и съе́ли бутербро́ды с ма́слом и сы́ром. Пото́м брат принёс я́щик с инструме́нтами. Он изме́рил сте́ну лине́йкой и сде́лал отме́тки просты́м карандашо́м. Я рабо́тал отвёрткой, а брат заби́л два гвоздя́ молотко́м. Че́рез час по́лка была́ гото́ва! Мы вы́мыли ру́ки с мы́лом, вы́терлись мя́гким полоте́нцем и се́ли пить чай с лимо́ном и мёдом. В окно́ свети́ло весе́ннее со́лнце, а на столе́ стоя́ла ва́за с цвета́ми.",
+    "translation_de": "Am Samstag beschlossen mein Bruder und ich, das alte Regal in der Küche zu reparieren. Zuerst tranken wir Kaffee mit Milch und aßen Brote mit Butter und Käse. Dann brachte mein Bruder die Werkzeugkiste. Er maß die Wand mit dem Lineal aus und machte Markierungen mit dem Bleistift. Ich arbeitete mit dem Schraubenzieher, und mein Bruder schlug zwei Nägel mit dem Hammer ein. Nach einer Stunde war das Regal fertig! Wir wuschen uns die Hände mit Seife, trockneten uns mit einem weichen Handtuch ab und setzten uns hin, um Tee mit Zitrone und Honig zu trinken. Durch das Fenster schien die Frühlingssonne, und auf dem Tisch stand eine Vase mit Blumen.",
+    "notes_de": "Achten Sie im Text auf den klaren Kontrast: **Begleitung / Beilage mit `с`** (*мы с бра́том*, *с молоко́м*, *с ма́слом и сы́ром*, *с инструме́нтами*, *с мы́лом*, *с лимо́ном и мёдом*, *с цве́тами*) versus **Werkzeug / Mittel OHNE Präposition** (*лине́йкой*, *карандашо́м*, *отвёрткой*, *молотко́м*, *полоте́нцем*). Bei *цвета́ми* (Plural von *цвето́к*) liegt die Betonung auf der Endung **-а́ми**."
+  },
+  "exercises": [
+    {
+      "id": "ru_l24_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Instrumentalform für das Werkzeug.",
+      "sentence_ru": "Я ре́жу хлеб о́стрым ___.",
+      "sentence_de": "Ich schneide das Brot mit einem scharfen Messer.",
+      "options": [
+        "ножо́м",
+        "ноже́м",
+        "с ножо́м",
+        "ножа́"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Werkzeuge stehen ohne Präposition im Instrumental! Bei нож ist die Endung nach ж betont, daher **ножо́м** (nicht *ножем* und nicht *с ножом*)."
+    },
+    {
+      "id": "ru_l24_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Form für das feminine Substantiv auf -ь.",
+      "sentence_ru": "Учени́к по́льзуется ново́й ___.",
+      "sentence_de": "Der Schüler benutzt ein neues Heft.",
+      "options": [
+        "тетра́дой",
+        "тетра́дью",
+        "тетра́ди",
+        "тетра́дей"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Feminina auf -ь (wie тетра́дь, соль, ночь) bilden den Instrumental Singular auf **-ью**: **тетра́дью**."
+    },
+    {
+      "id": "ru_l24_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Kombination aus Begleitung und Abwesenheit.",
+      "sentence_ru": "Принеси́те ко́фе с молоко́м, но без ___.",
+      "sentence_de": "Bringen Sie Kaffee mit Milch, aber ohne Zucker.",
+      "options": [
+        "са́харом",
+        "са́хар",
+        "са́хара",
+        "са́харе"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Nach **с** steht der Instrumental (*с молоко́м*), nach dem Gegenstück **без** jedoch immer der **Genitiv**: **без са́хара**."
+    },
+    {
+      "id": "ru_l24_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte unregelmäßige Instrumentalform Plural.",
+      "sentence_ru": "Роди́тели гуля́ют в па́рке с ___.",
+      "sentence_de": "Die Eltern spazieren im Park mit den Kindern.",
+      "options": [
+        "де́тями",
+        "детьми́",
+        "де́тей",
+        "де́ти"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Де́ти hat eine unregelmäßige Instrumentalform Plural: **детьми́** (analog: *людьми́* von *лю́ди*)."
+    },
+    {
+      "id": "ru_l24_e05",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Variante für ein indeklinables Verkehrsmittel.",
+      "sentence_ru": "В центр быстре́е дое́хать ___.",
+      "sentence_de": "Ins Zentrum kommt man schneller mit der Metro.",
+      "options": [
+        "ме́тром",
+        "метро́м",
+        "на метро́",
+        "с метро́"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Das Fremdwort **метро́** ist undeklinierbar — es bildet keine Instrumentalform. Richtig ist immer **на метро́** (ebenso *на такси́*)."
+    },
+    {
+      "id": "ru_l24_e06",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Mein Freund und ich fahren mit dem Zug.“",
+      "target_tokens": [
+        "Мы",
+        "с",
+        "дру́гом",
+        "е́дем",
+        "по́ездом."
+      ],
+      "distractors": [
+        "друг",
+        "е́ду",
+        "с по́ездом"
+      ],
+      "translation_ru": "Мы с дру́гом е́дем по́ездом.",
+      "voice": "male",
+      "explanation_de": "Typische Struktur **мы с + Instrumental** (Verb im Plural: *е́дем*!). Das Verkehrsmittel als Mittel steht ohne Präposition im Instrumental: **по́ездом**."
+    },
+    {
+      "id": "ru_l24_e07",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Sie unterschreibt den Brief mit einem blauen Stift.“",
+      "target_tokens": [
+        "Она́",
+        "подпи́сывает",
+        "письмо́",
+        "си́ней",
+        "ру́чкой."
+      ],
+      "distractors": [
+        "с",
+        "си́няя",
+        "ру́чку"
+      ],
+      "translation_ru": "Она́ подпи́сывает письмо́ си́ней ру́чкой.",
+      "voice": "female",
+      "explanation_de": "Das Schreibwerkzeug steht **ohne Präposition** im Instrumental (mit angepasstem Adjektiv): **си́ней ру́чкой**."
+    },
+    {
+      "id": "ru_l24_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Ich bezahle den Einkauf mit der Bankkarte.“",
+      "target_tokens": [
+        "Я",
+        "плачу́",
+        "за",
+        "поку́пку",
+        "ба́нковской",
+        "ка́ртой."
+      ],
+      "distractors": [
+        "ка́рту",
+        "с",
+        "ба́нковская"
+      ],
+      "translation_ru": "Я плачу́ за поку́пку ба́нковской ка́ртой.",
+      "voice": "male",
+      "explanation_de": "Das Zahlungsmittel steht ohne Präposition im Instrumental: **ба́нковской ка́ртой**. Der Gegenstand steht nach **за** im Akkusativ (*за поку́пку*)."
+    },
+    {
+      "id": "ru_l24_e09",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die richtige Bedeutung.",
+      "audio_text_ru": "Мы с сестро́й пьём горя́чий чай с лимо́ном и мёдом.",
+      "voice": "female",
+      "options": [
+        "Meine Schwester und ich trinken heißen Tee mit Zitrone und Honig.",
+        "Meine Schwester trinkt heißen Kaffee mit Milch und Zucker.",
+        "Ich trinke allein kalten Tee ohne Zitrone.",
+        "Mein Bruder und ich trinken heißen Tee mit Salz."
+      ],
+      "correct_index": 0,
+      "explanation_de": "**мы с сестро́й** = „meine Schwester und ich“, **с лимо́ном и мёдом** = „mit Zitrone und Honig“."
+    },
+    {
+      "id": "ru_l24_e10",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die logischste Antwort.",
+      "audio_text_ru": "Вы пойдёте со мной на ры́нок?",
+      "voice": "male",
+      "options": [
+        "Да, мы с тобо́й ку́пим све́жие о́вощи!",
+        "Да, я пишу́ ру́чкой.",
+        "Нет, э́то без са́хара.",
+        "На столе́ лежи́т молото́к."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Auf die Einladung *«Вы пойдёте со мной на ры́нок?»* („Gehen Sie mit mir auf den Markt?“) passt allein die zustimmende Antwort über den gemeinsamen Einkauf."
+    },
+    {
+      "id": "ru_l24_e11",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die kurze Notiz und beantworte die Frage.",
+      "passage_ru": "За́втра мы с Анто́ном лети́м в Каза́нь самолётом. Я уже́ взял с собо́й докуме́нты, блокно́т с ру́чкой и ба́нковскую ка́рту. Нали́чные мне не нужны́ — там всё мо́жно оплати́ть ка́ртой. В самолёте мы бу́дем пить чай с лимо́ном.",
+      "question_de": "Womit will der Erzähler in Kasan bezahlen?",
+      "options": [
+        "Ausschließlich mit Bargeld.",
+        "Mit der Bankkarte.",
+        "Gar nicht — Anton bezahlt alles.",
+        "Mit einem Scheck."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Im Text steht ausdrücklich: *«Нали́чные мне не нужны́ — там всё мо́жно оплати́ть ка́ртой.»*"
+    },
+    {
+      "id": "ru_l24_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf den Unterschied zwischen -ой und -ью.",
+      "audio_text_ru": "со́лью",
+      "voice": "female",
+      "phonetic_focus_de": "Weiches -ь + Endung -ью (Instrumental) vs. -и (Genitiv/Präpositiv)",
+      "options": [
+        {
+          "ru": "со́лью",
+          "plain": "солью",
+          "german": "mit Salz (Instr.)"
+        },
+        {
+          "ru": "со́ли",
+          "plain": "соли",
+          "german": "des Salzes / ohne Salz (Gen.)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Man hört deutlich die Endung **-ью** mit kurzem j-Gleitlaut und u-Klang: **со́лью** (Instrumental von *соль*)."
+    },
+    {
+      "id": "ru_l24_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "ножо́м",
+      "voice": "male",
+      "phonetic_focus_de": "Endung -о́м (Instrumental Sg.) vs. -и́ (Nominativ Pl.)",
+      "options": [
+        {
+          "ru": "ножо́м",
+          "plain": "ножом",
+          "german": "mit dem Messer (Instr. Sg.)"
+        },
+        {
+          "ru": "ножи́",
+          "plain": "ножи",
+          "german": "Messer (Nom. Pl.)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Nach betontem ж folgt ein klares offenes **-о́м**: **ножо́м**."
+    },
+    {
+      "id": "ru_l24_e14",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Instrumental-Formen ihrer deutschen Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "но́жницами",
+          "right": "mit der Schere"
+        },
+        {
+          "left": "молотко́м",
+          "right": "mit dem Hammer"
+        },
+        {
+          "left": "отвёрткой",
+          "right": "mit dem Schraubenzieher"
+        },
+        {
+          "left": "полоте́нцем",
+          "right": "mit dem Handtuch"
+        },
+        {
+          "left": "нали́чными",
+          "right": "bar / mit Bargeld"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Alle fünf Formen stehen ohne Präposition im Instrumental und bezeichnen ein Werkzeug oder Zahlungsmittel."
+    },
+    {
+      "id": "ru_l24_e15",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre genau zu und ordne die Audios den richtigen Instrumental-Formen zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "со мной",
+          "audio_ru": "со мной"
+        },
+        {
+          "left": "Audio 2",
+          "right": "с лимо́ном",
+          "audio_ru": "с лимо́ном"
+        },
+        {
+          "left": "Audio 3",
+          "right": "карандашо́м",
+          "audio_ru": "карандашо́м"
+        },
+        {
+          "left": "Audio 4",
+          "right": "тетра́дью",
+          "audio_ru": "тетра́дью"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Achte beim Hören auf *со* vor *мной*, das betonte *-о́м* in *карандашо́м* und das weiche *-ью* in *тетра́дью*."
+    }
+  ]
+}

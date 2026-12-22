@@ -1,0 +1,1240 @@
+{
+  "id": 21,
+  "module_id": 5,
+  "language_code": "ru",
+  "title_de": "Unpersönliche Konstruktionen (мне нра́вится, мне хо́лодно) & Alter",
+  "title_ru": "Безли́чные констру́кции и во́зраст",
+  "subtitle_de": "Gefühls- und Wetterprädikative mit Dativ, der Kontrast мне нра́вится vs. я люблю́ sowie Altersangaben",
+  "level": "A2",
+  "estimated_minutes": 35,
+  "xp_reward": 150,
+  "summary_de": "Das Russische beschreibt Gefühle, Körperempfindungen und das Lebensalter bevorzugt aus der Perspektive der erlebenden Person im Dativ: «мне хо́лодно», «ей ску́чно», «нам два́дцать лет». In dieser Lektion erlernen Sie das produktive Muster der unpersönlichen Prädikative in allen drei Zeitstufen (Präsens, бы́ло, бу́дет), den zentralen Bedeutungs- und Grammatikkontrast zwischen мне нра́вится (gefallen) und я люблю́ (mögen/lieben) sowie die fehlerfreie Bildung von Altersangaben mit год, го́да und лет.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Unpersönliche Zustands- und Gefühlssätze (Dativ + Prädikativ)",
+      "body_md": "Wo das Deutsche oft ein Nominativ-Subjekt setzt (*Ich bin traurig*, *Ich friere*), verwendet das Russische **subjektlose Sätze** (*безли́чные предложе́ния*). Die erlebende Person steht im **Dativ**, der Zustand als unveränderliches **Prädikativ** (formal meist wie das Adverb auf `-о`):\n\n| Zeitstufe | Schema | Beispiel | Übersetzung |\n|---|---|---|---|\n| **Gegenwart** | `Dativ + Prädikativ` *(Null-Kopula)* | **Мне** **хо́лодно**. | Mir ist kalt. |\n| **Vergangenheit** | `Dativ + бы́ло + Prädikativ` | **Ему́** **бы́ло** **гру́стно**. | Ihm war traurig zumute. |\n| **Zukunft** | `Dativ + бу́дет + Prädikativ` | **Вам** **бу́дет** **интере́сно**. | Es wird für Sie interessant sein. |\n| **Zustandswechsel** | `Dativ + стано́вится / ста́ло + Präd.` | **Мне** **ста́ло** **ле́гче**. | Mir wurde leichter. |\n\nWichtige Gruppen: **Körper & Wetter** (*хо́лодно, жа́рко, тепло́, прохла́дно, ду́шно, сы́ро*), **Gefühle** (*гру́стно, ве́село, ску́чно, стра́шно, оби́дно, сты́дно, ра́достно, трево́жно, споко́йно*), **Bewertung** (*прия́тно, удо́бно, легко́, тру́дно, поня́тно, всё равно́*). Steht kein Dativobjekt, ist die Aussage allgemein: *Здесь **ти́хо** и **ую́тно**.* (Hier ist es ruhig und gemütlich.)",
+      "examples": [
+        {
+          "ru": "На у́лице сего́дня си́льный ве́тер, поэ́тому мне о́чень хо́лодно.",
+          "de": "Draußen ist heute starker Wind, deshalb ist mir sehr kalt.",
+          "note_de": "Null-Kopula im Präsens",
+          "voice": "female"
+        },
+        {
+          "ru": "Вчера́ на конце́рте нам бы́ло невероя́тно ве́село.",
+          "de": "Gestern auf dem Konzert hatten wir unglaublich viel Spaß.",
+          "note_de": "Vergangenheit immer mit neutralem бы́ло",
+          "voice": "male"
+        },
+        {
+          "ru": "Не пережива́й, че́рез ме́сяц тебе́ бу́дет легко́ говори́ть по-ру́сски.",
+          "de": "Mach dir keine Sorgen, in einem Monat wird es dir leichtfallen, Russisch zu sprechen.",
+          "note_de": "Dativ + бу́дет + Prädikativ + Infinitiv",
+          "voice": "female"
+        },
+        {
+          "ru": "По́сле тёплого ча́я ста́ло тепло́ и споко́йно на душе́.",
+          "de": "Nach dem warmen Tee wurde es warm und ruhig ums Herz.",
+          "note_de": "Zustandswechsel mit ста́ло",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Kontrast: мне нра́вится vs. я люблю́ (und Kongruenz mit понра́виться)",
+      "body_md": "Beide Ausdrücke werden im Deutschen oft ähnlich übersetzt (*mögen / gefallen*), unterscheiden sich im Russischen jedoch **sowohl grammatisch als auch inhaltlich** grundlegend:\n\n| Kriterium | **мне нра́вится / понра́виться** | **я люблю́** |\n|---|---|---|\n| **Grammatik (Person)** | **Dativ** (*мне, тебе́, ему́, ей…*) | **Nominativ** (*я, ты, он, она́…*) |\n| **Grammatik (Objekt)** | **Nominativ-Subjekt** (*фильм, кни́ги*) | **Akkusativ-Objekt** (*фильм, кни́ги*) |\n| **Verb-Kongruenz** | richtet sich nach dem **Gefallenden** (*нра́вится* Sg. / *нра́вятся* Pl.) | richtet sich nach der **Person** (*я люблю́*, *мы лю́бим*) |\n| **Bedeutungsnuance** | **spontaner Eindruck, konkretes Gefallen** („gefällt mir“, „finde ich schön“) | **tiefe, dauerhafte Zuneigung / allgemeine Vorliebe** („ich liebe“, „ich mag generell“) |\n| **Perfektiv (einmalig)** | **понра́вился / понра́вилась / понра́вилось / понра́вились** | *(kein direktes perf. Paar für Vorliebe)* |\n\n**Beispiele im direkten Kontrast:**\n- *Я люблю́ италья́нскую ку́хню.* (Ich mag/liebe die italienische Küche — generell.)\n- *Мне понра́вился э́тот рестора́н.* (Dieses Restaurant hat mir gefallen — konkreter Eindruck!)\n- *Я люблю́ ма́му / ко́фе.* — **niemals** *мне нра́вится ма́ма* für die eigene Mutter!",
+      "examples": [
+        {
+          "ru": "Мне о́чень нра́вится э́тот го́род, но люблю́ я свой родно́й.",
+          "de": "Diese Stadt gefällt mir sehr, aber lieben tue ich meine Heimatstadt.",
+          "note_de": "direkter semantischer Kontrast",
+          "voice": "female"
+        },
+        {
+          "ru": "Нам понра́вились все пе́сни на э́том альбо́ме.",
+          "de": "Uns haben alle Lieder auf diesem Album gefallen.",
+          "note_de": "Plural-Subjekt все пе́сни → понра́вились",
+          "voice": "male"
+        },
+        {
+          "ru": "Тебе́ нра́вится гуля́ть под дождём? — Нет, я люблю́ со́лнце и тепло́.",
+          "de": "Gefällt es dir, im Regen spazieren zu gehen? — Nein, ich mag Sonne und Wärme.",
+          "note_de": "Infinitiv → immer Sg. нра́вится; люблю́ + Akk.",
+          "voice": "female"
+        },
+        {
+          "ru": "Э́та кни́га мне не понра́вилась: она́ бы́ла сли́шком ску́чной.",
+          "de": "Dieses Buch hat mir nicht gefallen: Es war zu langweilig.",
+          "note_de": "f. Sg. э́та кни́га → понра́вилась",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Altersangaben im Dativ (год / го́да / лет)",
+      "body_md": "Um nach dem Alter zu fragen, heißt es wörtlich *„Wie viele Jahre sind dir?“*: **`Ско́лько тебе́ лет?`** (Höflich: **`Ско́лько вам лет?`**). Das Substantiv für „Jahr“ richtet sich nach der **letzten Ziffer** der Zahl (Ausnahme: 11–14 → immer **`лет`**!):\n\n| Letzte Ziffer / Zahl | Form | Beispiel (Präsens) | Vergangenheit / Zukunft |\n|---|---|---|---|\n| **1** *(außer 11)* | **год** | Ему́ **два́дцать оди́н год**. | Ему́ **был** 21 год / **бу́дет** 21 год. |\n| **2, 3, 4** *(außer 12–14)* | **го́да** | Ей **три го́да**. / Мне **два́дцать два го́да**. | Ей **бы́ло** 3 го́да / **бу́дет** 3 го́да. |\n| **5–9, 0, 11–19** | **лет** | Нам **два́дцать пять лет**. / Мне **оди́ннадцать лет**. | Мне **бы́ло** 11 лет / **бу́дет** 30 лет. |\n\nFür Altersvergleiche verwendet man **`ста́рше`** (*älter*) und **`моло́же`** (*jünger*) **+ Genitiv**: *Брат ста́рше **меня́** на три го́да.* (Der Bruder ist drei Jahre älter als ich.)",
+      "examples": [
+        {
+          "ru": "Ско́лько лет ва́шему сы́ну? — Ему́ уже́ двена́дцать лет.",
+          "de": "Wie alt ist Ihr Sohn? — Er ist schon zwölf Jahre alt.",
+          "note_de": "11–14 immer лет (nicht го́да!)",
+          "voice": "female"
+        },
+        {
+          "ru": "В ию́ле мое́й ма́ме испо́лнится пятьдеся́т оди́н год.",
+          "de": "Im Juli wird meine Mutter einundfünfzig Jahre alt.",
+          "note_de": "испо́лниться кому́? (Dativ) + оди́н год",
+          "voice": "male"
+        },
+        {
+          "ru": "Когда́ мне бы́ло два́дцать три го́да, я впервы́е прие́хал в Москву́.",
+          "de": "Als ich dreiundzwanzig Jahre alt war, kam ich zum ersten Mal nach Moskau.",
+          "note_de": "Vergangenheit: бы́ло + 23 го́да",
+          "voice": "male"
+        },
+        {
+          "ru": "Сестра́ моло́же меня́ на четы́ре го́да, но она́ о́чень самостоя́тельная.",
+          "de": "Die Schwester ist vier Jahre jünger als ich, aber sie ist sehr selbstständig.",
+          "note_de": "моло́же + Gen. + на четыре го́да",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Goldene Regel bei нра́виться: Schau auf das Subjekt!",
+      "body_md": "Verwechseln Sie nie Subjekt und Dativobjekt bei **`нра́виться`**:\n- *Мне нра́вится **музе́й**.* (Sg. → `-тся`)\n- *Мне нра́вятся **музе́и**.* (Pl. → `-ятся`)\n- *Нам понра́вилась **вы́ставка**.* (f. → `-лась`)\n- *Ему́ понра́вилось **ле́то**.* (n. → `-лось`)\n- *Ей понра́вились **го́ры**.* (Pl. → `-лись`)\n\nDie Anzahl der *erlebenden Personen* (мне vs. нам vs. им) beeinflusst die Verbendung **überhaupt nicht**!"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Falle bei 11–14 und bei люби́ть vs. нра́виться",
+      "body_md": "Zwei klassische A2-Fehler:\n1. **Zahlen 11, 12, 13, 14:** Sie enden zwar im Schriftbild auf 1–4, regieren aber **immer `лет`** (*мне четы́рнадцать лет*, niemals *четы́рнадцать го́да*!).\n2. **Menschen & Dauergefühle:** Sagen Sie zu einem Partner oder Familienmitglied **`я люблю́`**, nicht *мне нра́вится* (das klänge kühl wie „du gefällst mir ganz gut“). Bei Speisen gilt: *Я люблю́ борщ* (allgemeine Vorliebe) vs. *Мне понра́вился э́тот борщ* (dieser Teller heute)."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Prädikativ = Adverb? — So unterscheiden Sie!",
+      "body_md": "Wörter wie *хо́лодно*, *гру́стно*, *прия́тно* haben zwei Rollen:\n- **Mit Dativ** = **Zustand** (Prädikativ): *Мне **гру́стно**.* („Mir ist traurig / Ich bin traurig.“)\n- **Mit Verb** = **Art und Weise** (Adverb): *Он **гру́стно** улыбну́лся.* („Er lächelte traurig.“)\n\nWenn im Satz kein Aktionsverb steht, ist das `-о`-Wort fast immer das Prädikativ!"
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Alter als Gesprächsthema in Russland",
+      "body_md": "Während die Frage *«Ско́лько тебе́ лет?»* unter Jugendlichen und Freunden normal ist, vermeidet man es im russischen Alltag strikt, Frauen im Erwachsenenalter unverblümt nach ihrem Alter zu fragen. Sehr verbreitet ist dagegen das respektvolle Gratulieren zu jedem Geburtstag mit **`с днём рожде́ния`** und der Formel *«гла́вное — быть молоды́м душо́й»* („die Hauptsache ist, im Herzen jung zu bleiben“)."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Wettergefühl, Jahreszeiten und die russische Sprache der Stimmung",
+    "body_md": "Russischsprachige Menschen verbinden körperliche Wetterwahrnehmung (*мне хо́лодно*, *мне жа́рко*, *на у́лице сы́ро*, *ду́шно*) sehr direkt mit ihrer seelischen Verfassung. Besonders im langen, grauen Spätherbst (*ноя́брь*) und Winter fallen Ausdrücke wie *«мне гру́стно»*, *«мне тоскли́во»* (schwermütig) oder *«на душе́ тяжело́»* völlig natürlich. Umgekehrt ist das Konzept **`уютно`** (behaglich, geborgen) ein positiv aufgeladener Gegenpol zur Außenkälte. Ein weiteres wichtiges Pragmatik-Detail: Wer auf die Einladung zu einem Spaziergang oder Film sagt *«Мне всё равно́»*, meint nicht zwangsläufig Desinteresse, kann aber in neutralem Tonfall auch ausdrücken *„Mir ist beides recht“* — sanfter und höflicher klingt jedoch *«Как тебе́ удобне́е»* („Wie es dir besser passt“)."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l21_v01",
+      "word": "хо́лодно",
+      "plain": "холодно",
+      "transliteration": "kholodno",
+      "german": "kalt (es ist kalt / mir ist kalt)",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "Prädikativ: мне хо́лодно; Gegenteil: тепло́ / жа́рко"
+      },
+      "example_ru": "Закро́й, пожа́луйста, окно́: мне ста́ло хо́лодно.",
+      "example_de": "Schließ bitte das Fenster: mir ist kalt geworden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v02",
+      "word": "жа́рко",
+      "plain": "жарко",
+      "transliteration": "zharko",
+      "german": "heiß (es ist heiß / mir ist heiß)",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "Prädikativ für Temperaturgefühl"
+      },
+      "example_ru": "В ию́ле в Со́чи быва́ет о́чень жа́рко.",
+      "example_de": "Im Juli ist es in Sotschi oft sehr heiß.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v03",
+      "word": "тепло́",
+      "plain": "тепло",
+      "transliteration": "teplo",
+      "german": "warm (angenehm warm)",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "Prädikativ und Adverb"
+      },
+      "example_ru": "В э́том сви́тере мне тепло́ да́же в моро́з.",
+      "example_de": "In diesem Pullover ist mir selbst bei Frost warm.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v04",
+      "word": "прохла́дно",
+      "plain": "прохладно",
+      "transliteration": "prokhladno",
+      "german": "kühl, frisch",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "milder als хо́лодно"
+      },
+      "example_ru": "Ве́чером на бе́регу ста́ло прохла́дно.",
+      "example_de": "Abends am Ufer wurde es kühl.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v05",
+      "word": "ду́шно",
+      "plain": "душно",
+      "transliteration": "dushno",
+      "german": "stickig, schwül",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "typisch in vollen Bussen/Räumen"
+      },
+      "example_ru": "В авто́бусе бы́ло ду́шно, поэ́тому мы вы́шли ра́ньше.",
+      "example_de": "Im Bus war es stickig, deshalb sind wir früher ausgestiegen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v06",
+      "word": "сы́ро",
+      "plain": "сыро",
+      "transliteration": "syro",
+      "german": "feucht, klamm (Wetter)",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "häufig für Herbst-/Küstenwetter"
+      },
+      "example_ru": "В Петербу́рге о́сенью ча́сто сы́ро и ве́трено.",
+      "example_de": "In Petersburg ist es im Herbst oft feucht und windig.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v07",
+      "word": "ую́тно",
+      "plain": "уютно",
+      "transliteration": "uyutno",
+      "german": "gemütlich, behaglich",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "sehr häufig für Wohnungen und Cafés"
+      },
+      "example_ru": "В э́том ма́леньком кафе́ нам о́чень ую́тно.",
+      "example_de": "In diesem kleinen Café fühlen wir uns sehr gemütlich.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v08",
+      "word": "гру́стно",
+      "plain": "грустно",
+      "transliteration": "grustno",
+      "german": "traurig",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "Prädikativ: ему́ гру́стно"
+      },
+      "example_ru": "Мне гру́стно, что ле́то так бы́стро зако́нчилось.",
+      "example_de": "Ich bin traurig, dass der Sommer so schnell zu Ende gegangen ist.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v09",
+      "word": "ве́село",
+      "plain": "весело",
+      "transliteration": "veselo",
+      "german": "fröhlich, lustig",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "Gegenteil zu гру́стно / ску́чно"
+      },
+      "example_ru": "Де́тям всегда́ ве́село игра́ть в па́рке.",
+      "example_de": "Den Kindern macht es immer Spaß, im Park zu spielen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v10",
+      "word": "ску́чно",
+      "plain": "скучно",
+      "transliteration": "skuchno",
+      "german": "langweilig",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "Aussprache: [ску́шно]!"
+      },
+      "example_ru": "Тебе́ не ску́чно сиде́ть одно́му до́ма?",
+      "example_de": "Ist es dir nicht langweilig, allein zu Hause zu sitzen?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v11",
+      "word": "стра́шно",
+      "plain": "страшно",
+      "transliteration": "strashno",
+      "german": "unheimlich, Angst (mir ist angst)",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "мне стра́шно = ich habe Angst"
+      },
+      "example_ru": "Ма́льчику ста́ло стра́шно в тёмном лесу́.",
+      "example_de": "Der Junge bekam im dunklen Wald Angst.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v12",
+      "word": "сты́дно",
+      "plain": "стыдно",
+      "transliteration": "stydno",
+      "german": "peinlich, beschämend",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "мне сты́дно = ich schäme mich"
+      },
+      "example_ru": "Ему́ бы́ло сты́дно за своё опозда́ние.",
+      "example_de": "Ihm war seine Verspätung peinlich.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v13",
+      "word": "оби́дно",
+      "plain": "обидно",
+      "transliteration": "obidno",
+      "german": "kränkend, ärgerlich, schade",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "mir tut es weh / ärgert mich"
+      },
+      "example_ru": "Мне о́чень оби́дно, что ты забы́л о на́шей встре́че.",
+      "example_de": "Es kränkt mich sehr, dass du unser Treffen vergessen hast.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v14",
+      "word": "прия́тно",
+      "plain": "приятно",
+      "transliteration": "priyatno",
+      "german": "angenehm, erfreulich",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "О́чень прия́тно! = Sehr erfreut!"
+      },
+      "example_ru": "Нам прия́тно слы́шать ва́шу похвалу́.",
+      "example_de": "Es ist uns angenehm, Ihr Lob zu hören.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v15",
+      "word": "удо́бно",
+      "plain": "удобно",
+      "transliteration": "udobno",
+      "german": "bequem, passend, gelegen",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "часто für Uhrzeiten: вам удо́бно?"
+      },
+      "example_ru": "Вам удо́бно встре́титься за́втра в три часа́?",
+      "example_de": "Passt es Ihnen, sich morgen um drei Uhr zu treffen?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v16",
+      "word": "неудо́бно",
+      "plain": "неудобно",
+      "transliteration": "neudobno",
+      "german": "unbequem, unangenehm/peinlich",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "sowohl körperlich als auch sozial"
+      },
+      "example_ru": "Мне неудо́бно проси́ть тебя́ о по́мощи ещё раз.",
+      "example_de": "Es ist mir unangenehm, dich noch einmal um Hilfe zu bitten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v17",
+      "word": "тру́дно",
+      "plain": "трудно",
+      "transliteration": "trudno",
+      "german": "schwer, schwierig",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "mit Infinitiv: мне тру́дно поня́ть"
+      },
+      "example_ru": "Снача́ла ему́ бы́ло тру́дно понима́ть бы́струю речь.",
+      "example_de": "Am Anfang fiel es ihm schwer, schnelles Sprechen zu verstehen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v18",
+      "word": "легко́",
+      "plain": "легко",
+      "transliteration": "legko",
+      "german": "leicht, einfach",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "Aussprache: [лихко́]!"
+      },
+      "example_ru": "Ей легко́ даю́тся иностра́нные языки́.",
+      "example_de": "Fremdsprachen fallen ihr leicht.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v19",
+      "word": "поня́тно",
+      "plain": "понятно",
+      "transliteration": "ponyatno",
+      "german": "verständlich, klar",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "Вам всё поня́тно?"
+      },
+      "example_ru": "Спаси́бо, тепе́рь мне всё поня́тно!",
+      "example_de": "Danke, jetzt ist mir alles klar!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v20",
+      "word": "интере́сно",
+      "plain": "интересно",
+      "transliteration": "interesno",
+      "german": "interessant",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "мне интере́сно = mich interessiert"
+      },
+      "example_ru": "Мне интере́сно узна́ть, как вы учи́ли ру́сский язы́к.",
+      "example_de": "Mich interessiert es zu erfahren, wie Sie Russisch gelernt haben.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v21",
+      "word": "ра́достно",
+      "plain": "радостно",
+      "transliteration": "radostno",
+      "german": "froh, freudig",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "Aussprache: stummes т"
+      },
+      "example_ru": "Нам так ра́достно сно́ва ви́деть вас!",
+      "example_de": "Wir sind so froh, Sie wiederzusehen!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v22",
+      "word": "споко́йно",
+      "plain": "спокойно",
+      "transliteration": "spokojno",
+      "german": "ruhig, gelassen",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "Prädikativ und Adverb"
+      },
+      "example_ru": "Ря́дом с тобо́й мне всегда́ споко́йно.",
+      "example_de": "Neben dir fühle ich mich immer ruhig.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v23",
+      "word": "трево́жно",
+      "plain": "тревожно",
+      "transliteration": "trevozhno",
+      "german": "unruhig, besorgt, beklommen",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "часто mit на душе́"
+      },
+      "example_ru": "Пе́ред экза́меном мно́гим студе́нтам трево́жно.",
+      "example_de": "Vor der Prüfung sind viele Studenten unruhig.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v24",
+      "word": "всё равно́",
+      "plain": "всё равно",
+      "transliteration": "vsyo ravno",
+      "german": "egal, gleichgültig; sowieso",
+      "pos": "phrase",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "мне всё равно́ = mir ist es egal"
+      },
+      "example_ru": "Како́й фильм мы посмо́трим? — Мне всё равно́, выбира́й ты.",
+      "example_de": "Welchen Film schauen wir? — Mir ist es egal, such du aus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v25",
+      "word": "жаль",
+      "plain": "жаль",
+      "transliteration": "zhal'",
+      "german": "schade; es tut (mir) leid",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "Synonym umgangssprachlich: жа́лко"
+      },
+      "example_ru": "Мне о́чень жаль, что вы не смо́жете прийти́.",
+      "example_de": "Es tut mir sehr leid, dass Sie nicht kommen können.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v26",
+      "word": "нра́виться",
+      "plain": "нравиться",
+      "transliteration": "nravit'sya",
+      "german": "gefallen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "понра́виться",
+        "conjugation": "II",
+        "form_1sg": "нра́влюсь",
+        "form_3pl": "нра́вятся",
+        "case_government": "кому́? (Dat.) + Subjekt (Nom.)"
+      },
+      "example_ru": "Тебе́ нра́вятся ру́сские класси́ческие рома́ны?",
+      "example_de": "Gefallen dir russische klassische Romane?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v27",
+      "word": "понра́виться",
+      "plain": "понравиться",
+      "transliteration": "ponravit'sya",
+      "german": "gefallen (einmalig / Eindruck)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "нра́виться",
+        "conjugation": "II",
+        "form_1sg": "понра́влюсь",
+        "form_3pl": "понра́вятся",
+        "case_government": "кому́? (Dat.) + Subjekt (Nom.)"
+      },
+      "example_ru": "Нам о́чень понра́вилась вы́ставка совреме́нного иску́сства.",
+      "example_de": "Uns hat die Ausstellung moderner Kunst sehr gefallen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v28",
+      "word": "люби́ть",
+      "plain": "любить",
+      "transliteration": "lyubit'",
+      "german": "lieben, generell mögen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "полюби́ть",
+        "conjugation": "II",
+        "form_1sg": "люблю́",
+        "form_3pl": "лю́бят",
+        "case_government": "кого́? / что? (Akk.) oder Inf."
+      },
+      "example_ru": "Я люблю́ пить зелёный чай без са́хара.",
+      "example_de": "Ich trinke gern grünen Tee ohne Zucker.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v29",
+      "word": "каза́ться",
+      "plain": "казаться",
+      "transliteration": "kazat'sya",
+      "german": "scheinen, vorkommen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "показа́ться",
+        "conjugation": "I",
+        "form_1sg": "кажу́сь",
+        "form_3pl": "ка́жутся",
+        "case_government": "кому́? (Dat.)"
+      },
+      "example_ru": "Мне ка́жется, что за́втра бу́дет со́лнечно.",
+      "example_de": "Mir scheint, dass es morgen sonnig wird.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v30",
+      "word": "испо́лниться",
+      "plain": "исполниться",
+      "transliteration": "ispolnit'sya",
+      "german": "vollenden (Alter), in Erfüllung gehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "исполня́ться",
+        "conjugation": "II",
+        "form_1sg": "-",
+        "form_3pl": "испо́лнятся",
+        "case_government": "кому́? (Dat.) + Zahl + год/лет"
+      },
+      "example_ru": "В ма́е моему́ де́душке испо́лнится во́семьдесят лет.",
+      "example_de": "Im Mai wird mein Großvater achtzig Jahre alt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v31",
+      "word": "во́зраст",
+      "plain": "возраст",
+      "transliteration": "vozrast",
+      "german": "Alter, Lebensalter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "во́зраста",
+        "nominative_pl": "возраста́",
+        "animate": false
+      },
+      "example_ru": "В любо́м во́зрасте мо́жно научи́ться чему́-то но́вому.",
+      "example_de": "In jedem Alter kann man etwas Neues lernen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v32",
+      "word": "год",
+      "plain": "год",
+      "transliteration": "god",
+      "german": "Jahr (bei 1, 21, 31 ...)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "го́да",
+        "nominative_pl": "го́ды",
+        "animate": false
+      },
+      "example_ru": "Его́ до́чке всего́ два́дцать оди́н год.",
+      "example_de": "Seine Tochter ist erst einundzwanzig Jahre alt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v33",
+      "word": "лет",
+      "plain": "лет",
+      "transliteration": "let",
+      "german": "Jahre (Gen. Pl. bei 5–20, 0, ...)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "-",
+        "nominative_pl": "ле́та",
+        "animate": false
+      },
+      "example_ru": "Ско́лько тебе́ лет? — Мне два́дцать семь лет.",
+      "example_de": "Wie alt bist du? — Ich bin siebenundzwanzig Jahre alt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v34",
+      "word": "ста́рше",
+      "plain": "старше",
+      "transliteration": "starshe",
+      "german": "älter (als)",
+      "pos": "adjective",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "Komparativ von ста́рый; неизменяемое"
+      },
+      "example_ru": "Мой брат ста́рше меня́ на пять лет.",
+      "example_de": "Mein Bruder ist fünf Jahre älter als ich.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v35",
+      "word": "моло́же",
+      "plain": "моложе",
+      "transliteration": "molozhe",
+      "german": "jünger (als)",
+      "pos": "adjective",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "Komparativ von молодо́й; неизменяемое"
+      },
+      "example_ru": "Но́вый колле́га моло́же на́шего дире́ктора.",
+      "example_de": "Der neue Kollege ist jünger als unser Direktor.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v36",
+      "word": "рове́сник",
+      "plain": "ровесник",
+      "transliteration": "rovesnik",
+      "german": "Gleichaltriger",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "рове́сника",
+        "nominative_pl": "рове́сники",
+        "animate": true
+      },
+      "example_ru": "Мы с А́нной рове́сники: нам обо́им по два́дцать пять лет.",
+      "example_de": "Anna und ich sind gleich alt: Wir sind beide fünfundzwanzig.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v37",
+      "word": "ощуще́ние",
+      "plain": "ощущение",
+      "transliteration": "oshchushcheniye",
+      "german": "Empfindung, Gefühl (körperlich/sinnlich)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "ощуще́ния",
+        "nominative_pl": "ощуще́ния",
+        "animate": false
+      },
+      "example_ru": "По́сле бе́га у меня́ прекра́сное ощуще́ние лёгкости.",
+      "example_de": "Nach dem Laufen habe ich ein wunderbares Gefühl der Leichtigkeit.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v38",
+      "word": "настрое́ние",
+      "plain": "настроение",
+      "transliteration": "nastroyeniye",
+      "german": "Laune, Stimmung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "настрое́ния",
+        "nominative_pl": "настрое́ния",
+        "animate": false
+      },
+      "example_ru": "У неё сего́дня отли́чное настрое́ние!",
+      "example_de": "Sie hat heute ausgezeichnete Laune!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l21_v39",
+      "word": "впечатле́ние",
+      "plain": "впечатление",
+      "transliteration": "vpechatleniye",
+      "german": "Eindruck",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "впечатле́ния",
+        "nominative_pl": "впечатле́ния",
+        "animate": false
+      },
+      "example_ru": "Спекта́кль произвёл на нас си́льное впечатле́ние.",
+      "example_de": "Die Theateraufführung hat einen starken Eindruck auf uns gemacht.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l21_v40",
+      "word": "юбиле́й",
+      "plain": "юбилей",
+      "transliteration": "yubilej",
+      "german": "Jubiläum, runder Geburtstag",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "юбиле́я",
+        "nominative_pl": "юбиле́и",
+        "animate": false
+      },
+      "example_ru": "В э́том году́ у ба́бушки юбиле́й — ей бу́дет семьдеся́т лет.",
+      "example_de": "Dieses Jahr hat die Großmutter ein rundes Jubiläum — sie wird siebzig.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l21_d01",
+      "title_de": "Nach dem Kinobesuch im November",
+      "title_ru": "По́сле кино́ в ноябре́",
+      "context_de": "Katja und Maksim treten aus dem Kino in den kalten Abend und sprechen über den Film.",
+      "lines": [
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "Брр, как же на у́лице хо́лодно и сы́ро! Мне не хвата́ет ша́рфа.",
+          "de": "Brr, wie kalt und feucht es draußen ist! Mir fehlt ein Schal.",
+          "note_de": "мне + хо́лодно (unpersönlich)"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Дава́й зайдём вон в ту кофе́йню — там тепло́ и ую́тно.",
+          "de": "Lass uns dort in jenes Café gehen — dort ist es warm und gemütlich.",
+          "note_de": "тепло́ и уютно (Prädikative)"
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "Отли́чная иде́я! Скажи́, тебе́ понра́вился фильм?",
+          "de": "Tolle Idee! Sag, hat dir der Film gefallen?",
+          "note_de": "понра́вился (pf. m. Sg., konkretes Erlebnis)"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Че́стно? Снача́ла мне бы́ло немно́го ску́чно, но пото́м ста́ло о́чень интере́сно.",
+          "de": "Ehrlich? Zuerst war mir ein bisschen langweilig, aber dann wurde es sehr interessant.",
+          "note_de": "бы́ло ску́чно → ста́ло интере́сно"
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "А я вообще́ люблю́ истори́ческие дра́мы. Мне о́чень понра́вились актёры!",
+          "de": "Und ich liebe generell historische Dramen. Die Schauspieler haben mir sehr gefallen!",
+          "note_de": "люблю́ (allgemein) vs. понра́вились (Pl., konkret)"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Согла́сен, игра́ли они́ блестя́ще. Мне ка́жется, гла́вная актри́са моло́же нас.",
+          "de": "Stimmt, sie haben brillant gespielt. Mir scheint, die Hauptdarstellerin ist jünger als wir.",
+          "note_de": "мне ка́жется; моло́же + Gen. нас"
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "Да, ей всего́ два́дцать три го́да! Представля́ешь?",
+          "de": "Ja, sie ist erst dreiundzwanzig Jahre alt! Stellst du dir das vor?",
+          "note_de": "23 → го́да"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Невероя́тно! Ой, тепе́рь мне уже́ совсе́м тепло́, спаси́бо за ве́чер.",
+          "de": "Unglaublich! Oh, jetzt ist mir schon ganz warm, danke für den Abend.",
+          "note_de": "мне тепло́"
+        }
+      ]
+    },
+    {
+      "id": "ru_l21_d02",
+      "title_de": "Das runde Jubiläum der Großmutter",
+      "title_ru": "Юбиле́й ба́бушки",
+      "context_de": "Zwei Freunde sprechen über eine bevorstehende Familienfeier.",
+      "lines": [
+        {
+          "speaker": "Оле́г",
+          "voice": "male",
+          "ru": "Ле́на, тебе́ удо́бно пойти́ на вы́ставку в воскресе́нье?",
+          "de": "Lena, passt es dir, am Sonntag in die Ausstellung zu gehen?",
+          "note_de": "тебе́ удо́бно + Inf."
+        },
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "Мне о́чень жаль, Оле́г, но в воскресе́нье у ба́бушки юбиле́й.",
+          "de": "Es tut mir sehr leid, Oleg, aber am Sonntag hat meine Oma ihr Jubiläum.",
+          "note_de": "мне жаль"
+        },
+        {
+          "speaker": "Оле́г",
+          "voice": "male",
+          "ru": "Пря́мо кру́глая да́та? Ско́лько ей бу́дет лет?",
+          "de": "Wirklich ein rundes Datum? Wie alt wird sie?",
+          "note_de": "ей бу́дет + лет"
+        },
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "Ей испо́лнится семьдеся́т пять лет, но она́ о́чень акти́вная и весёлая.",
+          "de": "Sie wird fünfundsiebzig Jahre alt, aber sie ist sehr aktiv und fröhlich.",
+          "note_de": "75 → лет; испо́лнится + Dat."
+        },
+        {
+          "speaker": "Оле́г",
+          "voice": "male",
+          "ru": "Как здо́рово! Переда́й ей мои́ поздравле́ния. Ей бу́дет прия́тно!",
+          "de": "Wie toll! Richte ihr meine Glückwünsche aus. Das wird sie freuen!",
+          "note_de": "ей бу́дет прия́тно"
+        },
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "Обяза́тельно! А на вы́ставку пойдём в сле́дующую суббо́ту — мне не всё равно́, она́ о́чень интере́сная.",
+          "de": "Unbedingt! Und in die Ausstellung gehen wir nächsten Samstag — es ist mir nicht egal, sie ist sehr interessant.",
+          "note_de": "мне не всё равно́"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l21_r01",
+    "title_de": "Vier Jahreszeiten, vier Gefühle",
+    "title_ru": "Четы́ре сезо́на — четы́ре настрое́ния",
+    "text_ru": "Когда́ мне бы́ло два́дцать лет, я о́чень люби́л то́лько ле́то. Зимо́й мне всегда́ бы́ло хо́лодно и гру́стно, о́сенью — сы́ро и ску́чно, а в а́вгусте на да́че мне бы́ло легко́ и ра́достно. Тогда́ мне каза́лось, что хоро́шее настрое́ние зави́сит то́лько от пого́ды.\n\nСего́дня мне три́дцать два го́да, и мой взгляд измени́лся. Я по-пре́жнему люблю́ со́лнце, но тепе́рь мне нра́вятся и зи́мние ве́чера. Когда́ за окно́м идёт снег, а в ко́мнате тепло́ и ую́тно, на душе́ стано́вится споко́йно. Ещё мне понра́вился но́вый ру́сский фильм о се́вере: по́сле него́ да́же прохла́дная пого́да не ка́жется плохо́й. Похо́же, с во́зрастом челове́ку стано́вится поня́тно: люба́я пого́да хороша́, е́сли ря́дом бли́зкие лю́ди и есть люби́мое де́ло.",
+    "translation_de": "Als ich zwanzig Jahre alt war, liebte ich nur den Sommer. Im Winter war mir immer kalt und ich war traurig, im Herbst feucht und gelangweilt, doch im August auf der Datscha fühlte ich mich leicht und froh. Damals schien es mir, dass gute Laune nur vom Wetter abhängt.\n\nHeute bin ich zweiunddreißig Jahre alt, und mein Blick hat sich verändert. Ich liebe nach wie vor die Sonne, aber jetzt gefallen mir auch Winterabende. Wenn vor dem Fenster Schnee fällt und es im Zimmer warm und gemütlich ist, wird es ruhig ums Herz. Außerdem hat mir ein neuer russischer Film über den Norden gefallen: Danach scheint mir selbst kühles Wetter nicht mehr schlecht. Offenbar wird einem mit dem Alter klar: Jedes Wetter ist gut, wenn nahestehende Menschen bei einem sind und man eine geliebte Beschäftigung hat.",
+    "notes_de": "Achten Sie auf den Wechsel der Zeitstufen und den Kontrast *люблю́* vs. *нра́вятся / понра́вился*: *мне бы́ло 20 лет*, *мне бы́ло хо́лодно*, *мне каза́лось* vs. *мне 32 го́да*, *я люблю́ со́лнце*, *мне нра́вятся зи́мние ве́чера* (Pl.!), *мне понра́вился фильм* (m. Sg.!)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l21_e01",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Hören Sie den Satz und wählen Sie die korrekte Übersetzung.",
+      "audio_text_ru": "Вчера́ на ле́кции нам бы́ло совсе́м не ску́чно.",
+      "voice": "male",
+      "options": [
+        "Gestern in der Vorlesung war uns überhaupt nicht langweilig.",
+        "Gestern in der Vorlesung war uns sehr kalt.",
+        "Morgen in der Vorlesung wird es uns nicht langweilig sein.",
+        "Heute nach der Vorlesung war mir traurig zumute."
+      ],
+      "correct_index": 0,
+      "explanation_de": "«нам бы́ло совсе́м не ску́чно» = Dativ Plural + Vergangenheit «бы́ло» + verneintes Prädikativ «не ску́чно»."
+    },
+    {
+      "id": "ru_l21_e02",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Hören Sie die Frage und wählen Sie die passende Antwort.",
+      "audio_text_ru": "Ско́лько лет твое́й мла́дшей сестре́?",
+      "voice": "female",
+      "options": [
+        "Ей двена́дцать лет.",
+        "Она́ двена́дцать го́да.",
+        "Ей о́чень понра́вился фильм.",
+        "Вчера́ ей бы́ло тепло́."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Altersangaben stehen immer im Dativ: «Ей» + Zahl + «лет» (11–14 verlangen immer «лет»!)."
+    },
+    {
+      "id": "ru_l21_e03",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Welchen Satz hören Sie?",
+      "audio_text_ru": "Нам о́чень понра́вились э́ти пе́сни.",
+      "voice": "male",
+      "options": [
+        "Нам о́чень понра́вились э́ти пе́сни.",
+        "Нам о́чень понра́вилась э́та пе́сня.",
+        "Нам о́чень нра́вятся э́ти пе́сни.",
+        "Мы о́чень лю́бим э́ти пе́сни."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Zu hören ist die perfektive Vergangenheitsform im Plural «понра́вились» passend zu «э́ти пе́сни»."
+    },
+    {
+      "id": "ru_l21_e04",
+      "type": "word_bank",
+      "prompt_de": "Bauen Sie den russischen Satz: „Diese Ausstellung hat mir sehr gefallen.“",
+      "target_tokens": [
+        "Мне",
+        "о́чень",
+        "понра́вилась",
+        "э́та",
+        "вы́ставка."
+      ],
+      "distractors": [
+        "Я",
+        "понра́вился",
+        "э́ту"
+      ],
+      "translation_ru": "Мне о́чень понра́вилась э́та вы́ставка.",
+      "voice": "female",
+      "explanation_de": "Die Person steht im Dativ («Мне»), die Sache im Nominativ («э́та вы́ставка», f. Sg.), daher «понра́вилась»."
+    },
+    {
+      "id": "ru_l21_e05",
+      "type": "word_bank",
+      "prompt_de": "Bauen Sie den russischen Satz: „Mein Bruder ist fünf Jahre älter als ich.“",
+      "target_tokens": [
+        "Мой",
+        "брат",
+        "ста́рше",
+        "меня́",
+        "на",
+        "пять",
+        "лет."
+      ],
+      "distractors": [
+        "мне",
+        "го́да.",
+        "год."
+      ],
+      "translation_ru": "Мой брат ста́рше меня́ на пять лет.",
+      "voice": "male",
+      "explanation_de": "Nach dem Komparativ «ста́рше» steht der Vergleich im Genitiv («меня́»), die Differenz mit «на + пять лет»."
+    },
+    {
+      "id": "ru_l21_e06",
+      "type": "word_bank",
+      "prompt_de": "Bauen Sie den russischen Satz: „Uns ist es angenehm, Sie wiederzusehen.“",
+      "target_tokens": [
+        "Нам",
+        "прия́тно",
+        "сно́ва",
+        "ви́деть",
+        "вас."
+      ],
+      "distractors": [
+        "Мы",
+        "прия́тный",
+        "вам."
+      ],
+      "translation_ru": "Нам прия́тно сно́ва ви́деть вас.",
+      "voice": "female",
+      "explanation_de": "Unpersönliches Muster: Dativ «Нам» + Prädikativ «прия́тно» + Infinitiv «ви́деть вас» (Akkusativ)."
+    },
+    {
+      "id": "ru_l21_e07",
+      "type": "grammar_cloze",
+      "prompt_de": "Wählen Sie die richtige Form von «нра́виться» oder «люби́ть».",
+      "sentence_ru": "Я давно́ ___ класси́ческую му́зыку и слу́шаю её ка́ждый день.",
+      "sentence_de": "Ich liebe klassische Musik schon lange und höre sie jeden Tag.",
+      "options": [
+        "люблю́",
+        "нра́вится",
+        "нра́вятся",
+        "понра́вилась"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Das Subjekt ist «я» (Nominativ) und das Objekt steht im Akkusativ («класси́ческую му́зыку») — eine dauerhafte Vorliebe verlangt «люблю́»."
+    },
+    {
+      "id": "ru_l21_e08",
+      "type": "grammar_cloze",
+      "prompt_de": "Wählen Sie die korrekte Jahresform.",
+      "sentence_ru": "Моему́ племя́ннику вчера́ испо́лнилось два́дцать три ___.",
+      "sentence_de": "Mein Neffe ist gestern dreiundzwanzig Jahre alt geworden.",
+      "options": [
+        "го́да",
+        "год",
+        "лет",
+        "го́ды"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Bei zusammengesetzten Zahlen, die auf 2, 3 oder 4 enden (außer 12–14), steht «го́да»."
+    },
+    {
+      "id": "ru_l21_e09",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänzen Sie die korrekte Form von «быть».",
+      "sentence_ru": "По́сле прогу́лки под дождём нам ___ о́чень хо́лодно.",
+      "sentence_de": "Nach dem Spaziergang im Regen war uns sehr kalt.",
+      "options": [
+        "бы́ло",
+        "был",
+        "была́",
+        "бы́ли"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "In unpersönlichen Dativ-Prädikativsätzen steht in der Vergangenheit immer das neutrale «бы́ло»."
+    },
+    {
+      "id": "ru_l21_e10",
+      "type": "reading_comprehension",
+      "prompt_de": "Lesen Sie die kurze Nachricht und beantworten Sie die Frage.",
+      "passage_ru": "Приве́т, Анто́н! В рестора́не на Арба́те бы́ло сли́шком ду́шно и гро́мко, поэ́тому мне не понра́вился у́жин. Зато́ пото́м мы гуля́ли по ве́чернему го́роду, и ста́ло так споко́йно и ую́тно!",
+      "question_de": "Warum hat das Abendessen der Person nicht gefallen?",
+      "options": [
+        "Weil es im Restaurant zu stickig und laut war.",
+        "Weil es draußen zu kalt und regnerisch war.",
+        "Weil die Kellner unfreundlich waren.",
+        "Weil sie allein sitzen musste."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Im Text steht: «В рестора́не на Арба́те бы́ло сли́шком ду́шно и гро́мко»."
+    },
+    {
+      "id": "ru_l21_e11",
+      "type": "reading_comprehension",
+      "prompt_de": "Lesen Sie den Ausschnitt und wählen Sie die zutreffende Aussage.",
+      "passage_ru": "А́нне два́дцать оди́н год, а её подру́ге Ма́ше — четы́рнадцать лет. Они́ познако́мились на ку́рсах рисова́ния. Несмотря́ на ра́зницу в во́зрасте, им о́чень интере́сно вме́сте.",
+      "question_de": "Was stimmt laut dem Text?",
+      "options": [
+        "Anna ist sieben Jahre älter als Mascha, und beide haben viel Spaß miteinander.",
+        "Mascha ist einundzwanzig Jahre alt und Anna vierzehn.",
+        "Beide sind gleich alt und besuchen eine Musikschule.",
+        "Wegen des Altersunterschieds ist es ihnen langweilig zusammen."
+      ],
+      "correct_index": 0,
+      "explanation_de": "21 minus 14 = 7 Jahre Unterschied; und «им о́чень интере́сно вме́сте» zeigt, dass sie sich sehr gut verstehen."
+    },
+    {
+      "id": "ru_l21_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hören Sie?",
+      "audio_text_ru": "год",
+      "voice": "male",
+      "phonetic_focus_de": "Auslautverhärtung und Vokal: год vs. кот",
+      "options": [
+        {
+          "ru": "год",
+          "plain": "год",
+          "german": "Jahr"
+        },
+        {
+          "ru": "кот",
+          "plain": "кот",
+          "german": "Kater"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Der Unterschied liegt im Anlaut: stimmhaftes /g/ in «год» vs. stimmloses /k/ in «кот» (der Auslaut wird in beiden zu /t/ verhärtet)."
+    },
+    {
+      "id": "ru_l21_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hören Sie?",
+      "audio_text_ru": "жа́рко",
+      "voice": "female",
+      "phonetic_focus_de": "Zischlaut ж vs. Wortstamm жаль",
+      "options": [
+        {
+          "ru": "жа́рко",
+          "plain": "жарко",
+          "german": "heiß"
+        },
+        {
+          "ru": "жа́лко",
+          "plain": "жалко",
+          "german": "schade / es tut leid"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "In «жа́рко» hört man das gerollte /r/, in «жа́лко» das harte dunkle /l/."
+    },
+    {
+      "id": "ru_l21_e14",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordnen Sie die unpersönlichen Ausdrücke ihrer deutschen Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "ду́шно",
+          "right": "stickig, schwül"
+        },
+        {
+          "left": "оби́дно",
+          "right": "kränkend, ärgerlich"
+        },
+        {
+          "left": "сты́дно",
+          "right": "peinlich, beschämend"
+        },
+        {
+          "left": "рове́сник",
+          "right": "Gleichaltriger"
+        },
+        {
+          "left": "всё равно́",
+          "right": "egal / gleichgültig"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Alle fünf Ausdrücke treten häufig in unpersönlichen Dativsätzen auf (z. B. «мне оби́дно», «мне сты́дно», «мне всё равно́»)."
+    },
+    {
+      "id": "ru_l21_e15",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Hören Sie die Wörter und ordnen Sie sie der korrekten Schreibweise zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "ую́тно",
+          "audio_ru": "ую́тно"
+        },
+        {
+          "left": "Audio 2",
+          "right": "ску́чно",
+          "audio_ru": "ску́чно"
+        },
+        {
+          "left": "Audio 3",
+          "right": "трево́жно",
+          "audio_ru": "трево́жно"
+        },
+        {
+          "left": "Audio 4",
+          "right": "прохла́дно",
+          "audio_ru": "прохла́дно"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Beachten Sie die Aussprache von «ску́чно» als [ску́шно] sowie die betonte Mittelsilbe in «трево́жно» und «прохла́дно»."
+    }
+  ]
+}

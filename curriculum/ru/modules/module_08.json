@@ -1,0 +1,152 @@
+{
+  "id": 8,
+  "language_code": "ru",
+  "slug": "fortbewegung-praefixe-wortbildung",
+  "title_de": "Fortbewegung, Präfixe & Wortbildung",
+  "title_ru": "Глаго́лы движе́ния и словообразова́ние",
+  "level": "B1",
+  "summary_de": "Modul 8 widmet sich einem der charakteristischsten Kernbereiche der russischen Grammatik auf B1-Niveau: den Verben der Fortbewegung (глаго́лы движе́ния), ihrer räumlichen Präfigierung und der systematischen Wortbildung. Sie lernen zunächst den Bedeutungsunterschied zwischen zielgerichteten (идти́, е́хать, лете́ть, бежа́ть, плыть, нести́, везти́, вести́) und nicht zielgerichteten Verben (ходи́ть, е́здить, лета́ть, бе́гать, пла́вать, носи́ть, вози́ть, води́ть) kennen. Anschließend erschließen Sie die zentralen räumlichen Präfixe (при-, у-, в-/во-, вы-, пере-, про-, за-, до-, об-/обо-, по-) inklusive Aspektbildung und Präpositionsrektion. Abschließend verbindet Lektion 37 Grammatik und Wortschatz direkt mit dem Wortbaukasten: Produktive Wurzeln, Suffixe und der Reisewortschatz der russischen Fernzüge öffnen Ihnen den Zugang zu Hunderten abgeleiteter Wörter.",
+  "learning_goals": [
+    "Die Opposition zwischen zielgerichteten (unidirektionalen) und nicht zielgerichteten (multidirektionalen) Fortbewegungsverben sicher unterscheiden und im Präsens, Präteritum und übertragenen Wendungen korrekt anwenden.",
+    "Die acht wichtigsten Fortbewegungspaare (идти́/ходи́ть, е́хать/е́здить, лете́ть/лета́ть, бежа́ть/бе́гать, плыть/пла́вать, нести́/носи́ть, везти́/вози́ть, вести́/води́ть) einschließlich ihrer Konjugation und Konsonantenwechsel beherrschen.",
+    "Räumliche Präfixe I (при-, у-, в-/во-, вы-) und II (пере-, про-, за-, до-, об-/обо-, по-) zielgerichtet zur Bildung perfektiver und imperfektiver Aspektpaare sowie passender Präpositionskonstruktionen (в/на vs. из/с, к vs. от, до + Gen.) einsetzen.",
+    "Präzise Wegbeschreibungen im Stadtverkehr geben und komplexe Reise- und Transitsituationen an Bahnhöfen, Flughäfen und im Fernzug sprachlich bewältigen.",
+    "Mit Hilfe der Wortbildungsanalyse (Wurzeln, Präfixe, Suffixe wie -тель, -ник, -ость, -ение) und des Wortbaukastens unbekannte russische Ableitungen eigenständig erschließen."
+  ],
+  "lesson_ids": [
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "reading_essay": {
+    "id": "ru_m08_essay",
+    "title_de": "Mit der Transsibirischen Eisenbahn: Entfernungen, Bahnhofskultur und die Kunst des Reisens",
+    "title_ru": "По Трансси́бу: расстоя́ния, вокза́льная культу́ра и иску́сство путеше́ствовать",
+    "theme": "Mit der Transsibirischen Eisenbahn: Entfernungen, Bahnhofskultur und die Kunst des Reisens",
+    "text_ru": "Ка́ждый, кто хотя́ бы раз сади́лся на по́езд в Москве́, что́бы дое́хать до Владивосто́ка, открыва́ет для себя́ особо́е ощуще́ние простра́нства и вре́мени. Транссиби́рская магистра́ль тя́нется почти́ на де́вять ты́сяч киломе́тров и пересека́ет семь часовы́х поясо́в. На самолёте э́то расстоя́ние мо́жно перелете́ть за во́семь часо́в, но настоя́щую геогра́фию страны́ понима́ешь то́лько тогда́, когда́ проезжа́ешь её по земле́: ми́мо проплыва́ют берёзовые леса́, широ́кие сиби́рские ре́ки и ма́ленькие дере́вни.\n\nНа большо́м вокза́ле жи́знь кипи́т круглосу́точно. Лю́ди спеша́т на перро́н, несу́т тяжёлые чемода́ны и рюкзаки́, проща́ются с бли́зкими и внима́тельно слу́шают объявле́ния. Проводни́к проверя́ет биле́ты, помога́ет войти́ в ваго́н и пока́зывает места́ в плацка́рте и́ли купе́. Как то́лько по́езд отправля́ется, начина́ется ритуа́л: попу́тчики достаю́т припа́сы, налива́ют кипято́к из тита́на и пьют чай в металли́ческих подстака́нниках.\n\nВ Росси́и дли́нная доро́га ча́сто стано́вится вре́менем для разгово́ров. В купе́ лю́ди, кото́рые у́тром е́хали как незнако́мцы, к ве́черу уже́ расска́зывают друг дру́гу о семье́, о рабо́те и о жи́зни. Когда́ по́езд остана́вливается на больши́х ста́нциях на два́дцать мину́т, пассажи́ры выхо́дят на платфо́рму размя́ться, пройти́сь по све́жему во́здуху и покупа́ют пирожки́ и́ли ры́бу у ме́стных продавцо́в. В э́том и заключа́ется поэ́зия доро́ги: она́ не про́сто дово́зит чело́века из то́чки А в то́чку Б, а даёт вре́мя прие́хать.",
+    "translation_de": "Jeder, der wenigstens einmal in Moskau in den Zug gestiegen ist, um bis nach Wladiwostok zu fahren, entdeckt für sich ein besonderes Gefühl für Raum und Zeit. Die Transsibirische Eisenbahn erstreckt sich über fast neuntausend Kilometer und durchquert sieben Zeitzonen. Im Flugzeug kann man diese Entfernung in acht Stunden überfliegen, doch die wirkliche Geografie des Landes versteht man erst dann, wenn man es auf dem Landweg durchquert: Birkenwälder, breite sibirische Flüsse und kleine Dörfer ziehen vorbei und verschwinden hinter dem Waggonfenster.\n\nAuf einem großen Bahnhof brodelt das Leben rund um die Uhr. Menschen eilen zum Bahnsteig, tragen schwere Koffer und Rucksäcke, verabschieden sich von ihren Angehörigen und lauschen aufmerksam den Durchsagen. Der Zugbegleiter kontrolliert die Fahrkarten, hilft beim Einsteigen und zeigt die Plätze im Großraum-Schlafwagen (Plazkart) oder im Abteil (Kupe). Sobald der Zug abfährt, beginnt ein Ritual: Die Mitreisenden holen ihren Proviant hervor, gießen kochendes Wasser aus dem Heißwasserboiler ein und trinken Tee in metallenen Glashaltern.\n\nIn Russland wird eine lange Strecke oft zu einer Zeit für Gespräche. Im Abteil erzählen Menschen, die morgens noch als Fremde losgefahren sind, einander am Abend schon von ihrer Familie, ihrer Arbeit und ihrem Leben. Wenn der Zug an großen Bahnhöfen zwanzig Minuten hält, steigen die Fahrgäste auf den Bahnsteig aus, um sich die Beine zu vertreten, ein wenig frische Luft zu schnappen und kaufen Piroggen oder Fisch bei lokalen Verkäufern. Genau darin liegt die Poesie des Reisens: Sie bringt den Menschen nicht einfach nur von Punkt A nach Punkt B, sondern schenkt ihm Zeit anzukommen.",
+    "cultural_context_de": "Die Transsibirische Eisenbahn (Транссиби́рская магистра́ль, kurz Трансси́б) ist mit über 9.200 Kilometern die längste durchgehende Eisenbahnstrecke der Welt. Sie wurde zwischen 1891 und 1916 gebaut und verbindet Moskau (Jaroslawler Bahnhof) über Jekaterinburg, Nowosibirsk, Irkutsk und den Baikalsee mit Wladiwostok am Pazifik. Die Fahrt dauert rund sechs bis sieben Tage.\n\nEine eigene Kultur prägt den russischen Fernzugalltag bei der Staatsbahn РЖД (Росси́йские желе́зные доро́ги): Man unterscheidet das offene плацка́рт-Abteil (günstig, kommunikativ, 54 Schlafplätze pro Waggon), das geschlossene 4er-Abteil купе́ und die 2er-Luxusklasse СВ (спа́льный ваго́н). Charakteristisch sind die beiden проводники́ (Zugbegleiter) pro Waggon, der Heißwasserboiler (тита́н) für Tee und Instantsuppen sowie der berühmte metallene подстака́нник (Teeglashalter). Ein wichtiges Detail auf den Fahrplänen: Lange Zeit galten im gesamten Land auf allen Bahntickets ausschließlich die Moskauer Zeit (моско́вское вре́мя), heute werden Abfahrts- und Ankunftszeiten in der Regel nach der jeweiligen Ortszeit (ме́стное вре́мя) angegeben.",
+    "glossary": [
+      {
+        "word": "расстоя́ние",
+        "plain": "расстояние",
+        "german": "Entfernung, Distanz",
+        "note": "n., Gen. расстоя́ния, Pl. расстоя́ния; Suffix -ение"
+      },
+      {
+        "word": "часово́й по́яс",
+        "plain": "часовой пояс",
+        "german": "Zeitzone",
+        "note": "m., Gen. часово́го по́яса, Pl. часовы́е пояса́"
+      },
+      {
+        "word": "перро́н",
+        "plain": "перрон",
+        "german": "Bahnsteig",
+        "note": "m., Gen. перро́на; Synonym: платфо́рма"
+      },
+      {
+        "word": "проводни́к",
+        "plain": "проводник",
+        "german": "Zugbegleiter, Schaffner",
+        "note": "m., belebt, Gen. проводника́; f. проводни́ца"
+      },
+      {
+        "word": "плацка́рт",
+        "plain": "плацкарт",
+        "german": "Großraum-Schlafwagen (offene Abteile)",
+        "note": "m., Gen. плацка́рта (auch плацка́ртный ваго́н)"
+      },
+      {
+        "word": "купе́",
+        "plain": "купе",
+        "german": "geschlossenes 4er-Schlafabteil",
+        "note": "n., undekliniert!"
+      },
+      {
+        "word": "попу́тчик",
+        "plain": "попутчик",
+        "german": "Mitreisender, Weggefährte",
+        "note": "m., belebt, Gen. попу́тчика; Wurzel -путь-"
+      },
+      {
+        "word": "кипято́к",
+        "plain": "кипяток",
+        "german": "kochendes Wasser",
+        "note": "m., Gen. кипятка́ (flüchtiges о)"
+      },
+      {
+        "word": "подстака́нник",
+        "plain": "подстаканник",
+        "german": "metallener Teeglashalter",
+        "note": "m., Gen. подстака́нника; под- + стака́н + -ник"
+      },
+      {
+        "word": "размя́ться",
+        "plain": "размяться",
+        "german": "sich die Beine vertreten, sich lockern",
+        "note": "pf. Verb (impf. размина́ться)"
+      },
+      {
+        "word": "дое́хать",
+        "plain": "доехать",
+        "german": "bis zu einem Ziel fahren, ankommen",
+        "note": "pf. (impf. доезжа́ть), до + Gen."
+      },
+      {
+        "word": "перелете́ть",
+        "plain": "перелететь",
+        "german": "überfliegen, hinüberfliegen",
+        "note": "pf. (impf. перелета́ть), Akk."
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question_de": "Wie lange dauert es laut Text, die Strecke der Transsibirischen Eisenbahn im Flugzeug zurückzulegen?",
+        "options": [
+          "Etwa acht Stunden.",
+          "Genau sieben Tage.",
+          "Zwanzig Minuten.",
+          "Fast neun Stunden pro Zeitzone."
+        ],
+        "correct_index": 0,
+        "explanation_de": "Im ersten Absatz heißt es: «На самолёте э́то расстоя́ние мо́жно перелете́ть за во́семь часо́в»."
+      },
+      {
+        "question_de": "Welches Ritual beginnt nach der Abfahrt des Zuges laut dem zweiten Absatz?",
+        "options": [
+          "Der Zugbegleiter verkauft warme Piroggen im Abteil.",
+          "Die Fahrgäste holen Proviant hervor und trinken heißen Tee mit kochendem Wasser aus dem Titan in Glashaltern.",
+          "Alle Passagiere wechseln sofort vom Plazkart ins Kupe.",
+          "Der Ansager liest die Geschichte jeder sibirischen Stadt vor."
+        ],
+        "correct_index": 1,
+        "explanation_de": "Der Text beschreibt: «попу́тчики достаю́т припа́сы, налива́ют кипято́к из тита́на и пьют горя́чий чай из стака́нов в металли́ческих подстака́нниках»."
+      },
+      {
+        "question_de": "Was machen die Reisenden während zwanzigminütiger Halte an größeren Bahnhöfen?",
+        "options": [
+          "Sie müssen ihr Gepäck komplett neu kontrollieren lassen.",
+          "Sie steigen auf den Bahnsteig aus, vertreten sich die Beine und kaufen manchmal Piroggen oder geräucherten Fisch.",
+          "Sie wechseln immer den Zug und kaufen ein neues Ticket.",
+          "Sie gehen in die nächste Stadt, um die Bahnhofskirche zu besichtigen."
+        ],
+        "correct_index": 1,
+        "explanation_de": "Im dritten Absatz steht: «пассажи́ры выхо́дят на платфо́рму размя́ться, пройти́сь по све́жему во́здуху и купи́ть горя́чие пирожки́ и́ли копчёную ры́бу у ме́стных продавцо́в»."
+      },
+      {
+        "question_de": "Welches Verbenpaar im Text veranschaulicht den Gegensatz zwischen „bis ans Ziel fahren“ und „aus einem Raum hinausgehen“?",
+        "options": [
+          "пересека́ет / исчеза́ют",
+          "дое́хать / выхо́дят",
+          "сади́лся / проверя́ет",
+          "спеша́т / налива́ют"
+        ],
+        "correct_index": 1,
+        "explanation_de": "«дое́хать» (Präfix до- = Erreichen eines Endziels) steht für „bis nach … fahren“, während «выхо́дят» (Präfix вы- = hinaus) das Aussteigen auf den Bahnsteig beschreibt."
+      }
+    ]
+  }
+}

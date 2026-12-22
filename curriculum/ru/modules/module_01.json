@@ -1,0 +1,151 @@
+{
+  "id": 1,
+  "language_code": "ru",
+  "slug": "erste-kontakte-grundstrukturen",
+  "title_de": "Erste Kontakte, Identität & Grundstrukturen",
+  "title_ru": "Пе́рвые конта́кты и осно́вы",
+  "level": "A0–A1",
+  "summary_de": "In Modul 1 vollziehst du den Übergang vom reinen Lesen zur aktiven Kommunikation auf A1-Niveau. Du lernst, wie man im Russischen angemessen grüßt, zwischen informellem ты und formellem вы unterscheidet und sich mit dem dreiteiligen Namenssystem (Vorname, Vatersname, Nachname) vorstellt. Darüber hinaus erwirbst du die grammatischen Grundpfeiler der russischen Nominalmorphologie: Personal- und Possessivpronomen, die Null-Kopula im Präsens, das grammatische Geschlecht aller Substantive (einschließlich der Ausnahmen auf -ь und maskuliner Personenbezeichnungen auf -а/-я) sowie die Pluralbildung samt der 7- und 8-Buchstaben-Orthografieregel und zentralen unregelmäßigen Pluralformen.",
+  "learning_goals": [
+    "Situations- und registergerecht begrüßen, verabschieden, sich bedanken, entschuldigen und das Gegenüber mit ты oder вы korrekt ansprechen.",
+    "Sich selbst und andere mit Vorname, Vatersname (о́тчество) und Nachname vorstellen sowie Herkunft, Wohnort, Nationalität und Sprachkenntnisse mithilfe der Null-Kopula ausdrücken.",
+    "Das grammatische Geschlecht russischer Substantive (Maskulinum, Femininum, Neutrum) sicher bestimmen — einschließlich weicher Stämme auf -ь und maskuliner Personenbezeichnungen auf -а/-я.",
+    "Die Possessivpronomen мой, твой, наш, ваш sowie die unveränderlichen Formen его́, её und их korrekt an Genus und Numerus des Bezugsworts angleichen.",
+    "Regelmäßige und wichtige unregelmäßige Pluralformen (z. B. друзья́, дома́, глаза́, города́) bilden und dabei die 7-Buchstaben-Regel sicher anwenden."
+  ],
+  "lesson_ids": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "reading_essay": {
+    "id": "ru_m01_essay",
+    "title_de": "Russische Namen, Etikette und das weite Land zwischen Kaliningrad und Wladiwostok",
+    "title_ru": "Ру́сские имена́, этике́т и больша́я страна́ от Калинингра́да до Владивосто́ка",
+    "theme": "Russische Namen, Etikette und das weite Land zwischen Kaliningrad und Wladiwostok",
+    "text_ru": "Росси́я — э́то огро́мная страна́. Она́ располо́жена в Евро́пе и А́зии, от Калинингра́да на за́паде до Владивосто́ка на восто́ке. Когда́ в Москве́ у́тро, во Владивосто́ке уже́ ве́чер. В стране́ живу́т лю́ди ра́зных национа́льностей, и в ка́ждом го́роде есть свои́ интере́сные тради́ции. Но еди́ный язы́к обще́ния — ру́сский.\n\nКогда́ вы прие́дете в Росси́ю, сра́зу заме́тите осо́бый этике́т при знако́мстве. В форма́льной ситуа́ции всегда́ говоря́т «вы». Так обраща́ются к преподава́телю, колле́ге, врачу́ и́ли незнако́мому челове́ку. Фо́рма «ты» — э́то знак дру́жбы, бли́зости и́ли обраще́ния к ребёнку. Перехо́д с «вы» на «ты» в Росси́и — ва́жный шаг, кото́рый обы́чно предлага́ет ста́рший и́ли бо́лее стату́сный собесе́дник.\n\nЕщё одна́ ва́жная тради́ция — э́то по́лное ру́сское и́мя. Оно́ состои́т из трёх часте́й: и́мя, о́тчество и фами́лия. Наприме́р, мужско́е и́мя — Алекса́ндр Серге́евич Пу́шкин, а же́нское и́мя — А́нна Ива́новна Петро́ва. О́тчество образу́ется от и́мени отца́. В университе́те, в о́фисе и на деловы́х встре́чах лю́ди ча́сто называ́ют друг дру́га по и́мени и о́тчеству. Э́то звучи́т о́чень уважи́тельно.\n\nКро́ме того́, у мно́гих ру́сских имён есть коро́ткие и ла́сковые фо́рмы для друзе́й и семьи́. Алекса́ндр стано́вится Са́шей и́ли Шу́рой, Еле́на — Ле́ной, а Михаи́л — Ми́шей. Но э́ти фо́рмы не испо́льзуют с незнако́мцами. Е́сли вы зна́ете и́мя, о́тчество и пра́вила ве́жливости, ва́ши пе́рвые конта́кты в Росси́и бу́дут тёплыми, прия́тными и успе́шными.",
+    "translation_de": "Russland ist ein riesiges Land. Es liegt in Europa und Asien, von Kaliningrad im Westen bis Wladiwostok im Osten. Wenn es in Moskau Morgen ist, ist es in Wladiwostok schon Abend. Im Land leben Menschen verschiedener Nationalitäten, und jede Stadt hat ihre eigenen interessanten Traditionen. Die gemeinsame Verkehrssprache aber ist Russisch.\n\nWenn Sie nach Russland kommen, werden Sie sofort die besondere Etikette beim Kennenlernen bemerken. In einer formellen Situation sagt man immer „vy“ (Sie). So spricht man einen Dozenten, Kollegen, Arzt oder einen unbekannten Menschen an. Die Form „ty“ (du) ist ein Zeichen von Freundschaft, Nähe oder der Anrede eines Kindes. Der Wechsel von „vy“ zu „ty“ ist in Russland ein wichtiger Schritt, den normalerweise der ältere oder statushöhere Gesprächspartner vorschlägt.\n\nEine weitere wichtige Tradition ist der vollständige russische Name. Er besteht aus drei Teilen: Vorname, Vatersname und Familienname. Ein männlicher Name ist zum Beispiel Aleksandr Sergejewitsch Puschkin, und ein weiblicher Name ist Anna Iwanowna Petrowa. Der Vatersname wird vom Vornamen des Vaters gebildet. An der Universität, im Büro und bei geschäftlichen Treffen nennen die Menschen einander oft beim Vor- und Vatersnamen. Das klingt sehr respektvoll.\n\nDarüber hinaus haben viele russische Namen Kurz- und Koseformen für Freunde und Familie. Aus Aleksandr wird Sascha oder Schura, aus Jelena wird Lena und aus Michail wird Mischa. Aber diese Formen verwendet man nicht bei Fremden. Wenn Sie den Namen, den Vatersnamen und die Höflichkeitsregeln kennen, werden Ihre ersten Kontakte in Russland warm, angenehm und erfolgreich sein.",
+    "cultural_context_de": "Russland erstreckt sich über elf Zeitzonen — ein Direktflug von Moskau nach Wladiwostok dauert rund acht bis neun Stunden, eine Fahrt mit der Transsibirischen Eisenbahn etwa sechs Tage. Dennoch gilt im europäischen wie im asiatischen Teil eine bemerkenswert einheitliche Standardsprache mit vergleichsweise geringen Dialektunterschieden. Ebenso einheitlich sind die sozialen Anrederegeln: Die Kombination aus Vorname und Vatersname (и́мя-о́тчество) ersetzt im Alltag das deutsche „Herr/Frau + Nachname“. Wer im Deutschen „Frau Petrowa“ sagt, sagt im Russischen üblicherweise «А́нна Ива́новна» — respektvoll, aber zugleich persönlicher als «госпожа́ Петро́ва».",
+    "glossary": [
+      {
+        "word": "огро́мный",
+        "plain": "огромный",
+        "german": "riesig, gewaltig",
+        "note": "Adj., m."
+      },
+      {
+        "word": "за́пад",
+        "plain": "запад",
+        "german": "Westen",
+        "note": "m., Gen. за́пада"
+      },
+      {
+        "word": "восто́к",
+        "plain": "восток",
+        "german": "Osten",
+        "note": "m., Gen. восто́ка"
+      },
+      {
+        "word": "еди́ный",
+        "plain": "единый",
+        "german": "einheitlich, gemeinsam",
+        "note": "Adj., m."
+      },
+      {
+        "word": "обще́ние",
+        "plain": "общение",
+        "german": "Kommunikation, Umgang",
+        "note": "n., Gen. обще́ния"
+      },
+      {
+        "word": "знако́мство",
+        "plain": "знакомство",
+        "german": "Bekanntschaft, Kennenlernen",
+        "note": "n., Gen. знако́мства"
+      },
+      {
+        "word": "собесе́дник",
+        "plain": "собеседник",
+        "german": "Gesprächspartner",
+        "note": "m., belebt, Gen. собесе́дника"
+      },
+      {
+        "word": "о́тчество",
+        "plain": "отчество",
+        "german": "Vatersname, Patronym",
+        "note": "n., Gen. о́тчества"
+      },
+      {
+        "word": "фами́лия",
+        "plain": "фамилия",
+        "german": "Nachname, Familienname",
+        "note": "f., Gen. фами́лии"
+      },
+      {
+        "word": "уважи́тельно",
+        "plain": "уважительно",
+        "german": "respektvoll",
+        "note": "Adverb"
+      },
+      {
+        "word": "ла́сковый",
+        "plain": "ласковый",
+        "german": "liebevoll, Kose-",
+        "note": "Adj., m."
+      },
+      {
+        "word": "ве́жливость",
+        "plain": "вежливость",
+        "german": "Höflichkeit",
+        "note": "f., Gen. ве́жливости"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question_de": "Was veranschaulicht der Text mit dem Beispiel von Moskau und Wladiwostok?",
+        "options": [
+          "Dass es in Russland viele verschiedene Amtssprachen gibt",
+          "Dass Russland sich über sehr große Entfernungen und Zeitzonen erstreckt",
+          "Dass die Menschen in Wladiwostok eine andere Schrift verwenden",
+          "Dass es in Kaliningrad wärmer ist als in Moskau"
+        ],
+        "correct_index": 1,
+        "explanation_de": "Der Text schreibt: «Когда́ в Москве́ у́тро, во Владивосто́ке уже́ ве́чер.» Damit wird die enorme Ost-West-Ausdehnung Russlands verdeutlicht."
+      },
+      {
+        "question_de": "Wer schlägt im Russischen üblicherweise den Übergang von «вы» zu «ты» vor?",
+        "options": [
+          "Immer der jüngere Gesprächspartner",
+          "Immer der Gastgeber einer Veranstaltung",
+          "Der ältere oder statushöhere Gesprächspartner",
+          "Ein Dolmetscher oder Vermittler"
+        ],
+        "correct_index": 2,
+        "explanation_de": "Laut Text ist der Wechsel von «вы» zu «ты» ein wichtiger Schritt, den normalerweise «ста́рший и́ли бо́лее стату́сный собесе́дник» vorschlägt."
+      },
+      {
+        "question_de": "Aus welchen drei Teilen besteht der vollständige russische Name?",
+        "options": [
+          "Vorname, Titel und Wohnort",
+          "Vorname, Vatersname und Familienname",
+          "Kurzform, Muttername und Familienname",
+          "Familienname, Beruf und Vorname"
+        ],
+        "correct_index": 1,
+        "explanation_de": "Das dreiteilige System lautet «и́мя, о́тчество и фами́лия» (Vorname, Vatersname, Familienname)."
+      },
+      {
+        "question_de": "Wann verwendet man Kurzformen wie Са́ша, Ле́на oder Ми́ша?",
+        "options": [
+          "In offiziellen Geschäftsbriefen",
+          "Gegenüber Dozenten an der Universität",
+          "Bei unbekannten Menschen auf der Straße",
+          "Im Kreis von Freunden und Familie"
+        ],
+        "correct_index": 3,
+        "explanation_de": "Im letzten Absatz heißt es ausdrücklich, dass Kurz- und Koseformen «для друзе́й и семьи́» gedacht sind und nicht bei Fremden verwendet werden."
+      }
+    ]
+  }
+}

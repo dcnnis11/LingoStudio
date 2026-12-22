@@ -1,0 +1,252 @@
+{
+  "id": 8,
+  "slug": "verb-aspects",
+  "filename": "08_Verbalaspekt",
+  "title_de": "Der Verbalaspekt (Вид глаго́ла: НСВ и СВ)",
+  "level_range": "A2–B1",
+  "summary_de": "Fast jedes russische Verb existiert als Paar aus unvollendetem Aspekt (НСВ) und vollendetem Aspekt (СВ). Dieses Kapitel vermittelt die semantische Kernopposition, alle Bildungsmechanismen von Aspektpaaren, den Gebrauch in Vergangenheit, Gegenwart, Zukunft, Imperativ, Infinitiv und Verneinung sowie Signalwörter und über 25 unverzichtbare Aspektpaare.",
+  "sections": [
+    {
+      "heading_de": "1. Die Kernopposition: НСВ (unvollendet) vs. СВ (vollendet)",
+      "body_md": "Im Unterschied zum Deutschen, das Zeitverhältnisse hauptsächlich durch sechs Tempora (Perfekt, Präteritum, Plusquamperfekt usw.) gliedert, drückt das Russische mit nur drei Tempora (**Präsens, Präteritum, Futur**) mithilfe des **Verbalaspekts** aus, *wie* eine Handlung zeitlich und zielbezogen betrachtet wird.\n\nDer **unvollendete Aspekt (НСВ – несоверше́нный вид)** richtet den Blick **ins Innere** der Handlung: Sie wird als laufender Prozess, Dauer, Wiederholung/Gewohnheit oder als bloße Feststellung einer Tatsache (Konstatierung des Faktums) dargestellt. Ein erreichtes Resultat steht nicht im Fokus oder ist irrelevant.\n\nDer **vollendete Aspekt (СВ – соверше́нный вид)** betrachtet die Handlung **von außen als abgeschlossenes Ganzes**: Er betont das konkrete Ergebnis (Resultativität), eine einmalige, zeitlich abgeschlossene Tat, den Beginn einer Handlung (Inchoativität, z. B. *запе́ть* – anfangen zu singen) oder eine Kette aufeinanderfolgender Ereignisse. **Entscheidend:** Verben im СВ haben **kein echtes Präsens**, weil eine Handlung, die gerade jetzt abläuft, definitionsgemäß noch nicht abgeschlossen ist.",
+      "tables": [
+        {
+          "caption_de": "Semantische Grundopposition zwischen НСВ und СВ",
+          "headers": [
+            "Bedeutungsdimension",
+            "НСВ (несоверше́нный вид)",
+            "СВ (соверше́нный вид)",
+            "Kontrastbeispiel"
+          ],
+          "rows": [
+            [
+              "Prozess vs. Resultat",
+              "Handlung im Verlauf, ohne Fokus auf Abschluss",
+              "Konkretes, abgeschlossenes Ergebnis",
+              "Я **чита́л** кни́гу (habe gelesen / las gerade) vs. Я **прочита́л** кни́гу (habe das Buch zu Ende gelesen)."
+            ],
+            [
+              "Dauer vs. Einmaligkeit",
+              "Angabe einer Zeitdauer (wie lange?)",
+              "Einmalige, punktuelle oder fertiggestellte Handlung",
+              "Он **писа́л** письмо́ два часа́. vs. Он **написа́л** письмо́ за два часа́."
+            ],
+            [
+              "Wiederholung vs. Einzelfall",
+              "Gewohnheit, Routine, mehrfache Wiederholung",
+              "Ein einziges, konkretes Ereignis",
+              "Ка́ждое у́тро я **пью** ко́фе. vs. Сего́дня у́тром я **вы́пил** ча́шку ча́я."
+            ],
+            [
+              "Gleichzeitigkeit vs. Abfolge",
+              "Zwei Handlungen laufen parallel ab",
+              "Handlungen folgen Schritt für Schritt aufeinander",
+              "Она́ **гото́вила** у́жин и **слу́шала** му́зыку. vs. Она́ **пригото́вила** у́жин и **позвони́ла** му́жу."
+            ],
+            [
+              "Tatsachenfeststellung vs. konkrete Erwartung",
+              "Neutrales Erwähnen, ob etwas je geschah (о́бщий факт)",
+              "Sprecher und Hörer erwarten ein konkretes Resultat",
+              "Ты **чита́л** «Войну́ и мир»? (überhaupt jemals?) vs. Ты **прочита́л** статью́? (die besprochene?)"
+            ],
+            [
+              "Annullierte Handlung vs. bestehendes Resultat",
+              "Handlung fand statt, wurde aber rückgängig gemacht",
+              "Das Ergebnis dauert im Sprechmoment noch an",
+              "Я **открыва́л** окно́ (es ist wieder zu!). vs. Я **откры́л** окно́ (es ist jetzt offen!)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Wie werden Aspektpaare gebildet?",
+      "body_md": "Russische Aspektpaare entstehen durch vier Hauptmechanismen. Die beiden ersten sind hochproduktiv und erlauben es, viele neue Paare systematisch zu erkennen:\n\n1. **Präfigierung (НСВ → СВ):** An ein einfaches НСВ-Verb tritt ein sogenanntes *leeres (rein aspektuelles) Präfix*, das die Grundbedeutung nicht verändert, sondern nur die Vollendung markiert (*де́лать → сде́лать*, *писа́ть → написа́ть*, *чита́ть → прочита́ть*).\n2. **Imperfektivierung durch Suffixe (СВ → НСВ):** Wird an ein präfigiertes Verb ein Suffix wie **-ыва-/-ива-**, **-а-/-я-** oder **-ва-** angehängt, entsteht ein sekundäres НСВ-Verb. Dabei kann es zu Konsonantenwechseln (*спроси́ть / спра́шивать*, *встре́тить / встреча́ть*) und Vokal-/Betonungswechseln (*опозда́ть / опа́здывать*, *помога́ть / помо́чь*) kommen.\n3. **Suffix -ну- (Semelfaktiv, НСВ → СВ):** Bezeichnet eine einmalige, plötzliche Bewegung oder Äußerung (*пры́гать → пры́гнуть* – einmal springen, *крича́ть → кри́кнуть* – einmal aufschreien).\n4. **Suppletivismus (verschiedene Stämme) und reiner Betonungswechsel:** Einige Hochfrequenzverben nutzen zwei völlig verschiedene Wortstämme (*говори́ть / сказа́ть*, *брать / взять*, *класть / положи́ть*, *лови́ть / пойма́ть*). Eine kleine Gruppe unterscheidet sich **nur durch die Betonung** (*отреза́ть* НСВ vs. *отре́зать* СВ – abschneiden; *разреза́ть* vs. *разре́зать* – zerschneiden).\n\nDarüber hinaus existiert eine kleine Gruppe **zweiaspektiger Verben** (meist internationale Lehnwörter auf **-овать/-ировать**, z. B. *организова́ть*, *телефони́ровать*, *арендова́ть*, *испо́льзовать*, sowie *жени́ться*): Ihre Aspektbedeutung erschließt sich ausschließlich aus dem Kontext.",
+      "tables": [
+        {
+          "caption_de": "Die vier Bildungsmechanismen von Aspektpaaren",
+          "headers": [
+            "Bildungstyp",
+            "Mittel",
+            "Beispiele (НСВ / СВ)",
+            "Besonderheit"
+          ],
+          "rows": [
+            [
+              "Präfigierung (НСВ → СВ)",
+              "по-, с-, на-, про-, вы-, при-, за-, у-, съ-",
+              "смотре́ть / посмотре́ть; де́лать / сде́лать; писа́ть / написа́ть; чита́ть / прочита́ть; пить / вы́пить; есть / съесть",
+              "Bei Präfix вы- im СВ ist вы́- ausnahmslos betont (вы́пить, вы́учить, вы́мыть)"
+            ],
+            [
+              "Suffixierung -ыва-/-ива- (СВ → НСВ)",
+              "-ыва- / -ива- (Präsens -аю)",
+              "рассказа́ть / расска́зывать; опа́здывать / опозда́ть; спроси́ть / спра́шивать; записа́ть / запи́сывать",
+              "Häufige Stammvokaländerung о → а (опозда́ть → опа́здывать, спроси́ть → спра́шивать)"
+            ],
+            [
+              "Suffixierung -а-/-я- & -ва- (СВ → НСВ)",
+              "-а- / -я- / -ва-",
+              "реши́ть / реша́ть; получи́ть / получа́ть; изучи́ть / изуча́ть; откры́ть / открыва́ть; дать / дава́ть",
+              "Bei -ва- Verben (дава́ть, встава́ть, узнава́ть) fällt -ва- im Präsens weg: даю́, встаю́, узнаю́!"
+            ],
+            [
+              "Einmaligkeitssuffix -ну-",
+              "-ну- (СВ)",
+              "пры́гать / пры́гнуть; крича́ть / кри́кнуть; стуча́ть / сту́кнуть; толка́ть / толкну́ть",
+              "Bezeichnet einen einzigen kurzen Akt (Semelfaktiv)"
+            ],
+            [
+              "Suppletive Paare (verschiedene Stämme)",
+              "Zwei unabhängige Wurzeln",
+              "говори́ть / сказа́ть; брать / взять; класть / положи́ть; лови́ть / пойма́ть; иска́ть / найти́",
+              "Höchstfrequenz-Verben: müssen als feste Paare auswendig gelernt werden"
+            ],
+            [
+              "Nur Betonungswechsel",
+              "Unterschiedlicher Wortakzent",
+              "отреза́ть / отре́зать; разреза́ть / разре́зать; насыпа́ть / насы́пать",
+              "Im НСВ liegt die Betonung auf der Endung -а́ть, im СВ auf dem Stamm!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Aspekt in den Tempora, im Imperativ, im Infinitiv und bei Verneinung",
+      "body_md": "Der Verbalaspekt durchdringt das gesamte russische Konjugationssystem:\n\n- **Präsens:** Ausschließlich **НСВ**! Die konjugierte Präsensform eines СВ-Verbs bildet immer das **einfache Futur** (*я чита́ю* = ich lese gerade vs. *я прочита́ю* = ich werde fertig lesen).\n- **Futur:** Das **zusammengesetzte (analytische) Futur** (*бу́ду + Infinitiv НСВ*) drückt eine geplante Dauer, Wiederholung oder einen Prozess aus (*за́втра я бу́ду чита́ть весь ве́чер*). Das **einfache (synthetische) Futur** (Präsensendungen am СВ-Verb) drückt ein abgeschlossenes zukünftiges Resultat aus (*за́втра я прочита́ю э́ту кни́гу*).\n- **Imperativ:** Bei **positiven Aufforderungen** steht СВ für eine konkrete, einmalige Bitte (*Откро́й окно́!* – Mach das Fenster auf!) und НСВ für eine allgemeine Regel, Gewohnheit oder freundliche Einladung (*Сади́тесь, пожа́луйста!*, *Чита́йте ка́ждый день!*). Bei **verneinten Aufforderungen** steht fast immer **НСВ** (*Не открыва́й окно́!* – Mach das Fenster nicht auf!). **Ausnahme:** Warnungen vor einer unbeabsichtigten Handlung stehen mit **СВ** (*Не забу́дь!* – Vergiss nicht!, *Не опозда́й!* – Komm nicht zu spät!, *Не упади́!* – Fall nicht hin!).\n- **Infinitiv nach Phasen- und Modalverben:** Nach allen Phasenverben (**начина́ть/нача́ть**, **продолжа́ть**, **зака́нчивать/зако́нчить**, **стать**, **переста́ть**) sowie nach **привы́кнуть**, **уста́ть**, **люби́ть**, **не на́до**, **не сто́ит** und `нельзя́` (als Verbot) steht **zwingend НСВ**! (z. B. *Я на́чал чита́ть*, niemals `на́чал прочита́ть`!)",
+      "tables": [
+        {
+          "caption_de": "Verwendung von НСВ und СВ in Tempus, Modus und Verneinung",
+          "headers": [
+            "Grammatischer Bereich",
+            "НСВ (unvollendet)",
+            "СВ (vollendet)",
+            "Praxishinweis / Regel"
+          ],
+          "rows": [
+            [
+              "Präsens (Gegenwart)",
+              "Я **де́лаю** уро́ки. (Ich mache gerade Hausaufgaben.)",
+              "existiert nicht",
+              "Die Gegenwartsform eines СВ-Verbs bedeutet Futur!"
+            ],
+            [
+              "Präteritum (Vergangenheit)",
+              "Вчера́ я **де́лал** уро́ки (Prozess/Dauer/Fakt).",
+              "Вчера́ я **сде́лал** уро́ки (fertiggestellt!).",
+              "Mit за + Akk. steht СВ (*сде́лал за час*); mit bloßem Akk. steht НСВ (*де́лал час*)."
+            ],
+            [
+              "Futur (Zukunft)",
+              "Я **бу́ду де́лать** уро́ки (analytisches Futur).",
+              "Я **сде́лаю** уро́ки (synthetisches Futur).",
+              "Niemals *бу́ду сде́лать*! Nach *бу́ду* folgt ausschließlich НСВ."
+            ],
+            [
+              "Imperativ (positiv)",
+              "**Чита́й** вслух! (Lies laut! / weiter / immer!)",
+              "**Прочита́й** э́тот абза́ц! (Lies diesen Absatz ganz vor!)",
+              "Einladungen (*Заходи́те!*, *Бери́те!*, *Сади́тесь!*) stehen im НСВ (höflicher)."
+            ],
+            [
+              "Imperativ (negativ)",
+              "**Не открыва́й** окно́! (Verbot / Bitte)",
+              "**Не забу́дь!** **Не опозда́й!** **Не слома́й!** (Warnung!)",
+              "Nach *не* im Imperativ zu 90 % НСВ; СВ nur bei Warnung vor Versehen."
+            ],
+            [
+              "Verneinung im Präteritum",
+              "Я не **смотре́л** э́тот фильм. (überhaupt nicht / kein Interesse)",
+              "Я ещё не **посмотре́л** э́тот фильм. (noch nicht, aber erwartet!)",
+              "Mit *не* + НСВ: generelles Ausbleiben; mit *не* + СВ: ausbleibendes erwartetes Resultat."
+            ],
+            [
+              "Infinitiv nach Phasenverben",
+              "Он ста́л **учи́ть** ру́сский язы́к. Он уста́л **ждать**.",
+              "nicht zulässig nach начина́ть / продолжа́ть / зака́нчивать / стать",
+              "Auch nach *не на́до*, *не сто́ит*, *нельзя́* (Verbot) stets НСВ!"
+            ],
+            [
+              "Signalwörter",
+              "всегда́, ча́сто, обы́чно, ре́дко, иногда́, ка́ждый день, до́лго, весь день, всё вре́мя, с 5 до 7, в 8 часо́в (wenn Verlauf)",
+              "вдруг, наконе́ц, уже́, сра́зу, за (час), оди́н раз, сего́дня (einmalig), сначала́, пото́м, к 5 часа́м",
+              "Signalwörter sind starke Indikatoren, aber Kontext bleibt entscheidend (*уже́* steht bei Dauer auch mit НСВ: *Я уже́ два го́да живу́ здесь*)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "4. Referenzliste: 30 unverzichtbare Aspektpaare (A1–B1)",
+      "body_md": "Diese Tabelle fasst die 30 häufigsten russischen Aspektpaare mit Betonungszeichen, Bildungstyp und zentraler Bedeutungsunterscheidung zusammen. Lerne jedes Verb grundsätzlich **als Paar** (НСВ / СВ) inklusive seiner Rektion.",
+      "tables": [
+        {
+          "caption_de": "30 Kern-Aspektpaare des Russischen",
+          "headers": [
+            "Nr.",
+            "НСВ (unvollendet)",
+            "СВ (vollendet)",
+            "Bildungstyp",
+            "Bedeutung & typische Rektion"
+          ],
+          "rows": [
+            ["1", "де́лать", "сде́лать", "Präfix с-", "machen, tun (что? Akk.)"],
+            ["2", "чита́ть", "прочита́ть", "Präfix про-", "lesen (что? Akk.)"],
+            ["3", "писа́ть", "написа́ть", "Präfix на-", "schreiben (что? Akk., кому́? Dat.)"],
+            ["4", "смотре́ть", "посмотре́ть", "Präfix по-", "schauen, ansehen (что? / на кого́?)"],
+            ["5", "слу́шать", "послу́шать", "Präfix по-", "zuhören, anhören (кого́?/что? Akk.)"],
+            ["6", "гото́вить", "пригото́вить", "Präfix при-", "kochen, vorbereiten (что? Akk.)"],
+            ["7", "учи́ть", "вы́учить", "Präfix вы́-", "lernen (auswendig), lehren (что? Akk.)"],
+            ["8", "пить", "вы́пить", "Präfix вы́-", "trinken (что? Akk.)"],
+            ["9", "есть", "съесть", "Präfix съ-", "essen (что? Akk.)"],
+            ["10", "за́втракать", "поза́втракать", "Präfix по-", "frühstücken"],
+            ["11", "обе́дать", "пообе́дать", "Präfix по-", "zu Mittag essen"],
+            ["12", "у́жинать", "поу́жинать", "Präfix по-", "zu Abend essen"],
+            ["13", "звони́ть", "позвони́ть", "Präfix по-", "anrufen (кому́? Dat.!)"],
+            ["14", "ждать", "подожда́ть", "Präfix подо-", "warten (кого́?/что? Akk./Gen.)"],
+            ["15", "мыть", "помы́ть", "Präfix по-", "waschen (что? Akk.)"],
+            ["16", "знать", "узна́ть", "Präfix у-", "wissen / erfahren (о чём? / что?)"],
+            ["17", "покупа́ть", "купи́ть", "Suffix -а- / Stamm", "kaufen (что? Akk., кому́? Dat.)"],
+            ["18", "открыва́ть", "откры́ть", "Suffix -ва-", "öffnen (что? Akk.)"],
+            ["19", "закрыва́ть", "закры́ть", "Suffix -ва-", "schließen (что? Akk.)"],
+            ["20", "дава́ть", "дать", "Suffix -ва-", "geben (что? Akk., кому́? Dat.)"],
+            ["21", "встава́ть", "встать", "Suffix -ва-", "aufstehen"],
+            ["22", "понима́ть", "поня́ть", "Suffix -има- / Stamm", "verstehen (кого́?/что? Akk.)"],
+            ["23", "начина́ть", "нача́ть", "Suffix -ина- / Stamm", "beginnen (+ Inf. НСВ / Akk.)"],
+            ["24", "зака́нчивать", "зако́нчить", "Suffix -ива- (о→а)", "beenden (+ Inf. НСВ / Akk.)"],
+            ["25", "спра́шивать", "спроси́ть", "Suffix -ива- (о→а)", "fragen (кого́? Akk., о чём? Präp.)"],
+            ["26", "отвеча́ть", "отве́тить", "Suffix -а- (т→ч)", "antworten (кому́? Dat., на что? Akk.)"],
+            ["27", "помога́ть", "помо́чь", "Suffix -а- / Stamm", "helfen (кому́? Dat.!)"],
+            ["28", "расска́зывать", "рассказа́ть", "Suffix -ыва-", "erzählen (о чём? Präp., кому́? Dat.)"],
+            ["29", "говори́ть", "сказа́ть", "Suppletiv", "sprechen / sagen (что? Akk., кому́? Dat.)"],
+            ["30", "брать", "взять", "Suppletiv", "nehmen (что? Akk., у кого́? Gen.)"]
+          ]
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die goldene Präsens-Regel für СВ",
+      "body_md": "Ein vollendetes Verb (СВ) besitzt **niemals** eine Gegenwart: Wenn du es wie ein Präsens konjugierst, sprichst du automatisch über die **Zukunft** (*я напишу́* = ich werde fertig schreiben). Und kombiniere **бу́ду** niemals mit einem СВ-Verb: *бу́ду прочита́ть* ist immer falsch – richtig ist entweder *бу́ду чита́ть* (НСВ) oder *прочита́ю* (СВ)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Betonungsregel bei Präfix вы- und Nach-Phasenverben",
+      "body_md": "In **allen** vollendeten Verben mit dem Präfix **вы-** zieht das Präfix ausnahmslos die Betonung auf sich: *вы́пить*, *вы́учить*, *вы́йти*, *вы́брать*, *вы́мыть* (im НСВ springt sie dagegen auf den Stamm/das Suffix: *выпива́ть*, *выходи́ть*, *выбира́ть*). Außerdem verlangen Phasenverben (*начина́ть*, *продолжа́ть*, *зака́нчивать*, *стать*) **immer** einen Infinitiv im **НСВ**."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Film vs. Schnappschuss",
+      "body_md": "Stell dir den **НСВ** wie ein **laufendes Video** (oder eine Fotoserie aus Gewohnheiten) vor – man sieht die Handlung *während* sie abläuft. Der **СВ** ist dagegen das **fertige Zielfoto**: Man drückt ab, sobald das Ergebnis steht (*завершённое де́йствие*). Fragt das Deutsche nach *wie lange?*, wähle den Film (НСВ); fragt es nach *in welcher Zeit geschafft?*, wähle das Zielfoto (за + СВ)."
+    },
+    {
+      "kind": "merksatz",
+      "title_de": "Verneinter Imperativ: Bitte (НСВ) vs. Warnung (СВ)",
+      "body_md": "Bei verneinten Befehlen lautet die Standardwahl **НСВ** (*Не кури́те!*, *Не опа́здывайте!*, *Не закрыва́йте дверь!*). Das **СВ** steht fast ausschließlich dann, wenn der Sprecher vor einem unabsichtlichen Missgeschick **warnt**: *Не забу́дь ключи́!* (Vergiss die Schlüssel nicht!), *Не простуди́сь!* (Erkälte dich nicht!), *Не упади́!* (Fall nicht hin!)."
+    }
+  ],
+  "related_lessons": [21, 22, 23, 24, 25]
+}

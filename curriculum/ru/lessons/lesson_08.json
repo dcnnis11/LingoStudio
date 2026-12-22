@@ -1,0 +1,1129 @@
+{
+  "id": 8,
+  "module_id": 2,
+  "language_code": "ru",
+  "title_de": "Konjugation I, Tagesablauf & Wochentage",
+  "title_ru": "Пе́рвое спряже́ние и распоря́док дня",
+  "subtitle_de": "Regelmäßige Präsensformen (-ать/-ять/-еть), Verben auf -овать, Tageszeiten und Wochentage",
+  "level": "A1",
+  "estimated_minutes": 30,
+  "xp_reward": 140,
+  "summary_de": "In dieser Lektion lernen Sie die erste regelmäßige Konjugationsklasse (I. Konjugation) des russischen Präsens kennen. Anhand zentraler Alltagsverben üben Sie die Personalendungen -ю/-у, -ешь, -ет, -ем, -ете, -ют/-ут sowie die Sondermuster -овать (рисова́ть → рису́ю) und -ва- (встава́ть → встаю́). Darüber hinaus erlernen Sie die sieben Wochentage mit der Präposition в + Akkusativ sowie die Tageszeiten als Adverbien im Instrumental (у́тром, днём, ве́чером, но́чью), um Ihren eigenen Wochenplan präzise zu schildern.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Die I. Konjugation im Präsens (-ать / -ять / -еть)",
+      "body_md": "Das Russische besitzt im Präsens zwei Konjugationsklassen. Die **I. Konjugation** (auch **е-Konjugation**) umfasst die große Mehrzahl der Verben auf **-ать**, **-ять** und viele Verben auf **-еть**. Man bildet das Präsens, indem man die Infinitivendung **-ть** abtrennt und die Personalendungen an den Stamm hängt.\n\n| Person | Endung | рабо́тать (arbeiten) | повторя́ть (wiederholen) | гуля́ть (spazieren) |\n| :--- | :--- | :--- | :--- | :--- |\n| я | **-ю / -у** | рабо́та**ю** | повторя́**ю** | гуля́**ю** |\n| ты | **-ешь (-ёшь)** | рабо́та**ешь** | повторя́**ешь** | гуля́**ешь** |\n| он / она́ / оно́ | **-ет (-ёт)** | рабо́та**ет** | повторя́**ет** | гуля́**ет** |\n| мы | **-ем (-ём)** | рабо́та**ем** | повторя́**ем** | гуля́**ем** |\n| вы | **-ете (-ёте)** | рабо́та**ете** | повторя́**ете** | гуля́**ете** |\n| они́ | **-ют / -ут** | рабо́та**ют** | повторя́**ют** | гуля́**ют** |\n\nBei Verben mit **Stammbetonung** bleiben die Endungen unbetont (`-ешь, -ет, -ем, -ете`). Liegt die Betonung jedoch auf der Endung, wird aus **е** automatisch **ё** (z. B. `встаю́, встаёшь, встаёт, встаём, встаёте, встаю́т`). Nach den harten Zischlauten oder Konsonantenstämmen ohne Vokalauslaut treten `-у` und `-ут` statt `-ю` und `-ют` auf.",
+      "examples": [
+        {
+          "ru": "У́тром я за́втракаю и слу́шаю му́зыку.",
+          "de": "Morgens frühstücke ich und höre Musik.",
+          "note_de": "I. Konjugation: -аю nach Vokal",
+          "voice": "female"
+        },
+        {
+          "ru": "Ты ка́ждый день рабо́таешь в о́фисе?",
+          "de": "Arbeitest du jeden Tag im Büro?",
+          "note_de": "Endung -ешь in der 2. Person Singular",
+          "voice": "male"
+        },
+        {
+          "ru": "Днём мы обы́чно обе́даем вме́сте.",
+          "de": "Mittags essen wir gewöhnlich zusammen zu Mittag.",
+          "note_de": "Endung -ем in der 1. Person Plural",
+          "voice": "female"
+        },
+        {
+          "ru": "Ве́чером студе́нты повторя́ют но́вые слова́.",
+          "de": "Abends wiederholen die Studierenden die neuen Wörter.",
+          "note_de": "Endung -ют in der 3. Person Plural",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Verben auf -овать / -евать und das Muster встава́ть",
+      "body_md": "Eine sehr produktive Untergruppe der I. Konjugation bilden Verben auf **-овать** (und **-евать**). Im Präsens wird der Suffix **-ова-** vollständig durch **-у-** ersetzt (bzw. **-ева-** durch **-ю-**), bevor die Endungen der I. Konjugation folgen.\n\n| Infinitiv | Stammwechsel | я | ты | они́ |\n| :--- | :--- | :--- | :--- | :--- |\n| рисова́ть (zeichnen, malen) | -ова- → -у- | рис**у́ю** | рис**у́ешь** | рис**у́ют** |\n| встава́ть (aufstehen) | -ва- fällt aus | вста**ю́** | вста**ёшь** | вста**ю́т** |\n\nBeachten Sie beim Verb **встава́ть**: Das Suffix **-ва-** entfällt im gesamten Präsens, und die Betonung springt auf die Personalendung. Daher steht ab der 2. Person Singular der Vokal **ё** (ohne zusätzlichen Akzentstrich!).",
+      "examples": [
+        {
+          "ru": "В бу́дни я встаю́ о́чень ра́но.",
+          "de": "An Werktagen stehe ich sehr früh auf.",
+          "note_de": "встава́ть verliert -ва- im Präsens",
+          "voice": "female"
+        },
+        {
+          "ru": "Ты встаёшь в семь часо́в и́ли по́зже?",
+          "de": "Stehst du um sieben Uhr auf oder später?",
+          "note_de": "Betonte Endung -ёшь (kein Akzent auf ё)",
+          "voice": "male"
+        },
+        {
+          "ru": "Моя́ сестра́ хорошо́ рису́ет.",
+          "de": "Meine Schwester zeichnet gut.",
+          "note_de": "рисова́ть: -ова- → -у- + -ет",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Wochentage (в + Akkusativ) und Tageszeiten (Instrumental)",
+      "body_md": "Für Zeitangaben auf die Frage **когда́?** (wann?) verwendet das Russische zwei unterschiedliche Konstruktionen, die Sie von Anfang an sauber trennen sollten:\n\n1. **Wochentage → в + Akkusativ** (bei femininen Wochentagen ändert sich **-а → -у**, maskuline und neutrale bleiben unverändert):\n\n| Wochentag (Nom.) | Genus | „am …“ (в + Akk.) |\n| :--- | :--- | :--- |\n| понеде́льник (Montag) | m. | **в** понеде́льник |\n| вто́рник (Dienstag) | m. | **во** вто́рник |\n| среда́ (Mittwoch) | f. | **в** сре́ду |\n| четве́рг (Donnerstag) | m. | **в** четве́рг |\n| пя́тница (Freitag) | f. | **в** пя́тницу |\n| суббо́та (Samstag) | f. | **в** суббо́ту |\n| воскресе́нье (Sonntag) | n. | **в** воскресе́нье |\n\nBeachten Sie den Einschubvokal in **во вто́рник** (Ausspracheerleichterung vor zwei Konsonanten) sowie die Akzentverschiebung bei **в сре́ду**.\n\n2. **Tageszeiten → Adverbien ohne Präposition** (historischer Instrumental):\n- `у́тро` (Morgen) → **у́тром** (morgens / am Morgen)\n- `день` (Tag, Mittag) → **днём** (tagsüber / mittags)\n- `ве́чер` (Abend) → **ве́чером** (abends / am Abend)\n- `ночь` (Nacht) → **но́чью** (nachts / in der Nacht)\n\nMan kombiniert beides einfach ohne weitere Präposition: **в суббо́ту у́тром** (am Samstagmorgen).",
+      "examples": [
+        {
+          "ru": "Во вто́рник я рабо́таю до́ма.",
+          "de": "Am Dienstag arbeite ich zu Hause.",
+          "note_de": "во statt в vor вто́рник",
+          "voice": "male"
+        },
+        {
+          "ru": "В сре́ду ве́чером мы игра́ем в те́ннис.",
+          "de": "Am Mittwochabend spielen wir Tennis.",
+          "note_de": "Akzentwechsel: среда́ → в сре́ду",
+          "voice": "female"
+        },
+        {
+          "ru": "В суббо́ту у́тром я отдыха́ю и гуля́ю в па́рке.",
+          "de": "Am Samstagmorgen ruhe ich mich aus und spaziere im Park.",
+          "note_de": "Kombination: в + Akk. + Tageszeit-Adverb",
+          "voice": "male"
+        },
+        {
+          "ru": "Но́чью го́род спит, а днём шуми́т.",
+          "de": "Nachts schläft die Stadt, und tagsüber ist sie laut.",
+          "note_de": "Instrumentale Tageszeiten ohne Präposition",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die sechs Endungen der I. Konjugation",
+      "body_md": "Merken Sie sich den Kennvokal **е / ё**: **-ю/-у, -ешь, -ет, -ем, -ете, -ют/-ут**. Im Präsens genügt es bei fast allen -ать/-ять-Verben, das **-ть** zu streichen und diese Reihe anzuhängen."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Kein «в» vor Tageszeiten!",
+      "body_md": "Sagen Sie niemals *в у́тром* oder *в ве́чером*! Die Formen **у́тром, днём, ве́чером, но́чью** sind bereits fertige Adverbien und stehen **immer ohne Präposition**."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "«во вто́рник» und «в сре́ду»",
+      "body_md": "Vor **в + Konsonant** hilft ein kleines **о** beim Atmen: **во вто́рник**. Und am **Mittwoch** wandert die Betonung in die Mitte – auf die erste Silbe: **в сре́ду**."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Wochenrhythmus in Russland",
+      "body_md": "In Russland beginnt die Woche im Kalender traditionell am **понеде́льник** (Montag) und endet am **воскресе́нье** (Sonntag, wörtlich „Auferstehung“). Viele Geschäfte, Supermärkte und Apotheken haben auch samstags und sonntags geöffnet – manche sogar rund um die Uhr (**круглосу́точно**)."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Die Namen der russischen Wochentage",
+    "body_md": "Die russischen Wochentage sind historisch durchschaubar: **понеде́льник** bedeutet „der Tag nach dem Sonntag“ (alt *неде́ля* = Ruhetag, heute „Woche“). **Вто́рник** stammt von *второ́й* (zweiter), **среда́** bedeutet „Mitte“ (der Woche, wie deutsch *Mittwoch*), **четве́рг** von *четвёртый* (vierter) und **пя́тница** von *пя́тый* (fünfter). **Суббо́та** geht auf das hebräische *Sabbat* zurück, und **воскресе́нье** bezeichnet den christlichen Tag der Auferstehung."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l08_v01",
+      "word": "встава́ть",
+      "plain": "вставать",
+      "transliteration": "vstavat'",
+      "german": "aufstehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "встать",
+        "conjugation": "I",
+        "form_1sg": "встаю́",
+        "form_3pl": "встаю́т",
+        "case_government": "когда́?"
+      },
+      "example_ru": "В понеде́льник я встаю́ в семь часо́в.",
+      "example_de": "Am Montag stehe ich um sieben Uhr auf.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v02",
+      "word": "за́втракать",
+      "plain": "завтракать",
+      "transliteration": "zavtrakat'",
+      "german": "frühstücken",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поза́втракать",
+        "conjugation": "I",
+        "form_1sg": "за́втракаю",
+        "form_3pl": "за́втракают",
+        "case_government": "чем? (Instr.) / с кем?"
+      },
+      "example_ru": "У́тром мы обы́чно за́втракаем до́ма.",
+      "example_de": "Morgens frühstücken wir gewöhnlich zu Hause.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v03",
+      "word": "обе́дать",
+      "plain": "обедать",
+      "transliteration": "obedat'",
+      "german": "zu Mittag essen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пообе́дать",
+        "conjugation": "I",
+        "form_1sg": "обе́даю",
+        "form_3pl": "обе́дают",
+        "case_government": "где? / с кем?"
+      },
+      "example_ru": "Днём колле́ги обе́дают в кафе́.",
+      "example_de": "Mittags essen die Kollegen im Café zu Mittag.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v04",
+      "word": "у́жинать",
+      "plain": "ужинать",
+      "transliteration": "uzhinat'",
+      "german": "zu Abend essen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поу́жинать",
+        "conjugation": "I",
+        "form_1sg": "у́жинаю",
+        "form_3pl": "у́жинают",
+        "case_government": "где? / с кем?"
+      },
+      "example_ru": "Ве́чером вся семья́ у́жинает вме́сте.",
+      "example_de": "Abends isst die ganze Familie zusammen zu Abend.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v05",
+      "word": "рабо́тать",
+      "plain": "работать",
+      "transliteration": "rabotat'",
+      "german": "arbeiten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "порабо́тать",
+        "conjugation": "I",
+        "form_1sg": "рабо́таю",
+        "form_3pl": "рабо́тают",
+        "case_government": "где? / кем? (Instr.)"
+      },
+      "example_ru": "Анто́н рабо́тает с понеде́льника по пя́тницу.",
+      "example_de": "Anton arbeitet von Montag bis Freitag.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v06",
+      "word": "отдыха́ть",
+      "plain": "отдыхать",
+      "transliteration": "otdykhat'",
+      "german": "sich ausruhen, Urlaub machen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "отдохну́ть",
+        "conjugation": "I",
+        "form_1sg": "отдыха́ю",
+        "form_3pl": "отдыха́ют",
+        "case_government": "где?"
+      },
+      "example_ru": "В воскресе́нье я споко́йно отдыха́ю.",
+      "example_de": "Am Sonntag ruhe ich mich in Ruhe aus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v07",
+      "word": "гуля́ть",
+      "plain": "гулять",
+      "transliteration": "gulyat'",
+      "german": "spazieren gehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "погуля́ть",
+        "conjugation": "I",
+        "form_1sg": "гуля́ю",
+        "form_3pl": "гуля́ют",
+        "case_government": "где? / по чему́?"
+      },
+      "example_ru": "После́ обе́да мы ча́сто гуля́ем в па́рке.",
+      "example_de": "Nach dem Mittagessen gehen wir oft im Park spazieren.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v08",
+      "word": "слу́шать",
+      "plain": "слушать",
+      "transliteration": "slushat'",
+      "german": "hören, zuhören",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "послу́шать",
+        "conjugation": "I",
+        "form_1sg": "слу́шаю",
+        "form_3pl": "слу́шают",
+        "case_government": "кого́? / что? (Akk.)"
+      },
+      "example_ru": "Я всегда́ слу́шаю подка́ст у́тром.",
+      "example_de": "Ich höre morgens immer einen Podcast.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v09",
+      "word": "ду́мать",
+      "plain": "думать",
+      "transliteration": "dumat'",
+      "german": "denken, meinen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поду́мать",
+        "conjugation": "I",
+        "form_1sg": "ду́маю",
+        "form_3pl": "ду́мают",
+        "case_government": "о ком? / о чём? (Präp.)"
+      },
+      "example_ru": "Я ду́маю, что э́то хоро́ший план.",
+      "example_de": "Ich denke, dass das ein guter Plan ist.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v10",
+      "word": "начина́ть",
+      "plain": "начинать",
+      "transliteration": "nachinat'",
+      "german": "beginnen, anfangen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "нача́ть",
+        "conjugation": "I",
+        "form_1sg": "начина́ю",
+        "form_3pl": "начина́ют",
+        "case_government": "что? (Akk.) / + Inf."
+      },
+      "example_ru": "Мы начина́ем уро́к в де́вять часо́в.",
+      "example_de": "Wir beginnen den Unterricht um neun Uhr.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v11",
+      "word": "повторя́ть",
+      "plain": "повторять",
+      "transliteration": "povtoryat'",
+      "german": "wiederholen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "повтори́ть",
+        "conjugation": "I",
+        "form_1sg": "повторя́ю",
+        "form_3pl": "повторя́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Ве́чером я повторя́ю но́вые глаго́лы.",
+      "example_de": "Abends wiederhole ich die neuen Verben.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v12",
+      "word": "отвеча́ть",
+      "plain": "отвечать",
+      "transliteration": "otvechat'",
+      "german": "antworten, beantworten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "отве́тить",
+        "conjugation": "I",
+        "form_1sg": "отвеча́ю",
+        "form_3pl": "отвеча́ют",
+        "case_government": "кому́? (Dat.) / на что? (Akk.)"
+      },
+      "example_ru": "Днём она́ бы́стро отвеча́ет на пи́сьма.",
+      "example_de": "Tagsüber beantwortet sie schnell die Briefe (E-Mails).",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v13",
+      "word": "спра́шивать",
+      "plain": "спрашивать",
+      "transliteration": "sprashivat'",
+      "german": "fragen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "спроси́ть",
+        "conjugation": "I",
+        "form_1sg": "спра́шиваю",
+        "form_3pl": "спра́шивают",
+        "case_government": "кого́? (Akk.) / о чём? (Präp.)"
+      },
+      "example_ru": "Студе́нты ча́сто спра́шивают о гра́мматике.",
+      "example_de": "Die Studierenden fragen oft nach der Grammatik.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v14",
+      "word": "игра́ть",
+      "plain": "играть",
+      "transliteration": "igrat'",
+      "german": "spielen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "сыгра́ть",
+        "conjugation": "I",
+        "form_1sg": "игра́ю",
+        "form_3pl": "игра́ют",
+        "case_government": "в + Akk. (Sport/Spiel) / на + Präp. (Instrument)"
+      },
+      "example_ru": "В четве́рг дру́зья игра́ют в футбо́л.",
+      "example_de": "Am Donnerstag spielen die Freunde Fußball.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v15",
+      "word": "рисова́ть",
+      "plain": "рисовать",
+      "transliteration": "risovat'",
+      "german": "zeichnen, malen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "нарисова́ть",
+        "conjugation": "I",
+        "form_1sg": "рису́ю",
+        "form_3pl": "рису́ют",
+        "case_government": "кого́? / что? (Akk.)"
+      },
+      "example_ru": "В суббо́ту О́льга рису́ет приро́ду.",
+      "example_de": "Am Samstag malt Olga die Natur.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v16",
+      "word": "понеде́льник",
+      "plain": "понедельник",
+      "transliteration": "ponedel'nik",
+      "german": "Montag",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "понеде́льника",
+        "nominative_pl": "понеде́льники",
+        "animate": false
+      },
+      "example_ru": "Понеде́льник — тяжёлый, но интере́сный день.",
+      "example_de": "Der Montag ist ein schwerer, aber interessanter Tag.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v17",
+      "word": "вто́рник",
+      "plain": "вторник",
+      "transliteration": "vtornik",
+      "german": "Dienstag",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "вто́рника",
+        "nominative_pl": "вто́рники",
+        "animate": false
+      },
+      "example_ru": "Во вто́рник у нас уро́к ру́сского языка́.",
+      "example_de": "Am Dienstag haben wir Russischunterricht.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v18",
+      "word": "среда́",
+      "plain": "среда",
+      "transliteration": "sreda",
+      "german": "Mittwoch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "среды́",
+        "nominative_pl": "сре́ды",
+        "animate": false
+      },
+      "example_ru": "В сре́ду ве́чером я отдыха́ю до́ма.",
+      "example_de": "Am Mittwochabend ruhe ich mich zu Hause aus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v19",
+      "word": "четве́рг",
+      "plain": "четверг",
+      "transliteration": "chetverg",
+      "german": "Donnerstag",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "четверга́",
+        "nominative_pl": "четверги́",
+        "animate": false
+      },
+      "example_ru": "В четве́рг мы обе́даем с Ма́рком.",
+      "example_de": "Am Donnerstag essen wir mit Mark zu Mittag.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v20",
+      "word": "пя́тница",
+      "plain": "пятница",
+      "transliteration": "pyatnitsa",
+      "german": "Freitag",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "пя́тницы",
+        "nominative_pl": "пя́тницы",
+        "animate": false
+      },
+      "example_ru": "В пя́тницу ве́чером лю́ди ча́сто гуля́ют.",
+      "example_de": "Am Freitagabend gehen die Leute oft spazieren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v21",
+      "word": "суббо́та",
+      "plain": "суббота",
+      "transliteration": "subbota",
+      "german": "Samstag",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "суббо́ты",
+        "nominative_pl": "суббо́ты",
+        "animate": false
+      },
+      "example_ru": "В суббо́ту у́тром я не рабо́таю.",
+      "example_de": "Am Samstagmorgen arbeite ich nicht.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v22",
+      "word": "воскресе́нье",
+      "plain": "воскресенье",
+      "transliteration": "voskresen'ye",
+      "german": "Sonntag",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "воскресе́нья",
+        "nominative_pl": "воскресе́нья",
+        "animate": false
+      },
+      "example_ru": "Воскресе́нье — мой люби́мый день неде́ли.",
+      "example_de": "Der Sonntag ist mein Lieblingstag der Woche.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v23",
+      "word": "у́тро",
+      "plain": "утро",
+      "transliteration": "utro",
+      "german": "Morgen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "у́тра",
+        "nominative_pl": "у́тра",
+        "animate": false
+      },
+      "example_ru": "Э́то у́тро о́чень ти́хое и све́жее.",
+      "example_de": "Dieser Morgen ist sehr still und frisch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v24",
+      "word": "день",
+      "plain": "день",
+      "transliteration": "den'",
+      "german": "Tag",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "дня",
+        "nominative_pl": "дни",
+        "animate": false
+      },
+      "example_ru": "Ка́ждый день начина́ется с за́втрака.",
+      "example_de": "Jeder Tag beginnt mit dem Frühstück.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v25",
+      "word": "ве́чер",
+      "plain": "вечер",
+      "transliteration": "vecher",
+      "german": "Abend",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ве́чера",
+        "nominative_pl": "вечера́",
+        "animate": false
+      },
+      "example_ru": "Како́й тёплый и краси́вый ве́чер!",
+      "example_de": "Was für ein warmer und schöner Abend!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v26",
+      "word": "ночь",
+      "plain": "ночь",
+      "transliteration": "noch'",
+      "german": "Nacht",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "но́чи",
+        "nominative_pl": "но́чи",
+        "animate": false
+      },
+      "example_ru": "Зимо́й ночь дли́нная, а день коро́ткий.",
+      "example_de": "Im Winter ist die Nacht lang und der Tag kurz.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v27",
+      "word": "неде́ля",
+      "plain": "неделя",
+      "transliteration": "nedelya",
+      "german": "Woche",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "неде́ли",
+        "nominative_pl": "неде́ли",
+        "animate": false
+      },
+      "example_ru": "В неде́ле семь дней.",
+      "example_de": "Eine Woche hat sieben Tage.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v28",
+      "word": "за́втрак",
+      "plain": "завтрак",
+      "transliteration": "zavtrak",
+      "german": "Frühstück",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "за́втрака",
+        "nominative_pl": "за́втраки",
+        "animate": false
+      },
+      "example_ru": "Мой за́втрак — ка́ша, чай и я́блоко.",
+      "example_de": "Mein Frühstück ist Brei, Tee und ein Apfel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v29",
+      "word": "обе́д",
+      "plain": "обед",
+      "transliteration": "obed",
+      "german": "Mittagessen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "обе́да",
+        "nominative_pl": "обе́ды",
+        "animate": false
+      },
+      "example_ru": "Обе́д у нас обы́чно в час дня.",
+      "example_de": "Das Mittagessen ist bei uns gewöhnlich um ein Uhr mittags.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v30",
+      "word": "у́жин",
+      "plain": "ужин",
+      "transliteration": "uzhin",
+      "german": "Abendessen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "у́жина",
+        "nominative_pl": "у́жины",
+        "animate": false
+      },
+      "example_ru": "У́жин гото́в в во́семь часо́в ве́чера.",
+      "example_de": "Das Abendessen ist um acht Uhr abends fertig.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v31",
+      "word": "буди́льник",
+      "plain": "будильник",
+      "transliteration": "budil'nik",
+      "german": "Wecker",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "буди́льника",
+        "nominative_pl": "буди́льники",
+        "animate": false
+      },
+      "example_ru": "Мой буди́льник звони́т в шесть три́дцать.",
+      "example_de": "Mein Wecker klingelt um sechs Uhr dreißig.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v32",
+      "word": "у́тром",
+      "plain": "утром",
+      "transliteration": "utrom",
+      "german": "morgens, am Morgen",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "ohne Präposition; hist. Instrumental von у́тро"
+      },
+      "example_ru": "У́тром я всегда́ открыва́ю окно́.",
+      "example_de": "Morgens öffne ich immer das Fenster.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v33",
+      "word": "днём",
+      "plain": "днём",
+      "transliteration": "dnyom",
+      "german": "tagsüber, mittags",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "ohne Präposition; hist. Instrumental von день"
+      },
+      "example_ru": "Днём он чита́ет и отвеча́ет на пи́сьма.",
+      "example_de": "Tagsüber liest er und beantwortet Briefe.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v34",
+      "word": "ве́чером",
+      "plain": "вечером",
+      "transliteration": "vecherom",
+      "german": "abends, am Abend",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "ohne Präposition; hist. Instrumental von ве́чер"
+      },
+      "example_ru": "Ве́чером мы слу́шаем ра́дио и у́жинаем.",
+      "example_de": "Abends hören wir Radio und essen zu Abend.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v35",
+      "word": "но́чью",
+      "plain": "ночью",
+      "transliteration": "noch'yu",
+      "german": "nachts, in der Nacht",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "ohne Präposition; hist. Instrumental von ночь"
+      },
+      "example_ru": "Но́чью я ре́дко рабо́таю.",
+      "example_de": "Nachts arbeite ich selten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v36",
+      "word": "обы́чно",
+      "plain": "обычно",
+      "transliteration": "obychno",
+      "german": "gewöhnlich, normalerweise",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Häufigkeitsadverb"
+      },
+      "example_ru": "Обы́чно я встаю́ в полвосьмо́го.",
+      "example_de": "Normalerweise stehe ich um halb acht auf.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v37",
+      "word": "всегда́",
+      "plain": "всегда",
+      "transliteration": "vsegda",
+      "german": "immer",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Häufigkeitsadverb"
+      },
+      "example_ru": "Она́ всегда́ понима́ет преподава́теля.",
+      "example_de": "Sie versteht den Dozenten immer.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v38",
+      "word": "ча́сто",
+      "plain": "часто",
+      "transliteration": "chasto",
+      "german": "oft",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Häufigkeitsadverb; Antonym: ре́дко"
+      },
+      "example_ru": "Мы ча́сто гуля́ем в суббо́ту.",
+      "example_de": "Wir gehen samstags oft spazieren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l08_v39",
+      "word": "иногда́",
+      "plain": "иногда",
+      "transliteration": "inogda",
+      "german": "manchmal",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Häufigkeitsadverb"
+      },
+      "example_ru": "Иногда́ в пя́тницу мы игра́ем в ша́хматы.",
+      "example_de": "Manchmal spielen wir freitags Schach.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l08_v40",
+      "word": "ре́дко",
+      "plain": "редко",
+      "transliteration": "redko",
+      "german": "selten",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Häufigkeitsadverb; Antonym: ча́сто"
+      },
+      "example_ru": "Я ре́дко за́втракаю в кафе́.",
+      "example_de": "Ich frühstücke selten im Café.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l08_d01",
+      "title_de": "Mein typischer Montag",
+      "title_ru": "Мой типи́чный понеде́льник",
+      "context_de": "Zwei Freunde unterhalten sich morgens über ihren Arbeitsalltag.",
+      "lines": [
+        {
+          "speaker": "Мари́на",
+          "voice": "female",
+          "ru": "Приве́т, Анто́н! Когда́ ты обы́чно встаёшь в понеде́льник?",
+          "de": "Hallo Anton! Wann stehst du montags normalerweise auf?",
+          "note_de": "встава́ть → встаёшь (2. Sg., Endung betont)"
+        },
+        {
+          "speaker": "Анто́н",
+          "voice": "male",
+          "ru": "Приве́т! Обы́чно я встаю́ в семь часо́в, когда́ звони́т буди́льник.",
+          "de": "Hallo! Gewöhnlich stehe ich um sieben Uhr auf, wenn der Wecker klingelt.",
+          "note_de": "встаю́ (1. Sg.)"
+        },
+        {
+          "speaker": "Мари́на",
+          "voice": "female",
+          "ru": "А ты за́втракаешь до́ма?",
+          "de": "Und frühstückst du zu Hause?",
+          "note_de": "Entscheidungsfrage allein durch Intonation"
+        },
+        {
+          "speaker": "Анто́н",
+          "voice": "male",
+          "ru": "Да, всегда́. Пото́м я рабо́таю до́ма и́ли в о́фисе и отвеча́ю на пи́сьма.",
+          "de": "Ja, immer. Danach arbeite ich zu Hause oder im Büro und beantworte E-Mails.",
+          "note_de": "отвеча́ть на что? (+ Akk.)"
+        },
+        {
+          "speaker": "Мари́на",
+          "voice": "female",
+          "ru": "Где ты обе́даешь днём?",
+          "de": "Wo isst du mittags zu Mittag?",
+          "note_de": "днём ohne Präposition"
+        },
+        {
+          "speaker": "Анто́н",
+          "voice": "male",
+          "ru": "Мы с колле́гами ча́сто обе́даем в ма́леньком кафе́ ря́дом.",
+          "de": "Meine Kollegen und ich essen oft in einem kleinen Café nebenan zu Mittag.",
+          "note_de": "мы с колле́гами = wörtl. „wir mit den Kollegen“"
+        },
+        {
+          "speaker": "Мари́на",
+          "voice": "female",
+          "ru": "А ве́чером? Ты отдыха́ешь?",
+          "de": "Und abends? Ruhst du dich aus?",
+          "note_de": "ве́чером ohne Präposition"
+        },
+        {
+          "speaker": "Анто́н",
+          "voice": "male",
+          "ru": "Да, ве́чером я слу́шаю му́зыку, иногда́ гуля́ю в па́рке и ра́но у́жинаю.",
+          "de": "Ja, abends höre ich Musik, gehe manchmal im Park spazieren und esse früh zu Abend.",
+          "note_de": "Aufzählung regelmäßiger Tätigkeiten in der I. Konjugation"
+        }
+      ]
+    },
+    {
+      "id": "ru_l08_d02",
+      "title_de": "Pläne für die Woche",
+      "title_ru": "Пла́ны на неде́лю",
+      "context_de": "Olga und Sergej vergleichen ihre Termine von Dienstag bis Sonntag.",
+      "lines": [
+        {
+          "speaker": "Серге́й",
+          "voice": "male",
+          "ru": "О́льга, когда́ у нас уро́к ру́сского языка́?",
+          "de": "Olga, wann haben wir Russischunterricht?",
+          "note_de": "Besitz/Termin: у нас = bei uns / wir haben"
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "Во вто́рник и в четве́рг у́тром. Мы начина́ем в де́вять.",
+          "de": "Am Dienstag- und Donnerstagmorgen. Wir fangen um neun an.",
+          "note_de": "во вто́рник mit Einschubvokal о"
+        },
+        {
+          "speaker": "Серге́й",
+          "voice": "male",
+          "ru": "А в сре́ду? Мы повторя́ем слова́ вме́сте?",
+          "de": "Und am Mittwoch? Wiederholen wir die Wörter zusammen?",
+          "note_de": "Akzentwechsel: среда́ → в сре́ду"
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "Хоро́шая иде́я! В сре́ду ве́чером я свобо́дна.",
+          "de": "Gute Idee! Am Mittwochabend habe ich frei.",
+          "note_de": "Umgangssprachliche Zustimmung: Хоро́шая иде́я!"
+        },
+        {
+          "speaker": "Серге́й",
+          "voice": "male",
+          "ru": "Отли́чно! А что ты де́лаешь в суббо́ту и в воскресе́нье?",
+          "de": "Ausgezeichnet! Und was machst du am Samstag und am Sonntag?",
+          "note_de": "отли́чно! = hervorragend!"
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "В суббо́ту я рису́ю и отдыха́ю, а в воскресе́нье мы с друзья́ми игра́ем в те́ннис.",
+          "de": "Am Samstag male ich und ruhe mich aus, und am Sonntag spielen meine Freunde und ich Tennis.",
+          "note_de": "рисова́ть → рису́ю; игра́ть в + Akk."
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l08_r01",
+    "title_de": "Ein Tag der Studentin Anna",
+    "title_ru": "Оди́н день студе́нтки А́нны",
+    "text_ru": "А́нна — студе́нтка. Она́ живёт в большо́м го́роде. В понеде́льник, во вто́рник и в сре́ду она́ встаёт ра́но, в семь часо́в у́тра. Буди́льник звони́т, и А́нна бы́стро за́втракает. Пото́м она́ начина́ет заня́тия в университе́те.\n\nДнём А́нна обе́дает в столо́вой, слу́шает ле́кции и ча́сто спра́шивает преподава́теля о но́вых слова́х. Ве́чером она́ повторя́ет уро́ки, чита́ет и отдыха́ет. Иногда́ в пя́тницу она́ рису́ет и слу́шает класси́ческую му́зыку.\n\nВ суббо́ту и в воскресе́нье А́нна не рабо́тает и встаёт по́здно. Она́ гуля́ет в па́рке и игра́ет с бра́том в ша́хматы. Така́я неде́ля о́чень нра́вится А́нне.",
+    "translation_de": "Anna ist Studentin. Sie wohnt in einer großen Stadt. Am Montag, Dienstag und Mittwoch steht sie früh auf, um sieben Uhr morgens. Der Wecker klingelt, und Anna frühstückt schnell. Danach beginnt sie den Unterricht an der Universität.\n\nMittags isst Anna in der Mensa zu Mittag, hört Vorlesungen und fragt den Dozenten oft nach neuen Wörtern. Abends wiederholt sie die Lektionen, liest und ruht sich aus. Manchmal malt sie freitags und hört klassische Musik.\n\nAm Samstag und Sonntag arbeitet Anna nicht und steht spät auf. Sie spaziert im Park und spielt mit ihrem Bruder Schach. Eine solche Woche gefällt Anna sehr.",
+    "notes_de": "Beachten Sie die konsequente Verwendung der I. Konjugation (встаёт, за́втракает, начина́ет, обе́дает, слу́шает, спра́шивает, повторя́ет, чита́ет, отдыха́ет, рису́ет, гуля́ет, игра́ет) sowie den Kontrast zwischen Wochentagen mit в/во + Akkusativ und den präpositionslosen Tageszeit-Adverbien днём und ве́чером."
+  },
+  "exercises": [
+    {
+      "id": "ru_l08_e01",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die richtige deutsche Bedeutung.",
+      "audio_text_ru": "В сре́ду ве́чером мы игра́ем в футбо́л.",
+      "voice": "female",
+      "options": [
+        "Am Mittwochabend spielen wir Fußball.",
+        "Am Donnerstagmorgen spielen wir Tennis.",
+        "Am Montagabend hören wir Musik.",
+        "Am Freitagmittag essen wir zusammen."
+      ],
+      "correct_index": 0,
+      "explanation_de": "«В сре́ду ве́чером» bedeutet „am Mittwochabend“, und «игра́ем в футбо́л» heißt „wir spielen Fußball“."
+    },
+    {
+      "id": "ru_l08_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Präsensform von «встава́ть».",
+      "sentence_ru": "В понеде́льник я ___ в семь часо́в у́тра.",
+      "sentence_de": "Am Montag stehe ich um sieben Uhr morgens auf.",
+      "options": ["встава́ю", "встаю́", "встаёшь", "встаю́т"],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Bei встава́ть entfällt im Präsens das Suffix -ва-. Die 1. Person Singular lautet встаю́."
+    },
+    {
+      "id": "ru_l08_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Wochentags-Fügung.",
+      "sentence_ru": "___ у нас уро́к ру́сского языка́.",
+      "sentence_de": "Am Dienstag haben wir Russischunterricht.",
+      "options": ["В вто́рник", "Во вто́рник", "В вто́рнику", "На вто́рник"],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Vor Konsonantengruppen mit в- verwendet man den Einschubvokal о: во вто́рник."
+    },
+    {
+      "id": "ru_l08_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Form von «рисова́ть».",
+      "sentence_ru": "О́льга хорошо́ ___ приро́ду.",
+      "sentence_de": "Olga malt die Natur gut.",
+      "options": ["рисова́ет", "рису́ет", "рису́ю", "рису́ют"],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Bei Verben auf -овать wird im Präsens -ова- durch -у- ersetzt: она́ рису́ет."
+    },
+    {
+      "id": "ru_l08_e05",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Morgens frühstücke ich gewöhnlich zu Hause.“",
+      "target_tokens": ["У́тром", "я", "обы́чно", "за́втракаю", "до́ма."],
+      "distractors": ["в", "за́втракает", "за́втрак"],
+      "translation_ru": "У́тром я обы́чно за́втракаю до́ма.",
+      "voice": "male",
+      "explanation_de": "«у́тром» steht ohne Präposition в. Zur 1. Person Singular «я» gehört die Form «за́втракаю»."
+    },
+    {
+      "id": "ru_l08_e06",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Am Samstagabend ruhen wir uns aus.“",
+      "target_tokens": ["В", "суббо́ту", "ве́чером", "мы", "отдыха́ем."],
+      "distractors": ["суббо́та", "отдыха́ют", "отдыха́ет"],
+      "translation_ru": "В суббо́ту ве́чером мы отдыха́ем.",
+      "voice": "female",
+      "explanation_de": "Nach «в» steht der feminine Wochentag im Akkusativ: «суббо́ту». «ве́чером» braucht keine Präposition."
+    },
+    {
+      "id": "ru_l08_e07",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Wochentage der richtigen deutschen Übersetzung zu.",
+      "pairs": [
+        { "left": "понеде́льник", "right": "Montag" },
+        { "left": "среда́", "right": "Mittwoch" },
+        { "left": "четве́рг", "right": "Donnerstag" },
+        { "left": "пя́тница", "right": "Freitag" },
+        { "left": "воскресе́нье", "right": "Sonntag" }
+      ],
+      "voice": "female",
+      "explanation_de": "Die Namen понеде́льник, вто́рник, среда́, четве́рг und пя́тница spiegeln die Reihenfolge in der Woche wider."
+    },
+    {
+      "id": "ru_l08_e08",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre genau zu und ordne jedes Audio dem passenden russischen Verb zu.",
+      "pairs": [
+        { "left": "Audio 1", "right": "за́втракать", "audio_ru": "за́втракать" },
+        { "left": "Audio 2", "right": "обе́дать", "audio_ru": "обе́дать" },
+        { "left": "Audio 3", "right": "у́жинать", "audio_ru": "у́жинать" },
+        { "left": "Audio 4", "right": "отдыха́ть", "audio_ru": "отдыха́ть" }
+      ],
+      "voice": "male",
+      "explanation_de": "Achten Sie auf die Betonung: за́втракать (1. Silbe), обе́дать (2. Silbe), у́жинать (1. Silbe), отдыха́ть (letzte Silbe)."
+    },
+    {
+      "id": "ru_l08_e09",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "днём",
+      "voice": "female",
+      "phonetic_focus_de": "Palatalisierter Nasal vs. hartes Auslautwort: днём / дом",
+      "options": [
+        { "ru": "дом", "plain": "дом", "german": "Haus" },
+        { "ru": "днём", "plain": "днём", "german": "tagsüber, mittags" }
+      ],
+      "correct_index": 1,
+      "explanation_de": "«днём» enthält den weichen Konsonanten н vor ё ([dʲnʲom]), während «дом» einsilbig und hart gesprochen wird."
+    },
+    {
+      "id": "ru_l08_e10",
+      "type": "minimal_pair",
+      "prompt_de": "Welche Form hörst du?",
+      "audio_text_ru": "встаёшь",
+      "voice": "male",
+      "phonetic_focus_de": "2. Person Singular vs. 3. Person Singular: встаёшь / встаёт",
+      "options": [
+        { "ru": "встаёшь", "plain": "встаёшь", "german": "du stehst auf" },
+        { "ru": "встаёт", "plain": "встаёт", "german": "er/sie steht auf" }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Am Wortende ist der stimmlose Zischlaut ш [ʂ] in встаёшь deutlich vom Verschlusslaut т [t] in встаёт zu unterscheiden."
+    },
+    {
+      "id": "ru_l08_e11",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die logischste Antwort.",
+      "audio_text_ru": "Ты ча́сто гуля́ешь в па́рке?",
+      "voice": "male",
+      "options": [
+        "Да, ка́ждый ве́чер по́сле рабо́ты.",
+        "Нет, э́то мой буди́льник.",
+        "Во вто́рник семь дней.",
+        "Спаси́бо, о́чень вку́сно."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Auf die Frage nach der Häufigkeit («ча́сто») passt eine temporale Antwort: «Да, ка́ждый ве́чер по́сле рабо́ты.»"
+    },
+    {
+      "id": "ru_l08_e12",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Zeitangabe ohne Fehler.",
+      "sentence_ru": "___ я ре́дко рабо́таю.",
+      "sentence_de": "Nachts arbeite ich selten.",
+      "options": ["В но́чью", "Но́чью", "Ночь", "На ночь"],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Tageszeiten-Adverbien wie у́тром, днём, ве́чером und но́чью stehen grundsätzlich ohne Präposition."
+    },
+    {
+      "id": "ru_l08_e13",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den kurzen Text und beantworte die Frage.",
+      "passage_ru": "Во вто́рник и в четве́рг Ви́ктор рабо́тает в о́фисе. Днём он обе́дает с колле́гами, а ве́чером повторя́ет ру́сские слова́. В воскресе́нье Ви́ктор встаёт по́здно и отдыха́ет до́ма.",
+      "question_de": "Was macht Viktor am Dienstag- und Donnerstagabend?",
+      "options": [
+        "Er isst mit Kollegen zu Mittag.",
+        "Er steht spät auf und ruht sich aus.",
+        "Er wiederholt russische Wörter.",
+        "Er spielt Fußball im Park."
+      ],
+      "correct_index": 2,
+      "explanation_de": "Im Text steht: «а ве́чером повторя́ет ру́сские слова́»."
+    },
+    {
+      "id": "ru_l08_e14",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze die korrekte Form der 3. Person Plural.",
+      "sentence_ru": "Студе́нты бы́стро ___ на вопро́сы.",
+      "sentence_de": "Die Studierenden antworten schnell auf die Fragen.",
+      "options": ["отвеча́ем", "отвеча́ет", "отвеча́ют", "отвеча́ешь"],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "Das Subjekt «студе́нты» (они́) verlangt die Endung -ют: отвеча́ют."
+    },
+    {
+      "id": "ru_l08_e15",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Häufigkeitsadverbien ihren deutschen Entsprechungen zu.",
+      "pairs": [
+        { "left": "всегда́", "right": "immer" },
+        { "left": "обы́чно", "right": "gewöhnlich" },
+        { "left": "ча́сто", "right": "oft" },
+        { "left": "иногда́", "right": "manchmal" },
+        { "left": "ре́дко", "right": "selten" }
+      ],
+      "voice": "female",
+      "explanation_de": "Die Skala reicht von всегда́ (100 %) über обы́чно, ча́сто und иногда́ bis ре́дко (selten)."
+    }
+  ]
+}

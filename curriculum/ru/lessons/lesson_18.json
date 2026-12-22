@@ -1,0 +1,846 @@
+{
+  "id": 18,
+  "module_id": 4,
+  "language_code": "ru",
+  "title_de": "Wohnen, Räume, sowjetische & moderne Architektur",
+  "title_ru": "Жильё, кварти́ра и архитекту́ра",
+  "subtitle_de": "Adjektive und Pronomen im Präpositiv Singular, Etagenzählung sowie Wohnkultur zwischen хрущёвка, пара́дная und да́ча",
+  "level": "A2",
+  "estimated_minutes": 35,
+  "xp_reward": 150,
+  "summary_de": "Wie beschreibt man präzise seine Wohnung, sein Wohnhaus und das Viertel? In dieser Lektion verbinden Sie Adjektive, Possessiv- und Demonstrativpronomen im Präpositiv Singular (в но́вой кварти́ре, в большо́м до́ме, на пя́том этаже́, в моём подъе́зде) mit dem unverzichtbaren russischen Wohn- und Architekturwortschatz — von sowjetischen Bautypen wie хрущёвка und ста́линка über moderne новостро́йки bis zur sommerlichen да́ча.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Adjektive im Präpositiv Singular",
+      "body_md": "Im Präpositiv Singular fallen **Maskulinum und Neutrum** bei Adjektiven vollständig zusammen:\n\n| Genus | Harter Stamm | Weicher Stamm / nach ж, ш, ч, щ, к, г, х | Beispiele |\n|---|---|---|---|\n| **Maskulin & Neutrum** | **-ом** | **-ем** (unbetont nach Zischlaut) | в но́в**ом** до́ме, в хоро́ш**ем** райо́не, в большо́**м** зда́нии |\n| **Feminin** | **-ой** | **-ей** (unbetont nach Zischlaut) | в но́в**ой** кварти́ре, в хоро́ш**ей** спа́льне, в ста́р**ой** хрущёвке |\n\n**Wichtige Beobachtung:** Das betonte *-о́й/-о́м* bleibt nach Zischlauten erhalten (*в большо́м до́ме*, *в большо́й кварти́ре*), unbetont wird es zu *-ем/-ей* (*в хоро́шем*, *в све́жей*).",
+      "examples": [
+        {
+          "ru": "Мы живём в просто́рной кирпи́чной ста́линке в це́нтре.",
+          "de": "Wir wohnen in einer geräumigen Ziegel-Stalinka im Zentrum.",
+          "note_de": "f. Präp. Sg.: -ой",
+          "voice": "female"
+        },
+        {
+          "ru": "В но́вом пане́льном до́ме есть два бы́стрых ли́фта.",
+          "de": "Im neuen Plattenbau gibt es zwei schnelle Aufzüge.",
+          "note_de": "m. Präp. Sg.: -ом",
+          "voice": "male"
+        },
+        {
+          "ru": "В э́той ую́тной гости́ной всегда́ мно́го све́та.",
+          "de": "In diesem gemütlichen Wohnzimmer gibt es immer viel Licht.",
+          "note_de": "гости́ная dekliniert wie ein feminines Adjektiv!",
+          "voice": "female"
+        },
+        {
+          "ru": "В хоро́шем спа́льном райо́не ти́хо и зелено́.",
+          "de": "In einem guten Wohnviertel ist es ruhig und grün.",
+          "note_de": "хоро́шем (-ем unbetont nach ш)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Possessiv-, Demonstrativpronomen & Ordinalzahlen bei Etagen",
+      "body_md": "Auch Pronomen und die extrem wichtigen Ordinalzahlen zur Etagenzählung folgen im Präpositiv Singular demselben Muster:\n\n| Nominativ Sg. | Maskulin / Neutrum (Präp.) | Feminin (Präp.) | Beispiel |\n|---|---|---|---|\n| **мой / моя́ / моё** | в **моём** | в **мое́й** | в моём подъе́зде / в мое́й спа́льне |\n| **твой / твоя́ / твоё** | в **твоём** | в **твое́й** | в твоём дворе́ |\n| **наш / на́ша / на́ше** | в **на́шем** | в **на́шей** | в на́шем до́ме / в на́шей ва́нной |\n| **э́тот / э́та / э́то** | в **э́том** | в **э́той** | на э́том этаже́ / в э́той ло́джии |\n| **пе́рвый / второ́й** | на **пе́рвом / второ́м** | — | на пе́рвом этаже́ (= Erdgeschoss!) |\n| **тре́тий** (weich!) | на **тре́тьем** | — | на тре́тьем этаже́ (Weichheitszeichen ь!) |\n\nBeachten Sie, dass einige **Raumbezeichnungen** grammatisch eigentlich substantivierte Adjektive sind: **прихо́жая** (*в прихо́жей*), **гости́ная** (*в гости́ной*), **ва́нная** (*в ва́нной*).",
+      "examples": [
+        {
+          "ru": "Моя́ кварти́ра нахо́дится на тре́тьем этаже́.",
+          "de": "Meine Wohnung befindet sich im zweiten Obergeschoss (russisch: 3. Etage).",
+          "note_de": "тре́тий → на тре́тьем (weiches ь!)",
+          "voice": "female"
+        },
+        {
+          "ru": "В на́шем подъе́зде не́давно поста́вили но́вый домофо́н.",
+          "de": "In unserem Treppenhaus hat man vor Kurzem eine neue Gegensprechanlage installiert.",
+          "note_de": "на́шем (Pron.) + подъе́зде (Präp. Sg.)",
+          "voice": "male"
+        },
+        {
+          "ru": "В ва́нной слома́лся счётчик холо́дной воды́.",
+          "de": "Im Bad ist der Kaltwasserzähler kaputtgegangen.",
+          "note_de": "ва́нная → в ва́нной",
+          "voice": "female"
+        },
+        {
+          "ru": "В моём до́ме на пе́рвом этаже́ откры́лась пека́рня.",
+          "de": "In meinem Haus im Erdgeschoss hat eine Bäckerei eröffnet.",
+          "note_de": "пе́рвый эта́ж = deutsches Erdgeschoss",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Russische Wohn- und Haustypen im Überblick",
+      "body_md": "Für das Verstehen russischer Alltagstexte sind die charakteristischen Bautypen und Raumbegriffe unerlässlich:\n\n| Begriff | Präp. (wo?) | Bedeutung & typische Merkmale |\n|---|---|---|\n| **хрущёвка** | в хрущёвке | 5-stöckiger Zweckbau der 1950er–60er, meist ohne Aufzug, kleine Küche |\n| **ста́линка** | в ста́линке | Repräsentativer Altbau der 1930er–50er, hohe Decken, dicke Wände |\n| **новостро́йка** | в новостро́йке | Moderner Neubau mit Aufzug, Tiefgarage, verglaster Loggia |\n| **коммуна́лка** | в коммуна́лке | Historische Gemeinschaftswohnung mit geteilter Küche und Bad |\n| **да́ча** | **на да́че** | Sommer-/Wochenendhaus mit Garten (**immer mit на!**) |\n| **подъе́зд / пара́дная** | в подъе́зде / в пара́дной | Treppenhaus / Hauseingang (Moskau & allgemein vs. St. Petersburg) |",
+      "examples": [
+        {
+          "ru": "Роди́тели живу́т в хрущёвке без ли́фта на пя́том этаже́.",
+          "de": "Die Eltern wohnen in einer Chruschtschowka ohne Aufzug im vierten Obergeschoss (russ.: 5. Etage).",
+          "note_de": "хрущёвка ohne Akzent auf ё!",
+          "voice": "female"
+        },
+        {
+          "ru": "Ле́том мы ка́ждые выходны́е проводи́м на да́че.",
+          "de": "Im Sommer verbringen wir jedes Wochenende auf der Datscha.",
+          "note_de": "immer на да́че (Ort) / на да́чу (Richtung)",
+          "voice": "male"
+        },
+        {
+          "ru": "В Санкт-Петербу́рге не говоря́т «в подъе́зде», а говоря́т «в пара́дной».",
+          "de": "In St. Petersburg sagt man nicht „в подъе́зде“, sondern „в пара́дной“.",
+          "note_de": "пара́дная dekliniert adjektivisch",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы снима́ем дву́хкомнатную кварти́ру в новостро́йке.",
+          "de": "Wir mieten eine Zweizimmerwohnung im Neubau.",
+          "note_de": "снима́ть = mieten (vs. сдава́ть = vermieten)",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Immer auf dem Boden zählen: 1. Etage = Erdgeschoss",
+      "body_md": "In Russland gibt es kein *Erdgeschoss* (0. Etage). **пе́рвый эта́ж** liegt auf Straßenniveau. Zieh beim Übersetzen ins Deutsche deshalb immer **1 ab**: *на тре́тьем этаже́* = im **2. Obergeschoss**, *на пя́том этаже́* = im **4. Obergeschoss**."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Снима́ть vs. сдава́ть & на да́че",
+      "body_md": "Achte genau auf das richtige Verb: **снима́ть кварти́ру** bedeutet *eine Wohnung mieten*, **сдава́ть кварти́ру** bedeutet *eine Wohnung vermieten*. Außerdem steht **да́ча** immer mit **на**: *мы на да́че* / *мы е́дем на да́чу* (niemals ~~в да́че~~!)."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Die Zahl 3 braucht ein weiches Kissen",
+      "body_md": "Alle Ordinalzahlen bis 100 enden im Präpositiv auf hartes **-ом** (*на пе́рвом, второ́м, четвёртом, пя́том*). Nur **тре́тий** ist weich und bekommt **-ьем**: *на тре́тьем этаже́*."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Подъе́зд vs. пара́дная — Moskau gegen St. Petersburg",
+      "body_md": "An einem einzigen Wort erkennt man sofort, woher jemand stammt: Das Treppenhaus heißt in Moskau und fast ganz Russland **подъе́зд** (m., *в подъе́зде*), in Sankt Petersburg jedoch stolz **пара́дная** (f., *в пара́дной*, kurz für *пара́дная ле́стница* — „Prunktreppe“). Weitere Petersburger Klassiker: *поре́брик* (Bordstein) statt *бордю́р*, *бу́лка* (Weißbrot) statt *бато́н*."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Datscha, Remont und Zähler: Praktische Kultur des russischen Wohnens",
+    "body_md": "Im russischen Wohnalltag spielen drei Begriffe eine herausragende Rolle. Erstens die **да́ча**: Seit den sowjetischen Zuteilungen von oft 6 Sotki (600 m²) ist sie Rückzugsort, Garten und identitätsstiftendes Symbol für Sommer, Familie, Banja und Grillabende. Zweitens der **ремо́нт** — die umfassende Renovierung, über die Nachbarn monatelang sprechen und die oft weit über bloßes Streichen hinausgeht. Drittens der **счётчик** (Wasser-/Stromzähler): In vielen russischen Wohnungen übermitteln Mieter die Zählerstände noch regelmäßig per App oder Zettel an die Hausverwaltung."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l18_v01",
+      "word": "жильё",
+      "plain": "жильё",
+      "transliteration": "zhilyo",
+      "german": "Wohnraum, Unterkunft",
+      "pos": "noun",
+      "grammar": { "gender": "n", "genitive_sg": "жилья́", "nominative_pl": "-", "animate": false },
+      "example_ru": "В больши́х города́х до́рогое жильё.",
+      "example_de": "In Großstädten ist Wohnraum teuer.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v02",
+      "word": "кварти́ра",
+      "plain": "квартира",
+      "transliteration": "kvartira",
+      "german": "Wohnung",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "кварти́ры", "nominative_pl": "кварти́ры", "animate": false },
+      "example_ru": "В на́шей но́вой кварти́ре три ко́мнаты.",
+      "example_de": "In unserer neuen Wohnung gibt es drei Zimmer.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v03",
+      "word": "хрущёвка",
+      "plain": "хрущёвка",
+      "transliteration": "khrushchyovka",
+      "german": "Chruschtschowka (5-stöckiger Zweckbau)",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "хрущёвки", "nominative_pl": "хрущёвки", "animate": false },
+      "example_ru": "В ста́рой хрущёвке о́чень те́сная ку́хня.",
+      "example_de": "In einer alten Chruschtschowka ist die Küche sehr eng.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v04",
+      "word": "ста́линка",
+      "plain": "сталинка",
+      "transliteration": "stalinka",
+      "german": "Stalinka (großzügiger Altbau)",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "ста́линки", "nominative_pl": "ста́линки", "animate": false },
+      "example_ru": "В ста́линке высо́кие потолки́ и то́лстые сте́ны.",
+      "example_de": "In einer Stalinka gibt es hohe Decken und dicke Wände.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v05",
+      "word": "новостро́йка",
+      "plain": "новостройка",
+      "transliteration": "novostroyka",
+      "german": "Neubau, modernes Wohnhaus",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "новостро́йки", "nominative_pl": "новостро́йки", "animate": false },
+      "example_ru": "Молоды́е семьи́ ча́сто покупа́ют кварти́ры в новостро́йках.",
+      "example_de": "Junge Familien kaufen oft Wohnungen in Neubauten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v06",
+      "word": "коммуна́лка",
+      "plain": "коммуналка",
+      "transliteration": "kommunalka",
+      "german": "Gemeinschaftswohnung (sowj. Kommunalka)",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "коммуна́лки", "nominative_pl": "коммуна́лки", "animate": false },
+      "example_ru": "Ра́ньше мно́гие семьи́ жи́ли в коммуна́лках.",
+      "example_de": "Früher lebten viele Familien in Gemeinschaftswohnungen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v07",
+      "word": "да́ча",
+      "plain": "дача",
+      "transliteration": "dacha",
+      "german": "Datscha (Sommerhaus mit Garten)",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "да́чи", "nominative_pl": "да́чи", "animate": false, "notes": "Immer mit на: на да́че / на да́чу" },
+      "example_ru": "В ма́йские пра́здники все е́дут на да́чу.",
+      "example_de": "An den Maifeiertagen fahren alle auf die Datscha.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v08",
+      "word": "огоро́д",
+      "plain": "огород",
+      "transliteration": "ogorod",
+      "german": "Gemüsegarten, Nutzgarten",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "огоро́да", "nominative_pl": "огоро́ды", "animate": false },
+      "example_ru": "Де́душка выра́щивает помидо́ры на огоро́де.",
+      "example_de": "Der Großvater baut Tomaten im Gemüsegarten an.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v09",
+      "word": "подъе́зд",
+      "plain": "подъезд",
+      "transliteration": "pod'yezd",
+      "german": "Treppenhaus, Hauseingang",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "подъе́зда", "nominative_pl": "подъе́зды", "animate": false },
+      "example_ru": "В на́шем подъе́зде всегда́ чи́сто и светло́.",
+      "example_de": "In unserem Treppenhaus ist es immer sauber und hell.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v10",
+      "word": "пара́дная",
+      "plain": "парадная",
+      "transliteration": "paradnaya",
+      "german": "Treppenhaus (St. Petersburg)",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "пара́дной", "nominative_pl": "пара́дные", "animate": false, "notes": "Adjektivische Deklination" },
+      "example_ru": "В петербу́ргской пара́дной сохрани́лись ста́рые окна́.",
+      "example_de": "Im Petersburger Treppenhaus sind alte Fenster erhalten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v11",
+      "word": "эта́ж",
+      "plain": "этаж",
+      "transliteration": "etazh",
+      "german": "Etage, Stockwerk",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "этажа́", "nominative_pl": "этажи́", "animate": false },
+      "example_ru": "Они́ живу́т на четвёртом этаже́.",
+      "example_de": "Sie wohnen im dritten Obergeschoss (russ.: 4. Etage).",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v12",
+      "word": "лифт",
+      "plain": "лифт",
+      "transliteration": "lift",
+      "german": "Aufzug, Fahrstuhl",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "ли́фта", "nominative_pl": "ли́фты", "animate": false },
+      "example_ru": "К сожале́нию, в э́том до́ме нет ли́фта.",
+      "example_de": "Leider gibt es in diesem Haus keinen Aufzug.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v13",
+      "word": "ле́стница",
+      "plain": "лестница",
+      "transliteration": "lestnitsa",
+      "german": "Treppe",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "ле́стницы", "nominative_pl": "ле́стницы", "animate": false },
+      "example_ru": "Мы подня́лись пешко́м по ле́стнице.",
+      "example_de": "Wir sind zu Fuß die Treppe hinaufgegangen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v14",
+      "word": "домофо́н",
+      "plain": "домофон",
+      "transliteration": "domofon",
+      "german": "Gegensprechanlage, Türöffner",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "домофо́на", "nominative_pl": "домофо́ны", "animate": false },
+      "example_ru": "Позвони́ в домофо́н, код — два́дцать пять.",
+      "example_de": "Klingle an der Gegensprechanlage, der Code ist 25.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v15",
+      "word": "двор",
+      "plain": "двор",
+      "transliteration": "dvor",
+      "german": "Hof, Innenhof",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "двора́", "nominative_pl": "дворы́", "animate": false },
+      "example_ru": "Во дворе́ игра́ют де́ти.",
+      "example_de": "Im Hof spielen Kinder.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v16",
+      "word": "балко́н",
+      "plain": "балкон",
+      "transliteration": "balkon",
+      "german": "Balkon",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "балко́на", "nominative_pl": "балко́ны", "animate": false },
+      "example_ru": "Ле́том мы пьём ко́фе на балко́не.",
+      "example_de": "Im Sommer trinken wir Kaffee auf dem Balkon.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v17",
+      "word": "ло́джия",
+      "plain": "лоджия",
+      "transliteration": "lodzhiya",
+      "german": "Loggia (eingelassener Balkon)",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "ло́джии", "nominative_pl": "ло́джии", "animate": false },
+      "example_ru": "На застеклённой ло́джии мо́жно рабо́тать.",
+      "example_de": "Auf der verglasten Loggia kann man arbeiten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v18",
+      "word": "прихо́жая",
+      "plain": "прихожая",
+      "transliteration": "prikhozhaya",
+      "german": "Flur, Vorraum",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "прихо́жей", "nominative_pl": "прихо́жие", "animate": false, "notes": "Adjektivische Deklination" },
+      "example_ru": "О́бувь мы оставля́ем в прихо́жей.",
+      "example_de": "Die Schuhe lassen wir im Vorraum.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v19",
+      "word": "гости́ная",
+      "plain": "гостиная",
+      "transliteration": "gostinaya",
+      "german": "Wohnzimmer",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "гости́ной", "nominative_pl": "гости́ные", "animate": false, "notes": "Adjektivische Deklination" },
+      "example_ru": "В гости́ной стои́т большо́й телеви́зор.",
+      "example_de": "Im Wohnzimmer steht ein großer Fernseher.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v20",
+      "word": "спа́льня",
+      "plain": "спальня",
+      "transliteration": "spalnya",
+      "german": "Schlafzimmer",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "спа́льни", "nominative_pl": "спа́льни", "animate": false },
+      "example_ru": "О́кна спа́льни выхо́дят в ти́хий двор.",
+      "example_de": "Die Fenster des Schlafzimmers gehen zum ruhigen Hof hinaus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v21",
+      "word": "ва́нная",
+      "plain": "ванная",
+      "transliteration": "vannaya",
+      "german": "Badezimmer",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "ва́нной", "nominative_pl": "ва́нные", "animate": false, "notes": "Adjektivische Deklination" },
+      "example_ru": "В ва́нной то́лько что сде́лали ремо́нт.",
+      "example_de": "Im Badezimmer wurde gerade renoviert.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v22",
+      "word": "кладо́вка",
+      "plain": "кладовка",
+      "transliteration": "kladovka",
+      "german": "Abstellkammer",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "кладо́вки", "nominative_pl": "кладо́вки", "animate": false },
+      "example_ru": "Пылесо́с стои́т в ма́ленькой кладо́вке.",
+      "example_de": "Der Staubsauger steht in der kleinen Abstellkammer.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v23",
+      "word": "черда́к",
+      "plain": "чердак",
+      "transliteration": "cherdak",
+      "german": "Dachboden",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "чердака́", "nominative_pl": "чердаки́", "animate": false },
+      "example_ru": "На чердаке́ храня́тся ста́рые чемода́ны.",
+      "example_de": "Auf dem Dachboden werden alte Koffer aufbewahrt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v24",
+      "word": "подва́л",
+      "plain": "подвал",
+      "transliteration": "podval",
+      "german": "Keller",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "подва́ла", "nominative_pl": "подва́лы", "animate": false },
+      "example_ru": "Зимо́й карто́шка лежи́т в подва́ле.",
+      "example_de": "Im Winter liegen die Kartoffeln im Keller.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v25",
+      "word": "кры́ша",
+      "plain": "крыша",
+      "transliteration": "krysha",
+      "german": "Dach",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "кры́ши", "nominative_pl": "кры́ши", "animate": false },
+      "example_ru": "На кры́ше до́ма лежи́т пе́рвый снег.",
+      "example_de": "Auf dem Dach des Hauses liegt der erste Schnee.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v26",
+      "word": "холоди́льник",
+      "plain": "холодильник",
+      "transliteration": "kholodil'nik",
+      "german": "Kühlschrank",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "холоди́льника", "nominative_pl": "холоди́льники", "animate": false },
+      "example_ru": "Молоко́ и сыр стоя́т в холоди́льнике.",
+      "example_de": "Milch und Käse stehen im Kühlschrank.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v27",
+      "word": "плита́",
+      "plain": "плита",
+      "transliteration": "plita",
+      "german": "Herd, Kochfeld",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "плиты́", "nominative_pl": "пли́ты", "animate": false },
+      "example_ru": "На плите́ ва́рится горя́чий суп.",
+      "example_de": "Auf dem Herd kocht heiße Suppe.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v28",
+      "word": "микроволно́вка",
+      "plain": "микроволновка",
+      "transliteration": "mikrovolnovka",
+      "german": "Mikrowelle",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "микроволно́вки", "nominative_pl": "микроволно́вки", "animate": false },
+      "example_ru": "Разогре́й у́жин в микроволно́вке.",
+      "example_de": "Wärm das Abendessen in der Mikrowelle auf.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v29",
+      "word": "пылесо́с",
+      "plain": "пылесос",
+      "transliteration": "pylesos",
+      "german": "Staubsauger",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "пылесо́са", "nominative_pl": "пылесо́сы", "animate": false },
+      "example_ru": "Мы купи́ли ти́хий ро́бот-пылесо́с.",
+      "example_de": "Wir haben einen leisen Saugroboter gekauft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v30",
+      "word": "батаре́я",
+      "plain": "батарея",
+      "transliteration": "batareya",
+      "german": "Heizkörper, Radiator",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "батаре́и", "nominative_pl": "батаре́и", "animate": false },
+      "example_ru": "Зимо́й батаре́и в кварти́ре о́чень горя́чие.",
+      "example_de": "Im Winter sind die Heizkörper in der Wohnung sehr heiß.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v31",
+      "word": "счётчик",
+      "plain": "счётчик",
+      "transliteration": "schyotchik",
+      "german": "Zähler (Strom-, Wasserzähler)",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "счётчика", "nominative_pl": "счётчики", "animate": false },
+      "example_ru": "В конце́ ме́сяца ну́жно прове́рить счётчики воды́.",
+      "example_de": "Am Monatsende muss man die Wasserzähler ablesen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v32",
+      "word": "ремо́нт",
+      "plain": "ремонт",
+      "transliteration": "remont",
+      "german": "Renovierung, Reparatur",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "ремо́нта", "nominative_pl": "ремо́нты", "animate": false },
+      "example_ru": "У сосе́дей уже́ полго́да идёт ремо́нт.",
+      "example_de": "Bei den Nachbarn wird schon ein halbes Jahr renoviert.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v33",
+      "word": "аре́нда",
+      "plain": "аренда",
+      "transliteration": "arenda",
+      "german": "Miete, Vermietung",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "аре́нды", "nominative_pl": "-", "animate": false },
+      "example_ru": "В аре́нду не вхо́дит опла́та интерне́та.",
+      "example_de": "In der Miete ist das Internet nicht enthalten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v34",
+      "word": "сосе́д",
+      "plain": "сосед",
+      "transliteration": "sosed",
+      "german": "Nachbar",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "сосе́да", "nominative_pl": "сосе́ди", "animate": true },
+      "example_ru": "Наш сосе́д рабо́тает архите́ктором.",
+      "example_de": "Unser Nachbar arbeitet als Architekt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v35",
+      "word": "снима́ть",
+      "plain": "снимать",
+      "transliteration": "snimat'",
+      "german": "mieten (Wohnung)",
+      "pos": "verb",
+      "grammar": { "aspect": "impf", "aspect_pair": "снять", "conjugation": "I", "form_1sg": "снима́ю", "form_3pl": "снима́ют", "case_government": "что? (Akk.)" },
+      "example_ru": "Студе́нты снима́ют ко́мнату ря́дом с метро́.",
+      "example_de": "Die Studenten mieten ein Zimmer neben der Metro.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v36",
+      "word": "сдава́ть",
+      "plain": "сдавать",
+      "transliteration": "sdavat'",
+      "german": "vermieten (Wohnung)",
+      "pos": "verb",
+      "grammar": { "aspect": "impf", "aspect_pair": "сдать", "conjugation": "I", "form_1sg": "сдаю́", "form_3pl": "сдаю́т", "case_government": "что? (Akk.)" },
+      "example_ru": "Она́ сдаёт свою́ ста́рую кварти́ру.",
+      "example_de": "Sie vermietet ihre alte Wohnung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v37",
+      "word": "переезжа́ть",
+      "plain": "переезжать",
+      "transliteration": "pereyezzhat'",
+      "german": "umziehen",
+      "pos": "verb",
+      "grammar": { "aspect": "impf", "aspect_pair": "перее́хать", "conjugation": "I", "form_1sg": "переезжа́ю", "form_3pl": "переезжа́ют", "case_government": "куда́? (в/на + Akk.)" },
+      "example_ru": "В сле́дующем ме́сяце мы переезжа́ем в новостро́йку.",
+      "example_de": "Nächsten Monat ziehen wir in einen Neubau um.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v38",
+      "word": "ую́тный",
+      "plain": "уютный",
+      "transliteration": "uyutnyy",
+      "german": "gemütlich",
+      "pos": "adjective",
+      "grammar": { "notes": "Präp. Sg.: в ую́тном / в ую́тной" },
+      "example_ru": "Мы сиди́м в ую́тной ко́мнате с ками́ном.",
+      "example_de": "Wir sitzen in einem gemütlichen Zimmer mit Kamin.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l18_v39",
+      "word": "просто́рный",
+      "plain": "просторный",
+      "transliteration": "prostornyy",
+      "german": "geräumig, weitläufig",
+      "pos": "adjective",
+      "grammar": { "notes": "Antonym: те́сный (eng)" },
+      "example_ru": "В просто́рной спа́льне легко́ помеща́ется шкаф.",
+      "example_de": "Im geräumigen Schlafzimmer findet der Schrank leicht Platz.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l18_v40",
+      "word": "те́сный",
+      "plain": "тесный",
+      "transliteration": "tesnyy",
+      "german": "eng, knapp bemessen",
+      "pos": "adjective",
+      "grammar": { "notes": "Antonym: просто́рный (geräumig)" },
+      "example_ru": "В те́сной прихо́жей не́где поста́вить велосипе́д.",
+      "example_de": "Im engen Flur kann man das Fahrrad nirgends hinstellen.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l18_d01",
+      "title_de": "Besichtigung einer neuen Wohnung",
+      "title_ru": "Осмо́тр но́вой кварти́ры",
+      "context_de": "Darja und Sergej besichtigen eine Mietwohnung in einem Moskauer Wohnhaus.",
+      "lines": [
+        { "speaker": "Серге́й", "voice": "male", "ru": "Добро́ пожа́ловать! Мы на тре́тьем этаже́, но в подъе́зде есть лифт.", "de": "Herzlich willkommen! Wir sind in der dritten Etage (2. OG), aber im Treppenhaus gibt es einen Aufzug.", "note_de": "на тре́тьем этаже́ (weich!)" },
+        { "speaker": "Да́рья", "voice": "female", "ru": "Э́то хорошо́. А до́му ско́лько лет? Э́то ста́линка?", "de": "Das ist gut. Und wie alt ist das Haus? Ist das eine Stalinka?", "note_de": "" },
+        { "speaker": "Серге́й", "voice": "male", "ru": "Да, кирпи́чная ста́линка. Посмотри́те, в гости́ной о́чень высо́кие потолки́.", "de": "Ja, eine Ziegel-Stalinka. Schauen Sie, im Wohnzimmer gibt es sehr hohe Decken.", "note_de": "в гости́ной (adjektivisch)" },
+        { "speaker": "Да́рья", "voice": "female", "ru": "О́чень просто́рная и ую́тная! А где счётчики воды́?", "de": "Sehr geräumig und gemütlich! Und wo sind die Wasserzähler?", "note_de": "" },
+        { "speaker": "Серге́й", "voice": "male", "ru": "Они́ в ва́нной, ря́дом со стира́льной маши́ной. И ещё есть застеклённая ло́джия.", "de": "Die sind im Bad, neben der Waschmaschine. Und es gibt noch eine verglaste Loggia.", "note_de": "в ва́нной (adjektivisch)" },
+        { "speaker": "Да́рья", "voice": "female", "ru": "Зи́мой в кварти́ре тепло́?", "de": "Ist es im Winter warm in der Wohnung?", "note_de": "" },
+        { "speaker": "Серге́й", "voice": "male", "ru": "Да, батаре́и о́чень горя́чие, а о́кна выхо́дят в ти́хий двор.", "de": "Ja, die Heizkörper sind sehr heiß, und die Fenster gehen zum ruhigen Hof.", "note_de": "в ти́хий двор (Akk. Richtung)" },
+        { "speaker": "Да́рья", "voice": "female", "ru": "Мне нра́вится! Я гото́ва снима́ть э́ту кварти́ру.", "de": "Gefällt mir! Ich bin bereit, diese Wohnung zu mieten.", "note_de": "снима́ть = mieten" }
+      ]
+    },
+    {
+      "id": "ru_l18_d02",
+      "title_de": "Moskau oder Petersburg?",
+      "title_ru": "В подъе́зде и́ли в пара́дной?",
+      "context_de": "Ein lockeres Gespräch zwischen einem Moskauer und einer Petersburgerin über Wohnungswörter.",
+      "lines": [
+        { "speaker": "Оле́г", "voice": "male", "ru": "Ка́тя, ты уже́ перее́хала в но́вую кварти́ру?", "de": "Katja, bist du schon in die neue Wohnung umgezogen?", "note_de": "перее́хать (pf. zu переезжа́ть)" },
+        { "speaker": "Ка́тя", "voice": "female", "ru": "Да, на пе́рвом этаже́ в новостро́йке! То́лько домофо́н ещё чи́нят.", "de": "Ja, im Erdgeschoss in einem Neubau! Nur die Gegensprechanlage wird noch repariert.", "note_de": "на пе́рвом этаже́ = Erdgeschoss" },
+        { "speaker": "Оле́г", "voice": "male", "ru": "А в подъе́зде чи́сто?", "de": "Und ist es im Treppenhaus sauber?", "note_de": "Moskauer Variante: подъе́зд" },
+        { "speaker": "Ка́тя", "voice": "female", "ru": "Ты име́ешь в виду́ в пара́дной? Да, о́чень краси́во!", "de": "Du meinst in der Paradnaja? Ja, sehr schön!", "note_de": "Petersburger Variante: пара́дная" },
+        { "speaker": "Оле́г", "voice": "male", "ru": "Ой, ве́чно забыва́ю! А у роди́телей оста́лась да́ча?", "de": "Oh, ich vergesse es dauernd! Haben deine Eltern die Datscha behalten?", "note_de": "" },
+        { "speaker": "Ка́тя", "voice": "female", "ru": "Коне́чно! В ию́ле все бу́дем на да́че.", "de": "Natürlich! Im Juli werden wir alle auf der Datscha sein.", "note_de": "immer на да́че!" }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l18_r01",
+    "title_de": "Umzug aus der Chruschtschowka in den Neubau",
+    "title_ru": "Перее́зд из хрущёвки в новостро́йку",
+    "text_ru": "Ра́ньше мы жи́ли в ста́рой пятиэта́жной хрущёвке на пя́том этаже́ без ли́фта. Кварти́ра бы́ла о́чень те́сной: в ма́ленькой прихо́жей едва́ помеща́лся шкаф, а на ку́хне — то́лько стол и холоди́льник. Зато́ в подъе́зде все зна́ли друг дру́га, а сосе́ди ча́сто помога́ли с ремо́нтом.\n\nВ про́шлом ме́сяце мы наконе́ц перее́хали в просто́рную кварти́ру в совреме́нной новостро́йке. Тепе́рь у нас есть тёплая ло́джия, больша́я гости́ная и кладо́вка для пылесо́са. На пе́рвом этаже́ рабо́тает магази́н, а во дворе́ — де́тская площа́дка. Но всё равно́ ка́ждое ле́то мы уезжа́ем на да́чу, где мо́жно отдыха́ть от го́рода и рабо́тать на огоро́де.",
+    "translation_de": "Früher wohnten wir in einer alten fünfstöckigen Chruschtschowka im vierten Obergeschoss (russ.: 5. Etage) ohne Aufzug. Die Wohnung war sehr eng: Im kleinen Vorraum fand kaum ein Schrank Platz, und in der Küche nur ein Tisch und ein Kühlschrank. Dafür kannte im Treppenhaus jeder jeden, und die Nachbarn halfen oft beim Renovieren.\n\nLetzten Monat sind wir endlich in eine geräumige Wohnung in einem modernen Neubau umgezogen. Jetzt haben wir eine warme Loggia, ein großes Wohnzimmer und eine Abstellkammer für den Staubsauger. Im Erdgeschoss hat ein Laden geöffnet, und im Hof gibt es einen Kinderspielplatz. Trotzdem fahren wir jeden Sommer auf die Datscha, wo man sich von der Stadt erholen und im Gemüsegarten arbeiten kann.",
+    "notes_de": "Achten Sie auf die Adjektivendungen im Präpositiv Singular: «в ста́рой пятиэта́жной хрущёвке» (f. -ой), «на пя́том этаже́» (m. -ом), «в ма́ленькой прихо́жей» (f. -ей), «в совреме́нной новостро́йке» (f. -ой) sowie auf «на да́чу» (Richtung mit на!)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l18_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Adjektivendung im Präpositiv Singular (feminin).",
+      "sentence_ru": "Мы живём в ___ кварти́ре ря́дом с па́рком.",
+      "sentence_de": "Wir wohnen in einer gemütlichen Wohnung neben dem Park.",
+      "options": ["ую́тном", "ую́тной", "ую́тную", "ую́тная"],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "кварти́ра ist feminin; harte Adjektive enden im Präpositiv Singular feminin auf -ой: в ую́тной кварти́ре."
+    },
+    {
+      "id": "ru_l18_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Achte auf die weiche Ordinalzahl тре́тий!",
+      "sentence_ru": "Мой друг снима́ет ко́мнату на ___ этаже́.",
+      "sentence_de": "Mein Freund mietet ein Zimmer im zweiten Obergeschoss (russ.: 3. Etage).",
+      "options": ["тре́том", "тре́тьем", "тре́тий", "тре́тьей"],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "тре́тий ist ein weiches Adjektiv und behält das ь im Präpositiv Singular maskulin: на тре́тьем этаже́."
+    },
+    {
+      "id": "ru_l18_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Präposition für да́ча (Ort).",
+      "sentence_ru": "В ию́ле вся семья́ отдыха́ет ___ да́че.",
+      "sentence_de": "Im Juli erholt sich die ganze Familie auf der Datscha.",
+      "options": ["в", "на", "о", "к"],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "да́ча steht im Russischen immer mit на: на да́че (Ort) und на да́чу (Richtung)."
+    },
+    {
+      "id": "ru_l18_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Form des substantivierten Adjektivs.",
+      "sentence_ru": "У́тром мы оставля́ем о́бувь в ___.",
+      "sentence_de": "Morgens lassen wir die Schuhe im Vorraum/Flur.",
+      "options": ["прихо́жей", "прихо́жая", "прихо́жую", "прихо́жее"],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "прихо́жая (Flur) wird wie ein feminines Adjektiv mit unbetonter Endung nach ж dekliniert: в прихо́жей."
+    },
+    {
+      "id": "ru_l18_e05",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „In unserem Treppenhaus gibt es einen neuen Aufzug.“",
+      "target_tokens": ["В", "на́шем", "подъе́зде", "есть", "но́вый", "лифт."],
+      "distractors": ["на́шей", "подъе́зд", "на"],
+      "translation_ru": "В на́шем подъе́зде есть но́вый лифт.",
+      "voice": "female",
+      "explanation_de": "подъе́зд ist maskulin → в на́шем подъе́зде."
+    },
+    {
+      "id": "ru_l18_e06",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Wir mieten eine Wohnung im Neubau.“",
+      "target_tokens": ["Мы", "снима́ем", "кварти́ру", "в", "новостро́йке."],
+      "distractors": ["сдаём", "кварти́ре", "новостро́йку"],
+      "translation_ru": "Мы снима́ем кварти́ру в новостро́йке.",
+      "voice": "male",
+      "explanation_de": "снима́ть = mieten (nicht сдаём = vermieten!); кварти́ру steht im Akkusativ als direktes Objekt, в новостро́йке im Präpositiv (Ort)."
+    },
+    {
+      "id": "ru_l18_e07",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die korrekte Bedeutung (achte auf die Etagenzählung!).",
+      "audio_text_ru": "Они́ живу́т в ста́рой хрущёвке на пе́рвом этаже́.",
+      "voice": "female",
+      "options": [
+        "Sie wohnen in einer alten Chruschtschowka im Erdgeschoss.",
+        "Sie wohnen in einer alten Chruschtschowka im ersten Obergeschoss.",
+        "Sie wohnen in einer geräumigen Stalinka im Erdgeschoss.",
+        "Sie wohnen in einem modernen Neubau im fünften Stock."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Im Russischen ist пе́рвый эта́ж immer das Erdgeschoss (auf Straßenniveau)."
+    },
+    {
+      "id": "ru_l18_e08",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die passende Antwort.",
+      "audio_text_ru": "Вы уже́ сде́лали ремо́нт в ва́нной?",
+      "voice": "male",
+      "options": [
+        "Да, и ещё поста́вили но́вые счётчики воды́.",
+        "Нет, мы живём на да́чу.",
+        "В аэропорту́ о́чень хо́лодно.",
+        "Я иду́ на ры́нок за хле́бом."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Auf die Frage nach der Renovierung im Bad passt logisch die Antwort über neue Wasserzähler."
+    },
+    {
+      "id": "ru_l18_e09",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Bautypen und Hausbegriffe ihrer deutschen Bedeutung zu.",
+      "pairs": [
+        { "left": "хрущёвка", "right": "5-stöckiger sowj. Zweckbau" },
+        { "left": "ста́линка", "right": "großzügiger Altbau (1930er–50er)" },
+        { "left": "новостро́йка", "right": "moderner Neubau" },
+        { "left": "пара́дная", "right": "Treppenhaus (St. Petersburg)" },
+        { "left": "домофо́н", "right": "Gegensprechanlage" }
+      ],
+      "voice": "female",
+      "explanation_de": "Diese Begriffe prägen den russischen Wohn- und Architekturalltag."
+    },
+    {
+      "id": "ru_l18_e10",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre den Begriff und ordne ihn dem richtigen russischen Wort zu.",
+      "pairs": [
+        { "left": "Audio 1", "right": "прихо́жая", "audio_ru": "прихо́жая" },
+        { "left": "Audio 2", "right": "кладо́вка", "audio_ru": "кладо́вка" },
+        { "left": "Audio 3", "right": "черда́к", "audio_ru": "черда́к" },
+        { "left": "Audio 4", "right": "подва́л", "audio_ru": "подва́л" }
+      ],
+      "voice": "male",
+      "explanation_de": "Alle vier Wörter bezeichnen praktische Neben- und Lagerräume im Wohnhaus."
+    },
+    {
+      "id": "ru_l18_e11",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Verb hörst du?",
+      "audio_text_ru": "снима́ть",
+      "voice": "female",
+      "phonetic_focus_de": "снима́ть (mieten) vs. сдава́ть (vermieten)",
+      "options": [
+        { "ru": "снима́ть", "plain": "снимать", "german": "mieten" },
+        { "ru": "сдава́ть", "plain": "сдавать", "german": "vermieten" }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Achte auf den Konsonantenstamm: [snʲɪˈmatʲ] = mieten, [zdɐˈvatʲ] = vermieten."
+    },
+    {
+      "id": "ru_l18_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "те́сный",
+      "voice": "male",
+      "phonetic_focus_de": "те́сный (eng) vs. че́стный (ehrlich)",
+      "options": [
+        { "ru": "те́сный", "plain": "тесный", "german": "eng" },
+        { "ru": "че́стный", "plain": "честный", "german": "ehrlich" }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Weiches т in те́сный [ˈtʲesnɨj] unterscheidet sich deutlich vom Zischlaut ч in че́стный [ˈtɕesnɨj] (mit stummem т)."
+    },
+    {
+      "id": "ru_l18_e13",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die Anzeige und beantworte die Frage.",
+      "passage_ru": "Сдаётся просто́рная кварти́ра в кирпи́чной ста́линке на четвёртом этаже́. Есть лифт, домофо́н, застеклённая ло́джия и ти́хий двор. Без живо́тных.",
+      "question_de": "In welchem deutschen Stockwerk liegt diese Wohnung?",
+      "options": [
+        "Im Erdgeschoss.",
+        "Im zweiten Obergeschoss.",
+        "Im dritten Obergeschoss.",
+        "Im vierten Obergeschoss."
+      ],
+      "correct_index": 2,
+      "explanation_de": "«на четвёртом этаже́» entspricht im Deutschen dem dritten Obergeschoss (minus 1!)."
+    },
+    {
+      "id": "ru_l18_e14",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „In der großen Stalinka sind die Decken hoch.“",
+      "target_tokens": ["В", "большо́й", "ста́линке", "высо́кие", "потолки́."],
+      "distractors": ["большо́м", "ста́линку", "высо́кий"],
+      "translation_ru": "В большо́й ста́линке высо́кие потолки́.",
+      "voice": "female",
+      "explanation_de": "ста́линка ist feminin → в большо́й ста́линке (-о́й betont!)."
+    },
+    {
+      "id": "ru_l18_e15",
+      "type": "matching_pairs",
+      "mode": "nom_case",
+      "prompt_de": "Ordne die Pronomen-/Adjektivverbindung der korrekten Präpositivform zu.",
+      "pairs": [
+        { "left": "мой подъе́зд", "right": "в моём подъе́зде" },
+        { "left": "на́ша ва́нная", "right": "в на́шей ва́нной" },
+        { "left": "э́тот эта́ж", "right": "на э́том этаже́" },
+        { "left": "тре́тий эта́ж", "right": "на тре́тьем этаже́" }
+      ],
+      "voice": "male",
+      "explanation_de": "Alle vier Formen zeigen die Präpositiv-Kongruenz von Pronomen bzw. Ordinalzahl und Substantiv."
+    }
+  ]
+}

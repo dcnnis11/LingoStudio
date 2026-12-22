@@ -1,0 +1,1363 @@
+{
+  "id": 34,
+  "module_id": 8,
+  "language_code": "ru",
+  "title_de": "Weitere Fortbewegungsverben: лете́ть, бежа́ть, плыть, нести́, везти́",
+  "title_ru": "Лете́ть, бежа́ть, плыть, нести́, везти́",
+  "subtitle_de": "Fliegen, rennen, schwimmen sowie tragen, befördern und führen mit vollständiger Konjugation und Reisewortschatz",
+  "level": "B1",
+  "estimated_minutes": 38,
+  "xp_reward": 165,
+  "summary_de": "Dasselbe System aus zielgerichteten (unidirektionalen) und nicht zielgerichteten (multidirektionalen) Verben gilt auch für sechs weitere zentrale Fortbewegungsarten: fliegen (лете́ть/лета́ть), rennen (бежа́ть/бе́гать), schwimmen/segeln (плыть/пла́вать), zu Fuß tragen (нести́/носи́ть), im Fahrzeug befördern (везти́/вози́ть) und führen/ein Fahrzeug lenken (вести́/води́ть). Sie trainieren alle Konjugationsmuster inklusive Konsonantenwechsel und bauen einen soliden Wortschatz rund um Flugreisen, Gepäck und Sport auf.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Luft, Lauf und Wasser: лете́ть/лета́ть, бежа́ть/бе́гать, плыть/пла́вать",
+      "body_md": "Genau wie bei *идти́/ходи́ть* stehen links die **zielgerichteten** Verben (gerade jetzt, in eine Richtung) und rechts die **nicht zielgerichteten** (wiederholt, regelmäßig, Sport/Fähigkeit, hin und zurück):\n\n| Bedeutung | Zielgerichtet (`→`) | Nicht zielgerichtet (`⇄ / ↺`) | Typische Verwendung |\n|---|---|---|---|\n| **fliegen** | **лете́ть** | **лета́ть** | *Мы лети́м в Сочи.* vs. *Я ча́сто лета́ю по рабо́те.* |\n| **rennen, laufen** | **бежа́ть** | **бе́гать** | *Куда́ ты бежи́шь?* vs. *Она́ бе́гает по утра́м.* |\n| **schwimmen, fahren (Schiff)** | **плыть** | **пла́вать** | *Кора́бль плывёт в порт.* vs. *Он хорошо́ пла́вает.* |\n\nWichtig: **бе́гать** und **пла́вать** bezeichnen auch die Sportarten „Joggen“ und „Schwimmen“ sowie die bloße Fähigkeit (*уме́ть пла́вать* = schwimmen können).",
+      "examples": [
+        {
+          "ru": "За́втра у́тром мы лети́м в Ирку́тск прямы́м ре́йсом.",
+          "de": "Morgen früh fliegen wir mit einem Direktflug nach Irkutsk.",
+          "note_de": "konkrete einmalige Flugreise → лете́ть",
+          "voice": "female"
+        },
+        {
+          "ru": "Мой брат бои́тся лета́ть, поэ́тому он всегда́ е́здит на по́езде.",
+          "de": "Mein Bruder hat Angst vorm Fliegen, deshalb fährt er immer mit dem Zug.",
+          "note_de": "allgemeine Tätigkeit → лета́ть",
+          "voice": "male"
+        },
+        {
+          "ru": "Почему́ ты бежи́шь? — Я опа́здываю на поса́дку!",
+          "de": "Warum rennst du? — Ich bin zu spät für das Boarding!",
+          "note_de": "jetzt zum Gate rennen → бежа́ть",
+          "voice": "female"
+        },
+        {
+          "ru": "Э́та река́ широ́кая, но де́ти лю́бят в ней пла́вать.",
+          "de": "Dieser Fluss ist breit, aber die Kinder schwimmen gern darin.",
+          "note_de": "nicht zielgerichtet / Sport → пла́вать",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Transitiv: нести́/носи́ть, везти́/вози́ть, вести́/води́ть",
+      "body_md": "Diese drei Paare sind **transitiv** — sie verlangen ein **Akkusativobjekt** (кого́? что?):\n\n| Verbpaar | Bedeutung | Typische Objekte & Wendungen |\n|---|---|---|\n| **нести́ / носи́ть** | **tragen** (zu Fuß, in der Hand/auf dem Rücken) | *нести́ чемода́н, рюкза́к, бага́ж*; *носи́ть очки́, пальто́* (= Kleidung/Brille tragen!) |\n| **везти́ / вози́ть** | **transportieren, mitnehmen** (im Fahrzeug) | *везти́ груз, пассажи́ров, пода́рки*; *вози́ть дете́й в шко́лу* |\n| **вести́ / води́ть** | **führen, begleiten** (zu Fuß) / **lenken** (Fahrzeug) | *вести́ ребёнка за́ руку*; **води́ть маши́ну** (= Auto fahren können!) |\n\nBeachten Sie den großen Bedeutungsunterschied im Alltag:\n- **носи́ть** steht immer auch für **Kleidung, Schuhe und Accessoires tragen** (*Она́ но́сит кра́сное пальто́*).\n- **води́ть маши́ну** heißt allgemein Auto fahren / einen Führerschein haben; wer gerade am Steuer sitzt, sagt **вести́ маши́ну** (*Я веду́ маши́ну*).",
+      "examples": [
+        {
+          "ru": "Помоги́ мне, пожа́луйста, я несу́ два тяжёлых чемода́на!",
+          "de": "Hilf mir bitte, ich trage zwei schwere Koffer!",
+          "note_de": "jetzt zu Fuß tragen → нести́",
+          "voice": "female"
+        },
+        {
+          "ru": "Почему́ он всегда́ но́сит тёмные очки́?",
+          "de": "Warum trägt er immer eine Sonnenbrille?",
+          "note_de": "Kleidung/Brille tragen → nur носи́ть!",
+          "voice": "male"
+        },
+        {
+          "ru": "Грузови́к везёт но́вую ме́бель в на́шу кварти́ру.",
+          "de": "Der Lastwagen bringt neue Möbel in unsere Wohnung.",
+          "note_de": "im Fahrzeug transportieren → везти́",
+          "voice": "female"
+        },
+        {
+          "ru": "Моя́ сестра́ хорошо́ во́дит маши́ну, она́ получи́ла права́ три го́да наза́д.",
+          "de": "Meine Schwester fährt gut Auto, sie hat vor drei Jahren den Führerschein gemacht.",
+          "note_de": "Fähigkeit → води́ть маши́ну",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Vollständige Konjugation & Konsonantenwechsel",
+      "body_md": "Viele Lernende stolpern über die **1. Person Singular** und das **Präteritum** dieser Verben. Die Übersicht hilft beim Einprägen:\n\n| Infinitiv | я | ты | они́ | Präteritum (m./f./Pl.) |\n|---|---|---|---|---|\n| **лете́ть** (II) | **лечу́** *(т→ч)* | лети́шь | летя́т | лете́л, лете́ла, лете́ли |\n| **лета́ть** (I) | лета́ю | лета́ешь | лета́ют | лета́л, лета́ла, лета́ли |\n| **бежа́ть** *(irreg.)* | **бегу́** *(ж→г)* | **бежи́шь** | **бегу́т** | бежа́л, бежа́ла, бежа́ли |\n| **бе́гать** (I) | бе́гаю | бе́гаешь | бе́гают | бе́гал, бе́гала, бе́гали |\n| **плыть** (I) | **плыву́** | плывёшь | плыву́т | **плыл, плыла́, плы́ли** |\n| **пла́вать** (I) | пла́ваю | пла́ваешь | пла́вают | пла́вал, пла́вала, пла́вали |\n| **нести́** (I) | несу́ | несёшь | несу́т | **нёс, несла́, несли́** |\n| **носи́ть** (II) | **ношу́** *(с→ш)* | но́сишь | но́сят | носи́л, носи́ла, носи́ли |\n| **везти́** (I) | везу́ | везёшь | везу́т | **вёз, везла́, везли́** |\n| **вози́ть** (II) | **вожу́** *(з→ж)* | во́зишь | во́зят | вози́л, вози́ла, вози́ли |\n| **вести́** (I) | веду́ | ведёшь | веду́т | **вёл, вела́, вели́** |\n| **води́ть** (II) | **вожу́** *(д→ж)* | во́дишь | во́дят | води́л, води́ла, води́ли |\n\nAchten Sie auf die **Gleichheit** von **я вожу́** (sowohl zu *вози́ть* als auch zu *води́ть*!) — erst der Kontext entscheidet, ob man etwas transportiert oder ein Auto lenkt bzw. jemanden führt.",
+      "examples": [
+        {
+          "ru": "Ка́ждую зи́му я лечу́ в А́льпы, а ле́том лета́ю на Балти́йское мо́ре.",
+          "de": "Jeden Winter fliege ich in die Alpen, und im Sommer fliege ich an die Ostsee.",
+          "note_de": "Wechsel т→ч: лечу́",
+          "voice": "female"
+        },
+        {
+          "ru": "Де́ти бегу́т к воде́, а роди́тели споко́йно иду́т сле́дом.",
+          "de": "Die Kinder rennen zum Wasser, und die Eltern gehen ruhig hinterher.",
+          "note_de": "бегу́/бежи́шь/бегу́т (gemischte Konj.!)",
+          "voice": "male"
+        },
+        {
+          "ru": "Он нёс коро́бку осторо́жно, а она́ везла́ теле́жку с багажо́м.",
+          "de": "Er trug den Karton vorsichtig, und sie fuhr den Gepäckwagen.",
+          "note_de": "нёс / везла́ (Präteritum ohne -л im Mask.!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Па́па вёл маши́ну всю ночь, пока́ мы спа́ли.",
+          "de": "Papa lenkte den Wagen die ganze Nacht, während wir schliefen.",
+          "note_de": "вести́ → вёл (Präteritum)",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Kleines -с- vs. -з- vs. -д- Trio",
+      "body_md": "Verwechseln Sie niemals die drei sehr ähnlichen Infinitive:\n- **не**сти́ = zu Fuß **tr**agen (wie *Hand*).\n- **ве**зти́ = im Fahrzeug transpo**rt**ieren (wie *Wagen*).\n- **ве**сти́ = **f**ühren / **l**enken (wie *Führerschein*: *вести́ маши́ну*)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Gemischte Konjugation bei бежа́ть & Betonung bei плыла́",
+      "body_md": "**бежа́ть** ist ein Klassiker in Prüfungen: *я бегу́*, *ты бежи́шь*, *он бежи́т*, *мы бежи́м*, *вы бежи́те*, **они́ бегу́т** (nicht *бежат!). Und im Präteritum von **плыть** rutscht die Betonung im Femininum auf die Endung: *он плыл*, *они́ плы́ли*, aber *она́ **плыла́***!"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "«Мне везёт!» — Das Glück trägt einen im Wagen",
+      "body_md": "Eine der häufigsten russischen Redewendungen stammt direkt von **везти́**: **Мне везёт!** = „Ich habe Glück!“ (wörtlich: *es fährt/bringt mir [Glück]*). Im Präteritum: **Тебе́ повезло́!** = „Du hast Glück gehabt!“."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Ручна́я кладь und переве́с am Flughafen",
+      "body_md": "Auf russischen Flughäfen (z. B. Scheremetjewo, Domodedowo, Pulkowo) achtet man streng auf die Unterscheidung zwischen **бага́ж** (Aufgabegepäck) und **ручна́я кладь** (Handgepäck). Wer mehr Gewicht als erlaubt hat, zahlt für den **переве́с** (Übergepäck)."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "«В пла́вании» und «ходи́ть по мо́рю»: Seemannssprache im Russischen",
+    "body_md": "Während Lernende für Schiffe intuitiv **плыть/пла́вать** verwenden (*кора́бль плывёт*), nutzen russische Seeleute selbst mit Stolz das Verb **ходи́ть**: *«Капита́н хо́дит в мо́ре два́дцать лет»* oder *«су́дно ушло́ в рейс»*. Das Wort **пла́вать** wird in der Berufssprache der Marine scherzhaft vermieden, im Alltag ist *плыть на паро́ме / на теплохо́де* jedoch völlig normal und korrekt."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l34_v01",
+      "word": "лете́ть",
+      "plain": "лететь",
+      "transliteration": "letet'",
+      "german": "fliegen (zielgerichtet)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "полете́ть",
+        "conjugation": "II",
+        "form_1sg": "лечу́",
+        "form_3pl": "летя́т",
+        "case_government": "куда́? (в/на + Akk.)"
+      },
+      "example_ru": "Наш самолёт лети́т над облака́ми.",
+      "example_de": "Unser Flugzeug fliegt über den Wolken.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v02",
+      "word": "лета́ть",
+      "plain": "летать",
+      "transliteration": "letat'",
+      "german": "fliegen (wiederholt / allgemein)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "слета́ть",
+        "conjugation": "I",
+        "form_1sg": "лета́ю",
+        "form_3pl": "лета́ют",
+        "case_government": "куда́? (в/на + Akk.)"
+      },
+      "example_ru": "Он ча́сто лета́ет в Новосиби́рск.",
+      "example_de": "Er fliegt oft nach Nowosibirsk.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v03",
+      "word": "бежа́ть",
+      "plain": "бежать",
+      "transliteration": "bezhat'",
+      "german": "rennen, laufen (zielgerichtet)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "побежа́ть",
+        "conjugation": "irreg",
+        "form_1sg": "бегу́",
+        "form_3pl": "бегу́т",
+        "case_government": "куда́? (в/на/к)"
+      },
+      "example_ru": "Смотри́, он бежи́т к вы́ходу на поса́дку!",
+      "example_de": "Schau, er rennt zum Flugsteig!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v04",
+      "word": "бе́гать",
+      "plain": "бегать",
+      "transliteration": "begat'",
+      "german": "rennen, joggen (wiederholt / allgemein)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "побе́гать",
+        "conjugation": "I",
+        "form_1sg": "бе́гаю",
+        "form_3pl": "бе́гают",
+        "case_government": "где? (в/на/по)"
+      },
+      "example_ru": "Я ка́ждое у́тро бе́гаю в па́рке.",
+      "example_de": "Ich jogge jeden Morgen im Park.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v05",
+      "word": "плыть",
+      "plain": "плыть",
+      "transliteration": "plyt'",
+      "german": "schwimmen; fahren (Schiff, zielgerichtet)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поплы́ть",
+        "conjugation": "I",
+        "form_1sg": "плыву́",
+        "form_3pl": "плыву́т",
+        "case_government": "куда́? (в/на/к)"
+      },
+      "example_ru": "Теплохо́д плывёт по Во́лге в А́страхань.",
+      "example_de": "Das Fahrgastschiff fährt auf der Wolga nach Astrachan.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v06",
+      "word": "пла́вать",
+      "plain": "плавать",
+      "transliteration": "plavat'",
+      "german": "schwimmen (wiederholt / Sport / Fähigkeit)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "попла́вать",
+        "conjugation": "I",
+        "form_1sg": "пла́ваю",
+        "form_3pl": "пла́вают",
+        "case_government": "где? (в/на)"
+      },
+      "example_ru": "Врач посове́товал ему́ ча́ще пла́вать.",
+      "example_de": "Der Arzt hat ihm geraten, öfter zu schwimmen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v07",
+      "word": "нести́",
+      "plain": "нести",
+      "transliteration": "nesti",
+      "german": "tragen (zu Fuß, zielgerichtet)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "понести́",
+        "conjugation": "I",
+        "form_1sg": "несу́",
+        "form_3pl": "несу́т",
+        "case_government": "кого́? что? (Akk.)"
+      },
+      "example_ru": "Он несёт рюкза́к и су́мку с кни́гами.",
+      "example_de": "Er trägt einen Rucksack und eine Tasche mit Büchern.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v08",
+      "word": "носи́ть",
+      "plain": "носить",
+      "transliteration": "nosit'",
+      "german": "tragen (wiederholt; Kleidung/Brille)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поноси́ть",
+        "conjugation": "II",
+        "form_1sg": "ношу́",
+        "form_3pl": "но́сят",
+        "case_government": "кого́? что? (Akk.)"
+      },
+      "example_ru": "Зимо́й она́ но́сит тёплую ша́пку.",
+      "example_de": "Im Winter trägt sie eine warme Mütze.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v09",
+      "word": "везти́",
+      "plain": "везти",
+      "transliteration": "vezti",
+      "german": "befördern, bringen (im Fahrzeug, zielgerichtet)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "повезти́",
+        "conjugation": "I",
+        "form_1sg": "везу́",
+        "form_3pl": "везу́т",
+        "case_government": "кого́? что? (Akk.)"
+      },
+      "example_ru": "Мы везём роди́телям пода́рки из Петербу́рга.",
+      "example_de": "Wir bringen den Eltern Geschenke aus Petersburg mit.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v10",
+      "word": "вози́ть",
+      "plain": "возить",
+      "transliteration": "vozit'",
+      "german": "befördern, herumfahren (wiederholt)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "повози́ть",
+        "conjugation": "II",
+        "form_1sg": "вожу́",
+        "form_3pl": "во́зят",
+        "case_government": "кого́? что? (Akk.)"
+      },
+      "example_ru": "Оте́ц ка́ждый день во́зит до́чку в шко́лу.",
+      "example_de": "Der Vater fährt seine Tochter jeden Tag zur Schule.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v11",
+      "word": "вести́",
+      "plain": "вести",
+      "transliteration": "vesti",
+      "german": "führen, begleiten; lenken (zielgerichtet)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "повести́",
+        "conjugation": "I",
+        "form_1sg": "веду́",
+        "form_3pl": "веду́т",
+        "case_government": "кого́? что? (Akk.)"
+      },
+      "example_ru": "Гид ведёт тури́стов к ста́рой ба́шне.",
+      "example_de": "Der Reiseleiter führt die Touristen zum alten Turm.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v12",
+      "word": "води́ть",
+      "plain": "водить",
+      "transliteration": "vodit'",
+      "german": "führen (wiederholt); Auto fahren können",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поводи́ть",
+        "conjugation": "II",
+        "form_1sg": "вожу́",
+        "form_3pl": "во́дят",
+        "case_government": "кого́? что? (Akk.)"
+      },
+      "example_ru": "Ты уме́ешь води́ть маши́ну?",
+      "example_de": "Kannst du Auto fahren?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v13",
+      "word": "авиакомпа́ния",
+      "plain": "авиакомпания",
+      "transliteration": "aviakompaniya",
+      "german": "Fluggesellschaft",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "авиакомпа́нии",
+        "nominative_pl": "авиакомпа́нии",
+        "animate": false
+      },
+      "example_ru": "Э́та авиакомпа́ния лета́ет по всей стране́.",
+      "example_de": "Diese Fluggesellschaft fliegt im ganzen Land.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v14",
+      "word": "рейс",
+      "plain": "рейс",
+      "transliteration": "reys",
+      "german": "Flug (Linienverbindung), Kursfahrt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ре́йса",
+        "nominative_pl": "ре́йсы",
+        "animate": false
+      },
+      "example_ru": "Наш рейс заде́рживается на полчаса́.",
+      "example_de": "Unser Flug hat eine halbe Stunde Verspätung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v15",
+      "word": "поса́дка",
+      "plain": "посадка",
+      "transliteration": "posadka",
+      "german": "Boarding, Einsteigen; Landung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "поса́дки",
+        "nominative_pl": "поса́дки",
+        "animate": false
+      },
+      "example_ru": "Поса́дка на рейс в Екате́ринбург уже́ начала́сь.",
+      "example_de": "Das Boarding für den Flug nach Jekaterinburg hat schon begonnen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v16",
+      "word": "вы́лет",
+      "plain": "вылет",
+      "transliteration": "vylet",
+      "german": "Abflug",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "вы́лета",
+        "nominative_pl": "вы́леты",
+        "animate": false
+      },
+      "example_ru": "До вы́лета оста́лось со́рок мину́т.",
+      "example_de": "Bis zum Abflug sind noch vierzig Minuten übrig.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v17",
+      "word": "прилёт",
+      "plain": "прилёт",
+      "transliteration": "prilyot",
+      "german": "Ankunft (Flug)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "прилёта",
+        "nominative_pl": "прилёты",
+        "animate": false
+      },
+      "example_ru": "В за́ле прилёта нас ждёт такси́ст.",
+      "example_de": "In der Ankunftshalle wartet ein Taxifahrer auf uns.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v18",
+      "word": "поса́дочный тало́н",
+      "plain": "посадочный талон",
+      "transliteration": "posadochnyy talon",
+      "german": "Bordkarte",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "m., Gen. поса́дочного тало́на"
+      },
+      "example_ru": "Покажи́те па́спорт и поса́дочный тало́н.",
+      "example_de": "Zeigen Sie bitte Ihren Reisepass und die Bordkarte.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v19",
+      "word": "бага́ж",
+      "plain": "багаж",
+      "transliteration": "bagazh",
+      "german": "Gepäck",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "багажа́",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Где мо́жно сдать тяжёлый бага́ж?",
+      "example_de": "Wo kann man schweres Gepäck aufgeben?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v20",
+      "word": "ручна́я кладь",
+      "plain": "ручная кладь",
+      "transliteration": "ruchnaya klad'",
+      "german": "Handgepäck",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "f., Gen. ручно́й кла́ди"
+      },
+      "example_ru": "У меня́ то́лько ручна́я кладь и ноутбу́к.",
+      "example_de": "Ich habe nur Handgepäck und einen Laptop.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v21",
+      "word": "переве́с",
+      "plain": "перевес",
+      "transliteration": "pereves",
+      "german": "Übergepäck, Übergewicht",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "переве́са",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "За переве́с ну́жно доплати́ть в ка́ссе.",
+      "example_de": "Für das Übergepäck muss man an der Kasse nachzahlen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v22",
+      "word": "чемода́н",
+      "plain": "чемодан",
+      "transliteration": "chemodan",
+      "german": "Koffer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "чемода́на",
+        "nominative_pl": "чемода́ны",
+        "animate": false
+      },
+      "example_ru": "Я уже́ собра́л чемода́н на неде́лю.",
+      "example_de": "Ich habe den Koffer für eine Woche schon gepackt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v23",
+      "word": "рюкза́к",
+      "plain": "рюкзак",
+      "transliteration": "ryukzak",
+      "german": "Rucksack",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "рюкзака́",
+        "nominative_pl": "рюкзаки́",
+        "animate": false
+      },
+      "example_ru": "В похо́д мы берём то́лько удо́бный рюкза́к.",
+      "example_de": "Auf die Wanderung nehmen wir nur einen bequemen Rucksack mit.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v24",
+      "word": "теле́жка",
+      "plain": "тележка",
+      "transliteration": "telezhka",
+      "german": "Gepäckwagen, Einkaufswagen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "теле́жки",
+        "nominative_pl": "теле́жки",
+        "animate": false
+      },
+      "example_ru": "Возьми́ теле́жку для чемода́нов!",
+      "example_de": "Nimm einen Gepäckwagen für die Koffer!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v25",
+      "word": "тамо́жня",
+      "plain": "таможня",
+      "transliteration": "tamozhnya",
+      "german": "Zoll, Zollkontrolle",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "тамо́жни",
+        "nominative_pl": "тамо́жни",
+        "animate": false
+      },
+      "example_ru": "На тамо́жне прове́рили на́ши докуме́нты.",
+      "example_de": "Am Zoll hat man unsere Dokumente kontrolliert.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v26",
+      "word": "кора́бль",
+      "plain": "корабль",
+      "transliteration": "korabl'",
+      "german": "Schiff",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "корабля́",
+        "nominative_pl": "корабли́",
+        "animate": false
+      },
+      "example_ru": "Большо́й кора́бль ме́дленно плывёт к бе́регу.",
+      "example_de": "Das große Schiff fährt langsam auf das Ufer zu.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v27",
+      "word": "паро́м",
+      "plain": "паром",
+      "transliteration": "parom",
+      "german": "Fähre",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "паро́ма",
+        "nominative_pl": "паро́мы",
+        "animate": false
+      },
+      "example_ru": "Мы переправля́емся на о́стров на паро́ме.",
+      "example_de": "Wir setzen mit der Fähre auf die Insel über.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v28",
+      "word": "теплохо́д",
+      "plain": "теплоход",
+      "transliteration": "teplokhod",
+      "german": "Motorschiff, Flussdampfer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "теплохо́да",
+        "nominative_pl": "теплохо́ды",
+        "animate": false
+      },
+      "example_ru": "Ле́том по Неве́ плыву́т экскурсио́нные теплохо́ды.",
+      "example_de": "Im Sommer fahren Ausflugsschiffe auf der Newa.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v29",
+      "word": "ло́дка",
+      "plain": "лодка",
+      "transliteration": "lodka",
+      "german": "Boot",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ло́дки",
+        "nominative_pl": "ло́дки",
+        "animate": false
+      },
+      "example_ru": "Рыба́к плывёт в ста́рой деревя́нной ло́дке.",
+      "example_de": "Der Fischer fährt in einem alten Holzboot.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v30",
+      "word": "порт",
+      "plain": "порт",
+      "transliteration": "port",
+      "german": "Hafen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "по́рта",
+        "nominative_pl": "по́рты",
+        "animate": false
+      },
+      "example_ru": "В порту́ стои́т мно́го грузовы́х су́дов.",
+      "example_de": "Im Hafen liegen viele Frachtschiffe.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v31",
+      "word": "груз",
+      "plain": "груз",
+      "transliteration": "gruz",
+      "german": "Fracht, Ladung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "гру́за",
+        "nominative_pl": "гру́зы",
+        "animate": false
+      },
+      "example_ru": "Маши́на везёт тяжёлый груз на заво́д.",
+      "example_de": "Der Wagen bringt eine schwere Ladung in die Fabrik.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v32",
+      "word": "грузови́к",
+      "plain": "грузовик",
+      "transliteration": "gruzovik",
+      "german": "Lastwagen, LKW",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "грузовика́",
+        "nominative_pl": "грузовики́",
+        "animate": false
+      },
+      "example_ru": "Грузови́к ме́дленно е́дет по шоссе́.",
+      "example_de": "Der LKW fährt langsam über die Chaussee.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v33",
+      "word": "води́тель",
+      "plain": "водитель",
+      "transliteration": "voditel'",
+      "german": "Fahrer, Chauffeur",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "води́теля",
+        "nominative_pl": "води́тели",
+        "animate": true
+      },
+      "example_ru": "О́пытный води́тель хорошо́ зна́ет э́тот маршру́т.",
+      "example_de": "Ein erfahrener Fahrer kennt diese Route gut.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v34",
+      "word": "права́",
+      "plain": "права",
+      "transliteration": "prava",
+      "german": "Führerschein (auch: Rechte)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "-",
+        "nominative_pl": "права́",
+        "animate": false
+      },
+      "example_ru": "Я сдал экза́мен и получи́л води́тельские права́.",
+      "example_de": "Ich habe die Prüfung bestanden und den Führerschein bekommen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v35",
+      "word": "регистра́ция",
+      "plain": "регистрация",
+      "transliteration": "registratsiya",
+      "german": "Check-in, Registrierung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "регистра́ции",
+        "nominative_pl": "регистра́ции",
+        "animate": false
+      },
+      "example_ru": "Онла́йн-регистра́ция экономи́т мно́го вре́мени.",
+      "example_de": "Online-Check-in spart viel Zeit.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v36",
+      "word": "тяжёлый",
+      "plain": "тяжёлый",
+      "transliteration": "tyazhyolyy",
+      "german": "schwer (Gewicht und Mühe)",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Komparativ тяжеле́е"
+      },
+      "example_ru": "Э́та су́мка сли́шком тяжёлая для меня́.",
+      "example_de": "Diese Tasche ist mir zu schwer.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v37",
+      "word": "лёгкий",
+      "plain": "лёгкий",
+      "transliteration": "lyogkiy",
+      "german": "leicht (Gewicht und Schwierigkeit)",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Komparativ ле́гче"
+      },
+      "example_ru": "Ле́том я несу́ то́лько лёгкий рюкза́к.",
+      "example_de": "Im Sommer trage ich nur einen leichten Rucksack.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v38",
+      "word": "прямо́й рейс",
+      "plain": "прямой рейс",
+      "transliteration": "pryamoy reys",
+      "german": "Direktflug",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "m., Gen. прямо́го ре́йса"
+      },
+      "example_ru": "Мы вы́брали прямо́й рейс без переса́док.",
+      "example_de": "Wir haben einen Direktflug ohne Umsteigen gewählt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v39",
+      "word": "уме́ть пла́вать",
+      "plain": "уметь плавать",
+      "transliteration": "umet' plavat'",
+      "german": "schwimmen können",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "immer multidirektional: пла́вать!"
+      },
+      "example_ru": "Ка́ждый ребёнок до́лжен уме́ть пла́вать.",
+      "example_de": "Jedes Kind sollte schwimmen können.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v40",
+      "word": "мне везёт!",
+      "plain": "мне везёт!",
+      "transliteration": "mne vezyot!",
+      "german": "ich habe Glück!",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Dativ + 3. Sg. von везти́; pf. повезло́"
+      },
+      "example_ru": "Мы успе́ли на рейс — мне сего́дня везёт!",
+      "example_de": "Wir haben den Flug noch erwischt — heute habe ich Glück!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v41",
+      "word": "самолёт",
+      "plain": "самолёт",
+      "transliteration": "samolyot",
+      "german": "Flugzeug",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "самолёта",
+        "nominative_pl": "самолёты",
+        "animate": false
+      },
+      "example_ru": "Наш самолёт взлета́ет че́рез два́дцать мину́т.",
+      "example_de": "Unser Flugzeug startet in zwanzig Minuten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v42",
+      "word": "экипа́ж",
+      "plain": "экипаж",
+      "transliteration": "ekipazh",
+      "german": "Besatzung, Crew (Flugzeug / Schiff)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "экипа́жа",
+        "nominative_pl": "экипа́жи",
+        "animate": false
+      },
+      "example_ru": "Экипа́ж теплохо́да встре́тил пассажи́ров на тра́пе.",
+      "example_de": "Die Besatzung des Motorschiffs begrüßte die Passagiere an der Gangway.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v43",
+      "word": "стюарде́сса",
+      "plain": "стюардесса",
+      "transliteration": "styuardessa",
+      "german": "Flugbegleiterin, Stewardess",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "стюарде́ссы",
+        "nominative_pl": "стюарде́ссы",
+        "animate": true
+      },
+      "example_ru": "Стюарде́сса попроси́ла пассажи́ров пристегну́ть ремни́ безопа́сности.",
+      "example_de": "Die Flugbegleiterin bat die Passagiere, die Sicherheitsgurte anzulegen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v44",
+      "word": "иллюмина́тор",
+      "plain": "иллюминатор",
+      "transliteration": "illyuminator",
+      "german": "Flugzeugfenster, Bullauge",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "иллюмина́тора",
+        "nominative_pl": "иллюмина́торы",
+        "animate": false
+      },
+      "example_ru": "Из иллюмина́тора бы́ли видны́ засне́женные го́ры.",
+      "example_de": "Durch das Flugzeugfenster waren schneebedeckte Berge zu sehen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v45",
+      "word": "па́луба",
+      "plain": "палуба",
+      "transliteration": "paluba",
+      "german": "Schiffsdeck",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "па́лубы",
+        "nominative_pl": "па́лубы",
+        "animate": false
+      },
+      "example_ru": "Тури́сты вы́шли на па́лубу, что́бы сфотографи́ровать бе́рег.",
+      "example_de": "Die Touristen gingen an Deck, um das Ufer zu fotografieren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v46",
+      "word": "я́корь",
+      "plain": "якорь",
+      "transliteration": "yakor'",
+      "german": "Anker",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "я́коря",
+        "nominative_pl": "якоря́",
+        "animate": false
+      },
+      "example_ru": "Кора́бль бро́сил я́корь в споко́йной бу́хте.",
+      "example_de": "Das Schiff warf in einer ruhigen Bucht Anker.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l34_v47",
+      "word": "прича́л",
+      "plain": "причал",
+      "transliteration": "prichal",
+      "german": "Anlegestelle, Pier",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "прича́ла",
+        "nominative_pl": "прича́лы",
+        "animate": false
+      },
+      "example_ru": "Паро́м ме́дленно подхо́дит к тре́тьему прича́лу.",
+      "example_de": "Die Fähre nähert sich langsam dem dritten Anleger.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l34_v48",
+      "word": "пробе́жка",
+      "plain": "пробежка",
+      "transliteration": "probezhka",
+      "german": "Joggingrunde, Lauftraining",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "пробе́жки",
+        "nominative_pl": "пробе́жки",
+        "animate": false
+      },
+      "example_ru": "Ка́ждое у́тро я выхожу́ на пробе́жку в парк.",
+      "example_de": "Jeden Morgen gehe ich in den Park joggen.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l34_d01",
+      "title_de": "Am Flughafen: Übergepäck und Hektik beim Gate",
+      "title_ru": "В аэропорту́: бага́ж и поса́дка",
+      "context_de": "Daria und Artem beeilen sich beim Check-in am Flughafen vor ihrem Flug nach Sotschi.",
+      "lines": [
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Артём, мы опа́здываем! Смотри́, лю́ди уже́ бегу́т на регистра́цию!",
+          "de": "Artjom, wir sind zu spät! Schau, die Leute rennen schon zum Check-in!",
+          "note_de": "бегу́т (nicht *бежат!)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Споко́йно, я несу́ докуме́нты, а ты вези́ теле́жку с чемода́нами.",
+          "de": "Immer mit der Ruhe, ich trage die Dokumente, und du schiebst/fährst den Gepäckwagen mit den Koffern.",
+          "note_de": "несу́ (zu Fuß tragen) vs. вези́ (rollen/fahren)"
+        },
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Ой, наш чемода́н о́чень тяжёлый! Не бу́дет ли переве́са?",
+          "de": "Oh, unser Koffer ist sehr schwer! Ob wir Übergepäck haben?",
+          "note_de": "переве́с = Übergepäck"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Дава́й перело́жим кни́ги в ручну́ю кладь. Я понесу́ рюкза́к.",
+          "de": "Lass uns die Bücher ins Handgepäck umpacken. Ich trage den Rucksack."
+        },
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Отли́чно! Вот поса́дочные тало́ны. Ты воо́бще лю́бишь лета́ть?",
+          "de": "Perfekt! Hier sind die Bordkarten. Fliegst du eigentlich gern?",
+          "note_de": "лета́ть (allgemein)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Не о́чень, но сего́дня мы лети́м прямы́м ре́йсом — э́то всего́ три часа́!",
+          "de": "Nicht so sehr, aber heute fliegen wir direkt — das sind nur drei Stunden!",
+          "note_de": "лети́м (konkreter Flug)"
+        },
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "И наш рейс не заде́рживается — нам сего́дня везёт!",
+          "de": "Und unser Flug hat keine Verspätung — heute haben wir Glück!",
+          "note_de": "нам везёт = wir haben Glück"
+        }
+      ]
+    },
+    {
+      "id": "ru_l34_d02",
+      "title_de": "Ausflug auf der Wolga und Führerschein",
+      "title_ru": "Прогу́лка по Во́лге и права́",
+      "context_de": "Zwei Freunde unterhalten sich vor einer Reise über Schwimmen, Schiffe und das Autofahren.",
+      "lines": [
+        {
+          "speaker": "Серге́й",
+          "voice": "male",
+          "ru": "Ты уме́ешь води́ть маши́ну? Нам ну́жен води́тель для пое́здки в порт.",
+          "de": "Kannst du Auto fahren? Wir brauchen einen Fahrer für die Fahrt zum Hafen.",
+          "note_de": "води́ть маши́ну = Fähigkeit"
+        },
+        {
+          "speaker": "Ната́лья",
+          "voice": "female",
+          "ru": "Да, я вожу́ маши́ну уже́ пять лет. Я вас с удово́льствием отвезу́!",
+          "de": "Ja, ich fahre schon fünf Jahre Auto. Ich bringe euch gern hin!",
+          "note_de": "вожу́ (д→ж)"
+        },
+        {
+          "speaker": "Серге́й",
+          "voice": "male",
+          "ru": "Спаси́бо! А куда́ мы пото́м плывём?",
+          "de": "Danke! Und wohin fahren wir danach mit dem Schiff?"
+        },
+        {
+          "speaker": "Ната́лья",
+          "voice": "female",
+          "ru": "Мы плывём на теплохо́де по Во́лге. Я о́чень люблю́ пла́вать и ле́том, и в бассе́йне.",
+          "de": "Wir fahren mit dem Motorschiff auf der Wolga. Ich schwimme sehr gern sowohl im Sommer als auch im Schwimmbad.",
+          "note_de": "плывём (konkret) vs. пла́вать (allgemein)"
+        },
+        {
+          "speaker": "Серге́й",
+          "voice": "male",
+          "ru": "Здо́рово! Не забу́дь, я несу́ твой лёгкий чемода́н, а ты везёшь рюкза́ки в бага́жнике.",
+          "de": "Super! Vergiss nicht, ich trage deinen leichten Koffer, und du transportierst die Rucksäcke im Kofferraum."
+        },
+        {
+          "speaker": "Ната́лья",
+          "voice": "female",
+          "ru": "Договори́лись! А ве́чером ещё бе́гаем по на́бережной?",
+          "de": "Abgemacht! Und joggen wir abends noch an der Uferpromenade?",
+          "note_de": "бе́гаем = Sport"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l34_r01",
+    "title_de": "Unterwegs in den Urlaub",
+    "title_ru": "В доро́ге на о́тдых",
+    "text_ru": "Ле́том семья́ Соколо́вых ча́сто лета́ет к мо́рю. Но в э́том году́ они́ реши́ли пое́хать на маши́не, потому́ что везли́ с собо́й мно́го веще́й и спорти́вного инвентаря́. У́тром па́па вёл маши́ну, а ма́ма проверя́ла маршру́т. На гра́нице о́строва они́ уви́дели большо́й паро́м, кото́рый ме́дленно плыл к порту́. Когда́ они́ добра́лись до пля́жа, де́ти с ра́достью побежа́ли к воде́: они́ прекра́сно уме́ют пла́вать. А па́па нёс из маши́ны лёгкий рюкза́к и зо́нтик. «Ка́жется, нам сего́дня везёт с пого́дой!» — сказа́л он.",
+    "translation_de": "Im Sommer fliegt die Familie Sokolow oft ans Meer. Doch in diesem Jahr haben sie beschlossen, mit dem Auto zu fahren, weil sie viele Sachen und Sportausrüstung mitnahmen. Morgens lenkte der Vater den Wagen, und die Mutter prüfte die Route. Am Rande der Insel sahen sie eine große Fähre, die langsam zum Hafen fuhr. Als sie den Strand erreichten, rannten die Kinder fröhlich zum Wasser: Sie können ausgezeichnet schwimmen. Und der Vater trug einen leichten Rucksack und einen Sonnenschirm vom Auto heran. „Es scheint, wir haben heute Glück mit dem Wetter!“, sagte er.",
+    "notes_de": "Im Text stehen alle sechs neuen Fortbewegungsverben in natürlichem Kontext: *лета́ет* (wiederholt), *везли́* (im Fahrzeug befördern), *вёл маши́ну* (lenkte), *плыл* (fuhr auf dem Wasser), *уме́ют пла́вать* (Fähigkeit), *нёс* (trug zu Fuß) und die Wendung *нам везёт*."
+  },
+  "exercises": [
+    {
+      "id": "ru_l34_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Form von бежа́ть (3. Person Plural).",
+      "sentence_ru": "Смотри́, спортсме́ны ___ к фи́нишу!",
+      "sentence_de": "Schau, die Sportler rennen ins Ziel!",
+      "options": [
+        "бегу́т",
+        "бежа́т",
+        "бе́гают",
+        "бежи́т"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "бежа́ть hat eine gemischte Konjugation: 1. Sg. бегу́, 2. Sg. бежи́шь, 3. Pl. бегу́т (niemals *бежат!)."
+    },
+    {
+      "id": "ru_l34_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Unterscheide zwischen tragen (zu Fuß), befördern (Fahrzeug) und führen/lenken.",
+      "sentence_ru": "Моя́ сестра́ хорошо́ ___ маши́ну уже́ четы́ре го́да.",
+      "sentence_de": "Meine Schwester fährt schon vier Jahre gut Auto.",
+      "options": [
+        "во́дит",
+        "во́зит",
+        "но́сит",
+        "несёт"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "„ein Fahrzeug lenken / Auto fahren können“ heißt auf Russisch води́ть маши́ну → она́ во́дит."
+    },
+    {
+      "id": "ru_l34_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die passende Form für das Tragen von Kleidung.",
+      "sentence_ru": "Он всегда́ ___ чёрные очки́, да́же в о́фисе.",
+      "sentence_de": "Er trägt immer eine schwarze Brille, sogar im Büro.",
+      "options": [
+        "но́сит",
+        "несёт",
+        "во́зит",
+        "во́дит"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Für Kleidung, Schuhe und Brillen steht im Russischen immer das multidirektionale носи́ть: он но́сит."
+    },
+    {
+      "id": "ru_l34_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das korrekte Verb für die Transportrichtung mit einem Fahrzeug.",
+      "sentence_ru": "Э́тот грузови́к сейча́с ___ све́жие о́вощи на ры́нок.",
+      "sentence_de": "Dieser Lastwagen bringt gerade frisches Gemüse auf den Markt.",
+      "options": [
+        "везёт",
+        "ведёт",
+        "несёт",
+        "во́зит"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Einmaliger Transport im Fahrzeug → zielgerichtetes везти́: грузови́к везёт."
+    },
+    {
+      "id": "ru_l34_e05",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze die korrekte Form von лете́ть (1. Person Singular).",
+      "sentence_ru": "В понеде́льник я ___ в Томск на конфере́нцию.",
+      "sentence_de": "Am Montag fliege ich zu einer Konferenz nach Tomsk.",
+      "options": [
+        "лечу́",
+        "лету́",
+        "лета́ю",
+        "плыву́"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Bei лете́ть (II. Konjugation) wechselt т → ч in der 1. Sg.: я лечу́."
+    },
+    {
+      "id": "ru_l34_e06",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die genaue Übersetzung.",
+      "audio_text_ru": "Она́ о́чень хорошо́ пла́вает, и сего́дня ло́дка плывёт к о́строву.",
+      "voice": "female",
+      "options": [
+        "Sie schwimmt sehr gut, und heute fährt das Boot zur Insel.",
+        "Sie fährt oft Boot, und heute schwimmt sie im Meer.",
+        "Sie kann gut Auto fahren und trägt einen Koffer zur Insel.",
+        "Sie rennt schnell ans Ufer, weil die Fähre schon abfährt."
+      ],
+      "correct_index": 0,
+      "explanation_de": "пла́вает bezeichnet die Fähigkeit zu schwimmen; плывёт beschreibt die konkrete Fahrt des Bootes Richtung Insel."
+    },
+    {
+      "id": "ru_l34_e07",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre die Redewendung und bestimme ihre Bedeutung.",
+      "audio_text_ru": "Мне сего́дня удиви́тельно везёт!",
+      "voice": "male",
+      "options": [
+        "Ich habe heute erstaunliches Glück!",
+        "Ich fahre heute überraschend weit.",
+        "Mir wird heute schweres Gepäck gebracht.",
+        "Ich trage heute einen neuen Mantel."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Die unpersönliche Wendung «мне везёт» (von везти́) bedeutet „ich habe Glück“."
+    },
+    {
+      "id": "ru_l34_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Ich habe nur Handgepäck und einen leichten Rucksack.“",
+      "target_tokens": [
+        "У",
+        "меня́",
+        "то́лько",
+        "ручна́я",
+        "кладь",
+        "и",
+        "лёгкий",
+        "рюкза́к."
+      ],
+      "distractors": [
+        "тяжёлый",
+        "переве́с",
+        "бага́жа"
+      ],
+      "translation_ru": "У меня́ то́лько ручна́я кладь и лёгкий рюкза́к.",
+      "voice": "female",
+      "explanation_de": "ручна́я кладь (Handgepäck, f.) und лёгкий рюкза́к (leichter Rucksack, m.) sind feste Reisebegriffe."
+    },
+    {
+      "id": "ru_l34_e09",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Morgen früh fliegen wir mit einem Direktflug nach Irkutsk.“",
+      "target_tokens": [
+        "За́втра",
+        "у́тром",
+        "мы",
+        "лети́м",
+        "в",
+        "Ирку́тск",
+        "прямы́м",
+        "ре́йсом."
+      ],
+      "distractors": [
+        "лета́ем",
+        "прямо́й",
+        "на"
+      ],
+      "translation_ru": "За́втра у́тром мы лети́м в Ирку́тск прямы́м ре́йсом.",
+      "voice": "male",
+      "explanation_de": "Einmalige geplante Flugreise → лети́м; Instrumentalis des Verkehrsmittels/Flugs → прямы́м ре́йсом."
+    },
+    {
+      "id": "ru_l34_e10",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Der Vater trug einen schweren Koffer.“",
+      "target_tokens": [
+        "Оте́ц",
+        "нёс",
+        "тяжёлый",
+        "чемода́н."
+      ],
+      "distractors": [
+        "вёз",
+        "вёл",
+        "носи́л"
+      ],
+      "translation_ru": "Оте́ц нёс тяжёлый чемода́н.",
+      "voice": "female",
+      "explanation_de": "Präteritum von нести́ (zu Fuß tragen) lautet im Maskulinum нёс."
+    },
+    {
+      "id": "ru_l34_e11",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den Text und beantworte die Frage.",
+      "passage_ru": "На регистра́ции в аэропорту́ выясни́лось, что у А́нны переве́с на три килогра́мма. Она́ бы́стро переложи́ла кни́ги в ручну́ю кладь и побежа́ла на поса́дку, потому́ что до вы́лета остава́лось всего́ два́дцать мину́т.",
+      "question_de": "Wie löste Anna das Problem mit dem Übergepäck?",
+      "options": [
+        "Sie packte die Bücher schnell ins Handgepäck um.",
+        "Sie kaufte einen zweiten Koffer am Flughafen.",
+        "Sie zahlte sofort eine hohe Strafe am Zoll.",
+        "Sie ließ ihren Rucksack bei einem Freund zurück."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Im Text heißt es: «Она́ бы́стро переложи́ла кни́ги в ручну́ю кладь»."
+    },
+    {
+      "id": "ru_l34_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Verb hörst du? (führen vs. befördern)",
+      "audio_text_ru": "ведёт",
+      "voice": "male",
+      "phonetic_focus_de": "Stimmhafter Dental д vs. Zischlaut з: ведёт vs. везёт",
+      "options": [
+        {
+          "ru": "ведёт",
+          "plain": "ведёт",
+          "german": "führt / lenkt (Auto)"
+        },
+        {
+          "ru": "везёт",
+          "plain": "везёт",
+          "german": "befördert / bringt (im Wagen)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Zu hören ist ведёт (von вести́ — führen oder ein Fahrzeug lenken)."
+    },
+    {
+      "id": "ru_l34_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Verb hörst du? (tragen vs. befördern)",
+      "audio_text_ru": "нёс",
+      "voice": "female",
+      "phonetic_focus_de": "Anlaut н vs. в: нёс vs. вёз",
+      "options": [
+        {
+          "ru": "нёс",
+          "plain": "нёс",
+          "german": "er trug (zu Fuß)"
+        },
+        {
+          "ru": "вёз",
+          "plain": "вёз",
+          "german": "er beförderte (im Fahrzeug)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Zu hören ist нёс (Präteritum mask. von нести́)."
+    },
+    {
+      "id": "ru_l34_e14",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Reise- und Gepäckbegriffe richtig zu.",
+      "pairs": [
+        {
+          "left": "ручна́я кладь",
+          "right": "Handgepäck"
+        },
+        {
+          "left": "переве́с",
+          "right": "Übergepäck"
+        },
+        {
+          "left": "поса́дочный тало́н",
+          "right": "Bordkarte"
+        },
+        {
+          "left": "тамо́жня",
+          "right": "Zoll"
+        },
+        {
+          "left": "паро́м",
+          "right": "Fähre"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "All diese Begriffe begegnen Ihnen bei Flug- und Schiffsreisen im russischsprachigen Raum."
+    },
+    {
+      "id": "ru_l34_e15",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre genau hin und ordne jedes Audio der richtigen Präteritumform zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "плыла́",
+          "audio_ru": "плыла́"
+        },
+        {
+          "left": "Audio 2",
+          "right": "несла́",
+          "audio_ru": "несла́"
+        },
+        {
+          "left": "Audio 3",
+          "right": "везла́",
+          "audio_ru": "везла́"
+        },
+        {
+          "left": "Audio 4",
+          "right": "вела́",
+          "audio_ru": "вела́"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Alle vier femininen Präteritumformen sind endbetont (-ла́): плыла́, несла́, везла́, вела́."
+    }
+  ]
+}

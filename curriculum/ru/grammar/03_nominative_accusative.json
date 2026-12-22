@@ -1,0 +1,161 @@
+{
+  "id": 3,
+  "slug": "nominative-accusative",
+  "filename": "03_Nominativ_und_Akkusativ",
+  "title_de": "Nominativ und Akkusativ",
+  "level_range": "A0–A2",
+  "summary_de": "Umfassende Darstellung der ersten beiden zentralen Kasus: Funktionen und Pluralbildung des Nominativs (inkl. -а/-я-Plurale und Suppletivformen), die Belebtheitskategorie im Akkusativ, vollständige Deklinationstabellen in Singular und Plural, transitive Verben, Richtungsangaben mit в/на + Akkusativ sowie temporale Akkusativausdrücke.",
+  "sections": [
+    {
+      "heading_de": "1. Der Nominativ: Funktionen und vollständige Pluralbildung",
+      "body_md": "Der **Nominativ** (*имени́тельный паде́ж* — „Nennfall“, Frage: **`кто?` / `что?`**) ist die Wörterbuchform jedes Substantivs, Adjektivs und Pronomens. Er übernimmt drei Grundfunktionen:\n1. **Subjekt des Satzes:** `Студе́нт чита́ет кни́гу.` *(Der Student liest ein Buch.)*\n2. **Prädikatsnomen mit Null-Kopula im Präsens:** `Э́то мой брат.` *(Das ist mein Bruder.)* / `Москва́ — краси́вый го́род.` *(Moskau ist eine schöne Stadt.)*\n3. **Anrede / Überschriften / Existenz mit `есть`:** `У меня́ есть вре́мя.` *(Ich habe Zeit.)*\n\nDie **Pluralbildung im Nominativ** folgt klaren Endungsmustern, weist aber bei vielen häufigen Maskulina einen charakteristischen **betonten `-а/-я`-Plural** auf, den man unbedingt aktiv mitlernen sollte.",
+      "tables": [
+        {
+          "caption_de": "Regelmäßige und unregelmäßige Pluralbildung im Nominativ",
+          "headers": ["Kategorie", "Endung Pl.", "Beispiele (Singular → Plural)", "Regel / Hinweis"],
+          "rows": [
+            ["Maskulinum hart", "-ы", "стол → столы́ · журна́л → журна́лы", "nach г, к, х, ж, ч, ш, щ → **-и** (кни́ги, ножи́, ма́льчики)"],
+            ["Maskulinum weich (-й/-ь)", "-и", "музе́й → музе́и · слова́рь → словари́", "Ausfall flüchtiger Vokale häufig: день → дни, оте́ц → отцы́"],
+            ["Femininum -а / -я / -ь", "-ы / -и", "ла́мпа → ла́мпы · неде́ля → неде́ли · тетра́дь → тетра́ди", "7-Buchstaben-Regel beachten!"],
+            ["Neutrum -о / -е", "-а / -я", "окно́ → о́кна · мо́ре → моря́ · зда́ние → зда́ния", "Betonung springt oft um: ме́сто → места́, сло́во → слова́"],
+            ["Maskulinum mit **-а́/-я́**-Plural", "-а́ / -я́ *(stets betont!)*", "го́род → города́ · дом → дома́ · глаз → глаза́ · а́дрес → адреса́ · па́спорт → паспорта́ · учи́тель → учителя́ · по́езд → поезда́ · ве́чер → вечера́ · лес → леса́ · бе́рег → берега́", "unbedingt mitlernen — sehr hochfrequent!"],
+            ["Sonderplurale auf **-ья**", "-ья", "брат → бра́тья · друг → друзья́ · стул → сту́лья · сын → сыновья́ · лист → ли́стья · де́рево → дере́вья", "achte auf den Konsonantenwechsel (друг → друзья́)"],
+            ["Suppletivformen / -мя", "individuell", "челове́к → лю́ди · ребёнок → де́ти · мать → ма́тери · дочь → до́чери · и́мя → имена́ · вре́мя → времена́", "völlig neuer Stamm bei Mensch/Kind"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Der Akkusativ: Belebtheit vs. Unbelebtheit (Одушевлённость)",
+      "body_md": "Der **Akkusativ** (*вини́тельный паде́ж*, Frage: **`кого́?` / `что?`**) ist der Kasus des **direkten Objekts** und der **Richtung**. Die größte Besonderheit gegenüber dem Deutschen ist die grammatische Unterscheidung zwischen **belebt** (*одушевлённое*: Menschen und Tiere) und **unbelebt** (*неодушевлённое*: Dinge, Abstrakta, Pflanzen):\n\n- **Unbelebte Maskulina (Sg.)** und **alle unbelebten Substantive (Pl.)**: Akkusativ = **Nominativ** (`Я ви́жу стол / столы́ / кни́ги / о́кна`).\n- **Belebte Maskulina (Sg.)** und **alle belebten Substantive (Pl., m., f. und n.!)**: Akkusativ = **Genitiv** (`Я ви́жу бра́та / студе́нтов / подру́г / дете́й`).\n- **Feminina Singular** (`-а / -я`): Immer eigene Akkusativendung **`-у / -ю`** — **egal ob belebt oder unbelebt!** (`Я ви́жу ма́му и кни́гу`).\n- **Neutra Singular** (`-о / -е`) und **Feminina 3. Deklination** (`-ь`): Immer = **Nominativ** (`Я ви́жу окно́ / тетра́дь / мать`).\n\n**Interessante Grenzfälle:** Als *belebt* gelten z. B. `ро́бот` (Roboter), `снегови́к` (Schneemann), `ку́кла` (Puppe, im Pl. `ви́жу ку́кол`), `мертве́ц` (Toter) und Spielkarten (`туз`). Als *unbelebt* gelten Kollektiva für Menschen: `наро́д` (Volk), `гру́ппа` (Gruppe), `толпа́` (Menge), `а́рмия` (Armee).",
+      "tables": [
+        {
+          "caption_de": "Entscheidungsmatrix: Wann ändert sich der Akkusativ?",
+          "headers": ["Numerus & Genus", "Unbelebt", "Belebt", "Beispielsatz"],
+          "rows": [
+            ["m. Sg.", "= **Nominativ**", "= **Genitiv** (`-а / -я`)", "Я ви́жу **стол**. vs. Я ви́жу **бра́та**."],
+            ["f. Sg. (-а / -я)", "**`-у / -ю`**", "**`-у / -ю`**", "Я ви́жу **кни́гу**. / Я ви́жу **ма́му**."],
+            ["f. Sg. (-ь, 3. Dekl.)", "= **Nominativ** (`-ь`)", "= **Nominativ** (`-ь`)", "Я ви́жу **тетра́дь**. / Я ви́жу **мать**."],
+            ["n. Sg.", "= **Nominativ**", "= **Nominativ**", "Я ви́жу **окно́**. / Я ви́жу **живо́тное**."],
+            ["Plural (ALLE Genera!)", "= **Nominativ Pl.**", "= **Genitiv Pl.**", "Я ви́жу **кни́ги / столы́**. vs. Я ви́жу **подру́г / студе́нтов**."]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Vollständige Deklinationstabellen: Nominativ & Akkusativ",
+      "body_md": "Beachte, dass **Adjektive, Possessiv- und Demonstrativpronomen** die Belebtheitsregel exakt mitvollziehen: Bei `ви́жу ста́рого дру́га` wechselt sowohl `ста́рый` → `ста́рого` als auch `друг` → `дру́га`!",
+      "tables": [
+        {
+          "caption_de": "Nominativ & Akkusativ für Substantivgruppen (Singular)",
+          "headers": ["Genus & Kategorie", "Nominativ Sg.", "Akkusativ Sg.", "Hinweis"],
+          "rows": [
+            ["m. unbelebt (hart)", "мой но́вый стол", "мой но́вый стол", "identisch mit Nominativ"],
+            ["m. belebt (hart)", "мой но́вый студе́нт", "моего́ но́вого студе́нта", "= Genitiv Sg. (`-ого` sprich `[v]`)"],
+            ["m. belebt (weich)", "мой хоро́ший учи́тель", "моего́ хоро́шего учи́теля", "5-Regel: unbetont `-его`"],
+            ["f. unbelebt (-а/-я)", "моя́ но́вая кни́га / неде́ля", "мою́ но́вую кни́гу / неде́лю", "immer `-ую/-юю` + `-у/-ю`"],
+            ["f. belebt (-а/-я)", "моя́ хоро́шая подру́га", "мою́ хоро́шую подру́гу", "identische Endung wie unbelebt!"],
+            ["f. 3. Dekl. (-ь)", "э́та ста́рая тетра́дь / мать", "э́ту ста́рую тетра́дь / мать", "Pronomen/Adj. → `-у/-ую`, Subst. bleibt `-ь`!"],
+            ["n. (alle)", "э́то краси́вое окно́ / мо́ре", "э́то краси́вое окно́ / мо́ре", "identisch mit Nominativ"]
+          ]
+        },
+        {
+          "caption_de": "Nominativ & Akkusativ für Substantivgruppen (Plural)",
+          "headers": ["Kategorie", "Nominativ Pl.", "Akkusativ Pl.", "Hinweis"],
+          "rows": [
+            ["m. unbelebt", "э́ти но́вые столы́", "э́ти но́вые столы́", "= Nominativ Pl."],
+            ["f. unbelebt", "э́ти но́вые кни́ги", "э́ти но́вые кни́ги", "= Nominativ Pl."],
+            ["n. unbelebt", "э́ти но́вые о́кна", "э́ти но́вые о́кна", "= Nominativ Pl."],
+            ["m. belebt", "э́ти но́вые студе́нты", "э́тих но́вых студе́нтов", "= Genitiv Pl."],
+            ["f. belebt", "э́ти хоро́шие подру́ги", "э́тих хоро́ших подру́г", "= Genitiv Pl. (Nullendung!)"],
+            ["n./Suppletiv belebt", "мои́ ма́ленькие де́ти", "мои́х ма́леньких дете́й", "= Genitiv Pl."]
+          ]
+        },
+        {
+          "caption_de": "Personalpronomen im Nominativ und Akkusativ",
+          "headers": ["Nominativ", "я", "ты", "он / оно́", "она́", "мы", "вы", "они́"],
+          "rows": [
+            ["**Akkusativ**", "меня́", "тебя́", "его́ *(n. Präp. него́)*", "её *(n. Präp. неё)*", "нас", "вас", "их *(n. Präp. них)*"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "4. Transitive Verben mit Akkusativrektion",
+      "body_md": "Fast alle häufigen Handlungsverben regieren im Russischen wie im Deutschen ein **direktes Objekt im Akkusativ**. Bei **Verneinung** bleibt konkret-bestimmtes im Akkusativ (`Я не чита́ю э́ту кни́гу`), während abstrakte oder völlig verneinte Objekte oft in den Genitiv ausweichen (`Я не име́ю вре́мени`, `Я не люблю́ шу́ма`).",
+      "tables": [
+        {
+          "caption_de": "Hochfrequente Verben mit Akkusativ",
+          "headers": ["Verb (impf. / pf.)", "Bedeutung", "Typische Rektion / Beispiel", "Übersetzung"],
+          "rows": [
+            ["ви́деть / уви́деть", "sehen", "Я ви́жу **дру́га** и **мо́ре**.", "Ich sehe den Freund und das Meer."],
+            ["знать / узна́ть", "kennen, wissen", "Мы зна́ем **ру́сский язы́к**.", "Wir kennen die russische Sprache."],
+            ["люби́ть / полюби́ть", "lieben, mögen", "Она́ лю́бит **класси́ческую му́зыку**.", "Sie mag klassische Musik."],
+            ["чита́ть / прочита́ть", "lesen", "Брат чита́ет **статью́**.", "Der Bruder liest einen Artikel."],
+            ["покупа́ть / купи́ть", "kaufen", "Мы купи́ли **но́вую маши́ну**.", "Wir haben ein neues Auto gekauft."],
+            ["слу́шать / послу́шать", "anhören / zuhören", "Я слу́шаю **но́вости**.", "Ich höre die Nachrichten."],
+            ["смотре́ть / посмотре́ть", "anschauen", "Они́ смо́трят **фильм**.", "Sie schauen einen Film."],
+            ["изуча́ть / изучи́ть", "studieren / lernen", "Я изуча́ю **исто́рию**.", "Ich studiere Geschichte."],
+            ["встреча́ть / встре́тить", "treffen, abholen", "Он встреча́ет **подру́гу** на вокза́ле.", "Er holt seine Freundin am Bahnhof ab."],
+            ["пить / вы́пить · есть / съесть", "trinken · essen", "Я пью **во́ду** и ем **суп**.", "Ich trinke Wasser und esse Suppe."],
+            ["ждать / подожда́ть", "warten auf", "Я жду **авто́бус** *(konkret)* / **пи́сьма** *(abstr.)*", "Ich warte auf den Bus / auf einen Brief."]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "5. Richtung (в / на + Akkusativ) und weitere Präpositionen",
+      "body_md": "Auf die Frage **`куда́?` (*wohin?*)** verlangen **`в`** und **`на`** immer den **Akkusativ**. Ob ein Wort **`в`** oder **`на`** nimmt, entspricht in der Regel derselben Gruppe wie beim Präpositiv (*где?*): **`в`** für umschlossene Räume, Städte und Länder; **`на`** für offene Flächen, Veranstaltungen, Inseln, Himmelsrichtungen und eine feste Liste von Institutionen.\n\n**Wichtig:** **`в`** und **`на`** mit Akkusativ werden auch mit Bewegungsverben wie **`идти́ / ходи́ть`** *(zu Fuß gehen)*, **`е́хать / е́здить`** *(fahren)*, **`класть / положи́ть`** *(legen)* und **`ста́вить / поста́вить`** *(stellen)* kombiniert.",
+      "tables": [
+        {
+          "caption_de": "Die wichtigsten Präpositionen mit Akkusativ",
+          "headers": ["Präposition", "Funktion / Frage", "Beispiele", "Übersetzung"],
+          "rows": [
+            ["**в** + Akk.", "Richtung *in / nach* (куда́?)", "идти́ **в магази́н / в шко́лу / в теа́тр / в кино́**, е́хать **в Москву́**", "in den Laden / in die Schule / ins Theater / ins Kino gehen, nach Moskau fahren"],
+            ["**на** + Akk.", "Richtung *auf / zu / an* (куда́?)", "идти́ **на рабо́ту / на по́чту / на вокза́л / на ры́нок / на конце́рт / на уро́к / на ста́нцию / на вы́ставку**, е́хать **на юг / на мо́ре / на Ку́бу**", "zur Arbeit / Post / zum Bahnhof / Markt / Konzert / Unterricht / zur Station / Ausstellung gehen, nach Süden / ans Meer / nach Kuba fahren"],
+            ["**че́рез** + Akk.", "1. *in* (Zeit) · 2. *über / durch*", "1. **че́рез две мину́ты / че́рез год** · 2. перейти́ **че́рез у́лицу**", "1. in zwei Minuten / in einem Jahr · 2. über die Straße gehen"],
+            ["**про** + Akk.", "umgangssprachl. *über* (wie о + Präp.)", "говори́ть **про рабо́ту**, фильм **про любо́вь**", "über die Arbeit sprechen, ein Film über die Liebe"],
+            ["**за** + Akk.", "*für / an* (Richtung)", "спаси́бо **за по́мощь**, заплати́ть **за ко́фе**, сесть **за стол**", "danke für die Hilfe, für den Kaffee bezahlen, sich an den Tisch setzen"],
+            ["**под** + Akk.", "*unter* (Richtung, куда́?)", "положи́ть су́мку **под стол**", "die Tasche unter den Tisch legen"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "6. Zeitausdrücke im Akkusativ",
+      "body_md": "Der Akkusativ strukturiert einen Großteil der russischen Zeitangaben — sowohl für konkrete Tage als auch für **Dauer** und **Wiederholung**.",
+      "tables": [
+        {
+          "caption_de": "Typische temporale Akkusativkonstruktionen",
+          "headers": ["Muster", "Funktion", "Beispiele", "Übersetzung"],
+          "rows": [
+            ["**в + Wochentag (Akk.)**", "Wann? (*am …*)", "в понеде́льник, во вто́рник, **в сре́ду**, в четве́рг, **в пя́тницу**, **в суббо́ту**, в воскресе́нье", "am Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag"],
+            ["**ohne Präp. (Akk.)**", "Wie lange? (Dauer)", "я рабо́тал **весь день / це́лую неде́лю / мину́ту**", "ich arbeitete den ganzen Tag / eine ganze Woche / eine Minute lang"],
+            ["**ка́ждый + Akk.**", "Wiederholung (*jeden …*)", "ка́ждый день, **ка́ждую неде́лю**, ка́ждый ме́сяц, ка́ждый год", "jeden Tag, jede Woche, jeden Monat, jedes Jahr"],
+            ["**раз / два ра́за в + Akk.**", "Häufigkeit (*pro …*)", "два ра́за **в неде́лю**, три ра́за **в ме́сяц**", "zweimal pro Woche, dreimal pro Monat"],
+            ["**на + Zeitdauer (Akk.)**", "geplante Aufenthaltsdauer (*für*)", "прие́хать **на три дня / на неде́лю / на ме́сяц**", "für drei Tage / eine Woche / einen Monat anreisen"],
+            ["**че́рез + Zeitdauer (Akk.)**", "Zukunftspunkt (*in …*)", "**че́рез час / че́рез два дня / че́рез ме́сяц**", "in einer Stunde / in zwei Tagen / in einem Monat"]
+          ]
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die eiserne Belebtheitsformel",
+      "body_md": "Merke dir exakt zwei Stellen, an denen **belebt ≠ unbelebt** gilt:\n1. **Maskulinum Singular:** unbelebt = Nom. (`ви́жу стол`), belebt = Gen. (`ви́жу дру́га`).\n2. **Plural (alle Genera!):** unbelebt = Nom. (`ви́жу столы́, кни́ги`), belebt = Gen. (`ви́жу друзе́й, подру́г, дете́й`).\n\nBei **Feminina auf `-а/-я` im Singular** gibt es diese Trennung **NICHT** — sie enden immer auf **`-у/-ю`**!"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "‚на + Akk.‘ vs. ‚в + Akk.‘ — die häufigsten Stolperfallen",
+      "body_md": "Deutsche sagen *„ich gehe **in** die Post / **in** die Arbeit / **auf** den Bahnhof“*. Im Russischen stehen **alle** folgenden Wörter fest mit **`на`**: **на рабо́ту, на по́чту, на вокза́л, на ры́нок, на конце́рт, на уро́к, на ле́кцию, на вы́ставку, на стадио́н, на у́лицу, на э́таж, на се́вер/юг/за́пад/восто́к**. Und zurück geht es konsequent mit **`с`** (+ Gen.): *с рабо́ты, с по́чты, с вокза́ла*."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Unbelebtes Femininum ‚сестра́‘ vs. ‚тетра́дь‘ im Akkusativ",
+      "body_md": "Endet ein weibliches Wort auf **`-а/-я`** (`сестра́, кни́га`), ändert sich im Akkusativ **alles**: `мо**ю́** но́в**ую** кни́г**у** / сестр**у́**`.\nEndet es auf **`-ь`** (`тетра́дь, мать`), ändern sich **nur die Begleiter**, das Wort selbst rührt sich keinen Millimeter: `мо**ю́** но́в**ую** тетра́д**ь** / мат**ь**`!"
+    }
+  ],
+  "related_lessons": [4, 5, 6, 7, 8, 9, 10, 11]
+}

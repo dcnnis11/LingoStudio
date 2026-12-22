@@ -1,0 +1,1381 @@
+{
+  "id": 16,
+  "module_id": 4,
+  "language_code": "ru",
+  "title_de": "Präpositiv Singular (в/на/о) & Ort vs. Richtung",
+  "title_ru": "Предло́жный паде́ж: где? и куда́?",
+  "subtitle_de": "Endungen im Singular, die Wahl zwischen в und на sowie der zentrale Kontrast zwischen statischem Ort und Zielrichtung",
+  "level": "A1–A2",
+  "estimated_minutes": 30,
+  "xp_reward": 140,
+  "summary_de": "Der Präpositiv (предло́жный паде́ж) ist der einzige russische Kasus, der niemals ohne Präposition steht. In dieser Lektion lernen Sie die Endungen aller drei Deklinationen im Singular (inklusive der wichtigen Sonderendungen -ии und -и), die systematische Unterscheidung zwischen в und на sowie das unverzichtbare Oppositionspaar где? (Ort + Präpositiv) versus куда́? (Richtung + Akkusativ) — angewandt auf Räume, Möbel, Stadtorte und Positionsverben.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Formen des Präpositiv Singular (Substantive)",
+      "body_md": "Der **Präpositiv** (предло́жный паде́ж) steht ausschließlich nach Präpositionen — im Grundniveau vor allem nach **в** (in), **на** (auf/in/an) und **о/об** (über). Die reguläre Endung lautet **-е**. Wichtig sind zwei Abweichungen, die im Alltag ständig auftreten:\n\n| Typ im Nominativ Sg. | Endung im Präpositiv Sg. | Nominativ → Präpositiv | Bemerkung |\n|---|---|---|---|\n| Maskulin hart / -й / -ь | **-е** | го́род → в го́роде, музе́й → в музе́е, слова́рь → в словаре́ | regulär |\n| Feminin -а / -я | **-е** | шко́ла → в шко́ле, дере́вня → в дере́вне, ку́хня → на ку́хне | regulär |\n| Neutrum -о / -е | **-е** | окно́ → на окне́, мо́ре → на мо́ре, кре́сло → в кре́сле | regulär |\n| **-ий (m.), -ие (n.), -ия (f.)** | **-ии** | санато́рий → в санато́рии, зда́ние → в зда́нии, ле́кция → на ле́кции | **Merksatz: doppeltes -ии!** |\n| **Feminin auf -ь (3. Dekl.)** | **-и** | пло́щадь → на пло́щади, тетра́дь → в тетра́ди, дверь → на двери́ | immer **-и** |\n| Indeklinable Fremdwörter | unverändert | метро́ → в метро́, кафе́ → в кафе́, кино́ → в кино́ | keine Endung |",
+      "examples": [
+        {
+          "ru": "Мы сиди́м в ти́хом кафе́ ря́дом с музе́ем.",
+          "de": "Wir sitzen in einem ruhigen Café neben dem Museum.",
+          "note_de": "кафе́ ist undeklinierbar",
+          "voice": "female"
+        },
+        {
+          "ru": "Мой друг у́чится в зда́нии на гла́вной пло́щади.",
+          "de": "Mein Freund lernt in dem Gebäude am Hauptplatz.",
+          "note_de": "зда́ние → в зда́нии (-ии); пло́щадь → на пло́щади (-и)",
+          "voice": "male"
+        },
+        {
+          "ru": "Ключ лежи́т в я́щике пи́сьменного стола́.",
+          "de": "Der Schlüssel liegt in der Schublade des Schreibtisches.",
+          "note_de": "я́щик → в я́щике (Präp. sg. Ort)",
+          "voice": "female"
+        },
+        {
+          "ru": "На стене́ виси́т краси́вая карти́на.",
+          "de": "An der Wand hängt ein schönes Bild.",
+          "note_de": "стена́ → на стене́ (Endungsbetonung bei Präp.)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Ort (где?) vs. Richtung (куда́?): Präpositiv vs. Akkusativ",
+      "body_md": "Eine der häufigsten Fehlerquellen für Deutschsprachige ist die Vermischung von **Ruhelage** und **Bewegung auf ein Ziel zu**. Wie bei den deutschen Wechselpräpositionen (*in der Stadt* vs. *in die Stadt*) trennt auch das Russische beide Funktionen strikt über den Kasus:\n\n| Frage | Funktion | Kasus | Typische Verben | Beispiel |\n|---|---|---|---|---|\n| **где?** (wo?) | Ort / Ruhelage | **в / на + Präpositiv** | быть, жить, рабо́тать, стоя́ть, лежа́ть, сиде́ть, висе́ть, находи́ться | Я живу́ **в го́роде**. (Ich wohne in der Stadt.) |\n| **куда́?** (wohin?) | Richtung / Ziel | **в / на + Akkusativ** | идти́, е́хать, ста́вить, класть, ве́шать, сади́ться | Я е́ду **в го́род**. (Ich fahre in die Stadt.) |\n\nBei **Positionsverben** entspricht jedem statischen Verb ein konkretes Handlungsverb:\n- **ста́вить / поста́вить** (*stellen*, Akk.) → **стоя́ть** (*stehen*, Präp.)\n- **класть / положи́ть** (*legen*, Akk.) → **лежа́ть** (*liegen*, Präp.)\n- **ве́шать / пове́сить** (*hängen*, Akk.) → **висе́ть** (*hängen*, Präp.)",
+      "examples": [
+        {
+          "ru": "У́тром я иду́ на рабо́ту, а днём я уже́ на рабо́те.",
+          "de": "Morgens gehe ich zur Arbeit, und tagsüber bin ich schon bei der Arbeit.",
+          "note_de": "куда́? на рабо́ту (Akk.) vs. где? на рабо́те (Präp.)",
+          "voice": "female"
+        },
+        {
+          "ru": "Я кладу́ кни́гу на стол. Тепе́рь кни́га лежи́т на столе́.",
+          "de": "Ich lege das Buch auf den Tisch. Jetzt liegt das Buch auf dem Tisch.",
+          "note_de": "класть (куда́? Akk.) vs. лежа́ть (где? Präp.)",
+          "voice": "male"
+        },
+        {
+          "ru": "Мы ста́вим ва́зу на по́лку, и она́ стои́т на по́лке.",
+          "de": "Wir stellen die Vase auf das Regal, und sie steht auf dem Regal.",
+          "note_de": "ста́вить (куда́? Akk.) vs. стоя́ть (где? Präp.)",
+          "voice": "female"
+        },
+        {
+          "ru": "В суббо́ту они́ е́дут в дере́вню, где живёт их ба́бушка.",
+          "de": "Am Samstag fahren sie aufs Dorf, wo ihre Großmutter wohnt.",
+          "note_de": "в дере́вню (Akk., Richtung)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Wann в und wann на? (Raum vs. Fläche, Institution & Veranstaltung)",
+      "body_md": "Grundsätzlich steht **в** für geschlossene Räume, Länder, Städte und Institutionen; **на** für offene Flächen, Himmelsrichtungen, Inseln, Veranstaltungen sowie bestimmte feste Ortswörter:\n\n| **в** (geschlossener Raum / Gebietskörperschaft) | **на** (Fläche / Veranstaltung / feste Ausnahmen) |\n|---|---|\n| в до́ме, в ко́мнате, в шко́ле, в музе́е | на у́лице, на пло́щади, на ры́нке, на стадио́не |\n| в го́роде, в стране́, в дере́вне, в це́нтре | на вокза́ле, на по́чте, на заво́де, на ку́хне |\n| в теа́тре, в библиоте́ке, в о́фисе, в университе́те | на вы́ставке, на уро́ке, на конфере́нции, на рабо́те |\n| в столе́ (in der Schublade), в кре́сле (tief im Sessel) | на столе́ (auf der Oberfläche), на дива́не, на сту́ле |",
+      "examples": [
+        {
+          "ru": "Днём мы бы́ли на вы́ставке, а ве́чером — в теа́тре.",
+          "de": "Tagsüber waren wir auf der Ausstellung und abends im Theater.",
+          "note_de": "Veranstaltung (на) vs. geschlossene Institution (в)",
+          "voice": "female"
+        },
+        {
+          "ru": "Моя́ сестра́ рабо́тает на по́чте, а брат — в о́фисе.",
+          "de": "Meine Schwester arbeitet auf der Post und mein Bruder im Büro.",
+          "note_de": "на по́чте ist eine feste Ausnahme mit на",
+          "voice": "male"
+        },
+        {
+          "ru": "Кот спит в кре́сле, а соба́ка лежи́т на ковре́.",
+          "de": "Die Katze schläft im Sessel und der Hund liegt auf dem Teppich.",
+          "note_de": "ковёр → на ковре́ (flüchtiges е)",
+          "voice": "female"
+        },
+        {
+          "ru": "Оте́ц сейча́с на ры́нке, а ма́ма гото́вит на ку́хне.",
+          "de": "Der Vater ist gerade auf dem Markt und die Mutter kocht in der Küche.",
+          "note_de": "на ры́нке und на ку́хне stehen fest mit на",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Kein Präpositiv ohne Präposition!",
+      "body_md": "Der Präpositiv heißt auf Russisch **предло́жный паде́ж** (wörtlich: „Präpositionsfall“). Er tritt **niemals allein** auf, sondern immer mit einer Präposition wie **в**, **на**, **о/об/обо** (oder in einigen Wendungen **при** und **по**)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Die drei klassischen на-Fallen",
+      "body_md": "Obwohl sie geschlossene Räume sind, verlangen **ку́хня**, **по́чта** und **вокза́л** im Russischen **immer на**: *на ку́хне* (in der Küche), *на по́чте* (auf der Post), *на вокза́ле* (am/im Bahnhof). Für das Gegenteil gilt: *из* korrespondiert mit *в*, **с** korrespondiert mit **на** (*на ку́хню → с ку́хни*)."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Doppeltes -ии als Schutzschild",
+      "body_md": "Endet ein Wort im Nominativ auf **-ий**, **-ия** oder **-ие**, lautet seine Präpositiv-Endung fast ausnahmslos **-ии**: *зда́ние → в зда́нии*, *ле́кция → на ле́кции*, *санато́рий → в санато́рии*. Sprich das lange doppelte *-ii* bewusst aus!"
+    },
+    {
+      "kind": "kultur",
+      "title_de": "В го́сти vs. в гостя́х",
+      "body_md": "Russisch unterscheidet Gastsein streng nach Richtung und Ort: *идти́ в го́сти* (Akk. Pl.) bedeutet „zu Besuch gehen“, *быть в гостя́х* (Präp. Pl.) „zu Besuch sein“. Diese feste Wendung gehört zu den ersten Formeln im gastfreundlichen Alltag."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Raumgefühl in der russischen Sprache: Warum стоя́ть, лежа́ть und висе́ть wichtig sind",
+    "body_md": "Während man im Deutschen häufig pauschal sagt „Das Buch ist auf dem Tisch“ oder „Die Lampe ist an der Decke“, bevorzugt das Russische präzise Positionsverben statt bloßem *быть*. Ein Teller *стои́т* (steht) auf dem Tisch, ein Messer *лежи́т* (liegt) daneben, ein Bild *виси́т* (hängt) an der Wand. Interessanterweise *стои́т* im Russischen auch eine Kanne, eine Flasche oder ein Hochhaus — und ein Kleidungsstück oder ein Vorhang *виси́т*. Wer statt des blassen «есть» oder «нахо́дится» früh die Trias **стоя́ть / лежа́ть / висе́ть** verwendet, klingt sofort idiomatischer. Ebenso typisch ist die präzise Wahl zwischen **в** und **на** bei städtischen Orten: Auf der Straße (*на у́лице*) und auf dem Platz (*на пло́щади*) bewegt man sich offen, in der Metro (*в метро́*) bleibt das Lehnwort unverändert."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l16_v01",
+      "word": "го́род",
+      "plain": "город",
+      "transliteration": "gorod",
+      "german": "Stadt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "го́рода",
+        "nominative_pl": "города́",
+        "animate": false
+      },
+      "example_ru": "Мы живём в большо́м го́роде на реке́.",
+      "example_de": "Wir wohnen in einer großen Stadt am Fluss.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v02",
+      "word": "страна́",
+      "plain": "страна",
+      "transliteration": "strana",
+      "german": "Land, Staat",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "страны́",
+        "nominative_pl": "стра́ны",
+        "animate": false
+      },
+      "example_ru": "В э́той стране́ о́чень краси́вая приро́да.",
+      "example_de": "In diesem Land gibt es eine sehr schöne Natur.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v03",
+      "word": "дере́вня",
+      "plain": "деревня",
+      "transliteration": "derevnya",
+      "german": "Dorf",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "дере́вни",
+        "nominative_pl": "дере́вни",
+        "animate": false
+      },
+      "example_ru": "Ле́том ба́бушка живёт в дере́вне.",
+      "example_de": "Im Sommer wohnt die Großmutter im Dorf.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v04",
+      "word": "центр",
+      "plain": "центр",
+      "transliteration": "tsentr",
+      "german": "Zentrum, Stadtmitte",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "це́нтра",
+        "nominative_pl": "це́нтры",
+        "animate": false
+      },
+      "example_ru": "Но́вый музе́й нахо́дится в це́нтре.",
+      "example_de": "Das neue Museum befindet sich im Zentrum.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v05",
+      "word": "у́лица",
+      "plain": "улица",
+      "transliteration": "ulitsa",
+      "german": "Straße",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "у́лицы",
+        "nominative_pl": "у́лицы",
+        "animate": false
+      },
+      "example_ru": "На у́лице сего́дня тепло́ и со́лнечно.",
+      "example_de": "Draußen (auf der Straße) ist es heute warm und sonnig.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v06",
+      "word": "пло́щадь",
+      "plain": "площадь",
+      "transliteration": "ploshchad'",
+      "german": "Platz (Stadtplatz)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "пло́щади",
+        "nominative_pl": "пло́щади",
+        "animate": false
+      },
+      "example_ru": "Мы встреча́емся на Кра́сной пло́щади.",
+      "example_de": "Wir treffen uns auf dem Roten Platz.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v07",
+      "word": "зда́ние",
+      "plain": "здание",
+      "transliteration": "zdanie",
+      "german": "Gebäude",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "зда́ния",
+        "nominative_pl": "зда́ния",
+        "animate": false
+      },
+      "example_ru": "В э́том ста́ром зда́нии есть библиоте́ка.",
+      "example_de": "In diesem alten Gebäude gibt es eine Bibliothek.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v08",
+      "word": "музе́й",
+      "plain": "музей",
+      "transliteration": "muzey",
+      "german": "Museum",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "музе́я",
+        "nominative_pl": "музе́и",
+        "animate": false
+      },
+      "example_ru": "Вчера́ мы бы́ли в истори́ческом музе́е.",
+      "example_de": "Gestern waren wir im historischen Museum.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v09",
+      "word": "вокза́л",
+      "plain": "вокзал",
+      "transliteration": "vokzal",
+      "german": "Bahnhof",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "вокза́ла",
+        "nominative_pl": "вокза́лы",
+        "animate": false
+      },
+      "example_ru": "Я уже́ на вокза́ле и жду по́езд.",
+      "example_de": "Ich bin schon am Bahnhof und warte auf den Zug.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v10",
+      "word": "по́чта",
+      "plain": "почта",
+      "transliteration": "pochta",
+      "german": "Post",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "по́чты",
+        "nominative_pl": "по́чты",
+        "animate": false
+      },
+      "example_ru": "Анто́н забира́ет посы́лку на по́чте.",
+      "example_de": "Anton holt ein Paket auf der Post ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v11",
+      "word": "ры́нок",
+      "plain": "рынок",
+      "transliteration": "rynok",
+      "german": "Markt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ры́нка",
+        "nominative_pl": "ры́нки",
+        "animate": false
+      },
+      "example_ru": "Све́жие ово́щи мы покупа́ем на ры́нке.",
+      "example_de": "Frisches Gemüse kaufen wir auf dem Markt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v12",
+      "word": "вы́ставка",
+      "plain": "выставка",
+      "transliteration": "vystavka",
+      "german": "Ausstellung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "вы́ставки",
+        "nominative_pl": "вы́ставки",
+        "animate": false
+      },
+      "example_ru": "В суббо́ту мы идём на вы́ставку фо́то.",
+      "example_de": "Am Samstag gehen wir auf eine Fotoausstellung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v13",
+      "word": "стадио́н",
+      "plain": "стадион",
+      "transliteration": "stadion",
+      "german": "Stadion",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "стадио́на",
+        "nominative_pl": "стадио́ны",
+        "animate": false
+      },
+      "example_ru": "Матч прохо́дит на но́вом стадио́не.",
+      "example_de": "Das Spiel findet im neuen Stadion statt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v14",
+      "word": "ко́мната",
+      "plain": "комната",
+      "transliteration": "komnata",
+      "german": "Zimmer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ко́мнаты",
+        "nominative_pl": "ко́мнаты",
+        "animate": false
+      },
+      "example_ru": "В мое́й ко́мнате два больши́х окна́.",
+      "example_de": "In meinem Zimmer gibt es zwei große Fenster.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v15",
+      "word": "ку́хня",
+      "plain": "кухня",
+      "transliteration": "kukhnya",
+      "german": "Küche",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ку́хни",
+        "nominative_pl": "ку́хни",
+        "animate": false
+      },
+      "example_ru": "У́тром вся семья́ за́втракает на ку́хне.",
+      "example_de": "Morgens frühstückt die ganze Familie in der Küche.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v16",
+      "word": "стол",
+      "plain": "стол",
+      "transliteration": "stol",
+      "german": "Tisch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "стола́",
+        "nominative_pl": "столы́",
+        "animate": false
+      },
+      "example_ru": "На столе́ стои́т тёплый чай.",
+      "example_de": "Auf dem Tisch steht warmer Tee.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v17",
+      "word": "стул",
+      "plain": "стул",
+      "transliteration": "stul",
+      "german": "Stuhl",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сту́ла",
+        "nominative_pl": "сту́лья",
+        "animate": false
+      },
+      "example_ru": "Пальто́ виси́т на сту́ле у окна́.",
+      "example_de": "Der Mantel hängt auf dem Stuhl am Fenster.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v18",
+      "word": "кре́сло",
+      "plain": "кресло",
+      "transliteration": "kreslo",
+      "german": "Sessel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "кре́сла",
+        "nominative_pl": "кре́сла",
+        "animate": false
+      },
+      "example_ru": "Де́душка сиди́т в удо́бном кре́сле и чита́ет.",
+      "example_de": "Der Großvater sitzt im bequemen Sessel und liest.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v19",
+      "word": "дива́н",
+      "plain": "диван",
+      "transliteration": "divan",
+      "german": "Sofa, Couch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "дива́на",
+        "nominative_pl": "дива́ны",
+        "animate": false
+      },
+      "example_ru": "Ве́чером мы отдыха́ем на дива́не.",
+      "example_de": "Abends entspannen wir auf dem Sofa.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v20",
+      "word": "крова́ть",
+      "plain": "кровать",
+      "transliteration": "krovat'",
+      "german": "Bett",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "крова́ти",
+        "nominative_pl": "крова́ти",
+        "animate": false
+      },
+      "example_ru": "На крова́ти лежи́т тёплое одея́ло.",
+      "example_de": "Auf dem Bett liegt eine warme Decke.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v21",
+      "word": "я́щик",
+      "plain": "ящик",
+      "transliteration": "yashchik",
+      "german": "Schublade, Kiste",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "я́щика",
+        "nominative_pl": "я́щики",
+        "animate": false
+      },
+      "example_ru": "Па́спорт лежи́т в ве́рхнем я́щике.",
+      "example_de": "Der Pass liegt in der oberen Schublade.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v22",
+      "word": "по́лка",
+      "plain": "полка",
+      "transliteration": "polka",
+      "german": "Regalbrett, Regal",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "по́лки",
+        "nominative_pl": "по́лки",
+        "animate": false
+      },
+      "example_ru": "Слова́рь стои́т на кни́жной по́лке.",
+      "example_de": "Das Wörterbuch steht im Bücherregal.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v23",
+      "word": "ковёр",
+      "plain": "ковёр",
+      "transliteration": "kovyor",
+      "german": "Teppich",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ковра́",
+        "nominative_pl": "ковры́",
+        "animate": false
+      },
+      "example_ru": "Де́ти игра́ют на мя́гком ковре́.",
+      "example_de": "Die Kinder spielen auf dem weichen Teppich.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v24",
+      "word": "стена́",
+      "plain": "стена",
+      "transliteration": "stena",
+      "german": "Wand, Mauer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "стены́",
+        "nominative_pl": "сте́ны",
+        "animate": false
+      },
+      "example_ru": "На стене́ виси́т ста́рая фотогра́фия.",
+      "example_de": "An der Wand hängt ein altes Foto.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v25",
+      "word": "потоло́к",
+      "plain": "потолок",
+      "transliteration": "potolok",
+      "german": "Zimmerdecke",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "потолка́",
+        "nominative_pl": "потолки́",
+        "animate": false
+      },
+      "example_ru": "Ла́мпа виси́т на высо́ком потолке́.",
+      "example_de": "Die Lampe hängt an der hohen Decke.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v26",
+      "word": "зе́ркало",
+      "plain": "зеркало",
+      "transliteration": "zerkalo",
+      "german": "Spiegel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "зе́ркала",
+        "nominative_pl": "зеркала́",
+        "animate": false
+      },
+      "example_ru": "Я ви́жу себя́ в большо́м зе́ркале.",
+      "example_de": "Ich sehe mich im großen Spiegel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v27",
+      "word": "карти́на",
+      "plain": "картина",
+      "transliteration": "kartina",
+      "german": "Bild, Gemälde",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "карти́ны",
+        "nominative_pl": "карти́ны",
+        "animate": false
+      },
+      "example_ru": "Э́ту карти́ну мы пове́сили над дива́ном.",
+      "example_de": "Dieses Bild haben wir über dem Sofa aufgehängt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v28",
+      "word": "окно́",
+      "plain": "окно",
+      "transliteration": "okno",
+      "german": "Fenster",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "окна́",
+        "nominative_pl": "о́кна",
+        "animate": false
+      },
+      "example_ru": "На окне́ стои́т зелёный цвето́к.",
+      "example_de": "Auf dem Fensterbrett steht eine grüne Blume.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v29",
+      "word": "находи́ться",
+      "plain": "находиться",
+      "transliteration": "nakhodit'sya",
+      "german": "sich befinden, liegen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "-",
+        "conjugation": "II",
+        "form_1sg": "нахожу́сь",
+        "form_3pl": "нахо́дятся",
+        "case_government": "где? (Präp.)"
+      },
+      "example_ru": "Апте́ка нахо́дится на э́той у́лице.",
+      "example_de": "Die Apotheke befindet sich in dieser Straße.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v30",
+      "word": "стоя́ть",
+      "plain": "стоять",
+      "transliteration": "stoyat'",
+      "german": "stehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "постоя́ть",
+        "conjugation": "II",
+        "form_1sg": "стою́",
+        "form_3pl": "стоя́т",
+        "case_government": "где? (Präp.)"
+      },
+      "example_ru": "Ча́шка стои́т на краю́ стола́.",
+      "example_de": "Die Tasse steht am Rand des Tisches.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v31",
+      "word": "лежа́ть",
+      "plain": "лежать",
+      "transliteration": "lezhat'",
+      "german": "liegen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "полежа́ть",
+        "conjugation": "II",
+        "form_1sg": "лежу́",
+        "form_3pl": "лежа́т",
+        "case_government": "где? (Präp.)"
+      },
+      "example_ru": "Тетра́ди лежа́т в су́мке.",
+      "example_de": "Die Hefte liegen in der Tasche.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v32",
+      "word": "висе́ть",
+      "plain": "висеть",
+      "transliteration": "viset'",
+      "german": "hängen (Zustand)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "повисе́ть",
+        "conjugation": "II",
+        "form_1sg": "вишу́",
+        "form_3pl": "вися́т",
+        "case_government": "где? (Präp.)"
+      },
+      "example_ru": "Ку́ртка виси́т в коридо́ре.",
+      "example_de": "Die Jacke hängt im Flur.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v33",
+      "word": "ста́вить",
+      "plain": "ставить",
+      "transliteration": "stavit'",
+      "german": "stellen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поста́вить",
+        "conjugation": "II",
+        "form_1sg": "ста́влю",
+        "form_3pl": "ста́вят",
+        "case_government": "что? куда́? (Akk.)"
+      },
+      "example_ru": "Куда́ ты ста́вишь ноутбу́к?",
+      "example_de": "Wohin stellst du den Laptop?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v34",
+      "word": "класть",
+      "plain": "класть",
+      "transliteration": "klast'",
+      "german": "legen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "положи́ть",
+        "conjugation": "I",
+        "form_1sg": "кладу́",
+        "form_3pl": "кладу́т",
+        "case_government": "что? куда́? (Akk.)"
+      },
+      "example_ru": "Не клади́ ключи́ на дива́н!",
+      "example_de": "Leg die Schlüssel nicht aufs Sofa!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v35",
+      "word": "ве́шать",
+      "plain": "вешать",
+      "transliteration": "veshat'",
+      "german": "aufhängen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пове́сить",
+        "conjugation": "I",
+        "form_1sg": "ве́шаю",
+        "form_3pl": "ве́шают",
+        "case_government": "что? куда́? (Akk.)"
+      },
+      "example_ru": "Мы ве́шаем ка́рту ми́ра на сте́ну.",
+      "example_de": "Wir hängen die Weltkarte an die Wand.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v36",
+      "word": "ря́дом",
+      "plain": "рядом",
+      "transliteration": "ryadom",
+      "german": "daneben, in der Nähe",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "oft mit с + Instrumental: ря́дом с до́мом"
+      },
+      "example_ru": "Метро́ совсе́м ря́дом с на́шим о́фисом.",
+      "example_de": "Die Metro ist ganz in der Nähe unseres Büros.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v37",
+      "word": "сле́ва",
+      "plain": "слева",
+      "transliteration": "sleva",
+      "german": "links (Ort)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Antonym: спра́ва (rechts)"
+      },
+      "example_ru": "Сле́ва стои́т дива́н, а спра́ва — кре́сло.",
+      "example_de": "Links steht das Sofa und rechts der Sessel.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v38",
+      "word": "спра́ва",
+      "plain": "справа",
+      "transliteration": "sprava",
+      "german": "rechts (Ort)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Antonym: сле́ва (links)"
+      },
+      "example_ru": "По́чта нахо́дится спра́ва от ба́нка.",
+      "example_de": "Die Post befindet sich rechts von der Bank.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v39",
+      "word": "внизу́",
+      "plain": "внизу",
+      "transliteration": "vnizu",
+      "german": "unten (Ort)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Gegensatz: вверху́ (oben); Richtung: вниз / вверх"
+      },
+      "example_ru": "Внизу́ есть мале́нькое кафе́.",
+      "example_de": "Unten gibt es ein kleines Café.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v40",
+      "word": "внутри́",
+      "plain": "внутри",
+      "transliteration": "vnutri",
+      "german": "drinnen, im Inneren",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Gegensatz: снару́жи (draußen/außen)"
+      },
+      "example_ru": "Внутри́ о́чень тепло́, а на у́лице ве́тер.",
+      "example_de": "Drinnen ist es sehr warm, aber draußen geht Wind.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v41",
+      "word": "подоко́нник",
+      "plain": "подоконник",
+      "transliteration": "podokonnik",
+      "german": "Fensterbank",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "подоко́нника",
+        "nominative_pl": "подоко́нники",
+        "animate": false,
+        "notes": "Präp. Sg.: на подоко́ннике"
+      },
+      "example_ru": "На подоко́ннике стоя́т два зелёных цветка́.",
+      "example_de": "Auf der Fensterbank stehen zwei grüne Blumen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v42",
+      "word": "выключа́тель",
+      "plain": "выключатель",
+      "transliteration": "vyklyuchatel'",
+      "german": "Lichtschalter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "выключа́теля",
+        "nominative_pl": "выключа́тели",
+        "animate": false,
+        "notes": "Präp. Sg.: о выключа́теле / на выключа́теле"
+      },
+      "example_ru": "Выключа́тель нахо́дится спра́ва от две́ри.",
+      "example_de": "Der Lichtschalter befindet sich rechts neben der Tür.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v43",
+      "word": "лю́стра",
+      "plain": "люстра",
+      "transliteration": "lyustra",
+      "german": "Deckenlampe, Kronleuchter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "лю́стры",
+        "nominative_pl": "лю́стры",
+        "animate": false,
+        "notes": "Präp. Sg.: на лю́стре / в лю́стре"
+      },
+      "example_ru": "В гости́ной виси́т краси́вая ста́рая лю́стра.",
+      "example_de": "Im Wohnzimmer hängt ein schöner alter Kronleuchter.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v44",
+      "word": "занаве́ска",
+      "plain": "занавеска",
+      "transliteration": "zanaveska",
+      "german": "Vorhang, Gardine",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "занаве́ски",
+        "nominative_pl": "занаве́ски",
+        "animate": false,
+        "notes": "Gen. Pl.: занаве́сок"
+      },
+      "example_ru": "На окне́ вися́т лёгкие бе́лые занаве́ски.",
+      "example_de": "Am Fenster hängen leichte weiße Gardinen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v45",
+      "word": "ра́ковина",
+      "plain": "раковина",
+      "transliteration": "rakovina",
+      "german": "Waschbecken, Spüle",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ра́ковины",
+        "nominative_pl": "ра́ковины",
+        "animate": false,
+        "notes": "Präp. Sg.: в ра́ковине"
+      },
+      "example_ru": "Мы́ло лежи́т ря́дом с ра́ковиной в ва́нной.",
+      "example_de": "Die Seife liegt neben dem Waschbecken im Bad.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v46",
+      "word": "пли́тка",
+      "plain": "плитка",
+      "transliteration": "plitka",
+      "german": "Fliese, Kachel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "пли́тки",
+        "nominative_pl": "пли́тки",
+        "animate": false,
+        "notes": "Gen. Pl.: пли́ток; auch: Tafel (Schokolade)"
+      },
+      "example_ru": "На ку́хне на полу́ лежи́т све́тлая пли́тка.",
+      "example_de": "In der Küche liegen helle Fliesen auf dem Boden.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l16_v47",
+      "word": "обо́и",
+      "plain": "обои",
+      "transliteration": "oboi",
+      "german": "Tapete",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "-",
+        "nominative_pl": "обо́и",
+        "animate": false,
+        "notes": "Plurale tantum; Gen. Pl.: обо́ев, Präp. Pl.: на обо́ях"
+      },
+      "example_ru": "В спа́льне мы выбра́ли споко́йные се́рые обо́и.",
+      "example_de": "Im Schlafzimmer haben wir ruhige graue Tapeten gewählt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l16_v48",
+      "word": "поро́г",
+      "plain": "порог",
+      "transliteration": "porog",
+      "german": "Türschwelle",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "поро́га",
+        "nominative_pl": "поро́ги",
+        "animate": false,
+        "notes": "Präp. Sg.: на поро́ге"
+      },
+      "example_ru": "Соба́ка спит пря́мо на поро́ге кварти́ры.",
+      "example_de": "Der Hund schläft direkt auf der Türschwelle der Wohnung.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l16_d01",
+      "title_de": "Wo liegen meine Sachen?",
+      "title_ru": "Где мои́ ве́щи?",
+      "context_de": "Am Morgen sucht Artjom in der Wohnung nach seinen Sachen; Nina hilft ihm.",
+      "lines": [
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Ни́на, ты не зна́ешь, где мой па́спорт?",
+          "de": "Nina, weißt du zufällig, wo mein Pass ist?",
+          "note_de": "ты не зна́ешь = höfliche Alltagsfrage"
+        },
+        {
+          "speaker": "Ни́на",
+          "voice": "female",
+          "ru": "Он лежи́т в я́щике пи́сьменного стола́.",
+          "de": "Er liegt in der Schublade des Schreibtisches.",
+          "note_de": "Präp. sg. в я́щике (Ort)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "А куда́ ты положи́ла мои́ очки́?",
+          "de": "Und wohin hast du meine Brille gelegt?",
+          "note_de": "куда́? + положи́ть (pf. zu класть)"
+        },
+        {
+          "speaker": "Ни́на",
+          "voice": "female",
+          "ru": "Они́ на по́лке ря́дом с зе́ркалом.",
+          "de": "Sie liegen auf dem Regal neben dem Spiegel.",
+          "note_de": "ря́дом с + Instr."
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "То́чно, спаси́бо! А где моя́ си́няя ку́ртка?",
+          "de": "Stimmt, danke! Und wo ist meine blaue Jacke?",
+          "note_de": ""
+        },
+        {
+          "speaker": "Ни́на",
+          "voice": "female",
+          "ru": "Она́ виси́т на сту́ле на ку́хне.",
+          "de": "Sie hängt auf dem Stuhl in der Küche.",
+          "note_de": "на ку́хне (feste Präposition на)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Всё, я бегу́ на вокза́л. По́езд че́рез полчаса́!",
+          "de": "Alles klar, ich renne zum Bahnhof. Der Zug geht in einer halben Stunde!",
+          "note_de": "куда́? на вокза́л (Akk.)"
+        },
+        {
+          "speaker": "Ни́на",
+          "voice": "female",
+          "ru": "Позвони́, когда́ бу́дешь на вокза́ле!",
+          "de": "Ruf an, wenn du am Bahnhof bist!",
+          "note_de": "где? на вокза́ле (Präp.)"
+        }
+      ]
+    },
+    {
+      "id": "ru_l16_d02",
+      "title_de": "Treffen im Zentrum",
+      "title_ru": "Встре́ча в це́нтре",
+      "context_de": "Jelena und Denis verabreden sich telefonisch in der Stadtmitte.",
+      "lines": [
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Дени́с, приве́т! Ты сейча́с где?",
+          "de": "Denis, hallo! Wo bist du gerade?",
+          "note_de": ""
+        },
+        {
+          "speaker": "Дени́с",
+          "voice": "male",
+          "ru": "Приве́т! Я ещё в метро́, е́ду в центр.",
+          "de": "Hallo! Ich bin noch in der Metro und fahre ins Zentrum.",
+          "note_de": "в метро́ (undekl.) vs. в центр (Akk.)"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Отли́чно, я уже́ в музе́е на вы́ставке.",
+          "de": "Super, ich bin schon im Museum auf der Ausstellung.",
+          "note_de": "в музе́е (Ort) + на вы́ставке (Veranstaltung)"
+        },
+        {
+          "speaker": "Дени́с",
+          "voice": "male",
+          "ru": "А где пото́м встреча́емся?",
+          "de": "Und wo treffen wir uns danach?",
+          "note_de": ""
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Дава́й на пло́щади, спра́ва от ста́рого зда́ния.",
+          "de": "Lass uns auf dem Platz treffen, rechts vom alten Gebäude.",
+          "note_de": "на пло́щади (-и, 3. Dekl.)"
+        },
+        {
+          "speaker": "Дени́с",
+          "voice": "male",
+          "ru": "Хорошо́, внизу́ там есть ти́хое кафе́.",
+          "de": "Gut, dort unten gibt es ein ruhiges Café.",
+          "note_de": "внизу́ = unten (Ort)"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l16_r01",
+    "title_de": "Ein Samstag in der Stadt",
+    "title_ru": "Суббо́та в го́роде",
+    "text_ru": "В суббо́ту у́тром Ма́ша не идёт на рабо́ту. Она́ до́лго за́втракает на ку́хне и чита́ет кни́гу в кре́сле у окна́. Пото́м Ма́ша выхо́дит на у́лицу и е́дет в центр на метро́. Снача́ла она́ идёт на ры́нок за све́жими овоща́ми и я́блоками. Ры́нок нахо́дится ря́дом с больши́м стадио́ном, напро́тив ста́рой по́чты.\n\nПо́сле обе́да Ма́ша встреча́ется с дру́гом в музе́е. Сего́дня там прохо́дит интере́сная вы́ставка карти́н. Друзья́ до́лго гуля́ют по за́лам, а пото́м сидя́т в кафе́ на пло́щади. На столе́ стои́т ко́фе и лежи́т ка́рта го́рода. Ве́чером Ма́ша возвраща́ется домо́й, ста́вит цветы́ на стол и ве́шает пальто́ в коридо́ре.",
+    "translation_de": "Am Samstagmorgen geht Mascha nicht zur Arbeit. Sie frühstückt lange in der Küche und liest ein Buch im Sessel am Fenster. Danach geht Mascha nach draußen und fährt mit der Metro ins Zentrum. Zuerst geht sie auf den Markt, um frisches Gemüse und Äpfel zu holen. Der Markt befindet sich in der Nähe des großen Stadions, gegenüber der alten Post.\n\nNach dem Mittagessen trifft sich Mascha mit einem Freund im Museum. Heute findet dort eine interessante Gemäldeausstellung statt. Die Freunde schlendern lange durch die Säle und sitzen dann in einem Café auf dem Platz. Auf dem Tisch stehen Kaffee und ein Stadtplan. Abends kehrt Mascha nach Hause zurück, stellt die Blumen auf den Tisch und hängt den Mantel im Flur auf.",
+    "notes_de": "Achten Sie auf den Kontrast von Richtung und Ort im Text: «не идёт на рабо́ту» (Akk.), «е́дет в центр» (Akk.), «идёт на ры́нок» (Akk.), «ста́вит цветы́ на стол» (Akk.) gegenüber «на ку́хне» (Präp.), «в кре́сле» (Präp.), «в музе́е» (Präp.), «на пло́щади» (Präp.), «на столе́» (Präp.) und «в коридо́ре» (Präp.). Beachten Sie zudem die Positionsverben «на столе́ стои́т ко́фе и лежи́т ка́рта»."
+  },
+  "exercises": [
+    {
+      "id": "ru_l16_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Präpositivform (Ort: где?).",
+      "sentence_ru": "В суббо́ту мы гуля́ем на Кра́сной ___.",
+      "sentence_de": "Am Samstag spazieren wir auf dem Roten Platz.",
+      "options": [
+        "пло́щади",
+        "пло́щаде",
+        "пло́щадь",
+        "пло́щадю"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "пло́щадь ist ein feminines Substantiv der 3. Deklination (auf -ь) und bildet den Präpositiv Singular immer auf -и: на пло́щади."
+    },
+    {
+      "id": "ru_l16_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Entscheide zwischen Ort (Präpositiv) und Richtung (Akkusativ).",
+      "sentence_ru": "У́тром оте́ц е́дет на ___, а ве́чером он уже́ до́ма.",
+      "sentence_de": "Morgens fährt der Vater zur Arbeit, und abends ist er schon zu Hause.",
+      "options": [
+        "рабо́те",
+        "рабо́ту",
+        "рабо́ты",
+        "рабо́той"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Nach dem Bewegungsverb е́дет fragen wir куда́? (wohin?). Richtung verlangt в/на + Akkusativ: на рабо́ту."
+    },
+    {
+      "id": "ru_l16_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Form für das Substantiv auf -ие.",
+      "sentence_ru": "Наш о́фис нахо́дится в э́том но́вом ___.",
+      "sentence_de": "Unser Büro befindet sich in diesem neuen Gebäude.",
+      "options": [
+        "зда́ние",
+        "зда́нии",
+        "зда́нию",
+        "зда́нием"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Substantive auf -ие, -ий und -ия enden im Präpositiv Singular auf doppeltes -ии: в зда́нии."
+    },
+    {
+      "id": "ru_l16_e04",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Das Buch liegt auf dem Tisch.“",
+      "target_tokens": [
+        "Кни́га",
+        "лежи́т",
+        "на",
+        "столе́."
+      ],
+      "distractors": [
+        "стол",
+        "стои́т",
+        "в"
+      ],
+      "translation_ru": "Кни́га лежи́т на столе́.",
+      "voice": "male",
+      "explanation_de": "Für einen flachen Gegenstand (Buch) verwendet man das Positionsverb лежа́ть; „auf dem Tisch“ als Ruhelage heißt на столе́ (Präpositiv)."
+    },
+    {
+      "id": "ru_l16_e05",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Ich gehe auf den Markt.“",
+      "target_tokens": [
+        "Я",
+        "иду́",
+        "на",
+        "ры́нок."
+      ],
+      "distractors": [
+        "ры́нке",
+        "в",
+        "нахожу́сь"
+      ],
+      "translation_ru": "Я иду́ на ры́нок.",
+      "voice": "female",
+      "explanation_de": "ры́нок verlangt die Präposition на. Da идти́ eine Richtung ausdrückt (куда́?), steht der Akkusativ (unbelebt = Nominativ): на ры́нок."
+    },
+    {
+      "id": "ru_l16_e06",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz genau und wähle die korrekte deutsche Bedeutung.",
+      "audio_text_ru": "Карти́на виси́т на стене́, а кре́сло стои́т спра́ва.",
+      "voice": "female",
+      "options": [
+        "Das Bild hängt an der Wand, und der Sessel steht rechts.",
+        "Die Karte liegt auf dem Tisch, und der Stuhl steht links.",
+        "Das Bild hängt über dem Sofa, und das Bett steht unten.",
+        "Der Spiegel hängt im Flur, und der Sessel steht draußen."
+      ],
+      "correct_index": 0,
+      "explanation_de": "карти́на виси́т на стене́ = das Bild hängt an der Wand; кре́сло стои́т спра́ва = der Sessel steht rechts."
+    },
+    {
+      "id": "ru_l16_e07",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die grammatisch und inhaltlich passende Antwort.",
+      "audio_text_ru": "Куда́ ты кладёшь мои́ тетра́ди?",
+      "voice": "male",
+      "options": [
+        "В ве́рхний я́щик стола́.",
+        "В ве́рхнем я́щике стола́.",
+        "На столе́ они́ вися́т.",
+        "О́коло ку́хни вчера́."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Auf die Richtungsfrage куда́? (wohin?) folgt der Akkusativ: В ве́рхний я́щик стола́ (in die obere Schublade des Tisches)."
+    },
+    {
+      "id": "ru_l16_e08",
+      "type": "matching_pairs",
+      "mode": "nom_case",
+      "prompt_de": "Ordne dem Nominativ die korrekte Präpositiv-Form (mit в/на) zu.",
+      "pairs": [
+        {
+          "left": "дере́вня",
+          "right": "в дере́вне"
+        },
+        {
+          "left": "ку́хня",
+          "right": "на ку́хне"
+        },
+        {
+          "left": "пло́щадь",
+          "right": "на пло́щади"
+        },
+        {
+          "left": "зда́ние",
+          "right": "в зда́нии"
+        },
+        {
+          "left": "ковёр",
+          "right": "на ковре́"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Beachte die feste Präposition на bei ку́хня und пло́щадь, das doppelte -ии bei зда́ние sowie den Vokalausfall bei ковёр → на ковре́."
+    },
+    {
+      "id": "ru_l16_e09",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre die Ortsangabe und ordne sie dem richtigen kyrillischen Ausdruck zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "на вокза́ле",
+          "audio_ru": "на вокза́ле"
+        },
+        {
+          "left": "Audio 2",
+          "right": "в я́щике",
+          "audio_ru": "в я́щике"
+        },
+        {
+          "left": "Audio 3",
+          "right": "на по́чте",
+          "audio_ru": "на по́чте"
+        },
+        {
+          "left": "Audio 4",
+          "right": "в кре́сле",
+          "audio_ru": "в кре́сле"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Alle vier Formen zeigen den Präpositiv Singular zur Frage где? (Ort)."
+    },
+    {
+      "id": "ru_l16_e10",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "в го́роде",
+      "voice": "female",
+      "phonetic_focus_de": "Endung Präpositiv -е vs. unmarkierter Akkusativ (Ort vs. Richtung)",
+      "options": [
+        {
+          "ru": "в го́род",
+          "plain": "в город",
+          "german": "in die Stadt (wohin?)"
+        },
+        {
+          "ru": "в го́роде",
+          "plain": "в городе",
+          "german": "in der Stadt (wo?)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Am Wortende ist das unbetonte reduzierte -е hörbar (ein zusätzlicher schwacher Silbenschlag): в го́роде = in der Stadt."
+    },
+    {
+      "id": "ru_l16_e11",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "стол",
+      "voice": "male",
+      "phonetic_focus_de": "Betonte Vokale о [o] vs. у [u] in einsilbigen Substantiven",
+      "options": [
+        {
+          "ru": "стол",
+          "plain": "стол",
+          "german": "Tisch"
+        },
+        {
+          "ru": "стул",
+          "plain": "стул",
+          "german": "Stuhl"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Achte auf den betonten Vokal: deutliches offenes [o] in стол (Tisch) versus geschlossenes [u] in стул (Stuhl)."
+    },
+    {
+      "id": "ru_l16_e12",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den kurzen Text und beantworte die Frage.",
+      "passage_ru": "У́тром А́нна поста́вила цвето́к на окно́, а журна́л положи́ла на дива́н. Пото́м она́ пове́сила пальто́ на стул и ушла́ на по́чту.",
+      "question_de": "Wo befindet sich die Zeitschrift, nachdem Anna die Wohnung verlassen hat?",
+      "options": [
+        "Auf dem Fensterbrett.",
+        "Auf dem Sofa.",
+        "Auf dem Stuhl.",
+        "Auf der Post."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Im Text steht: «а журна́л положи́ла на дива́н» — sie legte die Zeitschrift auf das Sofa."
+    },
+    {
+      "id": "ru_l16_e13",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das passende Positionsverb.",
+      "sentence_ru": "В коридо́ре на стене́ ___ большо́е зе́ркало.",
+      "sentence_de": "Im Flur hängt ein großer Spiegel an der Wand.",
+      "options": [
+        "стои́т",
+        "лежи́т",
+        "виси́т",
+        "ста́вит"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Gegenstände an einer Wand (Spiegel, Bild, Uhr) werden im Russischen mit висе́ть beschrieben: виси́т."
+    },
+    {
+      "id": "ru_l16_e14",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Links steht das Sofa, und rechts steht der Sessel.“",
+      "target_tokens": [
+        "Сле́ва",
+        "стои́т",
+        "дива́н,",
+        "а",
+        "спра́ва",
+        "кре́сло."
+      ],
+      "distractors": [
+        "внизу́",
+        "лежи́т",
+        "внутри́"
+      ],
+      "translation_ru": "Сле́ва стои́т дива́н, а спра́ва кре́сло.",
+      "voice": "male",
+      "explanation_de": "Die Ortsadverbien сле́ва (links) und спра́ва (rechts) werden mit dem kontrastiven а verbunden; Möbelstücke „stehen“ (стои́т) auf Russisch."
+    },
+    {
+      "id": "ru_l16_e15",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Verben ihrer deutschen Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "ста́вить",
+          "right": "stellen (Wohin?)"
+        },
+        {
+          "left": "класть",
+          "right": "legen (Wohin?)"
+        },
+        {
+          "left": "ве́шать",
+          "right": "aufhängen (Wohin?)"
+        },
+        {
+          "left": "находи́ться",
+          "right": "sich befinden (Wo?)"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "ста́вить, класть und ве́шать regieren den Akkusativ (Richtung), находи́ться den Präpositiv (Ort)."
+    }
+  ]
+}

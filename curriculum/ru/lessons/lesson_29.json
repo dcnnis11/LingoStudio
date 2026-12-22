@@ -1,0 +1,1289 @@
+{
+  "id": 29,
+  "module_id": 7,
+  "language_code": "ru",
+  "title_de": "Verbalaspekt Grundlagen: НСВ vs. СВ",
+  "title_ru": "Вид глаго́ла: проце́сс и результа́т",
+  "subtitle_de": "Grundopposition zwischen unvollendetem (НСВ) und vollendetem Aspekt (СВ), Prozess vs. Resultat, Gleichzeitigkeit vs. Kette, Faktizität und Signalwörter",
+  "level": "A2–B1",
+  "estimated_minutes": 40,
+  "xp_reward": 170,
+  "summary_de": "Mit dem Verbalaspekt (вид глаго́ла) betreten Sie das Herzstück der russischen Grammatik. Fast jedes russische Verb existiert in einem Paar: dem unvollendeten Aspekt (несоверше́нный вид, НСВ) und dem vollendeten Aspekt (соверше́нный вид, СВ). Statt wie das Deutsche Zeitstufen (Präteritum vs. Perfekt vs. Plusquamperfekt) zu vervielfachen, blickt das Russische aus zwei Perspektiven auf dieselbe Handlung — von innen als Prozess, Dauer oder Gewohnheit (НСВ) oder von außen als abgeschlossenes Ganzes mit Resultat (СВ). In dieser Lektion verankern Sie alle fünf Kernfunktionen und die zugehörigen Signalwörter.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Die fünf Kernfunktionen: НСВ vs. СВ im Überblick",
+      "body_md": "Der Aspekt beschreibt **nicht**, wann eine Handlung stattfindet, sondern **wie** der Sprecher sie perspektiviert — offen und prozesshaft (**НСВ**, *что де́лать?*) oder geschlossen und grenzenhaft (**СВ**, *что сде́лать?*):\n\n| Perspektive | Unvollendeter Aspekt (**НСВ**) | Vollendeter Aspekt (**СВ**) |\n|---|---|---|\n| **1. Ablauf vs. Ergebnis** | **Prozess / Verlauf** (ohne Aussage über Ende): *Я писа́л письмо́.* (Ich schrieb an einem Brief.) | **Resultat / Abschluss**: *Я написа́л письмо́.* (Ich habe den Brief fertig geschrieben.) |\n| **2. Häufigkeit** | **Wiederholung / Gewohnheit**: *Ка́ждое у́тро я пил ко́фе.* | **Einmalige, konkrete Handlung**: *Сего́дня у́тром я вы́пил ко́фе.* |\n| **3. Dauer vs. Zeitrahmen** | **Dauer** (wie lange? **Akk.**): *Она́ учи́ла слова́ два часа́.* | **Erforderliche Zeit bis zum Resultat** (**за + Akk.**): *Она́ вы́учила слова́ за два часа́.* |\n| **4. Verknüpfung mehrerer Handlungen** | **Gleichzeitigkeit** (*пока́*): *Пока́ он гото́вил, она́ чита́ла.* | **Handlungsfolge / Kette**: *Он встал, оде́лся и вы́шел.* |\n| **5. Konstatierung** | **Allgemeine Faktizität** (ob überhaupt?): *Вы чита́ли э́тот рома́н?* | **Erwartetes / konkretes Einzelresultat**: *Вы уже́ прочита́ли э́тот рома́н?* |\n\nWichtig für das **Präsens**: Ein vollendetes Verb (СВ) hat **kein Präsens**, weil eine im Sprechmoment ablaufende Handlung per Definition noch nicht abgeschlossen ist! Die konjugierte Präsensform eines СВ-Verbs drückt automatisch die **Zukunft** aus (*я напишу́* = ich werde fertig schreiben).",
+      "examples": [
+        {
+          "ru": "Я весь ве́чер чита́л э́ту статью́, но ещё не прочита́л её до конца́.",
+          "de": "Ich las den ganzen Abend an diesem Artikel, habe ihn aber noch nicht zu Ende gelesen.",
+          "note_de": "чита́л (Prozess, Dauer) vs. не прочита́л (noch kein Resultat)",
+          "voice": "male"
+        },
+        {
+          "ru": "Сна́чала она́ закры́ла окно́, пото́м включи́ла ла́мпу и се́ла за стол.",
+          "de": "Zuerst schloss sie das Fenster, dann schaltete sie die Lampe ein und setzte sich an den Tisch.",
+          "note_de": "Handlungsfolge (Kette) → durchgehend СВ!",
+          "voice": "female"
+        },
+        {
+          "ru": "Пока́ ма́ма гото́вила у́жин, де́ти де́лали уро́ки в ко́мнате.",
+          "de": "Während Mama das Abendessen kochte, machten die Kinder im Zimmer Hausaufgaben.",
+          "note_de": "Gleichzeitigkeit (пока́) → durchgehend НСВ!",
+          "voice": "male"
+        },
+        {
+          "ru": "В про́шлом ме́сяце он ка́ждый день ходи́л в бассе́йн.",
+          "de": "Im letzten Monat ging er jeden Tag ins Schwimmbad.",
+          "note_de": "ка́ждый день (Gewohnheit) → immer НСВ!",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Signalwörter (Маркеры вида) — zuverlässige Entscheidungshelfer",
+      "body_md": "Bestimmte Adverbien und Zeitangaben erzwingen im Russischen praktisch automatisch den einen oder den anderen Aspekt:\n\n| Signalwörter für **НСВ** (Prozess / Dauer / Wiederholung) | Signalwörter für **СВ** (Resultat / Plötzlichkeit / Abschluss) |\n|---|---|\n| **долго** (lange), **весь день / весь ве́чер** (den ganzen Tag/Abend) | **наконе́ц** (endlich), **уже́** (schon — beim Resultat) |\n| **два часа́ / три года** (Zeitdauer im Akk. ohne Präp.) | **за два часа́ / за неделю** (innerhalb von … — **за + Akk.**!) |\n| **часто**, **ре́дко**, **обы́чно**, **всегда́**, **иногда́** | **вдруг**, **внеза́пно** (plötzlich), **сра́зу** (sofort) |\n| **ка́ждый день / по понеде́льникам** (wiederholt) | **одна́жды** (eines Tages), **в пе́рвый раз** (konkretes 1. Mal) |\n| **пока́** (während — bei parallelen Abläufen) | **до конца́** (bis zum Ende), **по́лностью** (vollständig) |\n| **постепе́нно** (allmählich), **всё вре́мя** (die ganze Zeit) | **успе́ть + Inf. СВ** (rechtzeitig schaffen), **то́лько что** (gerade eben) |\n\nBeachten Sie außerdem Phasenverben: Nach **начина́ть / нача́ть** (beginnen), **продолжа́ть / продо́лжить** (fortsetzen), **зака́нчивать / зако́нчить** (beenden), **перестава́ть / переста́ть** (aufhören), **привыка́ть / привы́кнуть** (sich gewöhnen) steht **AUSNAHMSLOS ein Infinitiv НСВ!** (*Он на́чал чита́ть*, nie ~~на́чал прочита́ть~~!)",
+      "examples": [
+        {
+          "ru": "Мы до́лго иска́ли ну́жный а́дрес и наконе́ц нашли́ его́.",
+          "de": "Wir suchten lange die richtige Adresse und fanden sie endlich.",
+          "note_de": "до́лго → иска́ли (НСВ); наконе́ц → нашли́ (СВ)",
+          "voice": "male"
+        },
+        {
+          "ru": "Анто́н перевёл э́тот текст за полтора́ часа́.",
+          "de": "Anton hat diesen Text innerhalb von anderthalb Stunden übersetzt.",
+          "note_de": "за + Akk. → zwingend СВ (перевёл)!",
+          "voice": "female"
+        },
+        {
+          "ru": "Студе́нтка на́чала гото́виться к экза́мену за ме́сяц.",
+          "de": "Die Studentin begann sich einen Monat vorher auf die Prüfung vorzubereiten.",
+          "note_de": "Nach нача́ть steht immer НСВ (гото́виться)!",
+          "voice": "male"
+        },
+        {
+          "ru": "Вдруг зазвони́л телефо́н, и она́ сра́зу отве́тила.",
+          "de": "Plötzlich klingelte das Telefon, und sie antwortete sofort.",
+          "note_de": "вдруг + сра́зу → klassische СВ-Kombination",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Allgemeine Faktizität vs. konkretes Einzelresultat (und Zweibedeutung)",
+      "body_md": "Eine besonders typische Feinheit auf Niveau A2–B1 ist die **konstatierende Funktion (общефакти́ческое значе́ние)** des НСВ. Fragt man, ob etwas **überhaupt schon einmal** passiert ist (ohne ein konkretes Ergebnis im Hier und Jetzt zu erwarten), wählt das Russische **НСВ**:\n\n| Frage / Aussage | Aspekt | Gemeinte Bedeutung |\n|---|---|---|\n| **Вы чита́ли «Преступле́ние и наказа́ние»?** | НСВ | Kennen Sie den Roman überhaupt? (allgemeine Erfahrung) |\n| **Вы прочита́ли статью́, кото́рую я вам дал?** | СВ | Sind Sie mit dem konkreten Artikel fertig? (erwartetes Resultat) |\n| **Кто открыва́л окно́?** | НСВ | Wer hatte das Fenster aufgemacht? (Es ist jetzt wieder **zu** — rückgängig gemacht!) |\n| **Кто откры́л окно́?** | СВ | Wer hat das Fenster aufgemacht? (Es ist jetzt noch **offen** — Resultat wirkt fort!) |\n\nBei **взять/брать, откры́ть/открыва́ть, закры́ть/закрыва́ть, включи́ть/включа́ть, прийти́/приходи́ть** kann das НСВ-Präteritum also sogar eine **rückgängig gemachte Handlung** anzeigen (*Он приходи́л, но уже́ ушёл* = Er war da, ist aber schon wieder weg; *Он пришёл* = Er ist angekommen und ist noch hier!).",
+      "examples": [
+        {
+          "ru": "К тебе́ приходи́л курье́р и оста́вил посы́лку на столе́.",
+          "de": "Ein Kurier war bei dir (und ist schon wieder weg) und hat ein Paket auf dem Tisch gelassen.",
+          "note_de": "приходи́л (НСВ: Besuch rückgängig), оста́вил (СВ: Paket liegt noch da!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Кто открыва́л окно́? В ко́мнате ста́ло прохла́дно, хотя́ оно́ закры́то.",
+          "de": "Wer hatte das Fenster aufgemacht? Im Zimmer ist es kühl geworden, obwohl es zu ist.",
+          "note_de": "открыва́л = Ergebnis nicht mehr aktuell",
+          "voice": "male"
+        },
+        {
+          "ru": "Вы смотре́ли э́тот фильм? — Да, смотре́л два го́да наза́д.",
+          "de": "Haben Sie diesen Film gesehen? — Ja, ich habe ihn vor zwei Jahren gesehen.",
+          "note_de": "Allgemeine Erfahrung (ob überhaupt?) → НСВ!",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die goldene Kamera-Regel: Film (НСВ) vs. Foto (СВ)",
+      "body_md": "Stelle dir den Verbalaspekt wie eine Kamera vor: **НСВ** ist ein **laufendes Video** (man sieht Dauer, Wiederholung, Hintergrund, Paralleles). **СВ** ist ein **Schnappschuss** (ein fertiges, punktförmiges Ergebnis, das den nächsten Schritt in der Geschichte auslöst)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Dauer (Akk.) vs. Zeitraum bis zum Resultat (за + Akk.)!",
+      "body_md": "Vergleiche genau: *Я учи́л стихотворе́ние **час*** (НСВ — ich habe eine Stunde lang gelernt, vielleicht nicht fertig) vs. *Я вы́учил стихотворе́ние **за час*** (СВ — ich habe es in einer Stunde **geschafft**!). Nie ~~вы́учил час~~ oder ~~учи́л за час~~ mischen!"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Nach Phasenverben immer НСВ!",
+      "body_md": "Nach **нача́ть** (beginnen), **продолжа́ть** (weitermachen), **зако́нчить** (beenden), **переста́ть** (aufhören), **привы́кнуть** (sich gewöhnen) und **любить** darf im Russischen **niemals** ein vollendetes Verb folgen: *нача́л рабо́тать*, *зако́нчил у́жинать*, *переста́л кури́ть*."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "„Er war da“ (приходи́л) vs. „Er ist da“ (пришёл)",
+      "body_md": "Ein klassischer Test auf Niveau B1: Wenn die Folge einer Handlung **noch anhält** (Tür offen, Gast noch im Haus), wählst du **СВ** (*откры́л, пришёл*). Wenn sie **schon wieder rückgängig** ist (Tür wieder zu, Gast wieder gegangen), wählst du **НСВ** (*открыва́л, приходи́л*)."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Warum der Aspekt im Deutschen manchmal gar keine eigene Form hat",
+    "body_md": "Deutschsprachige Lernende neigen anfangs dazu, **НСВ mit Präteritum** und **СВ mit Perfekt** gleichzusetzen (*чита́л = las*, *прочита́л = hat gelesen*). Diese Eselsbrücke trägt jedoch nur in einem Teil der Fälle! Im gesprochenen Süddeutsch etwa heißt es immer „Ich hab das ganze Wochenende gelesen“ — im Russischen verlangt „das ganze Wochenende“ zwingend **НСВ** (*Я чита́л все выходны́е*). Umgekehrt nutzt die Schriftsprache in Romanen das Präteritum auch für plötzliche Einzelhandlungen („Er öffnete die Tür und trat ein“) — russisch zwingend **СВ** (*Он откры́л дверь и вошёл*). Der deutsche Sprachgebrauch unterscheidet Aspekt eher lexikalisch über Partikeln (**durch**lesen, **fertig** schreiben, **auf**essen), das Russische direkt in der Verbform."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l29_v01",
+      "word": "вид глаго́ла",
+      "plain": "вид глагола",
+      "transliteration": "vid glagola",
+      "german": "Verbalaspekt",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "несоверше́нный вид (НСВ) / соверше́нный вид (СВ)"
+      },
+      "example_ru": "Вид глаго́ла — са́мая ва́жная те́ма э́того мо́дуля.",
+      "example_de": "Der Verbalaspekt ist das wichtigste Thema dieses Moduls.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v02",
+      "word": "проце́сс",
+      "plain": "процесс",
+      "transliteration": "protsess",
+      "german": "Prozess, Vorgang, Ablauf",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "проце́сса",
+        "nominative_pl": "проце́ссы",
+        "animate": false
+      },
+      "example_ru": "Несоверше́нный вид пока́зывает сам проце́сс де́йствия.",
+      "example_de": "Der unvollendete Aspekt zeigt den Vorgang der Handlung selbst.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v03",
+      "word": "результа́т",
+      "plain": "результат",
+      "transliteration": "rezul'tat",
+      "german": "Ergebnis, Resultat",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "результа́та",
+        "nominative_pl": "результа́ты",
+        "animate": false
+      },
+      "example_ru": "СВ подчёркивает дости́гнутый результа́т.",
+      "example_de": "Der vollendete Aspekt betont das erreichte Ergebnis.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v04",
+      "word": "привы́чка",
+      "plain": "привычка",
+      "transliteration": "privychka",
+      "german": "Gewohnheit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "привы́чки",
+        "nominative_pl": "привы́чки",
+        "animate": false
+      },
+      "example_ru": "Чита́ть пе́ред сном — его́ ста́рая привы́чка.",
+      "example_de": "Vor dem Schlafen zu lesen ist seine alte Gewohnheit.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v05",
+      "word": "повторе́ние",
+      "plain": "повторение",
+      "transliteration": "povtoreniye",
+      "german": "Wiederholung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "повторе́ния",
+        "nominative_pl": "повторе́ния",
+        "animate": false
+      },
+      "example_ru": "При повторе́нии де́йствия мы всегда́ выби́раем НСВ.",
+      "example_de": "Bei Wiederholung der Handlung wählen wir immer den НСВ.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v06",
+      "word": "дли́тельность",
+      "plain": "длительность",
+      "transliteration": "dlitel'nost'",
+      "german": "Dauer, Länge (zeitlich)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "дли́тельности",
+        "nominative_pl": "дли́тельности",
+        "animate": false
+      },
+      "example_ru": "Дли́тельность уро́ка составля́ет девяно́сто мину́т.",
+      "example_de": "Die Dauer des Unterrichts beträgt neunzig Minuten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v07",
+      "word": "после́довательность",
+      "plain": "последовательность",
+      "transliteration": "posledovatel'nost'",
+      "german": "Abfolge, Reihenfolge",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "после́довательности",
+        "nominative_pl": "после́довательности",
+        "animate": false
+      },
+      "example_ru": "После́довательность собы́тий передаётся че́рез СВ.",
+      "example_de": "Die Abfolge der Ereignisse wird durch den СВ wiedergegeben.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v08",
+      "word": "де́йствие",
+      "plain": "действие",
+      "transliteration": "deystviye",
+      "german": "Handlung, Tätigkeit, Wirkung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "де́йствия",
+        "nominative_pl": "де́йствия",
+        "animate": false
+      },
+      "example_ru": "Э́то де́йствие произошло́ совершенно́ неожи́данно.",
+      "example_de": "Diese Handlung geschah völlig unerwartet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v09",
+      "word": "вы́учить",
+      "plain": "выучить",
+      "transliteration": "vyuchit'",
+      "german": "auswendig lernen, fertig erlernen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "учи́ть",
+        "conjugation": "II",
+        "form_1sg": "вы́учу",
+        "form_3pl": "вы́учат",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Я вы́учил все но́вые слова́ за со́рок мину́т.",
+      "example_de": "Ich habe alle neuen Wörter in vierzig Minuten gelernt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v10",
+      "word": "прочита́ть",
+      "plain": "прочитать",
+      "transliteration": "prochitat'",
+      "german": "durchlesen, zu Ende lesen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "чита́ть",
+        "conjugation": "I",
+        "form_1sg": "прочита́ю",
+        "form_3pl": "прочита́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Ты уже́ прочита́ла э́ту главу́?",
+      "example_de": "Hast du dieses Kapitel schon durchgelesen?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v11",
+      "word": "написа́ть",
+      "plain": "написать",
+      "transliteration": "napisat'",
+      "german": "aufschreiben, fertig schreiben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "писа́ть",
+        "conjugation": "I",
+        "form_1sg": "напишу́",
+        "form_3pl": "напи́шут",
+        "case_government": "что? (Akk.); кому́? (Dat.)"
+      },
+      "example_ru": "Он написа́л дру́гу дли́нное письмо́ о пое́здке.",
+      "example_de": "Er schrieb dem Freund einen langen Brief über die Reise.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v12",
+      "word": "сде́лать",
+      "plain": "сделать",
+      "transliteration": "sdelat'",
+      "german": "machen, erledigen (Resultat)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "де́лать",
+        "conjugation": "I",
+        "form_1sg": "сде́лаю",
+        "form_3pl": "сде́лают",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Мы наконе́ц сде́лали все упражне́ния из уро́ка.",
+      "example_de": "Wir haben endlich alle Übungen der Lektion erledigt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v13",
+      "word": "вы́пить",
+      "plain": "выпить",
+      "transliteration": "vypit'",
+      "german": "austrinken",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "пить",
+        "conjugation": "I",
+        "form_1sg": "вы́пью",
+        "form_3pl": "вы́пьют",
+        "case_government": "что?/чего́? (Akk./Gen.)"
+      },
+      "example_ru": "У́тром я бы́стро вы́пил ча́шку эспре́ссо и вы́шел.",
+      "example_de": "Morgens trank ich schnell eine Tasse Espresso aus und ging hinaus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v14",
+      "word": "съесть",
+      "plain": "съесть",
+      "transliteration": "s'yest'",
+      "german": "aufessen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "есть",
+        "conjugation": "irreg",
+        "form_1sg": "съем",
+        "form_3pl": "съедя́т",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Ребёнок съел весь суп и попроси́л доба́вки.",
+      "example_de": "Das Kind aß die ganze Suppe auf und bat um Nachschlag.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v15",
+      "word": "успе́ть",
+      "plain": "успеть",
+      "transliteration": "uspet'",
+      "german": "es rechtzeitig schaffen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "успева́ть",
+        "conjugation": "I",
+        "form_1sg": "успе́ю",
+        "form_3pl": "успе́ют",
+        "case_government": "+ Infinitiv (pf.) / на + Akk."
+      },
+      "example_ru": "Мы успе́ли на после́днюю электри́чку.",
+      "example_de": "Wir haben die letzte S-Bahn noch rechtzeitig erreicht.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v16",
+      "word": "продолжа́ть",
+      "plain": "продолжать",
+      "transliteration": "prodolzhat'",
+      "german": "fortsetzen, weitermachen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "продо́лжить",
+        "conjugation": "I",
+        "form_1sg": "продолжа́ю",
+        "form_3pl": "продолжа́ют",
+        "case_government": "что? (Akk.) / + Infinitiv (impf.)"
+      },
+      "example_ru": "Он продолжа́ет гото́виться к докла́ду, хотя́ уже́ по́здно.",
+      "example_de": "Er bereitet sich weiter auf den Vortrag vor, obwohl es schon spät ist.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v17",
+      "word": "переста́ть",
+      "plain": "перестать",
+      "transliteration": "perestat'",
+      "german": "aufhören (mit etwas)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "перестава́ть",
+        "conjugation": "I",
+        "form_1sg": "переста́ну",
+        "form_3pl": "переста́нут",
+        "case_government": "+ Infinitiv (impf.)"
+      },
+      "example_ru": "К ве́черу ве́тер переста́л дуть, и ста́ло ти́хо.",
+      "example_de": "Gegen Abend hörte der Wind auf zu wehen, und es wurde still.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v18",
+      "word": "зако́нчить",
+      "plain": "закончить",
+      "transliteration": "zakonchit'",
+      "german": "beenden, fertigstellen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "зака́нчивать",
+        "conjugation": "II",
+        "form_1sg": "зако́нчу",
+        "form_3pl": "зако́нчат",
+        "case_government": "что? (Akk.) / + Infinitiv (impf.)"
+      },
+      "example_ru": "Архите́ктор зако́нчил прое́кт ра́ньше сро́ка.",
+      "example_de": "Der Architekt stellte das Projekt vor der Frist fertig.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v19",
+      "word": "найти́",
+      "plain": "найти",
+      "transliteration": "nayti",
+      "german": "finden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "находи́ть",
+        "conjugation": "I",
+        "form_1sg": "найду́",
+        "form_3pl": "найду́т",
+        "case_government": "кого́?/что? (Akk.)"
+      },
+      "example_ru": "Наконе́ц я нашёл свои́ ключи́ под журна́лом.",
+      "example_de": "Endlich habe ich meine Schlüssel unter der Zeitschrift gefunden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v20",
+      "word": "посмотре́ть",
+      "plain": "посмотреть",
+      "transliteration": "posmotret'",
+      "german": "anschauen, einen Blick werfen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "смотре́ть",
+        "conjugation": "II",
+        "form_1sg": "посмотрю́",
+        "form_3pl": "посмо́трят",
+        "case_government": "что? (Akk.) / на кого́? (Akk.)"
+      },
+      "example_ru": "Вчера́ ве́чером мы посмотре́ли интере́сный документа́льный фильм.",
+      "example_de": "Gestern Abend haben wir einen interessanten Dokumentarfilm angeschaut.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v21",
+      "word": "пригото́вить",
+      "plain": "приготовить",
+      "transliteration": "prigotovit'",
+      "german": "zubereiten, fertig kochen/vorbereiten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "гото́вить",
+        "conjugation": "II",
+        "form_1sg": "пригото́влю",
+        "form_3pl": "пригото́вят",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Оте́ц пригото́вил борщ за оди́н час.",
+      "example_de": "Der Vater bereitete den Borschtsch in einer Stunde zu.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v22",
+      "word": "купи́ть",
+      "plain": "купить",
+      "transliteration": "kupit'",
+      "german": "kaufen (einmalig, Resultat)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "покупа́ть",
+        "conjugation": "II",
+        "form_1sg": "куплю́",
+        "form_3pl": "ку́пят",
+        "case_government": "что? (Akk.); кому́? (Dat.)"
+      },
+      "example_ru": "По доро́ге домо́й я купи́л све́жий хлеб и я́блоки.",
+      "example_de": "Auf dem Heimweg kaufte ich frisches Brot und Äpfel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v23",
+      "word": "позвони́ть",
+      "plain": "позвонить",
+      "transliteration": "pozvonit'",
+      "german": "anrufen (einmalig)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "звони́ть",
+        "conjugation": "II",
+        "form_1sg": "позвоню́",
+        "form_3pl": "позвоня́т",
+        "case_government": "кому́? (Dat.)"
+      },
+      "example_ru": "Вдруг мне позвони́ла ста́рая подру́га из Ри́ги.",
+      "example_de": "Plötzlich rief mich eine alte Freundin aus Riga an.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v24",
+      "word": "встре́тить",
+      "plain": "встретить",
+      "transliteration": "vstretit'",
+      "german": "treffen, abholen (einmalig)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "встреча́ть",
+        "conjugation": "II",
+        "form_1sg": "встре́чу",
+        "form_3pl": "встре́тят",
+        "case_government": "кого́? (Akk.)"
+      },
+      "example_ru": "На вокза́ле я встре́тил колле́гу из Каза́ни.",
+      "example_de": "Am Bahnhof traf ich einen Kollegen aus Kasan.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v25",
+      "word": "зазвони́ть",
+      "plain": "зазвонить",
+      "transliteration": "zazvonit'",
+      "german": "anfangen zu klingeln/läuten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "звони́ть",
+        "conjugation": "II",
+        "form_1sg": "зазвоню́",
+        "form_3pl": "зазвоня́т",
+        "case_government": "-"
+      },
+      "example_ru": "В са́мый ва́жный моме́нт зазвони́л буди́льник.",
+      "example_de": "Im wichtigsten Moment fing der Wecker an zu klingeln.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v26",
+      "word": "случи́ться",
+      "plain": "случиться",
+      "transliteration": "sluchit'sya",
+      "german": "geschehen, passieren",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "случа́ться",
+        "conjugation": "II",
+        "form_1sg": "случу́сь",
+        "form_3pl": "случа́тся",
+        "case_government": "с кем? (Instr.)"
+      },
+      "example_ru": "Расскажи́ мне, что случи́лось на совеща́нии!",
+      "example_de": "Erzähl mir, was bei der Besprechung passiert ist!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v27",
+      "word": "перевести́",
+      "plain": "перевести",
+      "transliteration": "perevesti",
+      "german": "übersetzen; überweisen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "переводи́ть",
+        "conjugation": "I",
+        "form_1sg": "переведу́",
+        "form_3pl": "переведу́т",
+        "case_government": "что? (Akk.) с + Gen. на + Akk."
+      },
+      "example_ru": "Она́ перевела́ пи́сьмо с неме́цкого на ру́сский.",
+      "example_de": "Sie übersetzte den Brief aus dem Deutschen ins Russische.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v28",
+      "word": "иска́ть",
+      "plain": "искать",
+      "transliteration": "iskat'",
+      "german": "suchen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поиска́ть / найти́",
+        "conjugation": "I",
+        "form_1sg": "ищу́",
+        "form_3pl": "и́щут",
+        "case_government": "кого́?/что? (Akk.)"
+      },
+      "example_ru": "Я два часа́ иска́л ну́жный докуме́нт в архи́ве.",
+      "example_de": "Ich suchte zwei Stunden lang das nötige Dokument im Archiv.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v29",
+      "word": "до́лго",
+      "plain": "долго",
+      "transliteration": "dolgo",
+      "german": "lange (zeitlich)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "typisches Signalwort für НСВ"
+      },
+      "example_ru": "Мы до́лго спо́рили об э́той сце́не из фи́льма.",
+      "example_de": "Wir stritten lange über diese Filmszene.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v30",
+      "word": "наконе́ц",
+      "plain": "наконец",
+      "transliteration": "nakonets",
+      "german": "endlich, schließlich",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "typisches Signalwort für СВ"
+      },
+      "example_ru": "Наконе́ц вы́шло со́лнце, и дождь прекрати́лся.",
+      "example_de": "Endlich kam die Sonne heraus, und der Regen hörte auf.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v31",
+      "word": "вдруг",
+      "plain": "вдруг",
+      "transliteration": "vdrug",
+      "german": "plötzlich, auf einmal",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "typisches Signalwort für СВ"
+      },
+      "example_ru": "Вдруг пога́с свет во всём кварта́ле.",
+      "example_de": "Plötzlich ging im ganzen Viertel das Licht aus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v32",
+      "word": "внеза́пно",
+      "plain": "внезапно",
+      "transliteration": "vnezapno",
+      "german": "plötzlich, unerwartet, schlagartig",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "gehobener als вдруг; Signalwort für СВ"
+      },
+      "example_ru": "Пое́здка внеза́пно отмени́лась из-за шторма.",
+      "example_de": "Die Fahrt wurde wegen des Sturms unerwartet abgesagt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v33",
+      "word": "сра́зу",
+      "plain": "сразу",
+      "transliteration": "srazu",
+      "german": "sofort, gleich",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "typisches Signalwort für СВ"
+      },
+      "example_ru": "Я сра́зу по́нял, в чём была́ оши́бка.",
+      "example_de": "Ich verstand sofort, worin der Fehler lag.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v34",
+      "word": "постепе́нно",
+      "plain": "постепенно",
+      "transliteration": "postepenno",
+      "german": "allmählich, nach und nach",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "oft mit НСВ (Entwicklung)"
+      },
+      "example_ru": "Он постепе́нно привыка́л к но́вому гра́фику рабо́ты.",
+      "example_de": "Er gewöhnte sich allmählich an den neuen Arbeitsplan.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v35",
+      "word": "ре́дко",
+      "plain": "редко",
+      "transliteration": "redko",
+      "german": "selten",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "typisches Signalwort für НСВ (Häufigkeit)"
+      },
+      "example_ru": "В де́тстве мы ре́дко е́здили к мо́рю.",
+      "example_de": "In der Kindheit fuhren wir selten ans Meer.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v36",
+      "word": "по́лностью",
+      "plain": "полностью",
+      "transliteration": "polnost'yu",
+      "german": "vollständig, völlig",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "verstärkt den resultativen СВ"
+      },
+      "example_ru": "Она́ по́лностью переписа́ла втору́ю часть докла́да.",
+      "example_de": "Sie schrieb den zweiten Teil des Vortrags vollständig um.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v37",
+      "word": "то́лько что",
+      "plain": "только что",
+      "transliteration": "tol'ko chto",
+      "german": "gerade eben, soeben",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Signalwort für СВ im Präteritum"
+      },
+      "example_ru": "И́горь то́лько что верну́лся из командиро́вки.",
+      "example_de": "Igor ist gerade eben von seiner Dienstreise zurückgekehrt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v38",
+      "word": "до конца́",
+      "plain": "до конца",
+      "transliteration": "do kontsa",
+      "german": "bis zum Ende",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "unterstreicht Vollendung (СВ)"
+      },
+      "example_ru": "Он дослу́шал ле́кцию до конца́.",
+      "example_de": "Er hörte sich die Vorlesung bis zum Ende an.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v39",
+      "word": "всё вре́мя",
+      "plain": "всё время",
+      "transliteration": "vsyo vremya",
+      "german": "die ganze Zeit, ständig",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Signalwort für НСВ (ё ohne Akzent)"
+      },
+      "example_ru": "На совеща́нии колле́га всё вре́мя смотре́л на часы́.",
+      "example_de": "Bei der Besprechung schaute der Kollege die ganze Zeit auf die Uhr.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v40",
+      "word": "пока́",
+      "plain": "пока",
+      "transliteration": "poka",
+      "german": "während; solange; vorläufig",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "пока́ + НСВ für Gleichzeitigkeit; пока́ не + СВ = bis"
+      },
+      "example_ru": "Пока́ я переводи́л статью́, сосе́д гото́вил чай.",
+      "example_de": "Während ich den Artikel übersetzte, bereitete der Nachbar Tee zu.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v41",
+      "word": "ежедне́вно",
+      "plain": "ежедневно",
+      "transliteration": "yezhednevno",
+      "german": "täglich",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "typischer НСВ-Signalmarker (regelmäßige Wiederholung)"
+      },
+      "example_ru": "Она́ ежедне́вно повторя́ет но́вые слова́ по два́дцать мину́т.",
+      "example_de": "Sie wiederholt täglich zwanzig Minuten lang neue Wörter.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v42",
+      "word": "постоя́нно",
+      "plain": "постоянно",
+      "transliteration": "postoyanno",
+      "german": "ständig, dauernd",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "typischer НСВ-Signalmarker (Dauer / Wiederholung)"
+      },
+      "example_ru": "Он постоя́нно забыва́ет ключи́ на столе́ в прихо́жей.",
+      "example_de": "Er vergisst ständig die Schlüssel auf dem Tisch im Flur.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v43",
+      "word": "зачасту́ю",
+      "plain": "зачастую",
+      "transliteration": "zachastuyu",
+      "german": "häufig, oftmals",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "gehoben/B1; typisch mit НСВ"
+      },
+      "example_ru": "Новички́ зачасту́ю пу́тают несоверше́нный и соверше́нный вид.",
+      "example_de": "Anfänger verwechseln häufig den unvollendeten und den vollendeten Aspekt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v44",
+      "word": "неме́дленно",
+      "plain": "немедленно",
+      "transliteration": "nemedlenno",
+      "german": "sofort, unverzüglich",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "typischer СВ-Signalmarker (unmittelbare Ausführung)"
+      },
+      "example_ru": "Врач сказа́л, что ну́жно неме́дленно приня́ть э́то лека́рство.",
+      "example_de": "Der Arzt sagte, dass man dieses Medikament sofort einnehmen muss.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v45",
+      "word": "мгнове́нно",
+      "plain": "мгновенно",
+      "transliteration": "mgnovenno",
+      "german": "augenblicklich, im Nu",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "СВ-Signalmarker (plötzlicher, abgeschlossener Moment)"
+      },
+      "example_ru": "Но́вость мгнове́нно разлете́лась по всему́ о́фису.",
+      "example_de": "Die Nachricht verbreitete sich im Nu im ganzen Büro.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v46",
+      "word": "помы́ть",
+      "plain": "помыть",
+      "transliteration": "pomyt'",
+      "german": "waschen, abwaschen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "мыть",
+        "conjugation": "I",
+        "form_1sg": "помо́ю",
+        "form_3pl": "помо́ют",
+        "case_government": "что? / кого́? (Akk.)"
+      },
+      "example_ru": "По́сле у́жина мы вме́сте помо́ем всю посу́ду.",
+      "example_de": "Nach dem Abendessen spülen wir gemeinsam das ganze Geschirr ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l29_v47",
+      "word": "постира́ть",
+      "plain": "постирать",
+      "transliteration": "postirat'",
+      "german": "(Wäsche) waschen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "стира́ть",
+        "conjugation": "I",
+        "form_1sg": "постира́ю",
+        "form_3pl": "постира́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Мне ну́жно постира́ть руба́шку пе́ред за́втрашним собесе́дованием.",
+      "example_de": "Ich muss mein Hemd vor dem morgigen Vorstellungsgespräch waschen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l29_v48",
+      "word": "испра́вить",
+      "plain": "исправить",
+      "transliteration": "ispravit'",
+      "german": "korrigieren, beheben (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "исправля́ть",
+        "conjugation": "II",
+        "form_1sg": "испра́влю",
+        "form_3pl": "испра́вят",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Преподава́тель бы́стро испра́вил все оши́бки в мое́й рабо́те.",
+      "example_de": "Die Lehrkraft hat alle Fehler in meiner Arbeit schnell korrigiert.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l29_d01",
+      "title_de": "Was hast du gestern Abend gemacht?",
+      "title_ru": "Что ты де́лала вчера́ ве́чером?",
+      "context_de": "Pawel fragt Nastja nach ihrer Vorbereitung auf die heutige Prüfung.",
+      "lines": [
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "Приве́т, На́стя! Ты вчера́ гото́вилась к экза́мену?",
+          "de": "Hallo, Nastja! Hast du dich gestern auf die Prüfung vorbereitet?",
+          "note_de": "гото́вилась (НСВ: allgemeine Aktivität)"
+        },
+        {
+          "speaker": "На́стя",
+          "voice": "female",
+          "ru": "Ой, не спра́шивай! Я весь ве́чер чита́ла конспе́кт и учи́ла те́рмины.",
+          "de": "Oh, frag nicht! Ich habe den ganzen Abend die Mitschrift gelesen und Fachbegriffe gelernt.",
+          "note_de": "весь ве́чер → durchgehend НСВ!"
+        },
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "И вы́учила всё?",
+          "de": "Und hast du alles auswendig gelernt?",
+          "note_de": "вы́учила (СВ: Frage nach dem Resultat!)"
+        },
+        {
+          "speaker": "На́стя",
+          "voice": "female",
+          "ru": "Почти́! Второ́й биле́т я вы́учила за час, а тре́тий чита́ла до полу́ночи, но так и не прочита́ла до конца́.",
+          "de": "Fast! Die zweite Prüfungsfrage habe ich in einer Stunde gelernt, und an der dritten habe ich bis Mitternacht gelesen, sie aber nicht zu Ende gelesen.",
+          "note_de": "за час → вы́учила (СВ); не прочита́ла до конца́ (kein Resultat)"
+        },
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "А ко мне вчера́ приходи́л Ми́ша. Пока́ мы пи́ли чай, он мне всё объясни́л!",
+          "de": "Und bei mir war gestern Mischa. Während wir Tee tranken, hat er mir alles erklärt!",
+          "note_de": "приходи́л (war da und ging wieder); пока́ пи́ли (Prozess) → объясни́л (Resultat!)"
+        },
+        {
+          "speaker": "На́стя",
+          "voice": "female",
+          "ru": "Пря́мо всё? Вот повезло́! Ты мо́жешь мне то́же объясни́ть?",
+          "de": "Wirklich alles? Du hast Glück! Kannst du es mir auch erklären?",
+          "note_de": "объясни́ть (СВ: einmaliges Resultat)"
+        },
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "Коне́чно! Я то́лько что сде́лал схе́му. Сади́сь, за два́дцать мину́т разберёмся.",
+          "de": "Klar! Ich habe gerade eben ein Schema gemacht. Setz dich, in zwanzig Minuten kriegen wir das hin.",
+          "note_de": "то́лько что → сде́лал (СВ); за 20 мину́т → разберёмся (СВ Futur!)"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l29_r01",
+    "title_de": "Ein Abend im Lesesaal",
+    "title_ru": "Ве́чер в чита́льном за́ле",
+    "text_ru": "Вчера́ я три часа́ сиде́л в библиоте́ке и писа́л курсову́ю рабо́ту. Вокру́г бы́ло ти́хо: одни́ студе́нты гото́вились к семина́рам, други́е переводи́ли ста́тьи. Пока́ я иска́л цита́ту в ста́ром журна́ле, вдруг зазвони́л мой телефо́н. Я сра́зу вы́ключил звук, извини́лся и продо́лжил рабо́тать. К девяти́ часа́м ве́чера я наконе́ц написа́л введе́ние и прове́рил спи́сок литерату́ры. Я закры́л ноутбу́к, собра́л кни́ги и вы́шел на у́лицу. На у́лице шёл снег, а у вхо́да меня́ ждал друг, кото́рый то́лько что прие́хал из Петербу́рга. Мы обра́довались встре́че и сра́зу пошли́ у́жинать в тёплое кафе́ неподалёку.",
+    "translation_de": "Gestern saß ich drei Stunden in der Bibliothek und schrieb an meiner Seminararbeit. Ringsum war es still: Einige Studenten bereiteten sich auf Seminare vor, andere übersetzten Artikel. Während ich ein Zitat in einer alten Zeitschrift suchte, klingelte plötzlich mein Telefon. Ich stellte sofort den Ton ab, entschuldigte mich und arbeitete weiter. Gegen neun Uhr abends schrieb ich endlich die Einleitung fertig und überprüfte das Literaturverzeichnis. Ich klappte den Laptop zu, packte die Bücher zusammen und ging auf die Straße hinaus. Draußen schneite es, und am Eingang wartete ein Freund auf mich, der gerade eben aus Petersburg angekommen war. Wir freuten uns über das Wiedersehen und gingen sofort in ein warmes Café in der Nähe essen.",
+    "notes_de": "Beachten Sie das perfekte Wechselspiel von Hintergrund und Ereignis: сиде́л, писа́л, гото́вились, переводи́ли, иска́л, шёл, ждал (НСВ = Szenerie und Gleichzeitigkeit) gegenüber зазвони́л, вы́ключил, извини́лся, продо́лжил, написа́л, прове́рил, закры́л, собра́л, вы́шел, прие́хал, обра́довались, пошли́ (СВ = Handlungskette und Ergebnisse)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l29_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle den richtigen Aspekt passend zum Signalwort „за два часа́“.",
+      "sentence_ru": "Мари́на ___ всю статью́ за два часа́.",
+      "sentence_de": "Marina hat den ganzen Artikel in zwei Stunden übersetzt.",
+      "options": [
+        "переводи́ла",
+        "перевела́",
+        "перево́дит",
+        "бу́дет переводи́ть"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Die Zeitangabe за + Akkusativ (за два часа́ = innerhalb von zwei Stunden) markiert einen erreichten Abschluss und verlangt zwingend den vollendeten Aspekt (СВ): перевела́."
+    },
+    {
+      "id": "ru_l29_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Verbform nach dem Phasenverb нача́ть (beginnen).",
+      "sentence_ru": "По́сле у́жина он на́чал ___ но́вый рома́н.",
+      "sentence_de": "Nach dem Abendessen begann er, einen neuen Roman zu lesen.",
+      "options": [
+        "вы́читать",
+        "прочита́ть",
+        "чита́ть",
+        "почита́ть"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "Nach Phasenverben wie нача́ть, продолжа́ть, зако́нчить und переста́ть steht ausnahmslos ein Infinitiv im unvollendeten Aspekt (НСВ): чита́ть."
+    },
+    {
+      "id": "ru_l29_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle den richtigen Aspekt bei Gleichzeitigkeit (пока́ = während).",
+      "sentence_ru": "Пока́ де́ти ___ в саду́, ба́бушка гото́вила пиро́г.",
+      "sentence_de": "Während die Kinder im Garten spielten, bereitete die Großmutter einen Kuchen vor.",
+      "options": [
+        "вы́играли",
+        "поигра́ли",
+        "сыгра́ли",
+        "игра́ли"
+      ],
+      "correct_index": 3,
+      "voice": "female",
+      "explanation_de": "пока́ verbindet zwei gleichzeitig ablaufende Prozesse im Präteritum → beide Verben stehen im НСВ: игра́ли und гото́вила."
+    },
+    {
+      "id": "ru_l29_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle den passenden Aspekt bei der Kombination весь ве́чер + ещё не.",
+      "sentence_ru": "Я весь ве́чер ___ пи́сьма, но наконе́ц ___ гла́вное.",
+      "sentence_de": "Ich schrieb den ganzen Abend Briefe, habe aber endlich den wichtigsten fertig geschrieben.",
+      "options": [
+        "писа́л … написа́л",
+        "писа́л … писа́л",
+        "написа́л … написа́л",
+        "написа́л … писа́л"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "весь ве́чер betont den Prozess/die Dauer (писа́л, НСВ), während наконе́ц das erreichte Einzelresultat markiert (написа́л, СВ)."
+    },
+    {
+      "id": "ru_l29_e05",
+      "type": "grammar_cloze",
+      "prompt_de": "Entscheide zwischen НСВ und СВ: Das Fenster ist jetzt wieder ZU!",
+      "sentence_ru": "Кто ___ окно́? Ста́ло прохла́дно, хотя́ оно́ сейча́с закры́то.",
+      "sentence_de": "Wer hatte das Fenster aufgemacht? Es ist kühl geworden, obwohl es jetzt zu ist.",
+      "options": [
+        "откры́л",
+        "открыва́л",
+        "закры́л",
+        "откро́ет"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Da das Ergebnis des Öffnens nicht mehr fortbesteht (das Fenster ist wieder zu), nutzt das Russische das НСВ-Präteritum (открыва́л)."
+    },
+    {
+      "id": "ru_l29_e06",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und entscheide, welche Übersetzung den Verbalaspekt präzise trifft.",
+      "audio_text_ru": "Вчера́ я учи́л стихотворе́ние два часа́.",
+      "voice": "male",
+      "options": [
+        "Gestern habe ich das Gedicht zum ersten Mal gehört.",
+        "Gestern habe ich das Gedicht in zwei Stunden komplett auswendig gelernt.",
+        "Gestern habe ich zwei Stunden lang an dem Gedicht gelernt.",
+        "Gestern begann ich plötzlich, das Gedicht aufzusagen."
+      ],
+      "correct_index": 2,
+      "explanation_de": "учи́л (НСВ) + два часа́ (ohne Präposition за) drückt ausschließlich die Dauer der Tätigkeit aus — ob er fertig wurde, bleibt offen."
+    },
+    {
+      "id": "ru_l29_e07",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre den Satz und wähle die logische Fortsetzung.",
+      "audio_text_ru": "Он до́лго иска́л ключи́ в кварти́ре...",
+      "voice": "female",
+      "options": [
+        "...и за́втра иска́ть их в па́рке.",
+        "...и наконе́ц находи́л их ка́ждый день.",
+        "...и весь ве́чер нахо́дит их на столе́.",
+        "...и наконе́ц нашёл их на ку́хне."
+      ],
+      "correct_index": 3,
+      "explanation_de": "Auf das Prozessverb до́лго иска́л (НСВ) folgt logisch das resultative наконе́ц нашёл (СВ)."
+    },
+    {
+      "id": "ru_l29_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Plötzlich klingelte mein Telefon.“",
+      "target_tokens": [
+        "Вдруг",
+        "зазвони́л",
+        "мой",
+        "телефо́н."
+      ],
+      "distractors": [
+        "звони́л",
+        "моя́",
+        "постепе́нно"
+      ],
+      "translation_ru": "Вдруг зазвони́л мой телефо́н.",
+      "voice": "male",
+      "explanation_de": "вдруг (plötzlich) verlangt den vollendeten Aspekt (СВ): зазвони́л (fing an zu klingeln). телефо́н ist maskulin → мой."
+    },
+    {
+      "id": "ru_l29_e09",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Wir haben den Text in einer Stunde übersetzt.“",
+      "target_tokens": [
+        "Мы",
+        "перевели́",
+        "текст",
+        "за",
+        "час."
+      ],
+      "distractors": [
+        "переводи́ли",
+        "те́кста",
+        "весь"
+      ],
+      "translation_ru": "Мы перевели́ текст за час.",
+      "voice": "female",
+      "explanation_de": "за час (innerhalb einer Stunde) erzwingt den СВ перевели́ (von перевести́)."
+    },
+    {
+      "id": "ru_l29_e10",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Signalwörter dem typischen Verbalaspekt und ihrer Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "вдруг",
+          "right": "plötzlich (СВ)"
+        },
+        {
+          "left": "до́лго",
+          "right": "lange (НСВ)"
+        },
+        {
+          "left": "наконе́ц",
+          "right": "endlich (СВ)"
+        },
+        {
+          "left": "постепе́нно",
+          "right": "allmählich (НСВ)"
+        },
+        {
+          "left": "то́лько что",
+          "right": "gerade eben (СВ)"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Signalwörter für Plötzlichkeit/Abschluss (вдруг, наконе́ц, то́лько что) steuern den СВ; Dauer/Allmählichkeit (до́лго, постепе́нно) den НСВ."
+    },
+    {
+      "id": "ru_l29_e11",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre die vier Infinitive und ordne sie den richtigen russischen Schreibweisen zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "перевести́",
+          "audio_ru": "перевести́"
+        },
+        {
+          "left": "Audio 2",
+          "right": "переводи́ть",
+          "audio_ru": "переводи́ть"
+        },
+        {
+          "left": "Audio 3",
+          "right": "вы́учить",
+          "audio_ru": "вы́учить"
+        },
+        {
+          "left": "Audio 4",
+          "right": "учи́ть",
+          "audio_ru": "учи́ть"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Achte auf die Betonung: Das Präfix вы́- zieht beim vollendeten Aspekt (вы́учить) immer den Ton auf sich!"
+    },
+    {
+      "id": "ru_l29_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Höre genau hin: Welche Bedeutung wird ausgesprochen — „überhaupt suchen“ oder „finden“?",
+      "audio_text_ru": "нашёл",
+      "voice": "male",
+      "phonetic_focus_de": "Kontrast im Präteritum: НСВ Prozess (иска́л) vs. СВ Resultat (нашёл)",
+      "options": [
+        {
+          "ru": "иска́л",
+          "plain": "искал",
+          "german": "suchte (Prozess)"
+        },
+        {
+          "ru": "нашёл",
+          "plain": "нашёл",
+          "german": "fand (Resultat)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "нашёл (von найти́, СВ) beschreibt den erfolgreichen Fund — das Ergebnis der Suche."
+    },
+    {
+      "id": "ru_l29_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Höre genau hin: Ist das Verb im НСВ oder СВ gesprochen?",
+      "audio_text_ru": "чита́ла",
+      "voice": "female",
+      "phonetic_focus_de": "Aspektpaar ohne/mit Präfix: чита́ла (НСВ) vs. прочита́ла (СВ)",
+      "options": [
+        {
+          "ru": "чита́ла",
+          "plain": "читала",
+          "german": "las (Prozess, НСВ)"
+        },
+        {
+          "ru": "прочита́ла",
+          "plain": "прочитала",
+          "german": "las durch (Resultat, СВ)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Ohne das Präfix про- handelt es sich um den unvollendeten Aspekt чита́ла (sie las / war beim Lesen)."
+    },
+    {
+      "id": "ru_l29_e14",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die kurze Notiz und beantworte die Frage.",
+      "passage_ru": "У́тром к А́нне приходи́л ма́стер, что́бы почини́ть ла́мпу. Он рабо́тал полчаса́, но не смог её почини́ть, пото́м закры́л шка́фчик и ушёл. Сейча́с ла́мпа всё ещё не рабо́тает.",
+      "question_de": "Warum steht am Anfang „приходи́л“ (НСВ) und nicht „пришёл“ (СВ)?",
+      "options": [
+        "Weil der Handwerker schon wieder gegangen ist und nicht mehr in der Wohnung ist.",
+        "Weil „прийти́“ im Präteritum überhaupt keine СВ-Form hat.",
+        "Weil die Handlung erst in der Zukunft stattfindet.",
+        "Weil der Handwerker jeden Morgen zur gleichen Zeit kommt."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Die Ankunft wurde durch den Weggang («ушёл») wieder rückgängig gemacht; für einen abgeschlossenen Besuch, bei dem die Person nicht mehr da ist, steht НСВ (приходи́л)."
+    },
+    {
+      "id": "ru_l29_e15",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das passende Verb für eine Kette aufeinanderfolgender Handlungen.",
+      "sentence_ru": "Олег встал, бы́стро ___ ко́фе и вы́бежал из до́ма.",
+      "sentence_de": "Oleg stand auf, trank schnell den Kaffee aus und rannte aus dem Haus.",
+      "options": [
+        "пил",
+        "вы́пил",
+        "бу́дет пить",
+        "пьёт"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "встал → вы́пил → вы́бежал bildet eine geschlossene Handlungskette. Jedes Glied dieser Kette steht im vollendeten Aspekt (СВ)."
+    }
+  ]
+}

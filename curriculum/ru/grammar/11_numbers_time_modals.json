@@ -1,0 +1,268 @@
+{
+  "id": 11,
+  "slug": "numbers-time-modals",
+  "filename": "11_Zahlen_Zeit_und_Modalverben",
+  "title_de": "Zahlen, Zeitangaben, Modalverben, Partikeln & Konjunktionen",
+  "level_range": "A1–B1",
+  "summary_de": "Dieses abschließende Referenzkapitel bündelt alle alltags- und prüfungsrelevanten Strukturthemen: Kardinalzahlen (0–1000+ samt Deklination), Ordinalzahlen, offizielle und umgangssprachliche Uhrzeiten, Wochentage/Daten/Jahreszahlen, Modalverben und unpersönliche Prädikative (мочь, уме́ть, хоте́ть, мо́жно, нельзя́, на́до, ну́жно, до́лжен) sowie die wichtigsten Partikeln und Konjunktionen.",
+  "sections": [
+    {
+      "heading_de": "1. Kardinalzahlen (0–1000+) und ihre Deklination",
+      "body_md": "Russische Kardinalzahlen (коли́чественные числи́тельные) bestimmen den **Kasus und Numerus** des nachfolgenden Substantivs – eine Regel, die im Nominativ und unbelebten Akkusativ gilt (in den übrigen Kasus stehen Zahlwort und Substantiv einfach im selben Kasus Plural!):\n\n- **1 (sowie 21, 31, 41 usw.):** **оди́н / одна́ / одно́** + **Nominativ Singular** (*два́дцать оди́н год*, *три́дцать одна́ мину́та*).\n- **2, 3, 4 (und 22–24, 32–34 usw.):** **два (m./n.) / две (f.), три, четы́ре** + **Genitiv Singular** (*два стола́*, *две кни́ги*, *четы́ре го́да*).\n- **5–20, 30, 40, 50 bis 100 (und alle Endziffern 25–30, 0):** + **Genitiv Plural** (*пять столо́в*, *де́сять книг*, *два́дцать пять лет*, *сто рубле́й*).\n\nBesonders elegant ist die Deklination von **со́рок (40), девяно́сто (90), сто (100)**: Sie kennen in *allen* obliquen Kasus nur eine einzige Endung auf **-а** (**сорока́, девяно́ста, ста**). Bei den Hunderten (**200–900**) und bei Zehnern (**50–80**) werden **beide Bestandteile** dekliniert (*пятьюде́сятью*, *двухсо́т*). Bei mehrteiligen Zahlen im heutigen gesprochenen Russisch werden in der Regel alle Teile dekliniert; insbesondere in der Schriftsprache ist das Pflicht.",
+      "tables": [
+        {
+          "caption_de": "Grundzahlen 0 bis 1.000.000 im Überblick",
+          "headers": [
+            "Bereich",
+            "Zahlen (mit Betonung)",
+            "Rechtschreib- / Aussprachehinweis"
+          ],
+          "rows": [
+            ["0–10", "ноль (нуль), оди́н/одна́/одно́, два/две, три, четы́ре, пять, шесть, семь, во́семь, де́вять, де́сять", "два für m./n., две nur für f.!"],
+            ["11–19", "оди́ннадцать, двена́дцать, трина́дцать, четы́рнадцать, пятна́дцать, шестна́дцать, семна́дцать, восемна́дцать, девятна́дцать", "оди́ннадцать mit Doppel-н; Betonung auf -на́- (außer оди́н-, четы́р-)"],
+            ["20–90", "два́дцать, три́дцать, со́рок, пятьдеся́т, шестьдеся́т, се́мьдесят, во́семьдесят, девяно́сто", "50–80 haben ь in der Wortmitte (пятьдеся́т); 20, 30 nur am Ende"],
+            ["100–900", "сто, две́сти, три́ста, четы́реста, пятьсо́т, шестьсо́т, семьсо́т, восемьсо́т, девятьсо́т", "500–900 tragen ь in der Mitte (пятьсо́т)"],
+            ["1000+", "ты́сяча (f.), две ты́сячи, пять ты́сяч; миллио́н (m.), миллиа́рд (m.)", "ты́сяча dekliniert als Femininum; миллио́н als Maskulinum"]
+          ]
+        },
+        {
+          "caption_de": "Deklinationsmuster der wichtigsten Kardinalzahlen",
+          "headers": [
+            "Kasus",
+            "1 (m. / f. / n. / Pl.)",
+            "2 (m., n. / f.)",
+            "3 / 4",
+            "5 (wie 6–20, 30)",
+            "40 / 90 / 100",
+            "200 / 500"
+          ],
+          "rows": [
+            ["Nom.", "оди́н / одна́ / одно́ / одни́", "два / две", "три / четы́ре", "пять", "со́рок / девяно́сто / сто", "две́сти / пятьсо́т"],
+            ["Gen.", "одного́ / одно́й / одного́ / одни́х", "двух", "трёх / четырёх", "пяти́", "сорока́ / девяно́ста / ста", "двухсо́т / пятисо́т"],
+            ["Dat.", "одному́ / одно́й / одному́ / одни́м", "двум", "трём / четырём", "пяти́", "сорока́ / девяно́ста / ста", "двумста́м / пятиста́м"],
+            ["Akk.", "= Nom. / Gen. (belebt)", "= Nom. / Gen.", "= Nom. / Gen.", "пять", "со́рок / девяно́сто / сто", "две́сти / пятьсо́т"],
+            ["Instr.", "одни́м / одно́й / одни́м / одни́ми", "двумя́", "тремя́ / четырьмя́", "пятью́", "сорока́ / девяно́ста / ста", "двумяста́ми / пятьюста́ми"],
+            ["Präp.", "одно́м / одно́й / одно́м / одни́х", "двух", "трёх / четырёх", "пяти́", "сорока́ / девяно́ста / ста", "двухста́х / пятиста́х"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Ordinalzahlen, Uhrzeit, Wochentage, Daten und Jahreszahlen",
+      "body_md": "Ordinalzahlen (поря́дковые числи́тельные) verhalten sich grammatisch genau wie **Adjektive** und stimmen in Genus, Numerus und Kasus mit ihrem Bezugsnomen überein. Bei mehrteiligen Ordinalzahlen wird **ausschließlich das letzte Glied** in die Ordinalform gesetzt und dekliniert (*в две ты́сячи два́дцать шесто́м году́* – im Jahr 2026). Einzige Sonderdeklination ist **тре́тий** (3.): *тре́тий, тре́тья, тре́тье, тре́тьи* (mit ь vor den Endungen!).\n\nBei der **Uhrzeit** gibt es zwei Systeme:\n1. **Offizielles 24-Stunden-System** (Fahrpläne, Nachrichten): *14:25 – четы́рнадцать часо́в два́дцать пять мину́т* (kurz: *четы́рнадцать два́дцать пять*).\n2. **Traditionelles 12-Stunden-System (Alltag):**\n   - **Volle Stunde:** *два часа́*, *пять часо́в*; Zeitpunkt mit **в + Akk.**: *в час*, *в два часа́*, *в пять часо́в*.\n   - **1–30 Minuten nach der vollen Stunde:** *Minuten + Ordinalzahl der **nächsten** Stunde im Genitiv!* → 13:10 = *де́сять мину́т второ́го* (10 Minuten der zweiten Stunde); 13:15 = *че́тверть второ́го*; 13:30 = *полови́на второ́го* (kurz: *полвторо́го*).\n   - **31–59 Minuten (vor der nächsten Stunde):** *без + fehlende Minuten im Genitiv + nächste volle Stunde im Nominativ!* → 13:50 = *без десяти́ два* (ohne zehn zwei); 13:45 = *без че́тверти два*.",
+      "tables": [
+        {
+          "caption_de": "Ordinalzahlen (Auswahl 1. bis 1000.)",
+          "headers": [
+            "Zahl",
+            "Ordinalzahl (m. / f. / n. / Pl.)",
+            "Besonderheit"
+          ],
+          "rows": [
+            ["1.–4.", "пе́рвый, второ́й, тре́тий (тре́тья, тре́тье, тре́тьи), четвёртый", "тре́тий mit ь! Gen.: тре́тьего"],
+            ["5.–10.", "пя́тый, шесто́й, седьмо́й, восьмо́й, девя́тый, деся́тый", "Beachte ь in седьмо́й, восьмо́й"],
+            ["11.–20.", "оди́ннадцатый, двена́дцатый, трина́дцатый, четы́рнадцатый, пятна́дцатый, шестна́дцатый, семна́дцатый, восемна́дцатый, девятна́дцатый, двадца́тый", "11.–19. auf -на́дцатый (оди́ннадцатый mit Doppel-н, Betonung auf оди́н-/четы́р-); 20. auf -а́тый (двадца́тый)"],
+            ["30.–90.", "тридца́тый, сороково́й, пятидеся́тый, шестидеся́тый, семидеся́тый, восьмидеся́тый, девяно́стый", "Beachte сороково́й (von со́рок)!"],
+            ["100.–1000.", "со́тый, двухсо́тый, трёхсо́тый, четырёхсо́тый, пятисо́тый, ты́сячный", "Zusammensetzungen aus Genitiv + -со́тый"]
+          ]
+        },
+        {
+          "caption_de": "Uhrzeit im Russischen: Alltag vs. offizielles System",
+          "headers": [
+            "Uhrzeit",
+            "Frage: Кото́рый час? (Wie spät?)",
+            "Frage: Во ско́лько? (Um wie viel Uhr?)",
+            "Offizielles System (24 h)"
+          ],
+          "rows": [
+            ["13:00", "час (дня)", "в час (дня)", "трина́дцать часо́в"],
+            ["14:00", "два часа́ (дня)", "в два часа́ (дня)", "четы́рнадцать часо́в"],
+            ["17:00", "пять часо́в (ве́чера)", "в пять часо́в (ве́чера)", "семна́дцать часо́в"],
+            ["13:10", "де́сять мину́т второ́го", "в де́сять мину́т второ́го", "трина́дцать де́сять"],
+            ["14:15", "че́тверть тре́тьего", "в че́тверть тре́тьего", "четы́рнадцать пятна́дцать"],
+            ["13:30", "полови́на второ́го / полвторо́го", "в полови́не второ́го / в полвторо́го", "трина́дцать три́дцать"],
+            ["13:45", "без че́тверти два", "без че́тверти два (ohne в!)", "трина́дцать со́рок пять"],
+            ["13:50", "без десяти́ два", "без десяти́ два (ohne в!)", "трина́дцать пятьдеся́т"]
+          ]
+        },
+        {
+          "caption_de": "Wochentage, Daten und Jahreszahlen",
+          "headers": [
+            "Kategorie",
+            "Form (Wann?)",
+            "Beispiele & Kasushinweis"
+          ],
+          "rows": [
+            [
+              "Wochentage (в + Akk.)",
+              "в понеде́льник, во вто́рник, в сре́ду, в четве́рг, в пя́тницу, в суббо́ту, в воскресе́нье",
+              "Beachte **во** вто́рник und die femininen Endungen сре́ду, пя́тницу, суббо́ту!"
+            ],
+            [
+              "Tageszeiten (meist Instr.)",
+              "у́тром, днём, ве́чером, но́чью",
+              "Morgens, tagsüber, abends, nachts (ohne Präposition!)"
+            ],
+            [
+              "Datum (Antwort auf *Како́е сего́дня число́?*)",
+              "Nom. Neutr. Ordinalzahl + Monat im Genitiv",
+              "Сего́дня **пе́рвое ма́я** / **девя́тое ма́я** / **два́дцать тре́тье февраля́**."
+            ],
+            [
+              "Datum (Antwort auf *Когда́?*)",
+              "Gen. Neutr. Ordinalzahl + Monat im Genitiv (ohne в!)",
+              "Он роди́лся **пе́рвого ма́я** / **деся́того октября́** (immer **-ого/-его**!)."
+            ],
+            [
+              "Jahreszahl (Antwort auf *В како́м году́?*)",
+              "в + Ordinalzahl (Präp. -ом/-ем) + году́",
+              "в **ты́сяча девятьсо́т девяно́сто пе́рвом году́** (1991); в **две ты́сячи два́дцать шесто́м году́** (2026)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Modalverben und unpersönliche Modalprädikative",
+      "body_md": "Das Russische trennt sehr klar zwischen **konjugierten Modalverben** (**мочь**, **уме́ть**, **хоте́ть**), **persönlichen Kurzformen** (**до́лжен**) und **unpersönlichen Modalprädikativen** (**мо́жно**, **нельзя́**, **на́до**, **ну́жно**), die das logische Subjekt im **Dativ** verlangen (*мне на́до*, *тебе́ мо́жно*, *ей нельзя́*).\n\nBesonders wichtig ist die Unterscheidung zwischen **мочь** und **уме́ть**:\n- **мочь** (können, imstande sein) bezeichnet die **situative Möglichkeit** (*Я не могу́ прийти́ сего́дня* – Ich kann heute nicht kommen).\n- **уме́ть** (können, verstehen zu) bezeichnet eine **erlernte Fähigkeit** (*Я уме́ю пла́вать / говори́ть по-ру́сски* – Ich kann schwimmen / Russisch sprechen).\n\nBei **на́до / ну́жно** gilt eine feine grammatische Grenze: Vor einem **Verb (Infinitiv)** sind *на́до* und *ну́жно* weitgehend austauschbar (*Мне на́до / ну́жно купи́ть хлеб*), wobei *на́до* etwas umgangssprachlicher klingt. Vor einem **Substantiv** ist jedoch *на́до* ausgeschlossen – man nutzt die kongruierende Kurzform **ну́жен / нужна́ / ну́жно / нужны́** (*Мне ну́жен па́спорт*, *Мне нужна́ кни́га*, *Мне нужны́ биле́ты*).",
+      "tables": [
+        {
+          "caption_de": "Konjugation, Syntax und Tempora der zentralen Modalausdrücke",
+          "headers": [
+            "Ausdruck",
+            "Bedeutung",
+            "Subjektkasus & Formen (Präsens)",
+            "Präteritum & Futur",
+            "Typischer Beispielsatz"
+          ],
+          "rows": [
+            [
+              "мочь (НСВ) / смочь (СВ)",
+              "können (Möglichkeit)",
+              "Nom.: могу́, мо́жешь, мо́жет, мо́жем, мо́жете, мо́гут",
+              "мог, могла́, могло́, могли́ / смогу́, смо́жешь",
+              "Сего́дня я не могу́ прийти́. (Ч→г/ж!)"
+            ],
+            [
+              "уме́ть (НСВ) / суме́ть (СВ)",
+              "können (erlernte Fähigkeit)",
+              "Nom.: уме́ю, уме́ешь, уме́ет, уме́ем, уме́ете, уме́ют",
+              "уме́л, уме́ла / суме́ю, суме́ешь",
+              "Она́ хорошо́ уме́ет пла́вать и игра́ть на гита́ре."
+            ],
+            [
+              "хоте́ть (НСВ) / захоте́ть (СВ)",
+              "wollen (Mischkonjugation!)",
+              "Nom.: хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т",
+              "хоте́л, хоте́ла / захочу́, захо́чешь",
+              "Мы хоти́м пое́хать в Санкт-Петербу́рг."
+            ],
+            [
+              "до́лжен",
+              "müssen, sollen (Pflicht)",
+              "Nom.: до́лжен (m.), должна́ (f.), должно́ (n.), до́лжны (Pl.)",
+              "до́лжен был, должна́ была́ / бу́ду до́лжен",
+              "Студе́нты до́лжны сдать экза́мен."
+            ],
+            [
+              "мо́жно",
+              "man darf / es ist möglich",
+              "Dativ (unpersönlich): мне, тебе́, ему́ мо́жно",
+              "мо́жно бы́ло / мо́жно бу́дет",
+              "Здесь мо́жно фотографи́ровать?"
+            ],
+            [
+              "нельзя́",
+              "man darf nicht / unmöglich",
+              "Dativ (unpersönlich): мне нельзя́ (+ Inf. НСВ bei Verbot!)",
+              "нельзя́ бы́ло / нельзя́ бу́дет",
+              "Вам нельзя́ кури́ть. Э́то окно́ нельзя́ откры́ть (СВ = unmöglich!)."
+            ],
+            [
+              "на́до / ну́жно (+ Inf.)",
+              "müssen / nötig sein",
+              "Dativ (unpersönlich): мне на́до / ну́жно + Inf.",
+              "на́до бы́ло / на́до бу́дет",
+              "Мне на́до позвони́ть врачу́."
+            ],
+            [
+              "ну́жен / нужна́ / ну́жно / нужны́ (+ Subst.)",
+              "brauchen (etwas nötig haben)",
+              "Dativ (Person) + Nominativ (Sache!): ну́жен (m.), нужна́ (f.), ну́жно (n.), нужны́ (Pl.)",
+              "ну́жен был, нужна́ была́ / бу́дет нужна́",
+              "Мне о́чень нужна́ твоя́ по́мощь."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "4. Schnellreferenz: Partikeln und Konjunktionen",
+      "body_md": "Partikeln (**части́цы**) verleihen russischen Sätzen Präzision, Nuance und Natürlichkeit – sie sind unveränderlich und oft unbetont. Konjunktionen (**сою́зы**) verknüpfen Satzglieder und Nebensätze. Besonders fehlerträchtig für Deutsche sind die Unterschiede zwischen **и, а** und **но**, der Einsatz der Fragepartikel **ли** (mit strikter Zweitstellung!) sowie **что́бы** (mit Infinitiv bei Subjektgleichheit vs. **Präteritum** bei Subjektwechsel!).",
+      "tables": [
+        {
+          "caption_de": "Wichtige russische Partikeln im Überblick",
+          "headers": [
+            "Partikel",
+            "Bedeutung / Funktion",
+            "Beispielsatz",
+            "Stellung / Besonderheit"
+          ],
+          "rows": [
+            ["не", "Satz-/Wortverneinung", "Я **не** зна́ю.", "Direkt vor dem verneinten Wort"],
+            ["ни", "Verstärkte Verneinung (doppelte Verneinung!)", "Я **ни**кого́ **не** ви́дел.", "Zusammen mit не obligatorisch"],
+            ["ли", "Ja/Nein-Frage (indirekte Rede: ob)", "Зна́ешь **ли** ты? Он спроси́л, приду́ **ли** я.", "Steht nach dem betonten ersten Wort!"],
+            ["же", "Hervorhebung, Erinnerung (doch, ja, eben)", "Ты **же** зна́ешь э́то!", "Unbetont, nach dem betonten Wort"],
+            ["ведь", "Begründend / appellativ (doch, schließlich)", "**Ведь** уже́ по́здно!", "Appelliert an gemeinsames Wissen"],
+            ["бы", "Konjunktiv / Wunsch / höfliche Bitte", "Я **бы** с удово́льствием пошёл.", "Zusammen mit dem Präteritum!"],
+            ["ра́зве / неуже́ли", "Erstaunte / zweifelnde Frage (etwa? wirklich?)", "**Ра́зве** он уже́ ушёл?", "Am Satzanfang; *неуже́ли* stärker überrascht"],
+            ["пусть", "Aufforderung 3. Person (soll doch, lass)", "**Пусть** он подождёт!", "Mit 3. Person Präs./Fut."],
+            ["да́же / то́лько / и́менно", "sogar / nur / gerade, ausgerechnet", "Пришёл **да́же** он. **И́менно** э́та кни́га!", "Stehen vor dem fokussierten Wort"]
+          ]
+        },
+        {
+          "caption_de": "Wichtige bei- und unterordnende Konjunktionen",
+          "headers": [
+            "Konjunktion",
+            "Typ",
+            "Deutsche Entsprechung",
+            "Wichtiger Hinweis / Beispiel"
+          ],
+          "rows": [
+            ["и / а / но", "koordinierend", "und / während, aber (Kontrast) / aber, jedoch", "**а** kontrastiert zwei Fakten (*Я чита́ю, а он спит*); **но** drückt Einschränkung aus (*Он уста́л, но рабо́тает*)."],
+            ["и́ли / ли́бо / то … то", "koordinierend", "oder / entweder … oder / bald … bald", "*то дождь, то со́лнце*"],
+            ["что", "subordinierend", "dass", "Immer Komma vor *что*! (*Я ду́маю, что он прав.*)"],
+            ["что́бы", "subordinierend", "damit, um … zu", "Gleiches Subjekt → **+ Infinitiv** (*Я пришёл, что́бы помо́чь*). Verschiedenes Subjekt → **+ Präteritum** (*Я хочу́, что́бы ты пришёл*!)."],
+            ["потому́ что / так как / поэ́тому", "kausal / konsekutiv", "weil / da / deshalb", "Komma vor *потому́ что*! (*Я опозда́л, потому́ что был тра́фик.*)"],
+            ["е́сли (… то)", "konditional", "wenn / falls", "Real: *Е́сли бу́дет вре́мя, я позвоню́.* Irreal: *Е́сли бы…* (+ Prät.)"],
+            ["хотя́ / несмотря́ на то что", "konzessiv", "obwohl / trotz der Tatsache, dass", "*Хотя́ шёл дождь, мы гуля́ли.*"],
+            ["когда́ / пока́ / пока́ не", "temporal", "wenn, als / während, solange / bis", "Beachte *пока́ не* = **bis** (*Жди, пока́ я не верну́сь*!)"]
+          ]
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die 1 – 2/3/4 – 5+-Regel auf einen Blick",
+      "body_md": "Schau immer nur auf die **letzte Ziffer** (Ausnahme: 11–14 zählen zur 5+-Gruppe!):\n- **1, 21, 31 usw.** → **Nominativ Sg.** (*оди́н год, одна́ кни́га*)\n- **2, 3, 4, 22–24 usw.** → **Genitiv Sg.** (*два го́да, две кни́ги, три окна́*)\n- **5–20, 25–30, 100 usw.** → **Genitiv Pl.** (*пять лет, два́дцать книг, сто рубле́й*)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Уме́ть vs. мочь und что́бы + Präteritum!",
+      "body_md": "1. *Ich kann Russisch sprechen* heißt **Я уме́ю говори́ть по-ру́сски** (erlernte Fähigkeit), nicht `могу́`!\n2. Bei **что́бы** mit **zwei verschiedenen Personen** steht im Russischen **niemals** ein Präsens oder Futur, sondern immer das **Präteritum**: *Я хочу́, что́бы ты **пришёл**!* (Ich will, dass du kommst!)"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Uhrzeit im Alltag: Immer zur nächsten Stunde schauen!",
+      "body_md": "Bei **1 bis 30 Minuten nach** nennt das Russische bereits die **kommende Stunde als Ordinalzahl im Genitiv**: 13:20 = *два́дцать мину́т **второ́го*** (20 Minuten der *zweiten* Stunde); 13:30 = *пол**второ́го***. Ab Minute 31 rechnet es rückwärts: 13:45 = *без че́тверти **два*** (ohne Viertel *zwei*)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "нельзя́ + НСВ (Verbot) vs. нельзя́ + СВ (Unmöglichkeit)",
+      "body_md": "Das kleine Wort **нельзя́** wechselt je nach Verbalaspekt seine Bedeutung:\n- **нельзя́ + НСВ** = *es ist verboten*: *Здесь нельзя́ **кури́ть**.* (Hier darf man nicht rauchen.)\n- **нельзя́ + СВ** = *es ist unmöglich*: *Э́то окно́ нельзя́ **откры́ть**.* (Dieses Fenster lässt sich nicht öffnen.)"
+    }
+  ],
+  "related_lessons": [15, 16, 17, 33, 34, 35, 36]
+}

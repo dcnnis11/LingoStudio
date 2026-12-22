@@ -1,0 +1,1371 @@
+{
+  "id": 41,
+  "module_id": 9,
+  "language_code": "ru",
+  "title_de": "Authentische Alltagsdialoge: Telefonate, Pläne & Meinungen",
+  "title_ru": "Живы́е диало́ги: пла́ны, спо́ры, реше́ния",
+  "subtitle_de": "Terminabsprachen am Telefon, Reklamationen und Wohnungsprobleme lösen sowie Meinungen höflich verhandeln",
+  "level": "B1",
+  "estimated_minutes": 40,
+  "xp_reward": 185,
+  "summary_de": "Im echten Alltag reicht Einzelvokabular nicht mehr: Sie müssen schnell reagieren, Termine verschieben, Missverständnisse bei Lieferungen oder in der Mietwohnung sachlich klären und in Diskussionen höflich widersprechen. Diese Lektion trainiert genau diese Sprechakte anhand zweier langer, authentischer Mehrsprecher-Dialoge und praxisnaher Formulierungsbausteine für Telefon, Service-Fälle und Meinungsäußerung.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Telefonate & Terminplanung: Die wichtigsten Aspektpaare",
+      "body_md": "Rund um Anrufe, Verabredungen und Verschiebungen entscheidet der **Verbalaspekt** häufig über „versuchen“ vs. „schaffen“:\n\n| Bedeutung | Unvollendet (Prozess / mehrfach) | Vollendet (Ergebnis / einmalig) | Typische Phrase |\n|---|---|---|---|\n| **durchkommen** | дозва́ниваться | **дозвони́ться** | *Не могу́ до тебя́ дозвони́ться!* |\n| **zurückrufen** | перезва́нивать | **перезвони́ть** | *Я перезвоню́ че́рез де́сять мину́т.* |\n| **abmachen / sich einigen** | догова́риваться | **договори́ться** | *Договори́лись!* (Abgemacht!) |\n| **verschieben** | переноси́ть | **перенести́** | *Мо́жно перенести́ встре́чу на сре́ду?* |\n| **absagen / stornieren** | отменя́ть | **отмени́ть** | *Приходи́тся отмени́ть зака́з.* |\n| **bestätigen** | подтвержда́ть | **подтверди́ть** | *Подтверди́те, пожа́луйста, вре́мя.* |\n\nTipp für Telefonate: Fragen Sie zu Beginn höflich *«Вам удо́бно сейча́с говори́ть?»* (Passt es Ihnen gerade zu sprechen?) — eine sehr übliche russische Höflichkeitsformel!",
+      "examples": [
+        {
+          "ru": "Алло́, до́брый день! Вам удо́бно сейча́с говори́ть?",
+          "de": "Hallo, guten Tag! Passt es Ihnen gerade zu sprechen?",
+          "note_de": "Standard-Eröffnung für berufliche und halbformelle Telefonate",
+          "voice": "female"
+        },
+        {
+          "ru": "Извини́те, я сейча́с на совеща́нии, могу́ перезвони́ть че́рез час?",
+          "de": "Entschuldigen Sie, ich bin gerade in einer Besprechung — kann ich in einer Stunde zurückrufen?",
+          "note_de": "перезвони́ть (pf.) = einmalig zurückrufen",
+          "voice": "male"
+        },
+        {
+          "ru": "Не получи́лось дозвони́ться, поэ́тому пишу́ сообще́ние.",
+          "de": "Ich bin telefonisch nicht durchgekommen, deshalb schreibe ich eine Nachricht.",
+          "note_de": "дозвони́ться до кого́? (Gen.!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Дава́йте перенесём созво́н с пя́тницы на понеде́льник.",
+          "de": "Lassen Sie uns das Telefonat von Freitag auf Montag verschieben.",
+          "note_de": "перенести́ с + Gen. на + Akk.!",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Probleme & Reklamationen sachlich klären",
+      "body_md": "Ob der Wasserhahn in der Mietwohnung tropft oder ein Kurier das falsche Paket bringt — im Russischen löst man solche Situationen besonders effektiv mit **unpersönlichen und höflich-bestimmten Konstruktionen**:\n\n| Situation | Typische Formulierung | Deutsche Übertragung |\n|---|---|---|\n| **Problem melden** | *У меня́ возникла пробле́ма с зака́зом / протека́ет кран.* | Ich habe ein Problem mit der Bestellung / der Wasserhahn tropft. |\n| **Ursache / Beleg nennen** | *Вот но́мер зака́за и квита́нция.* | Hier sind Bestellnummer und Quittung. |\n| **Lösung fordern** | *Хоте́лось бы оформи́ть возвра́т и́ли заме́ну.* | Ich würde gern eine Rückgabe oder einen Umtausch veranlassen. |\n| **Handwerker anfragen** | *Когда́ ма́стер смо́жет прийти́ и почини́ть?* | Wann kann der Techniker kommen und das reparieren? |\n| **Zeitrahmen sichern** | *Не подска́жете, ско́лько э́то займёт вре́мени?* | Könnten Sie mir sagen, wie viel Zeit das dauert? |",
+      "examples": [
+        {
+          "ru": "Здра́вствуйте, я по по́воду зака́за но́мер со́рок два.",
+          "de": "Guten Tag, ich rufe wegen der Bestellung Nummer zweiundvierzig an.",
+          "note_de": "по по́воду + Gen. = bezüglich / wegen",
+          "voice": "female"
+        },
+        {
+          "ru": "В ва́нной протека́ет кран, на́до сро́чно вы́звать ма́стера.",
+          "de": "Im Bad tropft der Wasserhahn, wir müssen dringend einen Handwerker rufen.",
+          "note_de": "вы́звать ма́стера = einen Techniker/Handwerker bestellen",
+          "voice": "male"
+        },
+        {
+          "ru": "Мне привезли́ не тот разме́р, мо́жно сде́лать заме́ну?",
+          "de": "Man hat mir die falsche Größe geliefert — kann man einen Umtausch machen?",
+          "note_de": "не тот разме́р = die falsche Größe (nicht „плохо́й разме́р“!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Хорошо́, я зафикси́ровал жа́лобу и разберу́сь сего́дня же.",
+          "de": "Gut, ich habe die Beschwerde aufgenommen und kümmere mich noch heute darum.",
+          "note_de": "сего́дня же = noch heute (Partikel же!)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Meinungen äußern, abwägen & höflich widersprechen",
+      "body_md": "Um in Diskussionen nicht schroff zu klingen, nutzt das Russische klare **Diskussionsscharniere** — häufig kombiniert mit dem *бы*-Konjunktiv:\n\n| Funktion | Natürliche Wendung | Stil / Wirkung |\n|---|---|---|\n| **Eigene Meinung** | *По-мо́ему… / Мне ка́жется, что… / С мое́й то́чки зре́ния…* | von alltäglich bis sachlich |\n| **Abwägen** | *С одно́й стороны́…, с друго́й стороны́…* | differenziert, ideal für B1-Prüfungen |\n| **Teilweise zustimmen** | *Ты прав, но… / В э́том есть смысл, одна́ко…* | wertschätzender Übergang zum Einwand |\n| **Höflich widersprechen** | *Я не совсе́м согла́сен / Позво́ль не согласи́ться.* | vermeidet hartes *Ты непра́в!* |\n| **Kompromiss vorschlagen** | *Дава́й найдём компроми́сс / Звучи́т разу́мно.* | lösungsorientiert |",
+      "examples": [
+        {
+          "ru": "С одно́й стороны́, удалёнка эконо́мит вре́мя, с друго́й стороны́, не хвата́ет живо́го обще́ния.",
+          "de": "Einerseits spart Homeoffice Zeit, andererseits fehlt der persönliche Austausch.",
+          "note_de": "Klassisches B1-Argumentationsmuster",
+          "voice": "female"
+        },
+        {
+          "ru": "Я не совсе́м согла́сен с твои́м аргуме́нтом, хотя́ понима́ю твою́ ло́гику.",
+          "de": "Ich bin mit deinem Argument nicht ganz einverstanden, obwohl ich deine Logik verstehe.",
+          "note_de": "Höflicher Widerspruch mit не совсе́м + Konzession",
+          "voice": "male"
+        },
+        {
+          "ru": "Мо́жет быть, мы попробу́ем совмеща́ть о́фис и дом? — Звучи́т разу́мно!",
+          "de": "Vielleicht probieren wir, Büro und Homeoffice zu kombinieren? — Klingt vernünftig!",
+          "note_de": "совмеща́ть = kombinieren; звучи́т разу́мно = positive Zustimmung",
+          "voice": "female"
+        },
+        {
+          "ru": "Дава́й прислу́шаемся к о́беим сторона́м и вы́берем удо́бное реше́ние.",
+          "de": "Lass uns beide Seiten anhören und eine praktikable Lösung wählen.",
+          "note_de": "прислу́шаться к + Dat. = auf jemanden hören",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Rektions-Trio der Terminplanung",
+      "body_md": "Merken Sie sich die exakten Präpositionen:\n- **дозвони́ться до кого́?** (*Gen.* — „jemanden telefonisch erreichen“)\n- **договори́ться о чём? / с кем?** (*Präp. / Instr.* — „sich auf etwas einigen / mit jemandem abmachen“)\n- **перенести́ с чего́? на что?** (*Gen. → Akk.* — „von … auf … verschieben“)"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "«не тот» statt «плохо́й» bei Verwechslungen",
+      "body_md": "Wenn Ihnen der Kurier das falsche Essen, die falsche Größe oder die falsche Farbe liefert, sagen Russen fast nie *непра́вильный разме́р*, sondern idiomatisch **не тот разме́р / не та коро́бка / не те докуме́нты** (wörtlich: „nicht jene/r/s“)."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Die Sandwich-Technik beim Widersprechen",
+      "body_md": "Erst anerkennen (**Понима́ю твою́ то́чку зре́ния…**), dann relativieren (**…но я не совсе́м согла́сен, потому́ что…**), schließlich Lösung anbieten (**Дава́й найдём компроми́сс!**). So bleibt jede Debatte auf Russisch professionell und freundlich."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "«На свя́зи!» — moderner Abschied im Alltag",
+      "body_md": "Statt eines steifen *До свида́ния* beenden Freunde und Kollegen Telefonate heute häufig mit **«Дава́й, на свя́зи!»** (sinngemäß: „Bleiben wir in Kontakt!“) oder **«Если что — пиши́!»** („Falls irgendwas ist, schreib einfach!“)."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Kommunikationsstil in Russland: direkt in der Sache, verbindlich im Ergebnis",
+    "body_md": "Bei Reklamationen, Lieferproblemen oder Wohnungsthemen wird im Russischen geschätzt, wenn man **sofort konkret** zum Punkt kommt: Bestellnummer nennen, Problem klar beschreiben, Wunschoption (Umtausch, Rückerstattung oder Termin) benennen. Übermäßig entschuldigende Einleitungen (*„Es tut mir ja schrecklich leid, dass ich störe…“*) sind unüblich; ein ruhiges **«Здра́вствуйте, подскажи́те, пожа́луйста…»** oder **«Хоте́лось бы уточни́ть…»** wirkt souverän, höflich und lösungsorientiert zugleich."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l41_v01",
+      "word": "дозвони́ться",
+      "plain": "дозвониться",
+      "transliteration": "dozvonit'sya",
+      "german": "telefonisch erreichen / durchkommen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "дозва́ниваться",
+        "conjugation": "II",
+        "form_1sg": "дозвоню́сь",
+        "form_3pl": "дозвоня́тся",
+        "case_government": "до кого́? / до чего́? (Gen.)"
+      },
+      "example_ru": "Я весь день пыта́лась дозвони́ться до слу́жбы подде́ржки.",
+      "example_de": "Ich habe den ganzen Tag versucht, den Support telefonisch zu erreichen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v02",
+      "word": "перезвони́ть",
+      "plain": "перезвонить",
+      "transliteration": "perezvonit'",
+      "german": "zurückrufen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "перезва́нивать",
+        "conjugation": "II",
+        "form_1sg": "перезвоню́",
+        "form_3pl": "перезвоня́т",
+        "case_government": "кому́? (Dat.)"
+      },
+      "example_ru": "Я перезвоню́ тебе́, как то́лько вы́йду из метро́.",
+      "example_de": "Ich rufe dich zurück, sobald ich aus der Metro komme.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v03",
+      "word": "отмени́ть",
+      "plain": "отменить",
+      "transliteration": "otmenit'",
+      "german": "absagen, stornieren",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "отменя́ть",
+        "conjugation": "II",
+        "form_1sg": "отменю́",
+        "form_3pl": "отме́нят",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "К сожале́нию, встре́чу пришло́сь отмени́ть из-за про́студы.",
+      "example_de": "Leider musste das Treffen wegen einer Erkältung abgesagt werden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v04",
+      "word": "перенести́",
+      "plain": "перенести",
+      "transliteration": "perenesti",
+      "german": "verschieben (Termin)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "переноси́ть",
+        "conjugation": "I",
+        "form_1sg": "перенесу́",
+        "form_3pl": "перенесу́т",
+        "case_government": "что? (Akk.) на что? (Akk.)"
+      },
+      "example_ru": "Мы перенесли́ визи́т к врачу́ на сле́дующий вто́рник.",
+      "example_de": "Wir haben den Arzttermin auf nächsten Dienstag verschoben.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v05",
+      "word": "подтверди́ть",
+      "plain": "подтвердить",
+      "transliteration": "podtverdit'",
+      "german": "bestätigen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "подтвержда́ть",
+        "conjugation": "II",
+        "form_1sg": "подтвержу́",
+        "form_3pl": "подтвердя́т",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Пожа́луйста, подтверди́те бронь по эсэмэ́с.",
+      "example_de": "Bitte bestätigen Sie die Reservierung per SMS.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v06",
+      "word": "договори́ться",
+      "plain": "договориться",
+      "transliteration": "dogovorit'sya",
+      "german": "sich einigen, abmachen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "догова́риваться",
+        "conjugation": "II",
+        "form_1sg": "договорю́сь",
+        "form_3pl": "договоря́тся",
+        "case_government": "с кем? (Instr.) о чём? (Präp.)"
+      },
+      "example_ru": "Мы договори́лись созвони́ться в четве́рг в де́сять.",
+      "example_de": "Wir haben abgemacht, am Donnerstag um zehn zu telefonieren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v07",
+      "word": "опозда́ть",
+      "plain": "опоздать",
+      "transliteration": "opozdat'",
+      "german": "sich verspäten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "опа́здывать",
+        "conjugation": "I",
+        "form_1sg": "опозда́ю",
+        "form_3pl": "опозда́ют",
+        "case_government": "на что? (Akk.) на ско́лько?"
+      },
+      "example_ru": "Извини́те, я опозда́ю на де́сять мину́т.",
+      "example_de": "Entschuldigung, ich verspäte mich um zehn Minuten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v08",
+      "word": "успе́ть",
+      "plain": "успеть",
+      "transliteration": "uspet'",
+      "german": "rechtzeitig schaffen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "успева́ть",
+        "conjugation": "I",
+        "form_1sg": "успе́ю",
+        "form_3pl": "успе́ют",
+        "case_government": "на что? (Akk.) / + Inf."
+      },
+      "example_ru": "Ты успе́ешь дое́хать до вокза́ла к семи́?",
+      "example_de": "Schaffst du es rechtzeitig bis sieben zum Bahnhof?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v09",
+      "word": "жа́лоба",
+      "plain": "жалоба",
+      "transliteration": "zhaloba",
+      "german": "Beschwerde, Reklamation",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "жа́лобы",
+        "nominative_pl": "жа́лобы",
+        "animate": false
+      },
+      "example_ru": "Она́ пода́ла жа́лобу на заде́ржку доста́вки.",
+      "example_de": "Sie reichte eine Beschwerde wegen der Lieferverzögerung ein.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v10",
+      "word": "зака́з",
+      "plain": "заказ",
+      "transliteration": "zakaz",
+      "german": "Bestellung, Auftrag",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "зака́за",
+        "nominative_pl": "зака́зы",
+        "animate": false
+      },
+      "example_ru": "Ваш зака́з уже́ собра́ли и переда́ли курье́ру.",
+      "example_de": "Ihre Bestellung wurde schon gepackt und dem Kurier übergeben.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v11",
+      "word": "доста́вка",
+      "plain": "доставка",
+      "transliteration": "dostavka",
+      "german": "Lieferung, Zustellung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "доста́вки",
+        "nominative_pl": "доста́вки",
+        "animate": false
+      },
+      "example_ru": "Беспла́тная доста́вка де́йствует от трёх ты́сяч рубле́й.",
+      "example_de": "Kostenlose Lieferung gilt ab dreitausend Rubel.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v12",
+      "word": "курье́р",
+      "plain": "курьер",
+      "transliteration": "kur'yer",
+      "german": "Kurier, Bote",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "курье́ра",
+        "nominative_pl": "курье́ры",
+        "animate": true
+      },
+      "example_ru": "Курье́р позвони́л за пятна́дцать мину́т до прие́зда.",
+      "example_de": "Der Kurier rief fünfzehn Minuten vor der Ankunft an.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v13",
+      "word": "квита́нция",
+      "plain": "квитанция",
+      "transliteration": "kvitantsiya",
+      "german": "Quittung, Beleg",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "квита́нции",
+        "nominative_pl": "квита́нции",
+        "animate": false
+      },
+      "example_ru": "Сохрани́те квита́нцию до получе́ния посы́лки.",
+      "example_de": "Bewahren Sie die Quittung bis zum Erhalt des Pakets auf.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v14",
+      "word": "возвра́т",
+      "plain": "возврат",
+      "transliteration": "vozvrat",
+      "german": "Rückgabe, Rückerstattung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "возвра́та",
+        "nominative_pl": "возвра́ты",
+        "animate": false
+      },
+      "example_ru": "Офо́рмить возвра́т мо́жно в тече́ние четы́рнадцати дней.",
+      "example_de": "Eine Rückgabe kann innerhalb von vierzehn Tagen veranlasst werden.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v15",
+      "word": "заме́на",
+      "plain": "замена",
+      "transliteration": "zamena",
+      "german": "Umtausch, Ersatz",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "заме́ны",
+        "nominative_pl": "заме́ны",
+        "animate": false
+      },
+      "example_ru": "Вме́сто возвра́та мы предложи́ли клие́нту заме́ну.",
+      "example_de": "Anstelle der Rückgabe boten wir dem Kunden einen Umtausch an.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v16",
+      "word": "непола́дка",
+      "plain": "неполадка",
+      "transliteration": "nepoladka",
+      "german": "Störung, Defekt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "непола́дки",
+        "nominative_pl": "непола́дки",
+        "animate": false
+      },
+      "example_ru": "Техпо́ддержка бы́стро устрани́ла непола́дку.",
+      "example_de": "Der technische Support hat die Störung schnell behoben.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v17",
+      "word": "отопле́ние",
+      "plain": "отопление",
+      "transliteration": "otopleniye",
+      "german": "Heizung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "отопле́ния",
+        "nominative_pl": "отопле́ния",
+        "animate": false
+      },
+      "example_ru": "В э́том до́ме отопле́ние включа́ют в октябре́.",
+      "example_de": "In diesem Haus wird die Heizung im Oktober angestellt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v18",
+      "word": "кран",
+      "plain": "кран",
+      "transliteration": "kran",
+      "german": "Wasserhahn; Kran",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "кра́на",
+        "nominative_pl": "кра́ны",
+        "animate": false
+      },
+      "example_ru": "На ку́хне со вчера́шнего дня ка́пает кран.",
+      "example_de": "In der Küche tropft seit gestern der Wasserhahn.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v19",
+      "word": "протека́ть",
+      "plain": "протекать",
+      "transliteration": "protekat'",
+      "german": "tropfen, lecken, auslaufen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "проте́чь",
+        "conjugation": "I",
+        "form_1sg": "протека́ю",
+        "form_3pl": "протека́ют",
+        "case_government": "Subjekt: кран / кры́ша / труба́"
+      },
+      "example_ru": "Ка́жется, под ра́ковиной опя́ть протека́ет труба́.",
+      "example_de": "Es scheint, unter dem Waschbecken leckt wieder das Rohr.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v20",
+      "word": "чини́ть",
+      "plain": "чинить",
+      "transliteration": "chinit'",
+      "german": "reparieren",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "почини́ть",
+        "conjugation": "II",
+        "form_1sg": "чиню́",
+        "form_3pl": "чи́нят",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Ма́стер обеща́л почини́ть стира́льную маши́ну за́втра.",
+      "example_de": "Der Techniker versprach, die Waschmaschine morgen zu reparieren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v21",
+      "word": "хозя́ин",
+      "plain": "хозяин",
+      "transliteration": "khozyain",
+      "german": "Vermieter, Eigentümer, Gastgeber",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "хозя́ина",
+        "nominative_pl": "хозя́ева",
+        "animate": true
+      },
+      "example_ru": "Я уже́ написа́л хозя́ину кварти́ры о проте́чке.",
+      "example_de": "Ich habe dem Wohnungsvermieter schon wegen des Lecks geschrieben.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v22",
+      "word": "аренда́тор",
+      "plain": "арендатор",
+      "transliteration": "arendator",
+      "german": "Mieter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "аренда́тора",
+        "nominative_pl": "аренда́торы",
+        "animate": true
+      },
+      "example_ru": "Аренда́тор обя́зан бере́жно относи́ться к жилью́.",
+      "example_de": "Der Mieter ist verpflichtet, sorgsam mit der Wohnung umzugehen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v23",
+      "word": "ма́стер",
+      "plain": "мастер",
+      "transliteration": "master",
+      "german": "Handwerker, Techniker, Meister",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ма́стера",
+        "nominative_pl": "мастера́",
+        "animate": true
+      },
+      "example_ru": "Ма́стер по ремо́нту прие́дет ме́жду двумя́ и четырьмя́.",
+      "example_de": "Der Reparaturtechniker kommt zwischen zwei und vier Uhr.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v24",
+      "word": "согласи́ться",
+      "plain": "согласиться",
+      "transliteration": "soglasit'sya",
+      "german": "zustimmen, einwilligen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "соглаша́ться",
+        "conjugation": "II",
+        "form_1sg": "соглашу́сь",
+        "form_3pl": "соглася́тся",
+        "case_government": "с кем?/с чем? (Instr.) / на что? (Akk.)"
+      },
+      "example_ru": "Хозя́ин сра́зу согласи́лся оплати́ть ремо́нт.",
+      "example_de": "Der Vermieter stimmte sofort zu, die Reparatur zu bezahlen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v25",
+      "word": "возража́ть",
+      "plain": "возражать",
+      "transliteration": "vozrazhat'",
+      "german": "einwenden, etwas dagegen haben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "возрази́ть",
+        "conjugation": "I",
+        "form_1sg": "возража́ю",
+        "form_3pl": "возража́ют",
+        "case_government": "про́тив кого́?/чего́? (Gen.)"
+      },
+      "example_ru": "Вы не возража́ете, е́сли я откро́ю окно́?",
+      "example_de": "Haben Sie etwas dagegen, wenn ich das Fenster öffne?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v26",
+      "word": "разделя́ть",
+      "plain": "разделять",
+      "transliteration": "razdelyat'",
+      "german": "teilen (eine Meinung / Ansicht)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "раздели́ть",
+        "conjugation": "I",
+        "form_1sg": "разделя́ю",
+        "form_3pl": "разделя́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Я не разделя́ю ваш пессими́зм по э́тому вопро́су.",
+      "example_de": "Ich teile Ihren Pessimismus in dieser Frage nicht.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v27",
+      "word": "прислу́шиваться",
+      "plain": "прислушиваться",
+      "transliteration": "prislushivat'sya",
+      "german": "Rücksicht nehmen auf, auf jemanden hören",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "прислу́шаться",
+        "conjugation": "I",
+        "form_1sg": "прислу́шиваюсь",
+        "form_3pl": "прислу́шиваются",
+        "case_government": "к кому́?/к чему́? (Dat.)"
+      },
+      "example_ru": "Ва́жно прислу́шиваться к мне́нию всех уча́стников.",
+      "example_de": "Es ist wichtig, auf die Meinung aller Beteiligten zu hören.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v28",
+      "word": "мне́ние",
+      "plain": "мнение",
+      "transliteration": "mneniye",
+      "german": "Meinung, Ansicht",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "мне́ния",
+        "nominative_pl": "мне́ния",
+        "animate": false
+      },
+      "example_ru": "У ка́ждого мо́жет быть своё мне́ние.",
+      "example_de": "Jeder kann seine eigene Meinung haben.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v29",
+      "word": "то́чка зре́ния",
+      "plain": "точка зрения",
+      "transliteration": "tochka zreniya",
+      "german": "Standpunkt, Sichtweise",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "с мое́й то́чки зре́ния = aus meiner Sicht"
+      },
+      "example_ru": "С мое́й то́чки зре́ния, э́тот план бо́лее реа́листичен.",
+      "example_de": "Aus meiner Sicht ist dieser Plan realistischer.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v30",
+      "word": "аргуме́нт",
+      "plain": "аргумент",
+      "transliteration": "argument",
+      "german": "Argument",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "аргуме́нта",
+        "nominative_pl": "аргуме́нты",
+        "animate": false
+      },
+      "example_ru": "Э́то си́льный аргуме́нт, с ним тру́дно спо́рить.",
+      "example_de": "Das ist ein starkes Argument, dagegen lässt sich schwer streiten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v31",
+      "word": "компроми́сс",
+      "plain": "компромисс",
+      "transliteration": "kompromiss",
+      "german": "Kompromiss",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "компроми́сса",
+        "nominative_pl": "компроми́ссы",
+        "animate": false
+      },
+      "example_ru": "Мы наконе́ц нашли́ компроми́сс по сро́кам.",
+      "example_de": "Wir haben endlich einen Kompromiss bei den Fristen gefunden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v32",
+      "word": "реше́ние",
+      "plain": "решение",
+      "transliteration": "resheniye",
+      "german": "Lösung, Entscheidung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "реше́ния",
+        "nominative_pl": "реше́ния",
+        "animate": false
+      },
+      "example_ru": "Нам ну́жно приня́ть реше́ние до конца́ неде́ли.",
+      "example_de": "Wir müssen bis Ende der Woche eine Entscheidung treffen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v33",
+      "word": "обсужда́ть",
+      "plain": "обсуждать",
+      "transliteration": "obsuzhdat'",
+      "german": "besprechen, diskutieren",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "обсуди́ть",
+        "conjugation": "I",
+        "form_1sg": "обсужда́ю",
+        "form_3pl": "обсужда́ют",
+        "case_government": "что? (Akk.) с кем? (Instr.)"
+      },
+      "example_ru": "Дава́йте обсу́дим дета́ли уже́ на ли́чной встре́че.",
+      "example_de": "Lassen Sie uns die Details direkt beim persönlichen Treffen besprechen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v34",
+      "word": "разбира́ться",
+      "plain": "разбираться",
+      "transliteration": "razbirat'sya",
+      "german": "etwas klären / sich kümmern um / sich auskennen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "разобра́ться",
+        "conjugation": "I",
+        "form_1sg": "разбира́юсь",
+        "form_3pl": "разбира́ются",
+        "case_government": "в чём? (Präp.) / с чем? (Instr.)"
+      },
+      "example_ru": "Не пережива́й, мы сейча́с во всём разберёмся.",
+      "example_de": "Mach dir keine Sorgen, wir klären das jetzt alles.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v35",
+      "word": "по-мо́ему",
+      "plain": "по-моему",
+      "transliteration": "po-moyemu",
+      "german": "meiner Meinung nach",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Schaltwort mit Bindestrich und Komma"
+      },
+      "example_ru": "По-мо́ему, э́та иде́я заслу́живает внима́ния.",
+      "example_de": "Meiner Meinung nach verdient diese Idee Aufmerksamkeit.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v36",
+      "word": "с одно́й стороны́",
+      "plain": "с одной стороны",
+      "transliteration": "s odnoy storony",
+      "german": "einerseits",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Gegenstück: с друго́й стороны́"
+      },
+      "example_ru": "С одно́й стороны́, це́на высо́кая.",
+      "example_de": "Einerseits ist der Preis hoch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v37",
+      "word": "с друго́й стороны́",
+      "plain": "с другой стороны",
+      "transliteration": "s drugoy storony",
+      "german": "andererseits",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "meist durch Komma abgetrennt"
+      },
+      "example_ru": "С друго́й стороны́, ка́чество де́йствительно отли́чное.",
+      "example_de": "Andererseits ist die Qualität wirklich ausgezeichnet.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v38",
+      "word": "я не совсе́м согла́сен",
+      "plain": "я не совсем согласен",
+      "transliteration": "ya ne sovsem soglasen",
+      "german": "ich bin nicht ganz einverstanden",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "feminin: я не совсе́м согла́сна"
+      },
+      "example_ru": "Я не совсе́м согла́сен, но гото́в вы́слушать предложе́ния.",
+      "example_de": "Ich bin nicht ganz einverstanden, bin aber bereit, Vorschläge anzuhören.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v39",
+      "word": "звучи́т разу́мно",
+      "plain": "звучит разумно",
+      "transliteration": "zvuchit razumno",
+      "german": "klingt vernünftig",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "häufige Zustimmung auf einen Vorschlag"
+      },
+      "example_ru": "Хорошо́, дава́й так и сде́лаем — звучи́т разу́мно!",
+      "example_de": "Gut, machen wir es genau so — klingt vernünftig!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v40",
+      "word": "на свя́зи",
+      "plain": "на связи",
+      "transliteration": "na svyazi",
+      "german": "erreichbar / in Kontakt bleiben",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Präpositiv mit Lokativbetonung auf свя́зи"
+      },
+      "example_ru": "Спаси́бо за звоно́к! Тогда́ на свя́зи!",
+      "example_de": "Danke für den Anruf! Dann bleiben wir in Kontakt!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v41",
+      "word": "сбой",
+      "plain": "сбой",
+      "transliteration": "sboy",
+      "german": "Störung, Ausfall (Netz, App, System)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сбо́я",
+        "nominative_pl": "сбо́и",
+        "animate": false
+      },
+      "example_ru": "Извини́те за заде́ржку, у нас был техни́ческий сбой.",
+      "example_de": "Entschuldigen Sie die Verzögerung, wir hatten eine technische Störung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v42",
+      "word": "подпи́ска",
+      "plain": "подписка",
+      "transliteration": "podpiska",
+      "german": "Abonnement, Abo",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "подпи́ски",
+        "nominative_pl": "подпи́ски",
+        "animate": false
+      },
+      "example_ru": "Я забы́л отмени́ть подпи́ску, и с ка́рты списа́ли де́ньги.",
+      "example_de": "Ich habe vergessen, das Abo zu kündigen, und von der Karte wurde Geld abgebucht.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v43",
+      "word": "тари́ф",
+      "plain": "тариф",
+      "transliteration": "tarif",
+      "german": "Tarif (Mobilfunk, Internet, Strom)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "тари́фа",
+        "nominative_pl": "тари́фы",
+        "animate": false
+      },
+      "example_ru": "Э́тот тари́ф включа́ет безлими́тные звонки́ и интерне́т.",
+      "example_de": "Dieser Tarif umfasst unbegrenzte Anrufe und Internet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v44",
+      "word": "подде́ржка",
+      "plain": "поддержка",
+      "transliteration": "podderzhka",
+      "german": "Support, Unterstützung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "подде́ржки",
+        "nominative_pl": "подде́ржки",
+        "animate": false,
+        "notes": "слу́жба подде́ржки = Kundensupport"
+      },
+      "example_ru": "Напиши́ в слу́жбу подде́ржки, они́ отвеча́ют за пять мину́т.",
+      "example_de": "Schreib dem Kundensupport, sie antworten innerhalb von fünf Minuten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v45",
+      "word": "опла́та",
+      "plain": "оплата",
+      "transliteration": "oplata",
+      "german": "Bezahlung, Zahlung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "опла́ты",
+        "nominative_pl": "опла́ты",
+        "animate": false
+      },
+      "example_ru": "Опла́та прохо́дит онла́йн сра́зу по́сле подтвержде́ния зака́за.",
+      "example_de": "Die Bezahlung erfolgt online sofort nach Bestätigung der Bestellung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v46",
+      "word": "связь",
+      "plain": "связь",
+      "transliteration": "svyaz'",
+      "german": "Verbindung, Empfang, Netz",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "свя́зи",
+        "nominative_pl": "свя́зи",
+        "animate": false,
+        "notes": "плоха́я связь = schlechter Empfang; Pl. свя́зи = Kontakte/Beziehungen"
+      },
+      "example_ru": "В тунне́ле пропа́ла связь, я перезвоню́ че́рез мину́ту.",
+      "example_de": "Im Tunnel ist der Empfang abgebrochen, ich rufe in einer Minute zurück.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l41_v47",
+      "word": "перезагрузи́ть",
+      "plain": "перезагрузить",
+      "transliteration": "perezagruzit'",
+      "german": "neu starten (Handy, Router, Computer)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "перезагружа́ть",
+        "conjugation": "II",
+        "form_1sg": "перезагружу́",
+        "form_3pl": "перезагру́зят",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Попро́буй перезагрузи́ть ро́утер, е́сли интерне́т не рабо́тает.",
+      "example_de": "Versuch den Router neu zu starten, wenn das Internet nicht funktioniert.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l41_v48",
+      "word": "спра́виться",
+      "plain": "справиться",
+      "transliteration": "spravit'sya",
+      "german": "zurechtkommen, bewältigen, schaffen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "справля́ться",
+        "conjugation": "II",
+        "form_1sg": "спра́влюсь",
+        "form_3pl": "спра́вятся",
+        "case_government": "с кем?/с чем? (Instr.)"
+      },
+      "example_ru": "Не пережива́й, я уве́рен, ты легко́ спра́вишься с зада́чей.",
+      "example_de": "Mach dir keine Sorgen, ich bin sicher, du schaffst die Aufgabe leicht.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l41_d01",
+      "title_de": "Telefonat mit dem Kundenservice: Falsche Lieferung",
+      "title_ru": "Звоно́к в слу́жбу подде́ржки",
+      "context_de": "Eine Kundin ruft beim Online-Shop an, weil statt eines Mantels die falsche Größe geliefert wurde.",
+      "lines": [
+        {
+          "speaker": "Опера́тор",
+          "voice": "male",
+          "ru": "Слу́жба подде́ржки, до́брый день! Чем могу́ помо́чь?",
+          "de": "Kundenservice, guten Tag! Wobei kann ich helfen?",
+          "note_de": "Standardbegrüßung im Service-Center"
+        },
+        {
+          "speaker": "Ната́лья",
+          "voice": "female",
+          "ru": "Здра́вствуйте! Я по по́воду зака́за но́мер восемьсо́т четы́рнадцать. Курье́р привёз не тот разме́р.",
+          "de": "Guten Tag! Ich rufe wegen der Bestellung Nummer 814 an. Der Kurier hat die falsche Größe gebracht.",
+          "note_de": "не тот разме́р = die falsche Größe"
+        },
+        {
+          "speaker": "Опера́тор",
+          "voice": "male",
+          "ru": "Мину́точку, сейча́с прове́рю… Да, ви́жу квита́нцию. Хоти́те офо́рмить возвра́т и́ли заме́ну?",
+          "de": "Einen Moment, ich prüfe das sofort… Ja, ich sehe den Beleg. Möchten Sie eine Rückgabe oder einen Umtausch?",
+          "note_de": "офо́рмить возвра́т / заме́ну = formell beantragen"
+        },
+        {
+          "speaker": "Ната́лья",
+          "voice": "female",
+          "ru": "Хоте́лось бы заме́ну, е́сли мой разме́р есть на скла́де.",
+          "de": "Ich hätte gern einen Umtausch, falls meine Größe auf Lager ist.",
+          "note_de": "хоте́лось бы = sehr höflicher Wunsch"
+        },
+        {
+          "speaker": "Опера́тор",
+          "voice": "male",
+          "ru": "Есть! Мы мо́жем доста́вить но́вый зака́з в пя́тницу и заодно́ забра́ть ста́рый.",
+          "de": "Ist da! Wir können die neue Bestellung am Freitag liefern und gleich die alte mitnehmen.",
+          "note_de": "заодно́ = gleich mit / bei der Gelegenheit"
+        },
+        {
+          "speaker": "Ната́лья",
+          "voice": "female",
+          "ru": "Отли́чно! То́лько предупреди́те курье́ра, что́бы он позвони́л за полчаса́.",
+          "de": "Super! Geben Sie nur dem Kurier Bescheid, damit er eine halbe Stunde vorher anruft.",
+          "note_de": "что́бы он позвони́л (Präteritum nach что́бы!)"
+        },
+        {
+          "speaker": "Опера́тор",
+          "voice": "male",
+          "ru": "Обяза́тельно! Я пришлю́ эсэмэ́с с подтвержде́нием. Все́го до́брого!",
+          "de": "Auf jeden Fall! Ich schicke eine SMS mit der Bestätigung. Alles Gute!",
+          "note_de": "подтвержде́ние = Bestätigung"
+        }
+      ]
+    },
+    {
+      "id": "ru_l41_d02",
+      "title_de": "Wochenendplan und höfliche Meinungsverschiedenheit",
+      "title_ru": "Спо́рим о пла́нах на выходны́е",
+      "context_de": "Zwei Freunde diskutieren, ob sie am Wochenende ins Landhaus fahren oder in der Stadt bleiben.",
+      "lines": [
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Слу́шай, мо́жет пое́дем на выхо́дные за́ город? Там наконе́ц почини́ли отопле́ние.",
+          "de": "Hör mal, fahren wir vielleicht übers Wochenende aufs Land? Dort wurde endlich die Heizung repariert.",
+          "note_de": "unpersönliches почини́ли = „wurde repariert / man hat repariert“"
+        },
+        {
+          "speaker": "Веро́ника",
+          "voice": "female",
+          "ru": "С одно́й стороны́, иде́я кла́ссная, а с друго́й — обеща́ют дождь и хо́лод.",
+          "de": "Einerseits ist die Idee super, andererseits sind Regen und Kälte angesagt.",
+          "note_de": "с одно́й стороны́ … а с друго́й — Abwägung"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Я не совсе́м согла́сен, что пого́да всё испо́ртит. Зато́ посиди́м у ками́на с ча́ем!",
+          "de": "Ich bin nicht ganz einverstanden, dass das Wetter alles verdirbt. Dafür sitzen wir mit Tee am Kamin!",
+          "note_de": "зато́ = Ausgleichsargument"
+        },
+        {
+          "speaker": "Веро́ника",
+          "voice": "female",
+          "ru": "Ла́дно, убеди́л! Дава́й то́лько вы́едем попо́зже, ча́сов в двена́дцать?",
+          "de": "Na gut, überzeugt! Fahren wir nur etwas später los, so gegen zwölf?",
+          "note_de": "ча́сов в двена́дцать = ungefähre Uhrzeit (Inversion!)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Звучи́т разу́мно! Договори́лись — в суббо́ту у меня́. На свя́зи!",
+          "de": "Klingt vernünftig! Abgemacht — am Samstag bei mir. Wir hören voneinander!",
+          "note_de": "звучи́т разу́мно + договори́лись + на свя́зи!"
+        },
+        {
+          "speaker": "Веро́ника",
+          "voice": "female",
+          "ru": "Дава́й! Е́сли что измени́тся — сра́зу перезвоню́.",
+          "de": "Alles klar! Falls sich etwas ändert, rufe ich sofort zurück.",
+          "note_de": "е́сли что = umg. „falls irgendwas ist“"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l41_r01",
+    "title_de": "Ein kleiner Defekt und eine schnelle Lösung",
+    "title_ru": "Небольша́я непола́дка и бы́строе реше́ние",
+    "text_ru": "В понеде́льник ве́чером аренда́тор Михаи́л заме́тил, что на ку́хне протека́ет кран. Снача́ла он попыта́лся дозвони́ться до хозя́ина кварти́ры, но никто́ не отвеча́л. Тогда́ Михаи́л отпра́вил коро́ткое сообще́ние с фотогра́фией непола́дки и уточни́л, когда́ удо́бно вы́звать ма́стера. Уже́ че́рез два́дцать мину́т хозя́ин перезвони́л, поблагодари́л за бы́струю реа́кцию и согласи́лся оплати́ть ремо́нт. Вме́сте они́ договори́лись перенести́ визи́т санте́хника на сре́ду у́тром, потому́ что во вто́рник Михаи́л был в о́фисе. Спустя́ день ма́стер аккура́тно почини́л кран и оста́вил квита́нцию. Так споко́йный и конкре́тный диало́г помо́г найти́ реше́ние без ли́шних спо́ров.",
+    "translation_de": "Am Montagabend bemerkte der Mieter Michail, dass in der Küche der Wasserhahn tropft. Zuerst versuchte er, den Wohnungsvermieter telefonisch zu erreichen, aber niemand ging ran. Dann schickte Michail eine kurze Nachricht mit einem Foto des Defekts und fragte genau nach, wann es passt, einen Handwerker zu rufen. Schon nach zwanzig Minuten rief der Vermieter zurück, bedankte sich für die schnelle Reaktion und erklärte sich bereit, die Reparatur zu bezahlen. Gemeinsam vereinbarten sie, den Besuch des Klempners auf Mittwochmorgen zu verschieben, weil Michail am Dienstag im Büro war. Einen Tag später reparierte der Handwerker den Hahn ordentlich und ließ eine Quittung da. So half ein ruhiger und konkreter Dialog, eine Lösung ohne unnötigen Streit zu finden.",
+    "notes_de": "Beachten Sie den Ablauf der vollendeten Handlungsverben: **заме́тил → попыта́лся дозвони́ться → отпра́вил и уточни́л → перезвони́л, поблагодари́л и согласи́лся → договори́лись перенести́ → почини́л и оста́вил** — eine typische Erzählkette für Alltagsberichte."
+  },
+  "exercises": [
+    {
+      "id": "ru_l41_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Präposition für „jemanden telefonisch erreichen“.",
+      "sentence_ru": "Вчера́ ве́чером я не смогла́ дозвони́ться ___ ма́мы.",
+      "sentence_de": "Gestern Abend konnte ich Mama telefonisch nicht erreichen.",
+      "options": [
+        "на",
+        "от",
+        "до",
+        "к"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "дозвони́ться verlangt immer до + Genitiv (до ма́мы, до врача́, до подде́ржки)."
+    },
+    {
+      "id": "ru_l41_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze den korrekten Ausdruck für „die falsche Größe“.",
+      "sentence_ru": "Извини́те, курье́р привёз ___ разме́р.",
+      "sentence_de": "Entschuldigung, der Kurier hat die falsche Größe geliefert.",
+      "options": [
+        "не тот",
+        "не та",
+        "не так",
+        "не ту"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "разме́р ist maskulin Singular → idiomatisch «не тот разме́р»."
+    },
+    {
+      "id": "ru_l41_e03",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre den Telefonanfang und wähle die passendste Antwort.",
+      "audio_text_ru": "Алло́, до́брый день! Вам удо́бно сейча́с говори́ть?",
+      "voice": "female",
+      "options": [
+        "Спаси́бо, кран не протека́ет.",
+        "Квита́нция лежи́т под столо́м.",
+        "Нет, я вчера́ уже́ обе́дал в кафе́.",
+        "Да, коне́чно, я вас слу́шаю."
+      ],
+      "correct_index": 3,
+      "explanation_de": "Auf «Вам удо́бно сейча́с говори́ть?» antwortet man höflich «Да, коне́чно, я вас слу́шаю» (oder bittet um Rückruf)."
+    },
+    {
+      "id": "ru_l41_e04",
+      "type": "word_bank",
+      "prompt_de": "Baue den Satz: „Lassen Sie uns das Treffen auf Montag verschieben.“",
+      "target_tokens": [
+        "Дава́йте",
+        "перенесём",
+        "встре́чу",
+        "на",
+        "понеде́льник."
+      ],
+      "distractors": [
+        "отме́ним",
+        "в",
+        "понеде́льника"
+      ],
+      "translation_ru": "Дава́йте перенесём встре́чу на понеде́льник.",
+      "voice": "male",
+      "explanation_de": "перенести́ (verschieben) regiert на + Akkusativ (на понеде́льник)."
+    },
+    {
+      "id": "ru_l41_e05",
+      "type": "word_bank",
+      "prompt_de": "Baue die höfliche Meinung: „Ich bin mit Ihrem Argument nicht ganz einverstanden.“",
+      "target_tokens": [
+        "Я",
+        "не",
+        "совсе́м",
+        "согла́сен",
+        "с",
+        "ва́шим",
+        "аргуме́нтом."
+      ],
+      "distractors": [
+        "согла́сился",
+        "о",
+        "ва́шему"
+      ],
+      "translation_ru": "Я не совсе́м согла́сен с ва́шим аргуме́нтом.",
+      "voice": "male",
+      "explanation_de": "согла́сен verlangt с + Instrumental (с ва́шим аргуме́нтом)."
+    },
+    {
+      "id": "ru_l41_e06",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die Nachricht und beantworte die Frage.",
+      "passage_ru": "Уважа́емый клие́нт! Ваш зака́з № 512 заде́рживается на оди́н день. Вы мо́жете подтверди́ть но́вую да́ту доста́вки и́ли офо́рмить возвра́т че́рез приложе́ние.",
+      "question_de": "Welche zwei Optionen hat der Kunde?",
+      "options": [
+        "Das neue Lieferdatum bestätigen oder über die App eine Rückgabe veranlassen.",
+        "Sofort das Doppelte bezahlen oder einen Handwerker rufen.",
+        "Das Paket persönlich am Flughafen abholen oder die Nummer wechseln.",
+        "Gar nichts tun, da die Bestellung bereits storniert wurde."
+      ],
+      "correct_index": 0,
+      "explanation_de": "«подтверди́ть но́вую да́ту доста́вки и́ли офо́рмить возвра́т че́рез приложе́ние»."
+    },
+    {
+      "id": "ru_l41_e07",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Service- und Alltagsbegriffe zu.",
+      "pairs": [
+        {
+          "left": "возвра́т",
+          "right": "Rückgabe / Erstattung"
+        },
+        {
+          "left": "заме́на",
+          "right": "Umtausch / Ersatz"
+        },
+        {
+          "left": "квита́нция",
+          "right": "Quittung / Beleg"
+        },
+        {
+          "left": "непола́дка",
+          "right": "Störung / Defekt"
+        },
+        {
+          "left": "компроми́сс",
+          "right": "Kompromiss"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Wichtige Substantive für Reklamationen, Wohnungsfragen und Verhandlungen."
+    },
+    {
+      "id": "ru_l41_e08",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die korrekte deutsche Übersetzung.",
+      "audio_text_ru": "С одно́й стороны́, план хоро́ший, но с друго́й — он сли́шком дорого́й.",
+      "voice": "female",
+      "options": [
+        "Der Plan ist weder gut noch teuer.",
+        "Trotz des hohen Preises kaufen wir den Plan heute.",
+        "Meiner Meinung nach gibt es keinen Plan.",
+        "Einerseits ist der Plan gut, andererseits ist er zu teuer."
+      ],
+      "correct_index": 3,
+      "explanation_de": "с одно́й стороны́ … с друго́й — klassisches Abwägungsmuster."
+    },
+    {
+      "id": "ru_l41_e09",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die passende Verbform für „auf jemanden hören / Rücksicht nehmen“.",
+      "sentence_ru": "Хоро́ший руководи́тель всегда́ ___ к мне́нию кома́нды.",
+      "sentence_de": "Eine gute Führungskraft hört immer auf die Meinung des Teams.",
+      "options": [
+        "прислу́шивается",
+        "отменя́ет",
+        "возража́ет",
+        "дозва́нивается"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "прислу́шиваться к + Dat. (к мне́нию) bedeutet „auf etwas hören / Rücksicht nehmen“."
+    },
+    {
+      "id": "ru_l41_e10",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "заме́на",
+      "voice": "female",
+      "phonetic_focus_de": "Anlautkonsonant: з vs. с / Wortbedeutung",
+      "options": [
+        {
+          "ru": "изме́на",
+          "plain": "измена",
+          "german": "Verrat, Untreue"
+        },
+        {
+          "ru": "заме́на",
+          "plain": "замена",
+          "german": "Umtausch, Ersatz"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Verwechsle beim Reklamieren niemals заме́на (Umtausch) mit изме́на (Verrat)!"
+    },
+    {
+      "id": "ru_l41_e11",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre zu und ordne die Terminverben dem richtigen Wort zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "отмени́ть",
+          "audio_ru": "отмени́ть"
+        },
+        {
+          "left": "Audio 2",
+          "right": "перенести́",
+          "audio_ru": "перенести́"
+        },
+        {
+          "left": "Audio 3",
+          "right": "подтверди́ть",
+          "audio_ru": "подтверди́ть"
+        },
+        {
+          "left": "Audio 4",
+          "right": "договори́ться",
+          "audio_ru": "договори́ться"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Diese vier vollendeten Verben decken fast jede Terminabsprache ab."
+    },
+    {
+      "id": "ru_l41_e12",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze das passende Substantiv im Kontext „Mietwohnung“.",
+      "sentence_ru": "Я уже́ написа́л ___ кварти́ры, что на ку́хне протека́ет кран.",
+      "sentence_de": "Ich habe dem Wohnungsvermieter schon geschrieben, dass in der Küche der Wasserhahn tropft.",
+      "options": [
+        "курье́ру",
+        "хозя́ину",
+        "зака́зу",
+        "возвра́ту"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "хозя́ин кварти́ры = Wohnungsvermieter; nach написа́ть steht Dativ → хозя́ину."
+    },
+    {
+      "id": "ru_l41_e13",
+      "type": "reading_comprehension",
+      "prompt_de": "Prüfe den Ton des Dialogs.",
+      "passage_ru": "— Мо́жет, начнём презента́цию с приме́ров?\n— По-мо́ему, э́то непло́хо, но дава́й снача́ла пока́жем гла́вную цель.\n— Звучи́т разу́мно!",
+      "question_de": "Wie verhalten sich die beiden Sprecher zueinander?",
+      "options": [
+        "Sie bringen sachlich unterschiedliche Ideen ein und einigen sich konstruktiv.",
+        "Sie streiten heftig und brechen das Treffen ab.",
+        "Der zweite Sprecher lehnt alle Vorschläge ohne Grund ab.",
+        "Sie sprechen über einen Defekt in der Wohnung."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Anerkennung («э́то непло́хо») + eigener Vorschlag («но дава́й снача́ла…») + Zustimmung («Звучи́т разу́мно!»)."
+    },
+    {
+      "id": "ru_l41_e14",
+      "type": "word_bank",
+      "prompt_de": "Baue den Satz: „Ich rufe dich zurück, sobald ich frei bin.“",
+      "target_tokens": [
+        "Я",
+        "тебе́",
+        "перезвоню́,",
+        "как",
+        "то́лько",
+        "освобожу́сь."
+      ],
+      "distractors": [
+        "позвони́л",
+        "пока́",
+        "тебя́"
+      ],
+      "translation_ru": "Я тебе́ перезвоню́, как то́лько освобожу́сь.",
+      "voice": "male",
+      "explanation_de": "перезвони́ть regiert Dativ (тебе́); как то́лько + vollendetes Futur (освобожу́сь)."
+    },
+    {
+      "id": "ru_l41_e15",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre genau hin und wähle die korrekte Aussage.",
+      "audio_text_ru": "Вы не возража́ете, е́сли я откро́ю окно́?",
+      "voice": "female",
+      "options": [
+        "Вы не возража́ете, е́сли я откро́ю окно́?",
+        "Вы не подтверди́те, когда́ закро́ется окно́?",
+        "Вы согла́сны, что мы купи́м но́вое окно́?",
+        "Вам удо́бно, е́сли я перезвоню́ ве́чером?"
+      ],
+      "correct_index": 0,
+      "explanation_de": "«Вы не возража́ете, е́сли…?» ist eine besonders höfliche russische Bitte um Erlaubnis."
+    }
+  ]
+}

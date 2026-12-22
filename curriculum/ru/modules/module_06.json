@@ -1,0 +1,151 @@
+{
+  "id": 6,
+  "language_code": "ru",
+  "slug": "mittel-beruf-instrumental",
+  "title_de": "Mittel, Begleitung, Beruf & Instrumental",
+  "title_ru": "Сре́дства, профе́ссии и твори́тельный паде́ж",
+  "level": "A2",
+  "summary_de": "Modul 6 erschließt den russischen Instrumental (твори́тельный паде́ж) in seiner ganzen funktionalen Breite: als Kasus der Begleitung (с кем? с чем?), des Werkzeugs und Verkehrsmittels (чем?), der Berufe und Zustände nach быть, рабо́тать und стать sowie zentraler Interessenverben (занима́ться, интересова́ться, горди́ться) und Raumpräpositionen (над, под, пе́ред, за, ме́жду). Ergänzt wird der Kursabschnitt durch eine systematische Einführung in die reflexiven Verben auf -ся/-сь (Alltagshandlungen, Gegenseitigkeit, mediale und passivische Bedeutung). Kulturell führt Sie das Modul mitten in die russische Küche, zu den Ritualen des засто́лье und zu den großen Feiertagen des Jahres.",
+  "learning_goals": [
+    "Den Instrumental Singular und Plural (einschließlich der 5-Buchstaben-Regel, der -ь-Feminina auf -ью und unregelmäßiger Pluralformen wie людьми́ und детьми́) sicher bilden sowie Mittel (ohne Präposition) und Begleitung (с/со) präzise unterscheiden.",
+    "Berufe, Rollen und künftige oder vergangene Zustände mit быть, рабо́тать, стать und явля́ться korrekt ausdrücken und zentrale Verben mit Instrumental-Rektion (занима́ться, интересова́ться, увлека́ться, по́льзоваться, горди́ться) sicher anwenden.",
+    "Die Raumpräpositionen над, под, пе́ред, за, ме́жду und ря́дом с für Ortsbeschreibungen (Instrumental) korrekt von Richtungsangaben (за/под + Akkusativ) abgrenzen.",
+    "Reflexive Verben systematisch konjugieren (-ся nach Konsonant, -сь nach Vokal; Aussprache von -тся/-ться als [ца]) und ihre Funktionen für Alltagshandlungen, Gegenseitigkeit und mediale/passivische Aussagen erkennen.",
+    "Russische Gerichte und Beilagen (с/без), Glückwünsche (поздравля́ть с + Instrumental), Toasts (за + Akkusativ) sowie kulturelle Traditionen rund um засто́лье und Feiertage sicher beherrschen und einordnen."
+  ],
+  "lesson_ids": [
+    24,
+    25,
+    26,
+    27
+  ],
+  "reading_essay": {
+    "id": "ru_m06_essay",
+    "title_de": "Засто́лье: Die Kunst der russischen Gastfreundschaft und die Bedeutung von Feiertagen",
+    "title_ru": "Засто́лье: иску́сство ру́сского гостеприи́мства и смысл пра́здников",
+    "theme": "Засто́лье: Die Kunst der russischen Gastfreundschaft und die Bedeutung von Feiertagen",
+    "text_ru": "В Росси́и любо́й большо́й пра́здник тру́дно предста́вить без засто́лья. Засто́лье — э́то не про́сто у́жин с дру́зьями и́ли ро́дственниками, а настоя́щий ритуа́л обще́ния, те́плоты и ще́дрости. Когда́ хозя́ева приглаша́ют госте́й, стол всегда́ накрыва́ют бога́то: ря́дом с заку́сками стоя́т сала́т «оливье́», селёдка под шу́бой, солёные огурцы́ и све́жий хлеб с ма́слом. Пото́м подаю́т горя́чее — борщ со смета́ной, пельме́ни и́ли запечённое мя́со. Никто́ не торо́пится: за столо́м сидя́т часа́ми, смею́тся, спо́рят, де́лятся новостя́ми и вспомина́ют ста́рые исто́рии.\n\nОсо́бое ме́сто в э́той тради́ции занима́ют то́сты. Пе́ред пе́рвым глотко́м оди́н из госте́й и́ли хозя́ин до́ма встаёт с бока́лом и говори́т коро́ткую, но и́скреннюю речь. Поздравля́ют с Но́вым го́дом, с днём рожде́ния и́ли с ва́жным успе́хом, а пьют за здоро́вье, за дру́жбу, за семью́ и за мир. При́нято выслу́шать говоря́щего до конца́, улыбну́ться и то́лько пото́м чо́кнуться бока́лами. Таки́е мину́ты объединя́ют люде́й ра́зного во́зраста и ра́зных профе́ссий.\n\nНе случа́йно пра́здники в Росси́и так те́сно свя́заны с сезо́нами и с па́мятью. Зимо́й весь дом па́хнет ёлкой и мандари́нами, и лю́ди с наде́ждой жду́т боя кура́нтов. Весно́й на Ма́сленицу пеку́т золоты́е блины́ с икро́й, смета́ной и́ли варе́ньем, что́бы проводи́ть зи́му. А в конце́ засто́лья всегда́ появля́ется чай с лимо́ном, мёдом и́ли пирога́ми — ти́хий знак того́, что го́сти по-насто́ящему до́ма.",
+    "translation_de": "In Russland lässt sich kaum ein großer Feiertag ohne ein засто́лье vorstellen. Das засто́лье ist nicht einfach ein Abendessen mit Freunden oder Verwandten, sondern ein echtes Ritual der Begegnung, Wärme und Großzügigkeit. Wenn Gastgeber Gäste einladen, wird der Tisch stets reich gedeckt: Neben den Vorspeisen stehen Oliviersalat, „Hering im Pelzmantel“, Salzgurken und frisches Brot mit Butter. Danach serviert man den warmen Gang — Borschtsch mit Schmand, Pelmeni oder geschmortes Fleisch. Niemand hat es eilig: Man sitzt stundenlang am Tisch, lacht, diskutiert, tauscht Neuigkeiten aus und erinnert sich an alte Geschichten.\n\nEinen besonderen Platz in dieser Tradition nehmen die Trinksprüche (Toasts) ein. Vor dem ersten Schluck erhebt sich einer der Gäste oder der Hausherr mit dem Glas und hält eine kurze, aber aufrichtige Rede. Man gratuliert zum neuen Jahr, zum Geburtstag oder zu einem wichtigen Erfolg und trinkt auf die Gesundheit, auf die Freundschaft, auf die Familie und auf den Frieden. Es gehört sich, dem Sprechenden bis zum Ende zuzuhören, zu lächeln und erst danach mit den Gläsern anzustoßen. Solche Momente verbinden Menschen unterschiedlichen Alters und verschiedener Berufe.\n\nNicht zufällig sind Feiertage in Russland so eng mit den Jahreszeiten und der Erinnerung verknüpft. Im Winter duftet das ganze Haus nach Tanne und Mandarinen, und die Menschen warten voller Hoffnung auf das Glockenspiel des Kremls. Im Frühling backt man zur Masleniza goldene Bliny mit Kaviar, Schmand oder Konfitüre, um den Winter zu verabschieden. Und am Ende des засто́лье erscheint immer Tee mit Zitrone, Honig oder Kuchen — ein stilles Zeichen dafür, dass die Gäste wirklich zu Hause sind.",
+    "cultural_context_de": "Das Wort засто́лье (wörtlich „das Sitzen am Tisch“, von за + стол) bezeichnet im Russischen weit mehr als eine Mahlzeit: Es ist die zentrale soziale Institution privater Gastfreundschaft. Großzügigkeit auf dem Tisch gilt als Ausdruck von Respekt gegenüber den Eingeladenen — selbst in bescheidenen Zeiten bemüht man sich, mindestens mehrere Vorspeisen (заку́ски), ein warmes Hauptgericht und etwas Süßes zum Tee aufzutischen. Ebenso wichtig ist die Etikette des Ankommens: Gäste bringen selten leere Hände mit (häufig Kuchen, Pralinen, Blumen in ungerader Zahl oder eine Flasche) und ziehen im Flur die Straßenschuhe aus, wofür Hausschuhe (та́почки) bereitstehen.\n\nSprachlich bündelt die Kultur des засто́лье die wichtigsten Strukturen von Modul 6: die Begleitung und Beilagen mit с/со + Instrumental (борщ со смета́ной, чай с лимо́ном, блины́ с икро́й), Glückwünsche mit поздравля́ть с + Instrumental (с Но́вым го́дом!, с днём рожде́ния!), die Raumpräposition за + Instrumental beim Sitzen am Tisch (за столо́м) im Gegensatz zu за + Akkusativ beim Trinkspruch (вы́пить за здоро́вье) sowie reflexive Verben der Geselligkeit (встреча́ться, дели́ться, улыба́ться, смея́ться). Unter den Feiertagen spielt die Neujahrsnacht (Но́вый год) bis heute die wichtigste familiäre Rolle: In der Sowjetzeit ersetzte sie das kirchliche Weihnachtsfest als Hauptfest des Jahres, inklusive geschmücktem Tannenbaum (ёлка), Väterchen Frost (Дед Моро́з), Schneeflöckchen (Снегу́рочка), Oliviersalat und Mandarinen.",
+    "glossary": [
+      {
+        "word": "засто́лье",
+        "plain": "застолье",
+        "german": "gesellige Tafelrunde, Festmahl",
+        "note": "n., Gen. засто́лья; wörtlich „am-Tisch-Sein“ (за столо́м)"
+      },
+      {
+        "word": "гостеприи́мство",
+        "plain": "гостеприимство",
+        "german": "Gastfreundschaft",
+        "note": "n., Gen. гостеприи́мства"
+      },
+      {
+        "word": "ще́дрость",
+        "plain": "щедрость",
+        "german": "Großzügigkeit",
+        "note": "f., Gen. ще́дрости, Instr. ще́дростью"
+      },
+      {
+        "word": "заку́ска",
+        "plain": "закуска",
+        "german": "Vorspeise, Imbiss",
+        "note": "f., Gen. заку́ски, Pl. заку́ски"
+      },
+      {
+        "word": "селёдка под шу́бой",
+        "plain": "селёдка под шубой",
+        "german": "Hering im Pelzmantel (Schichtsalat)",
+        "note": "wörtl. „Hering unter dem Pelzmantel“ (под + Instr.)"
+      },
+      {
+        "word": "тост",
+        "plain": "тост",
+        "german": "Trinkspruch, Toast",
+        "note": "m., Gen. то́ста; произнести́/сказа́ть тост"
+      },
+      {
+        "word": "глото́к",
+        "plain": "глоток",
+        "german": "Schluck",
+        "note": "m., Gen. глотка́ (flüchtiges -о-)"
+      },
+      {
+        "word": "чо́кнуться",
+        "plain": "чокнуться",
+        "german": "mit den Gläsern anstoßen",
+        "note": "pf. refl., impf. чо́каться; с кем? (Instr.) бока́лами"
+      },
+      {
+        "word": "бой кура́нтов",
+        "plain": "бой курантов",
+        "german": "Glockenspiel (des Moskauer Kremls)",
+        "note": "m., Gen. бо́я кура́нтов; Signal für den Jahreswechsel"
+      },
+      {
+        "word": "Ма́сленица",
+        "plain": "Масленица",
+        "german": "Masleniza (Butterwoche / Frühjahrsfest)",
+        "note": "f., Gen. Ма́сленицы; auf на Ма́сленицу"
+      },
+      {
+        "word": "смета́на",
+        "plain": "сметана",
+        "german": "Schmand, saure Sahne",
+        "note": "f., Gen. смета́ны, Instr. смета́ной"
+      },
+      {
+        "word": "икра́",
+        "plain": "икра",
+        "german": "Kaviar",
+        "note": "f., Gen. икры́, Instr. икро́й"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question_de": "Wie beschreibt der Essay das russische засто́лье im ersten Absatz?",
+        "options": [
+          "Als kurzes, zweckmäßiges Abendessen unter Arbeitskollegen.",
+          "Als ein Ritual der Begegnung, Wärme und Großzügigkeit, bei dem man sich stundenlang Zeit nimmt.",
+          "Als ein festes Menü, das ausschließlich in Restaurants stattfindet.",
+          "Als eine stille Zeremonie, bei der nicht gesprochen werden darf."
+        ],
+        "correct_index": 1,
+        "explanation_de": "Im Text heißt es ausdrücklich: «Засто́лье — э́то не про́сто у́жин с дру́зьями и́ли ро́дственниками, а настоя́щий ритуа́л обще́ния, те́плоты и ще́дрости.»"
+      },
+      {
+        "question_de": "Welcher Kasus wird im Text für das Objekt des Glückwunsches (поздравля́ть с ...) und für den Grund des Trinkspruchs (пить за ...) verwendet?",
+        "options": [
+          "Beide stehen im Genitiv.",
+          "Поздравля́ть с steht mit Akkusativ, пить за mit Instrumental.",
+          "Поздравля́ть с steht mit Instrumental, пить за mit Akkusativ.",
+          "Beide stehen im Präpositiv."
+        ],
+        "correct_index": 2,
+        "explanation_de": "Die Beispiele im zweiten Absatz belegen das klar: «с Но́вым го́дом, с днём рожде́ния» (Instrumental nach с) und «за здоро́вье, за дру́жбу, за семью́ и за мир» (Akkusativ nach за)."
+      },
+      {
+        "question_de": "Was gehört laut Text zur Etikette eines Trinkspruchs?",
+        "options": [
+          "Man unterbricht den Redner nach dem ersten Satz und stößt sofort an.",
+          "Man trinkt das Glas aus, bevor der Redner fertig gesprochen hat.",
+          "Man hört dem Sprechenden bis zum Ende zu, lächelt und stößt erst danach an.",
+          "Nur der jüngste Gast darf einen Trinkspruch halten."
+        ],
+        "correct_index": 2,
+        "explanation_de": "Der Essay beschreibt die Regel wörtlich: «При́нято выслу́шать говоря́щего до конца́, улыбну́ться и то́лько пото́м чо́кнуться бока́лами.»"
+      },
+      {
+        "question_de": "Welches Gericht ist im Essay typisch für die Masleniza im Frühling?",
+        "options": [
+          "Salat «оливье́» und Mandarinen.",
+          "Goldene Bliny mit Kaviar, Schmand oder Konfitüre.",
+          "Geschmortes Fleisch mit Salzgurken.",
+          "Pelmeni mit Essig und Pfeffer."
+        ],
+        "correct_index": 1,
+        "explanation_de": "Im dritten Absatz steht: «Весно́й на Ма́сленицу пеку́т золоты́е блины́ с икро́й, смета́ной и́ли варе́ньем, что́бы проводи́ть зи́му.»"
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": 4,
+  "slug": "genitive",
+  "filename": "04_Genitiv",
+  "title_de": "Der Genitiv (Роди́тельный паде́ж)",
+  "level_range": "A1–A2",
+  "summary_de": "Ausführliches Lehrbuchkapitel zum meistgenutzten russischen Kasus: Bildung in Singular und Plural samt Nullendungen, flüchtigen Vokalen und unregelmäßigen Formen, Besitz- und Negationsstrukturen (у меня́ есть / нет), Mengenangaben und Zahlwörter (1 / 2–4 / 5+), alle wichtigen Genitivpräpositionen (из, с, от, до, без, для, о́коло, у, по́сле, во вре́мя, кро́ме) sowie Datum, Vergleiche und Genitivverben.",
+  "sections": [
+    {
+      "heading_de": "1. Bildung des Genitivs Singular",
+      "body_md": "Der **Genitiv** (*роди́тельный паде́ж*, Frage: **`кого́?` / `чего́?`**) gilt als Arbeitspferd der russischen Grammatik: Kein anderer Kasus begegnet im Alltag häufiger. Im **Singular** ist seine Bildung sehr regelmäßig:\n- **Maskulina & Neutra** erhalten **`-а / -я`** (beachte `и́мя → и́мени`, `вре́мя → вре́мени`).\n- **Feminina auf `-а / -я`** erhalten **`-ы / -и`** (7-Buchstaben-Regel: nach `г, к, х, ж, ч, ш, щ` immer **`-и`**!).\n- **Feminina auf `-ь` (3. Dekl.)** erhalten **`-и`** (`тетра́дь → тетра́ди`, `мать → ма́тери`, `дочь → до́чери`).\n- **Partitiver Genitiv auf `-у / -ю`** (umgangssprachlich für Teilmengen von Stoffen): `ча́шка ча́ю`, `килогра́мм са́хару`, `немно́го сы́ру`, `вы́пить со́ку` (Standardsprache erlaubt auch `-а/-я`).",
+      "tables": [
+        {
+          "caption_de": "Genitiv Singular: Substantive, Adjektive und Pronomen",
+          "headers": ["Genus / Klasse", "Nominativ Sg.", "Genitiv Sg.", "Endung", "Besonderheit"],
+          "rows": [
+            ["m. hart", "но́вый стол / брат", "но́вого стола́ / бра́та", "-ого + -а", "`-ого` sprich `[v]`!"],
+            ["m. weich (-й/-ь)", "си́ний музе́й / слова́рь", "си́него музе́я / словаря́", "-его + -я", "Ausfall flüchtiger Vokale: день → дня, оте́ц → отца́"],
+            ["n. hart / weich", "большо́е окно́ / мо́ре / вре́мя", "большо́го окна́ / мо́ря / вре́мени", "-ого/-его + -а/-я", "Gruppe auf `-мя` → `-мени`"],
+            ["f. hart (-а)", "э́та бе́лая кни́га / ла́мпа", "э́той бе́лой кни́ги / ла́мпы", "-ой + -ы/-и", "7-Regel: кни́ги, подру́ги, ру́чки"],
+            ["f. weich (-я / -ия)", "моя́ неде́ля / ста́нция", "мое́й неде́ли / ста́нции", "-ей + -и", "`-ия` → `-ии`"],
+            ["f. 3. Dekl. (-ь)", "но́вая тетра́дь / ночь / мать", "но́вой тетра́ди / но́чи / ма́тери", "-ой + -и", "мать/дочь mit Erweiterung `-ер-`"],
+            ["Personalpronomen", "я, ты, он/оно́, она́, мы, вы, они́", "меня́, тебя́, его́ (него́), её (неё), нас, вас, их (них)", "—", "nach Präposition mit **`н-`**!"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Bildung des Genitivs Plural: Endungen, Nullendung & Ausnahmen",
+      "body_md": "Der **Genitiv Plural** ist die anspruchsvollste Formengruppe der russischen Substantivdeklination — folgt aber einer sehr klaren Verteilung nach dem **Auslaut im Nominativ Singular**:\n1. **`-ов / -ев`** für die meisten Maskulina auf harten Konsonant, `-ц` und `-й` (unbetont nach `ц` → **`-ев`**: `ме́сяцев`, `не́мцев`, betont **`-о́в`**: `отцо́в`).\n2. **`-ей`** für Maskulina auf **`-ь`** und Zischlaute **`ж, ч, ш, щ`**, für Feminina auf **`-ь` (3. Dekl.)** und weiche Neutra auf **`-е`** (`мо́ре → море́й`, `по́ле → поле́й`).\n3. **Nullendung (`-Ø`)** für fast alle **Feminina auf `-а/-я`** (`кни́га → книг`) und **Neutra auf `-о`** (`сло́во → слов`, `ме́сто → мест`).\n\n**Flüchtige Vokale (`о / е / ё`):** Endet ein Wort mit Nullendung auf **zwei oder mehr Konsonanten**, wird zur leichteren Aussprache ein **`о`**, **`е`** oder **`ё`** eingeschoben (vor `к/г/х` nach hartem Konsonant meist **`о`**, nach weichem Konsonant/Zischlaut/vor `й` meist **`е`**, statt betontem `-ь-` manchmal **`ё`**).",
+      "tables": [
+        {
+          "caption_de": "Systematische Übersicht des Genitivs Plural",
+          "headers": ["Auslaut Nom. Sg.", "Gen. Pl. Endung", "Musterbeispiele (Nom. Sg. → Gen. Pl.)", "Hinweis / Regel"],
+          "rows": [
+            ["m. harter Konsonant", "**`-ов`**", "стол → столо́в · го́род → городо́в · студе́нт → студе́нтов", "Standardendung für harte Maskulina"],
+            ["m. `-й` / `-ц` (unbet.)", "**`-ев`**", "музе́й → музе́ев · ме́сяц → ме́сяцев · иностра́нец → иностра́нцев", "5-Regel: betont **`-о́в`** (отцо́в, бойцо́в)"],
+            ["m. `-ь` und `ж, ч, ш, щ`", "**`-ей`**", "день → дней · слова́рь → словаре́й · врач → враче́й · нож → ноже́й", "7-/5-Prinzip — immer `-ей`!"],
+            ["f. `-ь` (3. Dekl.)", "**`-ей`**", "тетра́дь → тетра́дей · ночь → ноче́й · пло́щадь → площаде́й · мать → матере́й", "wie m. auf `-ь`"],
+            ["f. `-а` (einfacher Stamm)", "**`-Ø`** (Nullendung)", "кни́га → книг · мину́та → мину́т · газе́та → газе́т · соба́ка → соба́к", "letztes `-а` fällt ersatzlos weg"],
+            ["f. `-я` (weich) / `-ия`", "**`-ь` / `-ий`**", "неде́ля → неде́ль · пе́сня → пе́сен · ста́нция → ста́нций · аудито́рия → аудито́рий", "vor `-й`: `ста́нц-ий`, `семья́ → семе́й`"],
+            ["n. `-о` (einfacher Stamm)", "**`-Ø`** (Nullendung)", "сло́во → слов · ме́сто → мест · де́ло → дел · о́зеро → озёр", "Betonung springt häufig"],
+            ["n. `-е` / `-ие`", "**`-ей` / `-ий`**", "мо́ре → море́й · по́ле → поле́й · зда́ние → зда́ний · упражне́ние → упражне́ний", "`-ие` → **`-ий`** wie `-ия`"],
+            ["**Flüchtige Vokale!**", "Einschub **`о / е / ё`**", "окно́ → **о́кон** · письмо́ → **пи́сем** · кре́сло → **кре́сел** · студе́нтка → **студе́нток** · де́вушка → **де́вушек** · ча́шка → **ча́шек** · руба́шка → **руба́шек** · сестра́ → **сестёр** · де́рево → **дере́вьев** · я́йцо → **яи́ц**", "sehr prüfungs- und alltagsrelevant!"],
+            ["Adjektive Plural", "**`-ых / -их`**", "но́вых столо́в · си́них море́й · хоро́ших книг", "immer identisch mit Präp. Pl.!"]
+          ]
+        },
+        {
+          "caption_de": "Wichtigste unregelmäßige Genitiv-Plural-Formen",
+          "headers": ["Nominativ Sg.", "Nominativ Pl.", "Genitiv Pl.", "Hinweis"],
+          "rows": [
+            ["челове́к (Mensch)", "лю́ди", "**люде́й** / **челове́к**", "`пять челове́к` (mit Zahlwort) vs. `мно́го люде́й`"],
+            ["год (Jahr)", "го́ды (года́)", "**лет** / **годо́в**", "`пять лет`, `ско́лько лет?` vs. `в тече́ние годо́в`"],
+            ["раз (Mal)", "разы́", "**раз** (Nullendung!)", "`пять раз`, `мно́го раз`"],
+            ["глаз (Auge)", "глаза́", "**глаз** (Nullendung!)", "`па́ра глаз`, `цве́та глаз`"],
+            ["ребёнок (Kind)", "де́ти", "**дете́й**", "wie f. 3. Dekl."],
+            ["друг (Freund)", "друзья́", "**друзе́й**", "aber брат → **бра́тьев**, стул → **сту́льев**, сын → **сынове́й**"],
+            ["сосе́д (Nachbar)", "сосе́ди", "**сосе́дей**", "weicher Pluralstamm"],
+            ["— (Geld)", "де́ньги", "**де́нег**", "Pluraletantum mit flüchtigem `е`!"],
+            ["— (Eltern)", "роди́тели", "**роди́телей**", "Pluraletantum"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Besitz und Abwesenheit: у меня́ есть / у меня́ нет",
+      "body_md": "Das Russische besitzt kein Alltagsverb für „haben“ wie *to have* (das Verb `име́ть` ist buchsprachlich). Besitz wird stattdessen mit der **Ortskonstruktion** **`у + Besitzer (Gen.) + есть + Besitz (Nom.)`** ausgedrückt (*„bei mir ist …“*).\n\n- **Positiv (Präsens):** `У меня́ есть брат.` *(Ich habe einen Bruder.)* — **`есть`** entfällt, wenn ein *Qualitäts-/Eigenschaftsaspekt* betont wird (`У него́ голубы́е глаза́`, `У неё хоро́шая рабо́та`).\n- **Negation (Präsens / Verg. / Zuk.):** Das Nichtvorhandensein verlangt **zwingend den Genitiv**! Das Prädikat bleibt immer im neutralen Singular: **`нет`** (Präsens), **`не́ было`** (Vergangenheit — Betonung auf **`не́`**!), **`не бу́дет`** (Zukunft).",
+      "tables": [
+        {
+          "caption_de": "Besitzkonstruktion in allen drei Zeitstufen (Positiv vs. Negativ)",
+          "headers": ["Zeitstufe", "Positiv (+ Nominativ!)", "Negativ (+ Genitiv!)", "Übersetzung (Negativ)"],
+          "rows": [
+            ["**Präsens**", "У меня́ **есть** маши́на / вре́мя / друзья́.", "У меня́ **нет** маши́ны / вре́мени / друзе́й.", "Ich habe kein Auto / keine Zeit / keine Freunde."],
+            ["**Vergangenheit**", "У меня́ **была́** маши́на / **бы́ло** вре́мя / **бы́ли** друзья́.", "У меня́ **не́ было** маши́ны / вре́мени / друзе́й.", "Ich hatte kein Auto / keine Zeit / keine Freunde."],
+            ["**Zukunft**", "У меня́ **бу́дет** маши́на / вре́мя / **бу́дут** друзья́.", "У меня́ **не бу́дет** маши́ны / вре́мени / друзе́й.", "Ich werde kein Auto / keine Zeit / keine Freunde haben."]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "4. Zahlwörter (1 / 2–4 / 5+) und Mengenangaben",
+      "body_md": "Eine der berühmtesten Strukturen der russischen Grammatik ist die **Dreiteilung der Zahlwörter** nach ihrer **letzten Ziffer** (Ausnahme: die Zahlen **11–14** nehmen immer Genitiv Plural!).\n\n- **1 (und 21, 31, 41 …):** **`оди́н / одна́ / одно́` + Nominativ Singular**\n- **2, 3, 4 (und 22–24, 32–34 …):** **`два/две, три, четы́ре` + Genitiv Singular**\n  - **Beachte das Adjektiv nach 2, 3, 4:** Bei **Maskulina und Neutra** steht das Adjektiv im **Genitiv Plural** (`два но́вых до́ма`, `три больши́х окна́`), bei **Feminina** meist im **Nominativ Plural** (`две но́вые кни́ги`, Gen. Pl. `но́вых кни́г` ebenfalls möglich)!\n  - **Sonderbetonung bei `час, шаг, ряд`:** `два часа́, три шага́, четы́ре ряда́` (Endbetonung!).\n- **5–20 (und 0, 25–30, 100 …):** **Genitiv Plural**\n- **Unbestimmte Mengenwörter** (`мно́го, ма́ло, не́сколько, ско́лько, немно́го, доста́точно, чуть-чу́ть`): mit zählbaren Dingen → **Genitiv Plural**, mit unzählbaren Stoffen → **Genitiv Singular**!",
+      "tables": [
+        {
+          "caption_de": "Kongruenzschema für Zahlwörter und Mengenangaben",
+          "headers": ["Zahl / Mengenwort", "Kasus Substantiv", "m. (дом / стул / рубль)", "f. (кни́га / мину́та / неде́ля)", "n. (окно́ / ме́сто / сло́во)"],
+          "rows": [
+            ["**1** *(21, 31 …)*", "**Nom. Sg.**", "оди́н **дом** · оди́н **рубль**", "одна́ **кни́га** · одна́ **мину́та**", "одно́ **окно́** · одно́ **сло́во**"],
+            ["**2, 3, 4** *(22–24 …)*", "**Gen. Sg.**", "два **до́ма** · три **рубля́**", "**две** **кни́ги** · три **мину́ты**", "два **окна́** · четы́ре **сло́ва**"],
+            ["**5–20, 0** *(25–30 …)*", "**Gen. Pl.**", "пять **домо́в** · де́сять **рубле́й**", "пять **книг** · де́сять **мину́т**", "пять **о́кон** · де́сять **слов**"],
+            ["**мно́го / ма́ло / ско́лько**", "Gen. Pl. *(zählbar)* / Gen. Sg. *(Stoff)*", "мно́го **домо́в** / мно́го **сне́га**", "ма́ло **книг** / ма́ло **воды́**", "ско́лько **мест** / ско́лько **вре́мени**"],
+            ["**Behälter / Maß**", "Gen. Sg. / Pl.", "кусо́к **сы́ра**, килогра́мм **я́блок**", "ча́шка **ко́фе**, буты́лка **воды́**", "стака́н **молока́**, таре́лка **су́па**"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "5. Alle wichtigen Genitivpräpositionen",
+      "body_md": "Der Genitiv besitzt die größte Gruppe an Präpositionen im Russischen — besonders für **Herkunft (`отку́да?`)**, **Nähe**, **Zeitgrenzen** und **Abwesenheit**.",
+      "tables": [
+        {
+          "caption_de": "Die 16 wichtigsten Präpositionen mit dem Genitiv",
+          "headers": ["Präposition", "Bedeutung", "Beispiel", "Übersetzung"],
+          "rows": [
+            ["**из**", "aus (Gegenstück zu **в**)", "Я **из** Герма́нии. / Он вы́шел **из** до́ма.", "Ich komme aus Deutschland. / Er kam aus dem Haus."],
+            ["**с**", "von … herab (Gegenstück zu **на**)", "Я иду́ **с** рабо́ты / **с** вокза́ла / **с** конце́рта.", "Ich komme von der Arbeit / vom Bahnhof / vom Konzert."],
+            ["**от**", "von (Personen / Abstand / Ursache)", "Письмо́ **от** ма́мы. / Далеко́ **от** це́нтра.", "Ein Brief von Mama. / Weit vom Zentrum entfernt."],
+            ["**до**", "bis (Zeit & Ort), vor", "**До** встре́чи! / **До** обе́да / **до** метро́.", "Bis zum Treffen! / Vor dem Mittagessen / bis zur Metro."],
+            ["**без**", "ohne", "Ко́фе **без** са́хара. / **Без** оши́бок.", "Kaffee ohne Zucker. / Ohne Fehler."],
+            ["**для**", "für (Zweck / Empfänger)", "Пода́рок **для** сестры́. / Э́то **для** вас.", "Ein Geschenk für die Schwester. / Das ist für Sie."],
+            ["**у**", "bei (Person / Besitzer / nahe)", "**У** меня́ / **у** окна́ / **у** врача́.", "Bei mir / am Fenster / beim Arzt."],
+            ["**о́коло**", "in der Nähe von; ungefähr", "Кафе́ **о́коло** ста́нции. / **О́коло** часа́.", "Ein Café nahe der Station. / Ungefähr eine Stunde."],
+            ["**по́сле**", "nach (zeitlich)", "**По́сле** рабо́ты / **по́сле** уро́ка.", "Nach der Arbeit / nach dem Unterricht."],
+            ["**во вре́мя**", "während", "**Во вре́мя** ле́кции / **во вре́мя** о́тпуска.", "Während der Vorlesung / während des Urlaubs."],
+            ["**кро́ме**", "außer", "Пришли́ все, **кро́ме** А́нны.", "Alle kamen außer Anna."],
+            ["**напро́тив**", "gegenüber von", "Апте́ка **напро́тив** ба́нка.", "Die Apotheke ist gegenüber der Bank."],
+            ["**из-за**", "wegen (meist negativ); hinter hervor", "**Из-за** дождя́ мы оста́лись до́ма.", "Wegen des Regens blieben wir zu Hause."],
+            ["**вме́сто**", "anstatt", "**Вме́сто** ча́я я вы́пил во́ду.", "Statt Tee trank ich Wasser."],
+            ["**вокру́г**", "um … herum", "Де́ти сидя́т **вокру́г** стола́.", "Die Kinder sitzen um den Tisch herum."],
+            ["**ми́мо**", "vorbei an", "Он прошёл **ми́мо** нас.", "Er ging an uns vorbei."]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "6. Zugehörigkeit, Datum, Vergleiche & Verben mit Genitiv",
+      "body_md": "Neben Negation, Zahlen und Präpositionen deckt der Genitiv vier weitere sehr produktive Konstruktionen ab:\n1. **Attributiver Genitiv (Besitz/Zugehörigkeit):** `докуме́нты **бра́та**`, `столи́ца **Росси́и**`, `кни́га **профе́ссора**` *(Reihenfolge immer: Besitz + Besitzer im Gen.!)*.\n2. **Datumsangaben (auf die Frage *когда́?* „wann?“):** Sowohl die Ordinalzahl (n. Sg.) als auch der Monat stehen im Genitiv: `**пе́рвого ма́я**` *(am 1. Mai)*, `**пя́того января́**` *(am 5. Januar)*, `**два́дцать четвёртого февраля́**` *(am 24. Februar)*.\n3. **Komparativ ohne `чем`:** Nach einem einfachen Komparativ steht der Vergleichspartner direkt im Genitiv: `Он ста́рше **меня́**.` *(Er ist älter als ich.)* · `Э́та кни́га интере́снее **той**.` *(Dieses Buch ist interessanter als jenes.)*\n4. **Wichtige Verben mit Genitivrektion:**",
+      "tables": [
+        {
+          "caption_de": "Typische Verben, die den Genitiv fordern",
+          "headers": ["Verb (impf. / pf.)", "Bedeutung", "Beispiel", "Übersetzung"],
+          "rows": [
+            ["боя́ться", "Angst haben vor", "Он бои́тся **темноты́ / экза́мена**.", "Er hat Angst vor der Dunkelheit / vor der Prüfung."],
+            ["жела́ть / пожела́ть", "wünschen (jemandem Dat. + etwas Gen.)", "Жела́ю вам **успе́ха / здоро́вья / сча́стья**!", "Ich wünsche Ihnen Erfolg / Gesundheit / Glück!"],
+            ["хоте́ть / захоте́ть", "wollen (Stoff / abstrakt Gen., konkret Akk.)", "Я хочу́ **ча́я / воды́ / споко́йствия**.", "Ich möchte Tee / Wasser / Ruhe."],
+            ["достига́ть / дости́гнуть", "erreichen (Ziel)", "Она́ дости́гла **це́ли / успе́ха**.", "Sie erreichte ihr Ziel / Erfolg."],
+            ["избега́ть / избежа́ть", "vermeiden", "Он избега́ет **конфли́ктов**.", "Er vermeidet Konflikte."],
+            ["хвата́ть / хвати́ть", "ausreichen (unpersönl., + Dat. Person)", "Мне не хвата́ет **вре́мени / де́нег**.", "Mir fehlt es an Zeit / Geld."]
+          ]
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die 4 goldenen Genitiv-Auslöser",
+      "body_md": "Sobald eines dieser vier Signale auftaucht, schaltet das Russische reflexartig auf **Genitiv**:\n1. **`нет / не́ было / не бу́дет`** (nicht vorhanden)\n2. **`у`** (Besitz: *у меня́, у дру́га*)\n3. **Mengen & Zahlen** (`2–4` → Gen. Sg.; `5+, мно́го, ма́ло, ско́лько` → Gen. Pl.)\n4. **Herkunft (`отку́да?`)** mit **`из / с / от`**"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Doppel-Falle ‚пять лет‘ und ‚два но́вых до́ма‘",
+      "body_md": "1. **`год` nach 5+:** Man sagt **NICHT** *пять годо́в*, sondern **`пять лет`** (und **`ско́лько лет?`**, **`не́сколько лет`**)! *годо́в* steht fast nur bei Jahrzehnten oder fest in Wendungen wie *с 1990-х годо́в*.\n2. **Adjektiv nach 2, 3, 4:** Bei Maskulinum und Neutrum steht das Substantiv im Gen. **Sg.**, das Adjektiv aber im Gen. **Pl.**: `два **кра́сных** я́блока`, `три **хоро́ших** дру́га`!"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Nullendung = ‚Vokal einschieben!‘",
+      "body_md": "Wenn du beim Genitiv Plural von **Feminina auf `-а`** oder **Neutra auf `-о`** den letzten Vokal abschneidest und **zwei Konsonanten schwer aussprechbar aufeinanderstoßen** (`окн-`, `письм-`, `чашк-`, `девушк-`), darfst du fast nie ohne Vokal bleiben:\n- vor **`к`** nach hartem Konsonant → **`о`** (`де́вочка` → `де́вочек` wegen Zischlaut `ч`, aber `студе́нтка` → **`студе́нток`**!)\n- nach Zischlaut (`ж, ч, ш, щ`) oder weichem Konsonant → **`е`** (`ча́шек`, `руба́шек`, `пи́сем`, `кре́сел`)."
+    }
+  ],
+  "related_lessons": [12, 13, 14, 15]
+}

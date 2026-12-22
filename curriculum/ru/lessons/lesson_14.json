@@ -1,0 +1,1230 @@
+{
+  "id": 14,
+  "module_id": 3,
+  "language_code": "ru",
+  "title_de": "Zahlen 1–1000, Mengenangaben & Genitiv-Steuerung (2–4 vs. 5+)",
+  "title_ru": "Числи́тельные и коли́чество",
+  "subtitle_de": "Sicher zählen, Preise nennen und Mengen präzise mit dem Genitiv verbinden",
+  "level": "A1",
+  "estimated_minutes": 35,
+  "xp_reward": 150,
+  "summary_de": "Zahlen und Mengenangaben sind im Russischen untrennbar mit dem Genitiv verbunden. In dieser Lektion erarbeiten Sie sich alle Grundzahlen von 1 bis 1000 inklusive Rechtschreibtipps für das Weichheitszeichen (два́дцать vs. пятьдеся́т), verinnerlichen die berühmte 1 / 2–4 / 5+-Regel samt der 11–14-Falle und wenden Mengenwörter wie мно́го, ма́ло, не́сколько und Maßeinheiten sicher beim Einkaufen und Bezahlen an.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Grundzahlen von 1 bis 1000 im Überblick",
+      "body_md": "Das russische Zahlsystem ist erfreulich logisch aufgebaut: Ab **21** liest man Zehner und Einer einfach von links nach rechts (*два́дцать оди́н*, *три́дцать пять*, *сто со́рок два*).\n\n| 1–10 | 11–19 | Zehner (20–90) | Hunderter (100–1000) |\n| :--- | :--- | :--- | :--- |\n| 1 оди́н (одна́, одно́) | 11 оди́ннадцать | 20 два́дцать | 100 сто |\n| 2 два (две) | 12 двена́дцать | 30 три́дцать | 200 две́сти |\n| 3 три | 13 трина́дцать | 40 со́рок | 300 три́ста |\n| 4 четы́ре | 14 четы́рнадцать | 50 пятьдеся́т | 400 четы́реста |\n| 5 пять | 15 пятна́дцать | 60 шестьдеся́т | 500 пятьсо́т |\n| 6 шесть | 16 шестна́дцать | 70 се́мьдесят | 600 шестьсо́т |\n| 7 семь | 17 семна́дцать | 80 во́семьдесят | 700 семьсо́т |\n| 8 во́семь | 18 восемна́дцать | 90 девяно́сто | 800 восемьсо́т |\n| 9 де́вять | 19 девятна́дцать | — | 900 девятьсо́т |\n| 10 де́сять | — | — | 1000 ты́сяча |\n\n**Rechtschreib-Merkregel für das ь**:\n- **5–20** und **30** haben das **ь am Ende**: *пять, два́дцать, три́дцать*.\n- **50–80** und **500–900** haben das **ь in der Mitte**: *пятьдеся́т, се́мьдесят, пятьсо́т*.",
+      "examples": [
+        {
+          "ru": "Биле́т на по́езд сто́ит ты́сяча две́сти со́рок рубле́й.",
+          "de": "Die Zugfahrkarte kostet 1240 Rubel.",
+          "note_de": "Zahlen von links nach rechts zusammensetzen",
+          "voice": "male"
+        },
+        {
+          "ru": "У нас в гру́ппе четы́рнадцать студе́нтов.",
+          "de": "In unserer Gruppe sind vierzehn Studierende.",
+          "note_de": "11–14 zählen als 5+-Gruppe → Genitiv Plural",
+          "voice": "female"
+        },
+        {
+          "ru": "Здесь о́коло пяти́десяти мину́т езды́.",
+          "de": "Es sind ungefähr fünfzig Minuten Fahrt.",
+          "note_de": "50 = пятьдеся́т (ь in der Mitte); nach о́коло dekliniert",
+          "voice": "male"
+        },
+        {
+          "ru": "Ко́фе сто́ит две́сти пятьдеся́т рубле́й.",
+          "de": "Der Kaffee kostet 250 Rubel.",
+          "note_de": "200 = две́сти (besondere Form!)",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Die 1 / 2–4 / 5+-Regel (Genitiv-Steuerung)",
+      "body_md": "Im Russischen entscheidet die **letzte Ziffer** einer Zahl (außer bei 11–14!) über den Kasus und Numerus des nachfolgenden Substantivs:\n\n| Zahl | Kasus des Substantivs | рубль | час | мину́та | год | челове́к |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| **1**, 21, 31 … | **Nominativ Singular** | рубль | час | мину́та | год | челове́к |\n| **2, 3, 4**, 22–24 … | **Genitiv Singular** | рубл**я́** | час**а́** | мину́т**ы** | го́д**а** | челове́к**а** |\n| **0, 5–20**, 25–30 … | **Genitiv Plural** | рубл**е́й** | час**о́в** | мину́т | **лет** | **челове́к** |\n\nWichtige Besonderheiten:\n1. **Genus bei 1 und 2**: *оди́н рубль* (m.), *одна́ мину́та* (f.), *одно́ я́блоко* (n.); **два** (m./n.: *два рубля́, два окна́*) vs. **две** (f.: *две мину́ты, две ча́шки*).\n2. **Suppletivformen**: Nach 5+ heißt „Jahre“ nicht *годо́в*, sondern **лет** (*пять лет*, *два́дцать лет*). Bei „Personen“ lautet der Gen. Pl. nach Zahlen **челове́к** (*пять челове́к*, ohne Endung!), sonst aber **люде́й** (*мно́го люде́й*).",
+      "examples": [
+        {
+          "ru": "Мне ну́жно две ча́шки ко́фе и три круасса́на.",
+          "de": "Ich brauche zwei Tassen Kaffee und drei Croissants.",
+          "note_de": "две (fem.!) + Gen. Sg. ча́шки; три + Gen. Sg. круасса́на",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы ждём уже́ два́дцать одну́ мину́ту.",
+          "de": "Wir warten schon einundzwanzig Minuten.",
+          "note_de": "Letzte Ziffer 1 → Singular (одна́ мину́та; hier Akk. одну́ мину́ту)",
+          "voice": "male"
+        },
+        {
+          "ru": "В на́шей кома́нде двена́дцать челове́к.",
+          "de": "In unserem Team sind zwölf Personen.",
+          "note_de": "12 fällt in die 11–14-Falle → Gen. Pl. челове́к",
+          "voice": "female"
+        },
+        {
+          "ru": "Э́тому зда́нию сто два́дцать два го́да, а сосе́днему — сто пятьдеся́т лет.",
+          "de": "Dieses Gebäude ist 122 Jahre alt und das benachbarte 150 Jahre.",
+          "note_de": "22 → го́да (Gen. Sg.); 150 → лет (Gen. Pl.)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Mengenwörter und Maßeinheiten mit dem Genitiv",
+      "body_md": "Auch unbestimmte Mengenangaben und Behälter-/Maßeinheiten verlangen zwingend den Genitiv. Entscheidend ist, ob das Gezählte **unzählbar** (Stoffnamen → Genitiv **Singular**) oder **zählbar** (Individuen/Objekte → Genitiv **Plural**) ist:\n\n| Kategorie | Mengenwort / Maß | Unzählbar (Gen. Sg.) | Zählbar (Gen. Pl.) |\n| :--- | :--- | :--- | :--- |\n| viel | **мно́го** | мно́го вод**ы́** | мно́го книг |\n| etwas / ein wenig | **немно́го** | немно́го са́хар**а** | немно́го друзе́й |\n| wenig / zu wenig | **ма́ло** | ма́ло вре́мен**и** | ма́ло биле́т**ов** |\n| einige | **не́сколько** | — *(nur zählbar!)* | не́сколько мину́т |\n| wie viel / wie viele | **ско́лько** | ско́лько де́нег / вод**ы́**? | ско́лько ча́ш**ек**? |\n| Maßeinheiten | **килогра́мм, грамм, литр** | литр молок**а́** | килогра́мм помидо́р**ов** |\n| Behälter | **ча́шка, стака́н, буты́лка, па́чка** | стака́н со́к**а**, па́чка творог**а́** | коро́бка конфе́т |\n\nTipp für die Kasse: **«Ско́лько э́то сто́ит?»** („Wie viel kostet das?“) · **«С вас три́ста пятьдеся́т рубле́й.»** („Das macht 350 Rubel.“) · **«Во́зьмите сда́чу.»** („Nehmen Sie das Wechselgeld.“)",
+      "examples": [
+        {
+          "ru": "У меня́ ма́ло вре́мени и мно́го рабо́ты.",
+          "de": "Ich habe wenig Zeit und viel Arbeit.",
+          "note_de": "unzählbar → Gen. Sg.: вре́мени, рабо́ты",
+          "voice": "male"
+        },
+        {
+          "ru": "Да́йте, пожа́луйста, два ли́тра молока́ и па́чку ма́сла.",
+          "de": "Geben Sie mir bitte zwei Liter Milch und eine Packung Butter.",
+          "note_de": "два + Gen. Sg. ли́тра + Gen. Sg. молока́",
+          "voice": "female"
+        },
+        {
+          "ru": "Ско́лько ча́шек ко́фе ты пьёшь в день?",
+          "de": "Wie viele Tassen Kaffee trinkst du am Tag?",
+          "note_de": "ско́лько + zählbarer Plural im Genitiv (ча́шек)",
+          "voice": "male"
+        },
+        {
+          "ru": "Чек на четы́реста во́семьдесят рубле́й, вот сда́ча — два́дцать рубле́й.",
+          "de": "Der Bon beträgt 480 Rubel, hier ist das Wechselgeld — 20 Rubel.",
+          "note_de": "20 → рубле́й (Gen. Pl.)",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die 11–14-Falle niemals vergessen!",
+      "body_md": "Auch wenn **11, 12, 13, 14** auf 1–4 zu enden scheinen, gelten sie grammatisch **immer als 5+-Gruppe** (Genitiv Plural!): *оди́ннадцать рубле́й, двена́дцать мину́т, четы́рнадцать лет* — und genauso bei 111–114, 211–214 usw.!"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Wechsel bei «год» und «челове́к»",
+      "body_md": "Bei **2–4** sagt man *два го́да, три челове́ка*. Ab **5** springen beide Wörter um: **пять лет** (nicht *годо́в*) und **пять челове́к** (Nullendung!). Aber mit **мно́го** ohne Zahlwort heißt es **мно́го люде́й**."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "два vs. две — einfach am Genus erkennen",
+      "body_md": "**два** für maskuline und neutrale Nomen (*два рубля́, два окна́*), **две** ausschließlich für feminine Nomen (*две мину́ты, две ча́шки, две буты́лки*). Dasselbe gilt bei 22, 32, 42 … (*два́дцать две мину́ты*)."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Rubel, Kopeken und der «деся́ток»",
+      "body_md": "Eier kauft man in Russland traditionell nicht zu sechst oder zwölft, sondern im **деся́ток** (Zehnerpack: *деся́ток яи́ц*). Kopeken (**копе́йка**) sind im Alltag kaum noch im Bargeldumlauf; Preise werden beim Bezahlen in bar oft auf volle Rubel gerundet."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Zahlen im Alltag: Preise runden, Trinkgeld und «па́ру мину́т»",
+    "body_md": "Im gesprochenen Russisch werden Zahlen oft geschmeidig abgekürzt oder mit anschaulichen Mengenwörtern ersetzt. Statt *две мину́ты* hört man sehr häufig **па́ру мину́т** („ein paar Minuten“, eigentlich Akkusativ von *па́ра*). Bei Restaurantrechnungen (**счёт / чек**) ist ein Trinkgeld (**чаевы́е**) von etwa **10 %** üblich, das meist in bar auf dem Tisch oder über eine QR-Code-App gegeben wird. Interessant für Deutschsprachige: Während wir 1250 als „zwölfhundertfünfzig“ lesen können, baut man es im Russischen fast immer über **ты́сяча** auf: **ты́сяча две́сти пятьдеся́т**."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l14_v01",
+      "word": "оди́н",
+      "plain": "один",
+      "transliteration": "odin",
+      "german": "eins (f. одна́, n. одно́)",
+      "pos": "numeral",
+      "grammar": {
+        "notes": "regiert Nominativ Singular; kongruiert im Genus"
+      },
+      "example_ru": "На столе́ стои́т одна́ ча́шка и оди́н стака́н.",
+      "example_de": "Auf dem Tisch stehen eine Tasse und ein Glas.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v02",
+      "word": "два",
+      "plain": "два",
+      "transliteration": "dva",
+      "german": "zwei (f. две)",
+      "pos": "numeral",
+      "grammar": {
+        "notes": "regiert Genitiv Singular"
+      },
+      "example_ru": "Мы купи́ли два ли́тра молока́ и две буты́лки воды́.",
+      "example_de": "Wir haben zwei Liter Milch und zwei Flaschen Wasser gekauft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v03",
+      "word": "четы́ре",
+      "plain": "четыре",
+      "transliteration": "chetyre",
+      "german": "vier",
+      "pos": "numeral",
+      "grammar": {
+        "notes": "regiert Genitiv Singular"
+      },
+      "example_ru": "У нас четы́ре биле́та на конце́рт.",
+      "example_de": "Wir haben vier Karten für das Konzert.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v04",
+      "word": "де́сять",
+      "plain": "десять",
+      "transliteration": "desyat'",
+      "german": "zehn",
+      "pos": "numeral",
+      "grammar": {
+        "notes": "regiert Genitiv Plural"
+      },
+      "example_ru": "Подожди́ меня́ де́сять мину́т, пожа́луйста.",
+      "example_de": "Warte bitte zehn Minuten auf mich.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v05",
+      "word": "двена́дцать",
+      "plain": "двенадцать",
+      "transliteration": "dvenadtsat'",
+      "german": "zwölf",
+      "pos": "numeral",
+      "grammar": {
+        "notes": "11–14-Regel: immer Genitiv Plural!"
+      },
+      "example_ru": "На у́жин приду́т двена́дцать челове́к.",
+      "example_de": "Zum Abendessen kommen zwölf Personen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v06",
+      "word": "два́дцать",
+      "plain": "двадцать",
+      "transliteration": "dvadtsat'",
+      "german": "zwanzig",
+      "pos": "numeral",
+      "grammar": {
+        "notes": "Weichheitszeichen am Ende"
+      },
+      "example_ru": "В коро́бке два́дцать шокола́дных конфе́т.",
+      "example_de": "In der Schachtel sind zwanzig Pralinen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v07",
+      "word": "со́рок",
+      "plain": "сорок",
+      "transliteration": "sorok",
+      "german": "vierzig",
+      "pos": "numeral",
+      "grammar": {
+        "notes": "unregelmäßiges Zehnerwort"
+      },
+      "example_ru": "Уро́к продолжа́ется со́рок пять мину́т.",
+      "example_de": "Die Unterrichtsstunde dauert fünfundvierzig Minuten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v08",
+      "word": "пятьдеся́т",
+      "plain": "пятьдесят",
+      "transliteration": "pyat'desyat",
+      "german": "fünfzig",
+      "pos": "numeral",
+      "grammar": {
+        "notes": "Weichheitszeichen in der Mitte!"
+      },
+      "example_ru": "Э́то сто́ит пятьдеся́т рубле́й.",
+      "example_de": "Das kostet fünfzig Rubel.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v09",
+      "word": "сто",
+      "plain": "сто",
+      "transliteration": "sto",
+      "german": "hundert",
+      "pos": "numeral",
+      "grammar": {
+        "notes": "Gen. Sg./Pl.: ста"
+      },
+      "example_ru": "Отсю́да до це́нтра сто ме́тров.",
+      "example_de": "Von hier bis ins Zentrum sind es hundert Meter.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v10",
+      "word": "две́сти",
+      "plain": "двести",
+      "transliteration": "dvesti",
+      "german": "zweihundert",
+      "pos": "numeral",
+      "grammar": {
+        "notes": "auch 300 три́ста, 400 четы́реста"
+      },
+      "example_ru": "Я хочу́ две́сти гра́ммов сы́ра.",
+      "example_de": "Ich möchte zweihundert Gramm Käse.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v11",
+      "word": "ты́сяча",
+      "plain": "тысяча",
+      "transliteration": "tysyacha",
+      "german": "tausend",
+      "pos": "numeral",
+      "grammar": {
+        "notes": "fem. Substantivform: две ты́сячи, пять ты́сяч"
+      },
+      "example_ru": "Биле́т сто́ит ты́сячу рубле́й.",
+      "example_de": "Das Ticket kostet tausend Rubel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v12",
+      "word": "мно́го",
+      "plain": "много",
+      "transliteration": "mnogo",
+      "german": "viel, viele",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "unzählbar Gen. Sg.; zählbar Gen. Pl."
+      },
+      "example_ru": "В э́том го́роде мно́го краси́вых па́рков.",
+      "example_de": "In dieser Stadt gibt es viele schöne Parks.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v13",
+      "word": "ма́ло",
+      "plain": "мало",
+      "transliteration": "malo",
+      "german": "wenig, wenige",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "Gegenteil von мно́го"
+      },
+      "example_ru": "В ку́хне ма́ло све́та и ма́ло ме́ста.",
+      "example_de": "In der Küche gibt es wenig Licht und wenig Platz.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v14",
+      "word": "немно́го",
+      "plain": "немного",
+      "transliteration": "nemnogo",
+      "german": "ein wenig, etwas",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "positiver als ма́ло (genügend, wenn auch wenig)"
+      },
+      "example_ru": "Доба́вь, пожа́луйста, немно́го со́ли.",
+      "example_de": "Gib bitte etwas Salz dazu.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v15",
+      "word": "не́сколько",
+      "plain": "несколько",
+      "transliteration": "neskol'ko",
+      "german": "einige, ein paar",
+      "pos": "numeral",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "immer mit Genitiv Plural!"
+      },
+      "example_ru": "Я живу́ здесь не́сколько неде́ль.",
+      "example_de": "Ich wohne hier einige Wochen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v16",
+      "word": "ско́лько",
+      "plain": "сколько",
+      "transliteration": "skol'ko",
+      "german": "wie viel, wie viele",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "Fragewort für Mengen und Preise"
+      },
+      "example_ru": "Ско́лько сто́ит килогра́мм я́блок?",
+      "example_de": "Wie viel kostet ein Kilogramm Äpfel?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v17",
+      "word": "килогра́мм",
+      "plain": "килограмм",
+      "transliteration": "kilogramm",
+      "german": "Kilogramm",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "килогра́мма",
+        "nominative_pl": "килогра́ммы",
+        "animate": false,
+        "notes": "Gen. Pl. килогра́ммов (nach Zahlen oft auch килогра́мм)"
+      },
+      "example_ru": "Взве́сьте, пожа́луйста, килогра́мм груш.",
+      "example_de": "Wiegen Sie bitte ein Kilogramm Birnen ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v18",
+      "word": "грамм",
+      "plain": "грамм",
+      "transliteration": "gramm",
+      "german": "Gramm",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "гра́мма",
+        "nominative_pl": "гра́ммы",
+        "animate": false,
+        "notes": "Gen. Pl. гра́ммов (umgangsspr. nach Zahlen auch грамм)"
+      },
+      "example_ru": "Мне три́ста гра́ммов творо́га, пожа́луйста.",
+      "example_de": "Für mich dreihundert Gramm Quark, bitte.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v19",
+      "word": "литр",
+      "plain": "литр",
+      "transliteration": "litr",
+      "german": "Liter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ли́тра",
+        "nominative_pl": "ли́тры",
+        "animate": false
+      },
+      "example_ru": "Купи́, пожа́луйста, литр я́блочного со́ка.",
+      "example_de": "Kauf bitte einen Liter Apfelsaft.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v20",
+      "word": "метр",
+      "plain": "метр",
+      "transliteration": "metr",
+      "german": "Meter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ме́тра",
+        "nominative_pl": "ме́тры",
+        "animate": false
+      },
+      "example_ru": "Ко́мната ширино́й четы́ре ме́тра.",
+      "example_de": "Das Zimmer ist vier Meter breit.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v21",
+      "word": "ча́шка",
+      "plain": "чашка",
+      "transliteration": "chashka",
+      "german": "Tasse",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ча́шки",
+        "nominative_pl": "ча́шки",
+        "animate": false,
+        "notes": "Gen. Pl. ча́шек (flüchtiges -е-)"
+      },
+      "example_ru": "Да́йте, пожа́луйста, две ча́шки зелёного ча́я.",
+      "example_de": "Geben Sie bitte zwei Tassen grünen Tee.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v22",
+      "word": "стака́н",
+      "plain": "стакан",
+      "transliteration": "stakan",
+      "german": "Glas (Trinkglas)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "стака́на",
+        "nominative_pl": "стака́ны",
+        "animate": false
+      },
+      "example_ru": "Принеси́, пожа́луйста, стака́н холо́дной воды́.",
+      "example_de": "Bring bitte ein Glas kaltes Wasser.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v23",
+      "word": "буты́лка",
+      "plain": "бутылка",
+      "transliteration": "butylka",
+      "german": "Flasche",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "буты́лки",
+        "nominative_pl": "буты́лки",
+        "animate": false,
+        "notes": "Gen. Pl. буты́лок (flüchtiges -о-)"
+      },
+      "example_ru": "На столе́ три буты́лки минера́льной воды́.",
+      "example_de": "Auf dem Tisch stehen drei Flaschen Mineralwasser.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v24",
+      "word": "па́чка",
+      "plain": "пачка",
+      "transliteration": "pachka",
+      "german": "Packung, Päckchen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "па́чки",
+        "nominative_pl": "па́чки",
+        "animate": false,
+        "notes": "Gen. Pl. па́чек (flüchtiges -е-)"
+      },
+      "example_ru": "Я всегда́ беру́ па́чку ма́сла и па́чку ча́я.",
+      "example_de": "Ich nehme immer ein Päckchen Butter und eine Packung Tee.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v25",
+      "word": "коро́бка",
+      "plain": "коробка",
+      "transliteration": "korobka",
+      "german": "Schachtel, Karton",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "коро́бки",
+        "nominative_pl": "коро́бки",
+        "animate": false,
+        "notes": "Gen. Pl. коро́бок (flüchtiges -о-)"
+      },
+      "example_ru": "Мы подари́ли учи́телю коро́бку конфе́т.",
+      "example_de": "Wir haben dem Lehrer eine Schachtel Pralinen geschenkt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v26",
+      "word": "рубль",
+      "plain": "рубль",
+      "transliteration": "rubl'",
+      "german": "Rubel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "рубля́",
+        "nominative_pl": "рубли́",
+        "animate": false,
+        "notes": "Gen. Pl. рубле́й"
+      },
+      "example_ru": "Ча́шка капучи́но сто́ит две́сти со́рок рубле́й.",
+      "example_de": "Eine Tasse Cappuccino kostet 240 Rubel.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v27",
+      "word": "копе́йка",
+      "plain": "копейка",
+      "transliteration": "kopeyka",
+      "german": "Kopeke",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "копе́йки",
+        "nominative_pl": "копе́йки",
+        "animate": false,
+        "notes": "Gen. Pl. копе́ек (flüchtiges -е-)"
+      },
+      "example_ru": "В одно́м рубле́ сто копе́ек.",
+      "example_de": "In einem Rubel sind hundert Kopeken.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v28",
+      "word": "цена́",
+      "plain": "цена",
+      "transliteration": "tsena",
+      "german": "Preis",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "цены́",
+        "nominative_pl": "це́ны",
+        "animate": false
+      },
+      "example_ru": "У э́того това́ра хоро́шая цена́.",
+      "example_de": "Diese Ware hat einen guten Preis.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v29",
+      "word": "ски́дка",
+      "plain": "скидка",
+      "transliteration": "skidka",
+      "german": "Rabatt, Preisnachlass",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ски́дки",
+        "nominative_pl": "ски́дки",
+        "animate": false,
+        "notes": "Gen. Pl. ски́док"
+      },
+      "example_ru": "Сего́дня на о́бувь ски́дка два́дцать проце́нтов.",
+      "example_de": "Heute gibt es auf Schuhe zwanzig Prozent Rabatt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v30",
+      "word": "сда́ча",
+      "plain": "сдача",
+      "transliteration": "sdacha",
+      "german": "Wechselgeld, Rückgeld",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "сда́чи",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Во́зьмите, пожа́луйста, ва́шу сда́чу.",
+      "example_de": "Nehmen Sie bitte Ihr Wechselgeld.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v31",
+      "word": "чек",
+      "plain": "чек",
+      "transliteration": "chek",
+      "german": "Kassenbon, Quittung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "че́ка",
+        "nominative_pl": "че́ки",
+        "animate": false
+      },
+      "example_ru": "Вам ну́жен чек?",
+      "example_de": "Brauchen Sie den Kassenbon?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v32",
+      "word": "деся́ток",
+      "plain": "десяток",
+      "transliteration": "desyatok",
+      "german": "Zehnerpack, etwa zehn Stück",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "деся́тка",
+        "nominative_pl": "деся́тки",
+        "animate": false,
+        "notes": "flüchtiges -о-"
+      },
+      "example_ru": "Да́йте, пожа́луйста, деся́ток све́жих яи́ц.",
+      "example_de": "Geben Sie bitte einen Zehnerpack frische Eier.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v33",
+      "word": "па́ра",
+      "plain": "пара",
+      "transliteration": "para",
+      "german": "Paar; ein paar (umgangsspr.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "па́ры",
+        "nominative_pl": "па́ры",
+        "animate": false
+      },
+      "example_ru": "Я верну́сь че́рез па́ру мину́т.",
+      "example_de": "Ich komme in ein paar Minuten zurück.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v34",
+      "word": "полови́на",
+      "plain": "половина",
+      "transliteration": "polovina",
+      "german": "Hälfte",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "полови́ны",
+        "nominative_pl": "полови́ны",
+        "animate": false
+      },
+      "example_ru": "Прошла́ уже́ полови́на часа́.",
+      "example_de": "Es ist schon eine halbe Stunde vergangen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v35",
+      "word": "че́тверть",
+      "plain": "четверть",
+      "transliteration": "chetvert'",
+      "german": "Viertel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "че́тверти",
+        "nominative_pl": "че́тверти",
+        "animate": false
+      },
+      "example_ru": "Мы жда́ли че́тверть часа́.",
+      "example_de": "Wir haben eine Viertelstunde gewartet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v36",
+      "word": "час",
+      "plain": "час",
+      "transliteration": "chas",
+      "german": "Stunde; Uhr",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ча́са",
+        "nominative_pl": "часы́",
+        "animate": false,
+        "notes": "nach 2–4 betontes часа́: два часа́!"
+      },
+      "example_ru": "Фильм идёт два часа́ и два́дцать мину́т.",
+      "example_de": "Der Film dauert zwei Stunden und zwanzig Minuten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v37",
+      "word": "год",
+      "plain": "год",
+      "transliteration": "god",
+      "german": "Jahr",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "го́да",
+        "nominative_pl": "го́ды",
+        "animate": false,
+        "notes": "nach 5+ / мно́го immer лет!"
+      },
+      "example_ru": "Я изуча́ю ру́сский язы́к уже́ три го́да.",
+      "example_de": "Ich lerne schon drei Jahre Russisch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v38",
+      "word": "сто́ить",
+      "plain": "стоить",
+      "transliteration": "stoit'",
+      "german": "kosten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "-",
+        "conjugation": "II",
+        "form_1sg": "сто́ю",
+        "form_3pl": "сто́ят",
+        "case_government": "ско́лько? (Preis im Akk./Gen.)"
+      },
+      "example_ru": "Ско́лько сто́ят три килогра́мма апельси́нов?",
+      "example_de": "Wie viel kosten drei Kilogramm Orangen?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l14_v39",
+      "word": "плати́ть",
+      "plain": "платить",
+      "transliteration": "platit'",
+      "german": "bezahlen, zahlen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "заплати́ть",
+        "conjugation": "II",
+        "form_1sg": "плачу́",
+        "form_3pl": "пла́тят",
+        "case_government": "за что? (Akk.)"
+      },
+      "example_ru": "Я обы́чно плачу́ ка́ртой, а не нали́чными.",
+      "example_de": "Ich zahle gewöhnlich mit Karte und nicht bar.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l14_v40",
+      "word": "счита́ть",
+      "plain": "считать",
+      "transliteration": "schitat'",
+      "german": "zählen, rechnen; meinen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "посчита́ть",
+        "conjugation": "I",
+        "form_1sg": "счита́ю",
+        "form_3pl": "счита́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Дава́йте посчита́ем, ско́лько де́нег нам ну́жно.",
+      "example_de": "Rechnen wir aus, wie viel Geld wir brauchen.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l14_d01",
+      "title_de": "Im Café und in der Bäckerei",
+      "title_ru": "В кофе́йне и пека́рне",
+      "context_de": "Sofia bestellt Getränke und Gebäck zum Mitnehmen und bezahlt bar.",
+      "lines": [
+        {
+          "speaker": "Софи́я",
+          "voice": "female",
+          "ru": "До́брый день! Да́йте, пожа́луйста, две ча́шки капучи́но и три круасса́на.",
+          "de": "Guten Tag! Geben Sie mir bitte zwei Tassen Cappuccino und drei Croissants.",
+          "note_de": "две (f.) + ча́шки; три (m.) + круасса́на"
+        },
+        {
+          "speaker": "Бари́ста",
+          "voice": "male",
+          "ru": "Хорошо́. С собо́й и́ли здесь? И мо́жет быть, буты́лку воды́?",
+          "de": "Gut. Zum Mitnehmen oder hier? Und vielleicht eine Flasche Wasser?",
+          "note_de": "с собо́й = zum Mitnehmen"
+        },
+        {
+          "speaker": "Софи́я",
+          "voice": "female",
+          "ru": "С собо́й, спаси́бо. И доба́вьте, пожа́луйста, одну́ буты́лку воды́ без га́за.",
+          "de": "Zum Mitnehmen, danke. Und fügen Sie bitte eine Flasche Wasser ohne Kohlensäure hinzu.",
+          "note_de": "без га́за = stilles Wasser"
+        },
+        {
+          "speaker": "Бари́ста",
+          "voice": "male",
+          "ru": "Коне́чно. Подожди́те, пожа́луйста, три мину́ты. С вас семьсо́т пятьдеся́т рубле́й.",
+          "de": "Natürlich. Warten Sie bitte drei Minuten. Das macht 750 Rubel.",
+          "note_de": "три мину́ты (Gen. Sg.); 750 → рубле́й (Gen. Pl.)"
+        },
+        {
+          "speaker": "Софи́я",
+          "voice": "female",
+          "ru": "А ски́дка по ка́рте го́стя у вас есть?",
+          "de": "Haben Sie einen Rabatt mit der Gästekarte?",
+          "note_de": "по + Dativ: mit / gemäß"
+        },
+        {
+          "speaker": "Бари́ста",
+          "voice": "male",
+          "ru": "Да, де́сять проце́нтов. Тогда́ шестьсо́т се́мьдесят пять рубле́й.",
+          "de": "Ja, zehn Prozent. Dann 675 Rubel.",
+          "note_de": "де́сять проце́нтов; 675 → Gen. Pl. рубле́й"
+        },
+        {
+          "speaker": "Софи́я",
+          "voice": "female",
+          "ru": "Вот ты́сяча рубле́й. Мо́жно чек?",
+          "de": "Hier sind tausend Rubel. Könnte ich den Bon haben?",
+          "note_de": "ты́сяча рубле́й"
+        },
+        {
+          "speaker": "Бари́ста",
+          "voice": "male",
+          "ru": "Пожа́луйста, ваш чек и сда́ча — три́ста два́дцать пять рубле́й.",
+          "de": "Bitte, Ihr Bon und das Wechselgeld — 325 Rubel.",
+          "note_de": "325 → letzte Ziffer 5 → рубле́й"
+        }
+      ]
+    },
+    {
+      "id": "ru_l14_d02",
+      "title_de": "Einkaufsliste für das Abendessen",
+      "title_ru": "Плани́руем у́жин на суббо́ту",
+      "context_de": "Artyom und Polina rechnen aus, wie viele Gäste kommen und wie viel sie einkaufen müssen.",
+      "lines": [
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Поли́на, ско́лько челове́к бу́дет на у́жине в суббо́ту?",
+          "de": "Polina, wie viele Personen werden am Samstag beim Abendessen sein?",
+          "note_de": "ско́лько челове́к (Gen. Pl. ohne Endung)"
+        },
+        {
+          "speaker": "Поли́на",
+          "voice": "female",
+          "ru": "Двена́дцать челове́к, а мо́жет быть, трина́дцать.",
+          "de": "Zwölf Personen, und vielleicht dreizehn.",
+          "note_de": "12, 13 → челове́к"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Ого́, мно́го госте́й! Тогда́ нам ну́жно четы́ре буты́лки со́ка и два ли́тра молока́ для десе́рта.",
+          "de": "Oho, viele Gäste! Dann brauchen wir vier Flaschen Saft und zwei Liter Milch für das Dessert.",
+          "note_de": "четы́ре буты́лки; два ли́тра"
+        },
+        {
+          "speaker": "Поли́на",
+          "voice": "female",
+          "ru": "Ещё купи́ три па́чки пече́нья, деся́ток яи́ц и не́сколько лимо́нов.",
+          "de": "Kauf außerdem drei Packungen Kekse, einen Zehnerpack Eier und einige Zitronen.",
+          "note_de": "не́сколько + Gen. Pl. (лимо́нов)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "А сы́ра ско́лько взять?",
+          "de": "Und wie viel Käse soll ich nehmen?",
+          "note_de": "ско́лько + unzählbarer Gen. Sg. (сы́ра)"
+        },
+        {
+          "speaker": "Поли́на",
+          "voice": "female",
+          "ru": "Возьми́ пятьсо́т гра́ммов и немно́го масли́н.",
+          "de": "Nimm fünfhundert Gramm und etwas Oliven.",
+          "note_de": "500 = пятьсо́т (ь in der Mitte)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "А у нас хва́тит стака́нов и таре́лок?",
+          "de": "Haben wir genug Gläser und Teller?",
+          "note_de": "хвати́ть + Genitiv: reicht es an ...?"
+        },
+        {
+          "speaker": "Поли́на",
+          "voice": "female",
+          "ru": "Стака́нов мно́го, а таре́лок ма́ло — на́до взять ещё четы́ре.",
+          "de": "Gläser haben wir viele, aber Teller wenige — wir müssen noch vier nehmen.",
+          "note_de": "мно́го / ма́ло + Gen. Pl."
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l14_r01",
+    "title_de": "Wie viel kostet ein Wochenende in Sankt Petersburg?",
+    "title_ru": "Ско́лько сто́ит неде́ля в Санкт-Петербу́рге?",
+    "text_ru": "Ива́н и Ка́тя плани́руют пое́здку в Санкт-Петербу́рг на че́тыре дня. Они́ уже́ посчита́ли бюдже́т. Биле́т на ночно́й по́езд сто́ит две ты́сячи пятьсо́т рубле́й на одного́ челове́ка. Гости́ница о́коло це́нтра — три ты́сячи восемьсо́т рубле́й за ночь. На музе́и и экску́рсии они́ хотя́т потра́тить о́коло четырёх ты́сяч рубле́й, потому́ что в Эрмита́же всегда́ мно́го краси́вых за́лов и ма́ло вре́мени. Ка́ждый день па́ра плани́рует пить две ча́шки ко́фе и покупа́ть не́сколько пы́шек. На еду́ и сувени́ры ну́жно ещё де́сять ты́сяч рубле́й. Но Ива́н зна́ет: хоро́шие впечатле́ния без цены́, и че́рез год они́ то́чно прие́дут сюда́ сно́ва.",
+    "translation_de": "Iwan und Katja planen eine Reise nach Sankt Petersburg für vier Tage. Sie haben das Budget schon berechnet. Eine Fahrkarte für den Nachtzug kostet 2500 Rubel pro Person. Das Hotel nahe dem Zentrum kostet 3800 Rubel pro Nacht. Für Museen und Führungen wollen sie ungefähr 4000 Rubel ausgeben, weil es in der Eremitage immer viele schöne Säle und wenig Zeit gibt. Jeden Tag plant das Paar, zwei Tassen Kaffee zu trinken und einige Pyschki (Petersburger Krapfen) zu kaufen. Für Essen und Souvenirs braucht man noch 10.000 Rubel. Doch Iwan weiß: Gute Eindrücke sind unbezahlbar, und in einem Jahr kommen sie bestimmt wieder hierher.",
+    "notes_de": "Beachten Sie die Genitivsteuerung aller Zahlen im Text: **че́тыре дня** (день → дня, flüchtiges -е-), **две ты́сячи** (f., Gen. Sg.), **пятьсо́т рубле́й**, **три ты́сячи восемьсо́т рубле́й**, **о́коло четырёх ты́сяч рубле́й**, **мно́го краси́вых за́лов**, **ма́ло вре́мени**, **две ча́шки ко́фе**, **не́сколько пы́шек**, **де́сять ты́сяч рубле́й**."
+  },
+  "exercises": [
+    {
+      "id": "ru_l14_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Form nach der Zahl 3.",
+      "sentence_ru": "Вчера́ мы жда́ли авто́бус три ___.",
+      "sentence_de": "Gestern haben wir drei Stunden auf den Bus gewartet.",
+      "options": [
+        "час",
+        "часа́",
+        "часо́в",
+        "часы́"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Nach 2, 3, 4 steht der Genitiv Singular: три часа́ (Sonderbetonung auf der Endung -а́!)."
+    },
+    {
+      "id": "ru_l14_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Achtung, 11–14-Falle! Wähle die richtige Form.",
+      "sentence_ru": "В э́той ко́мнате двена́дцать ___.",
+      "sentence_de": "In diesem Zimmer sind zwölf Personen.",
+      "options": [
+        "челове́к",
+        "челове́ка",
+        "лю́ди",
+        "люде́й"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "12 fällt in die 11–14-Gruppe (Genitiv Plural). Nach Zahlwörtern verwendet man челове́к (Nullendung!), nicht люде́й."
+    },
+    {
+      "id": "ru_l14_e03",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Geben Sie bitte zwei Tassen Kaffee.“",
+      "target_tokens": [
+        "Да́йте,",
+        "пожа́луйста,",
+        "две",
+        "ча́шки",
+        "ко́фе."
+      ],
+      "distractors": [
+        "два",
+        "ча́шек",
+        "ча́шка"
+      ],
+      "translation_ru": "Да́йте, пожа́луйста, две ча́шки ко́фе.",
+      "voice": "female",
+      "explanation_de": "ча́шка ist feminin, daher две (nicht два!) + Genitiv Singular ча́шки."
+    },
+    {
+      "id": "ru_l14_e04",
+      "type": "matching_pairs",
+      "mode": "nom_case",
+      "prompt_de": "Ordne jede Zahl dem korrekten Kasus des Wortes «год» (Jahr) zu.",
+      "pairs": [
+        {
+          "left": "оди́н",
+          "right": "год"
+        },
+        {
+          "left": "три",
+          "right": "го́да"
+        },
+        {
+          "left": "пять",
+          "right": "лет"
+        },
+        {
+          "left": "два́дцать два",
+          "right": "го́да"
+        },
+        {
+          "left": "двена́дцать",
+          "right": "лет"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Die 1 / 2–4 / 5+-Regel richtet sich nach der letzten Ziffer (außer 11–14!): 1 → год, 3 / 22 → го́да, 5 / 12 → лет."
+    },
+    {
+      "id": "ru_l14_e05",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Preis und wähle den richtigen Betrag.",
+      "audio_text_ru": "С вас семьсо́т со́рок пять рубле́й.",
+      "voice": "male",
+      "options": [
+        "475 Rubel",
+        "745 Rubel",
+        "754 Rubel",
+        "645 Rubel"
+      ],
+      "correct_index": 1,
+      "explanation_de": "семьсо́т (700) + со́рок (40) + пять (5) = 745 Rubel."
+    },
+    {
+      "id": "ru_l14_e06",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Form des Zahlworts 2.",
+      "sentence_ru": "Купи́, пожа́луйста, ___ буты́лки воды́.",
+      "sentence_de": "Kauf bitte zwei Flaschen Wasser.",
+      "options": [
+        "два",
+        "две",
+        "двух",
+        "одна́"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "буты́лка ist feminin, daher muss es две буты́лки heißen (mask./neutr. = два)."
+    },
+    {
+      "id": "ru_l14_e07",
+      "type": "minimal_pair",
+      "prompt_de": "Welche Zahl hörst du?",
+      "audio_text_ru": "пятьдеся́т",
+      "voice": "female",
+      "phonetic_focus_de": "15 vs. 50: пятна́дцать vs. пятьдеся́т",
+      "options": [
+        {
+          "ru": "пятна́дцать",
+          "plain": "пятнадцать",
+          "german": "15"
+        },
+        {
+          "ru": "пятьдеся́т",
+          "plain": "пятьдесят",
+          "german": "50"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Bei 15 liegt die Betonung auf -на́- (пятна́дцать), bei 50 auf der letzten Silbe -ся́т (пятьдеся́т)!"
+    },
+    {
+      "id": "ru_l14_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Wir haben wenig Zeit, aber viele Ideen.“",
+      "target_tokens": [
+        "У",
+        "нас",
+        "ма́ло",
+        "вре́мени,",
+        "но",
+        "мно́го",
+        "иде́й."
+      ],
+      "distractors": [
+        "вре́мя,",
+        "иде́я.",
+        "не́сколько"
+      ],
+      "translation_ru": "У нас ма́ло вре́мени, но мно́го иде́й.",
+      "voice": "male",
+      "explanation_de": "ма́ло und мно́го verlangen beide den Genitiv: unzählbares вре́мя → вре́мени (Sg.), zählbare иде́я → иде́й (Pl.)."
+    },
+    {
+      "id": "ru_l14_e09",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die kurze Notiz und beantworte die Frage.",
+      "passage_ru": "В пека́рне три круасса́на сто́ят три́ста рубле́й. А́нна покупа́ет два круасса́на, две ча́шки ча́я и па́чку пече́нья. О́бщая су́мма — пятьсо́т пятьдеся́т рубле́й. Она́ даёт ты́сячу рубле́й.",
+      "question_de": "Wie viel Wechselgeld (сда́ча) bekommt Anna?",
+      "options": [
+        "450 Rubel",
+        "550 Rubel",
+        "350 Rubel",
+        "700 Rubel"
+      ],
+      "correct_index": 0,
+      "explanation_de": "1000 − 550 = 450 Rubel (четы́реста пятьдеся́т рубле́й)."
+    },
+    {
+      "id": "ru_l14_e10",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre die Audio-Wörter und ordne sie den richtigen russischen Zahlen zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "со́рок",
+          "audio_ru": "со́рок"
+        },
+        {
+          "left": "Audio 2",
+          "right": "две́сти",
+          "audio_ru": "две́сти"
+        },
+        {
+          "left": "Audio 3",
+          "right": "двена́дцать",
+          "audio_ru": "двена́дцать"
+        },
+        {
+          "left": "Audio 4",
+          "right": "ты́сяча",
+          "audio_ru": "ты́сяча"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Achten Sie auf die charakteristische Aussprache von со́рок (40), две́сти (200), двена́дцать (12) und ты́сяча (1000)."
+    },
+    {
+      "id": "ru_l14_e11",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Genitivform nach «не́сколько».",
+      "sentence_ru": "Я живу́ в Петербу́рге не́сколько ___.",
+      "sentence_de": "Ich wohne einige Jahre in Petersburg.",
+      "options": [
+        "год",
+        "го́да",
+        "лет",
+        "годо́в"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "не́сколько regiert wie 5+ immer den Genitiv Plural; bei год lautet die Standardform nach Mengenwörtern лет."
+    },
+    {
+      "id": "ru_l14_e12",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die sinnvollste Antwort.",
+      "audio_text_ru": "Ско́лько сто́ит килогра́мм сы́ра?",
+      "voice": "female",
+      "options": [
+        "Пятьсо́т два́дцать рубле́й.",
+        "Он из Герма́нии.",
+        "Две мину́ты пешко́м.",
+        "В о́фисе никого́ нет."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Auf die Preisfrage «Ско́лько сто́ит ...?» antwortet man mit einem Geldbetrag: 520 Rubel."
+    },
+    {
+      "id": "ru_l14_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "ча́са",
+      "voice": "male",
+      "phonetic_focus_de": "Genitiv nach 2–4 vs. allgemeiner Genitiv: часа́ vs. ча́са",
+      "options": [
+        {
+          "ru": "ча́са",
+          "plain": "часа",
+          "german": "einer Stunde (z. B. полови́на ча́са)"
+        },
+        {
+          "ru": "часа́",
+          "plain": "часа",
+          "german": "Stunden (nur nach 2, 3, 4: два часа́!)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Ein klassisches russisches Betonungspaar! Nach два/три/четы́ре springt der Akzent auf das Ende (два часа́), sonst bleibt er auf dem Stamm (полови́на ча́са, о́коло ча́са)."
+    },
+    {
+      "id": "ru_l14_e14",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Gib bitte einen Liter Apfelsaft.“",
+      "target_tokens": [
+        "Да́йте,",
+        "пожа́луйста,",
+        "литр",
+        "я́блочного",
+        "со́ка."
+      ],
+      "distractors": [
+        "ли́тра",
+        "я́блочный",
+        "сок."
+      ],
+      "translation_ru": "Да́йте, пожа́луйста, литр я́блочного со́ка.",
+      "voice": "female",
+      "explanation_de": "Nach der Maßeinheit литр steht die Substanz im Genitiv Singular: я́блочного со́ка."
+    },
+    {
+      "id": "ru_l14_e15",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den Satz und wähle die genaue russische Verschriftung.",
+      "audio_text_ru": "Да́йте деся́ток све́жих яи́ц и па́чку ма́сла.",
+      "voice": "male",
+      "options": [
+        "Да́йте деся́ть све́жих яи́ц и па́чку ма́сла.",
+        "Да́йте деся́ток све́жих яи́ц и па́чку ма́сла.",
+        "Да́йте деся́ток све́жих я́блок и па́чку ма́сла.",
+        "Да́йте деся́ток све́жих яи́ц и стака́н молока́."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Hören Sie genau auf деся́ток („Zehnerpack“) im Unterschied zu деся́ть („zehn“), und auf яи́ц (Gen. Pl. von яйцо́)."
+    }
+  ]
+}

@@ -1,0 +1,1370 @@
+{
+  "id": 42,
+  "module_id": 9,
+  "language_code": "ru",
+  "title_de": "Modernes Russland: Kino, Musik, Internetkultur & B1-Abschluss",
+  "title_ru": "Совреме́нная культу́ра и ито́говый обзо́р",
+  "subtitle_de": "Kino, Serien, Musikszene, Podcasts, Memes und Netzkultur — die umfassende B1-Abschlusslektion",
+  "level": "B1",
+  "estimated_minutes": 45,
+  "xp_reward": 200,
+  "summary_de": "Herzlichen Glückwunsch — Sie haben die letzte Lektion des gesamten Russisch-Kurses (A0 → B1) erreicht! In diesem Abschlusskapitel verbinden Sie alle erworbenen Strukturen — Relativsätze mit кото́рый, Partizipien, Konditionalsätze, indirekte Rede, что́бы sowie expressive Partikeln — im lebendigen Kontext der modernen russischsprachigen Kultur: Streaming-Serien, Kino, Indie-Musik, Podcasts, Telegram-Kanäle und Internet-Slang.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Medien, Kino & Streaming: Wichtige Verb-Substantiv-Kollokationen",
+      "body_md": "Wenn Russen über Filme, Musik, Podcasts oder soziale Medien sprechen, nutzen sie feste **Kollokationen**, die sich oft deutlich vom Deutschen unterscheiden:\n\n| Bereich | Russische Kollokation | Deutsche Entsprechung | Aspekt-Tipp |\n|---|---|---|---|\n| **Kino & Serie** | **снима́ть / снять фильм (сериа́л)** | einen Film / eine Serie drehen | *фильм, сня́тый в…* (Passivpartizip!) |\n| **Podcast / Video** | **запи́сывать / записа́ть вы́пуск** | eine Folge aufnehmen | *но́вый вы́пуск подка́ста* |\n| **Social Media** | **выкла́дывать / вы́ложить пост** | einen Post hochladen / posten | *она́ вы́ложила сто́рис / ви́део* |\n| **Community** | **подпи́сываться / подписа́ться на кана́л** | einen Kanal abonnieren / folgen | *на + Akkusativ!* |\n| **Reichweite** | **набира́ть / набра́ть просмо́тры** | Aufrufe / Reichweite sammeln | *ро́лик набра́л миллио́н!* |\n| **Teilen** | **дели́ться / подели́ться с друзья́ми** | mit Freunden teilen | *с + Instrumental!* |",
+      "examples": [
+        {
+          "ru": "Режиссёр, сня́вший э́тот сериа́л, вы́ложил в кана́ле ка́дры со съёмок.",
+          "de": "Der Regisseur, der diese Serie gedreht hat, hat im Kanal Aufnahmen vom Dreh gepostet.",
+          "note_de": "сня́вший (Aktiv Prät. Partizip) + вы́ложить в + Präp.",
+          "voice": "female"
+        },
+        {
+          "ru": "Я подписа́лся на подка́ст, кото́рый веду́т два журнали́ста из Петербу́рга.",
+          "de": "Ich habe einen Podcast abonniert, der von zwei Journalisten aus Petersburg moderiert wird.",
+          "note_de": "подписа́ться на + Akk.; вести́ подка́ст = einen Podcast moderieren",
+          "voice": "male"
+        },
+        {
+          "ru": "По́сле вы́хода альбо́ма пе́сня за неде́лю набрала́ пятьсо́т ты́сяч прослу́шиваний.",
+          "de": "Nach Erscheinen des Albums sammelte der Song in einer Woche fünfhunderttausend Streams.",
+          "note_de": "набра́ть (pf.) + Gen. Pl. nach Zahl",
+          "voice": "female"
+        },
+        {
+          "ru": "Рекоменду́ю смотре́ть э́то кино́ с субти́трами, что́бы слы́шать живо́й го́лос актёров.",
+          "de": "Ich empfehle, diesen Film mit Untertiteln zu schauen, um die echten Stimmen der Schauspieler zu hören.",
+          "note_de": "с субти́трами (Instr. Pl.) + что́бы + Inf.",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Moderne Anglizismen in der russischen Grammatik",
+      "body_md": "Begriffe wie **подка́ст, стри́минг, репо́ст, мем, хайп, кринж, скро́ллить** stammen aus dem Englischen, werden im Russischen aber sofort **vollständig gebeugt** — wie einheimische Wörter!\n\n| Wort | Genus / Wortart | Deklination / Konjugation | Beispiel |\n|---|---|---|---|\n| **подка́ст** | m., hart | Gen. подка́ста, Präp. в подка́сте | *слу́шаю выпу́ск подка́ста* |\n| **стри́минг** | m., hart | Gen. стри́минга, Präp. на стри́минге | *вы́шел на стри́минге* |\n| **мем** | m., hart | Gen. ме́ма, Pl. ме́мы | *подели́сь э́тим ме́мом!* |\n| **репо́ст** | m., hart | Gen. репо́ста, Akk. репо́ст | *сде́лай репо́ст!* |\n| **скро́ллить** | Verb, impf. (II) | скро́ллю, скро́ллят, pf. проскро́ллить | *хвати́т скро́ллить ле́нту!* |\n\nMerke: Die meisten englischen IT- und Medien-Substantive auf Konsonant sind **maskulin** und flektieren ganz regulär nach der 2. Deklination (wie *стол*).",
+      "examples": [
+        {
+          "ru": "Вчера́ я два часа́ про́сто скро́ллил ле́нту вме́сто того́, что́бы спать.",
+          "de": "Gestern habe ich zwei Stunden lang einfach den Feed gescrollt, statt zu schlafen.",
+          "note_de": "вместо́ того́, что́бы + Inf. = anstatt zu",
+          "voice": "male"
+        },
+        {
+          "ru": "Э́тот мем про понеде́льник мгнове́нно стал ви́русным.",
+          "de": "Dieses Meme über den Montag ging augenblicklich viral.",
+          "note_de": "стать + Instrumental (ви́русным)",
+          "voice": "female"
+        },
+        {
+          "ru": "Хайп вокру́г но́вого сериа́ла ути́х уже́ че́рез две неде́ли.",
+          "de": "Der Hype um die neue Serie legte sich schon nach zwei Wochen.",
+          "note_de": "хайп = Medienrummel (umg./Netzkultur)",
+          "voice": "male"
+        },
+        {
+          "ru": "По-мо́ему, в э́том сцена́рии мно́го кринжа́, но саундтре́к шика́рный.",
+          "de": "Meiner Meinung nach steckt in diesem Drehbuch viel Cringe, aber der Soundtrack ist großartig.",
+          "note_de": "кринж (m.) → Gen. кринжа́ nach мно́го",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. B1-Gesamtsynthese: Alle Kernstrukturen auf einen Blick",
+      "body_md": "Mit Abschluss von Modul 9 beherrschen Sie das vollständige grammatische Fundament, um im russischen Alltag sicher und nuanciert zu handeln:\n\n| Bereich | Leitfrage / Struktur | Kontrollbeispiel |\n|---|---|---|\n| **Relativsätze** | *кото́рый* (Genus/Num. ← Bezugswort, Kasus ← Nebensatz) | *фи́льм, о кото́ром мы спо́рили* |\n| **Partizipien** | *-ущ-/-ящ-* (Präs. Akt.), *-вш-* (Prät. Akt.), *-нн-/-т-* (Prät. Pass.) | *му́зыка, напи́санная молоды́м а́втором* |\n| **Bedingungen** | *е́сли* (real) vs. *е́сли бы + Prät.* (irreal) | *Е́сли бы бы́ло вре́мя, я бы пошёл.* |\n| **Indirekte Rede & Zweck** | Tempuserhaltung, *ли* (ob), *что́бы* (Inf. vs. Prät.) | *Он спроси́л, посмотрю́ ли я но́вый вы́пуск.* |\n| **Partikeln & Register** | *же, ведь, ну, дава́й, коро́че, кста́ти, ла́дно* | *Ты же зна́ешь, я всегда́ на свя́зи!* |",
+      "examples": [
+        {
+          "ru": "Е́сли бы не сове́т дру́га, я бы никогда́ не нашёл э́тот замеча́тельный подка́ст.",
+          "de": "Ohne den Rat meines Freundes hätte ich diesen großartigen Podcast nie gefunden.",
+          "note_de": "е́сли бы не + Nom./Gen. = „wäre nicht gewesen…“",
+          "voice": "female"
+        },
+        {
+          "ru": "Она́ сказа́ла, что вы́ложит обзо́р, как то́лько досмо́трит фина́льный сезо́н.",
+          "de": "Sie sagte, sie werde die Rezension hochladen, sobald sie die finale Staffel zu Ende geschaut hat.",
+          "note_de": "Tempuserhaltung (вы́ложит) + как то́лько + pf. (досмо́трит)",
+          "voice": "male"
+        },
+        {
+          "ru": "Веду́щий попроси́л подпи́счиков, что́бы они́ оста́вили свои́ вопро́сы в коммента́риях.",
+          "de": "Der Moderator bat die Abonnenten, ihre Fragen in den Kommentaren zu hinterlassen.",
+          "note_de": "что́бы + Präteritum (оста́вили) bei verschiedenen Subjekten",
+          "voice": "female"
+        },
+        {
+          "ru": "Вот вы и прошли́ весь курс до у́ровня B1 — ведь э́то уже́ серьёзный результа́т!",
+          "de": "Da haben Sie nun den gesamten Kurs bis Niveau B1 geschafft — das ist schließlich schon ein beachtliches Ergebnis!",
+          "note_de": "вот + вы и + ведь = warmes Abschlussresümee",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Ihre 3-Säulen-Strategie nach B1",
+      "body_md": "Um nach Abschluss dieses Kurses sicher Richtung **B2** weiterzuwachsen, kombinieren Sie drei kurze tägliche Routinen:\n1. **Hören:** 15 Minuten russische Podcasts oder Video-Interviews (Partikeln & Sprechtempo!).\n2. **Lesen:** Kurze Telegram-Kanäle oder Artikel mit *кото́рый* und Partizipien.\n3. **Nachsprechen:** Ganze Wendungen statt Einzelwörter aktiv laut üben."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Präpositionen bei Medien nicht verwechseln!",
+      "body_md": "**в** oder **на**?\n- **на** + Akk.: **подписа́ться на кана́л / на подка́ст**\n- **на** + Präp.: **вы́шел на стри́минге / на площа́дке / на YouTube**\n- **в** + Präp.: **в соцсе́тях / в коммента́риях / в ле́нте / в подка́сте**"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "озву́чка vs. субти́тры",
+      "body_md": "Für Russischlernende gilt eine einfache Faustregel: Originalton **с субти́трами** schult gleichzeitig Hörverständnis, Wortbetonung und echte Partikeln; eine **озву́чка** (Synchronisation) glättet Mundbewegungen und Intonation."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Telegram-Kanäle & Longreads im Runet",
+      "body_md": "Anders als in Westeuropa, wo viele Diskussionen in kurzen Posts stattfinden, haben sich im russischsprachigen Internet (**руне́т**) ausführliche **Telegram-Kanäle** zu einem Leitmedium für Journalismus, Popkultur, Literaturkritik und Wissenschaft entwickelt — ideal für echtes B1/B2-Lesetraining."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Vom Wohnzimmer-Kino zur globalen Podcast-Landschaft",
+    "body_md": "In Russland treffen zwei starke kulturelle Linien aufeinander: ein tief verankertes **klassisch-literarisches Kinoerbe** (Tarkowski, Rjasanow, Gaidai, Balabanow), das ganze Generationen über gemeinsame Zitate verbindet, und eine ausgesprochen schnelle, experimentierfreudige **Digitalkultur** aus Podcasts, Indie-Musik, Kurzvideos und Autorenkanälen. Wer heute authentisches Russisch lernt, kann diese lebendige Vielfalt unmittelbar nutzen — jedes Meme, jeder Serienkommentar und jedes Interview ist ein kostenloser Sprachkurs."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l42_v01",
+      "word": "кинемато́граф",
+      "plain": "кинематограф",
+      "transliteration": "kinematograf",
+      "german": "Filmkunst, Kinematografie",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "кинемато́графа",
+        "nominative_pl": "кинемато́графы",
+        "animate": false
+      },
+      "example_ru": "Оте́чественный кинемато́граф изве́стен си́льной актёрской шко́лой.",
+      "example_de": "Die heimische Filmkunst ist für ihre starke Schauspielschule bekannt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v02",
+      "word": "режиссёр",
+      "plain": "режиссёр",
+      "transliteration": "rezhissyor",
+      "german": "Regisseur",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "режиссёра",
+        "nominative_pl": "режиссёры",
+        "animate": true
+      },
+      "example_ru": "Молодо́й режиссёр получи́л награ́ду за дебю́тный фильм.",
+      "example_de": "Der junge Regisseur erhielt eine Auszeichnung für seinen Debütfilm.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v03",
+      "word": "сцена́рий",
+      "plain": "сценарий",
+      "transliteration": "stsenariy",
+      "german": "Drehbuch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сцена́рия",
+        "nominative_pl": "сцена́рии",
+        "animate": false
+      },
+      "example_ru": "Сцена́рий э́той дра́мы осно́ван на реа́льных собы́тиях.",
+      "example_de": "Das Drehbuch dieses Dramas basiert auf wahren Begebenheiten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v04",
+      "word": "съёмка",
+      "plain": "съёмка",
+      "transliteration": "s'yomka",
+      "german": "Dreh, Filmaufnahme",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "съёмки",
+        "nominative_pl": "съёмки",
+        "animate": false,
+        "notes": "meist im Plural съёмки = Dreharbeiten"
+      },
+      "example_ru": "Съёмки но́вого сезо́на проходи́ли в Каре́лии.",
+      "example_de": "Die Dreharbeiten zur neuen Staffel fanden in Karelien statt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v05",
+      "word": "озву́чка",
+      "plain": "озвучка",
+      "transliteration": "ozvuchka",
+      "german": "Synchronisation, Vertonung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "озву́чки",
+        "nominative_pl": "озву́чки",
+        "animate": false
+      },
+      "example_ru": "Я предпочита́ю оригина́л, да́же е́сли озву́чка хоро́шая.",
+      "example_de": "Ich bevorzuge das Original, selbst wenn die Synchronisation gut ist.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v06",
+      "word": "субти́тры",
+      "plain": "субтитры",
+      "transliteration": "subtitry",
+      "german": "Untertitel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "субти́тра",
+        "nominative_pl": "субти́тры",
+        "animate": false
+      },
+      "example_ru": "Смотре́ть сериа́лы с ру́сскими субти́трами о́чень поле́зно.",
+      "example_de": "Serien mit russischen Untertiteln zu schauen ist sehr nützlich.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v07",
+      "word": "сериа́л",
+      "plain": "сериал",
+      "transliteration": "serial",
+      "german": "Serie (TV/Streaming)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сериа́ла",
+        "nominative_pl": "сериа́лы",
+        "animate": false
+      },
+      "example_ru": "Посове́туй, пожа́луйста, интере́сный детекти́вный сериа́л!",
+      "example_de": "Empfiehl mir bitte eine spannende Krimiserie!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v08",
+      "word": "сезо́н",
+      "plain": "сезон",
+      "transliteration": "sezon",
+      "german": "Staffel; Jahreszeit, Saison",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сезо́на",
+        "nominative_pl": "сезо́ны",
+        "animate": false
+      },
+      "example_ru": "Второ́й сезо́н вы́йдет уже́ э́той о́сенью.",
+      "example_de": "Die zweite Staffel erscheint bereits diesen Herbst.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v09",
+      "word": "стри́минг",
+      "plain": "стриминг",
+      "transliteration": "striming",
+      "german": "Streaming, Streaming-Dienst",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "стри́минга",
+        "nominative_pl": "стри́минги",
+        "animate": false
+      },
+      "example_ru": "Фильм снача́ла показа́ли в кино́, а пото́м на стри́минге.",
+      "example_de": "Der Film lief zuerst im Kino und danach im Streaming.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v10",
+      "word": "подка́ст",
+      "plain": "подкаст",
+      "transliteration": "podkast",
+      "german": "Podcast",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "подка́ста",
+        "nominative_pl": "подка́сты",
+        "animate": false
+      },
+      "example_ru": "По доро́ге в о́фис я обы́чно слу́шаю нау́чный подка́ст.",
+      "example_de": "Auf dem Weg ins Büro höre ich normalerweise einen Wissenschaftspodcast.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v11",
+      "word": "вы́пуск",
+      "plain": "выпуск",
+      "transliteration": "vypusk",
+      "german": "Folge, Ausgabe, Jahrgang",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "вы́пуска",
+        "nominative_pl": "вы́пуски",
+        "animate": false
+      },
+      "example_ru": "Но́вый вы́пуск выхо́дит ка́ждый четве́рг у́тром.",
+      "example_de": "Eine neue Folge erscheint jeden Donnerstagmorgen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v12",
+      "word": "веду́щий",
+      "plain": "ведущий",
+      "transliteration": "vedushchiy",
+      "german": "Moderator",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "веду́щего",
+        "nominative_pl": "веду́щие",
+        "animate": true,
+        "notes": "substantiviertes Partizip (f.: веду́щая)"
+      },
+      "example_ru": "Веду́щий задава́л го́стю о́стрые, но корре́ктные вопро́сы.",
+      "example_de": "Der Moderator stellte dem Gast pointierte, aber faire Fragen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v13",
+      "word": "гость",
+      "plain": "гость",
+      "transliteration": "gost'",
+      "german": "Gast",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "го́стя",
+        "nominative_pl": "го́сти",
+        "animate": true
+      },
+      "example_ru": "В сле́дующем вы́пуске го́стем бу́дет изве́стный музыка́нт.",
+      "example_de": "In der nächsten Folge wird ein bekannter Musiker zu Gast sein.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v14",
+      "word": "саундтре́к",
+      "plain": "саундтрек",
+      "transliteration": "saundtrek",
+      "german": "Soundtrack, Filmmusik",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "саундтре́ка",
+        "nominative_pl": "саундтре́ки",
+        "animate": false
+      },
+      "example_ru": "Саундтре́к к фи́льму я сра́зу доба́вил в плейли́ст.",
+      "example_de": "Den Soundtrack zum Film habe ich sofort meiner Playlist hinzugefügt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v15",
+      "word": "исполни́тель",
+      "plain": "исполнитель",
+      "transliteration": "ispolnitel'",
+      "german": "Interpret, Künstler",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "исполни́теля",
+        "nominative_pl": "исполни́тели",
+        "animate": true
+      },
+      "example_ru": "Э́тот исполни́тель сме́шивает э́тно и электро́нную му́зыку.",
+      "example_de": "Dieser Interpret mischt Ethno und elektronische Musik.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v16",
+      "word": "альбо́м",
+      "plain": "альбом",
+      "transliteration": "al'bom",
+      "german": "Album",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "альбо́ма",
+        "nominative_pl": "альбо́мы",
+        "animate": false
+      },
+      "example_ru": "Гру́ппа записа́ла но́вый альбо́м в дома́шней сту́дии.",
+      "example_de": "Die Band hat das neue Album im Heimstudio aufgenommen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v17",
+      "word": "живо́й",
+      "plain": "живой",
+      "transliteration": "zhivoy",
+      "german": "lebendig, Live-",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "живо́й звук = Live-Sound; жи́вая речь = lebendige Sprache"
+      },
+      "example_ru": "Ничто́ не замени́т живо́й конце́рт люби́мой гру́ппы.",
+      "example_de": "Nichts ersetzt ein Live-Konzert der Lieblingsband.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v18",
+      "word": "площа́дка",
+      "plain": "площадка",
+      "transliteration": "ploshchadka",
+      "german": "Plattform, Veranstaltungsort",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "площа́дки",
+        "nominative_pl": "площа́дки",
+        "animate": false
+      },
+      "example_ru": "Подка́ст досту́пен на всех популя́рных площа́дках.",
+      "example_de": "Der Podcast ist auf allen beliebten Plattformen verfügbar.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v19",
+      "word": "соцсе́ть",
+      "plain": "соцсеть",
+      "transliteration": "sotsset'",
+      "german": "soziales Netzwerk",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "соцсе́ти",
+        "nominative_pl": "соцсе́ти",
+        "animate": false
+      },
+      "example_ru": "Сего́дня но́вости ча́ще узнаю́т из соцсете́й.",
+      "example_de": "Heute erfährt man Nachrichten häufiger aus sozialen Netzwerken.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v20",
+      "word": "кана́л",
+      "plain": "канал",
+      "transliteration": "kanal",
+      "german": "Kanal (TV / Telegram / YouTube)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "кана́ла",
+        "nominative_pl": "кана́лы",
+        "animate": false
+      },
+      "example_ru": "Я чита́ю оди́н интере́сный кана́л о кино́ и кни́гах.",
+      "example_de": "Ich lese einen interessanten Kanal über Kino und Bücher.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v21",
+      "word": "подпи́счик",
+      "plain": "подписчик",
+      "transliteration": "podpischik",
+      "german": "Abonnent, Follower",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "подпи́счика",
+        "nominative_pl": "подпи́счики",
+        "animate": true
+      },
+      "example_ru": "За год кана́л собра́л сто ты́сяч подпи́счиков.",
+      "example_de": "Innerhalb eines Jahres sammelte der Kanal hunderttausend Abonnenten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v22",
+      "word": "репо́ст",
+      "plain": "репост",
+      "transliteration": "repost",
+      "german": "Repost, Teilen eines Beitrags",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "репо́ста",
+        "nominative_pl": "репо́сты",
+        "animate": false
+      },
+      "example_ru": "Е́сли вам понра́вился пост, сде́лайте репо́ст друзья́м.",
+      "example_de": "Wenn Ihnen der Beitrag gefallen hat, teilen Sie ihn mit Freunden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v23",
+      "word": "коммента́рий",
+      "plain": "комментарий",
+      "transliteration": "kommentariy",
+      "german": "Kommentar",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "коммента́рия",
+        "nominative_pl": "коммента́рии",
+        "animate": false
+      },
+      "example_ru": "Под ви́део оста́вили бо́лее ты́сячи коммента́риев.",
+      "example_de": "Unter dem Video wurden mehr als tausend Kommentare hinterlassen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v24",
+      "word": "мем",
+      "plain": "мем",
+      "transliteration": "mem",
+      "german": "Meme",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ме́ма",
+        "nominative_pl": "ме́мы",
+        "animate": false
+      },
+      "example_ru": "Не́которыми ме́мами обменя́ться про́ще, чем дли́нным объясне́нием.",
+      "example_de": "Manche Memes auszutauschen ist einfacher als eine lange Erklärung.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v25",
+      "word": "ви́русный",
+      "plain": "вирусный",
+      "transliteration": "virusnyy",
+      "german": "viral",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "ви́русный ро́лик = virales Video"
+      },
+      "example_ru": "Коро́ткий ро́лик мгнове́нно стал ви́русным.",
+      "example_de": "Der kurze Clip ging augenblicklich viral.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v26",
+      "word": "алгори́тм",
+      "plain": "алгоритм",
+      "transliteration": "algoritm",
+      "german": "Algorithmus",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "алгори́тма",
+        "nominative_pl": "алгори́тмы",
+        "animate": false
+      },
+      "example_ru": "Алгори́тм сам подбира́ет но́вую му́зыку по вку́су.",
+      "example_de": "Der Algorithmus sucht selbst neue Musik nach dem Geschmack heraus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v27",
+      "word": "ле́нта",
+      "plain": "лента",
+      "transliteration": "lenta",
+      "german": "Feed, Newsfeed; Band",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ле́нты",
+        "nominative_pl": "ле́нты",
+        "animate": false
+      },
+      "example_ru": "У́тром я просма́триваю ле́нту за ча́шкой ко́фе.",
+      "example_de": "Morgens schaue ich bei einer Tasse Kaffee durch den Feed.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v28",
+      "word": "уведомле́ние",
+      "plain": "уведомление",
+      "transliteration": "uvedomleniye",
+      "german": "Benachrichtigung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "уведомле́ния",
+        "nominative_pl": "уведомле́ния",
+        "animate": false
+      },
+      "example_ru": "На выходны́е я всегда́ отключа́ю рабо́чие уведомле́ния.",
+      "example_de": "Am Wochenende schalte ich Arbeitsbenachrichtigungen immer aus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v29",
+      "word": "хайп",
+      "plain": "хайп",
+      "transliteration": "khayp",
+      "german": "Hype (Netzkultur)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ха́йпа",
+        "nominative_pl": "ха́йпы",
+        "animate": false
+      },
+      "example_ru": "Вокру́г пре́мьеры был огро́мный хайп.",
+      "example_de": "Rund um die Premiere gab es einen riesigen Hype.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v30",
+      "word": "кринж",
+      "plain": "кринж",
+      "transliteration": "krinzh",
+      "german": "Cringe, Fremdscham (Jugendsprache)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "кринжа́",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Э́та рекла́ма вы́глядит как по́лный кринж.",
+      "example_de": "Diese Werbung sieht wie purer Cringe aus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v31",
+      "word": "снима́ть",
+      "plain": "снимать",
+      "transliteration": "snimat'",
+      "german": "filmen, drehen, aufnehmen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "снять",
+        "conjugation": "I",
+        "form_1sg": "снима́ю",
+        "form_3pl": "снима́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Они́ снима́ют документа́льный фильм о жи́зни на Се́вере.",
+      "example_de": "Sie drehen einen Dokumentarfilm über das Leben im Norden.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v32",
+      "word": "выкла́дывать",
+      "plain": "выкладывать",
+      "transliteration": "vykladyvat'",
+      "german": "hochladen, posten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "вы́ложить",
+        "conjugation": "I",
+        "form_1sg": "выкла́дываю",
+        "form_3pl": "выкла́дывают",
+        "case_government": "что? (Akk.) куда́? (в + Akk.)"
+      },
+      "example_ru": "Бло́гер выкла́дывает но́вое ви́део ка́ждую сре́ду.",
+      "example_de": "Der Blogger lädt jeden Mittwoch ein neues Video hoch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v33",
+      "word": "подпи́сываться",
+      "plain": "подписываться",
+      "transliteration": "podpisyvat'sya",
+      "german": "abonnieren, folgen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "подписа́ться",
+        "conjugation": "I",
+        "form_1sg": "подпи́сываюсь",
+        "form_3pl": "подпи́сываются",
+        "case_government": "на кого́?/на что? (Akk.)"
+      },
+      "example_ru": "Е́сли интере́сно, подпи́сывайтесь на мой кана́л!",
+      "example_de": "Wenn es interessant ist, abonniert meinen Kanal!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v34",
+      "word": "комменти́ровать",
+      "plain": "комментировать",
+      "transliteration": "kommentirovat'",
+      "german": "kommentieren",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "прокомменти́ровать",
+        "conjugation": "I",
+        "form_1sg": "комменти́рую",
+        "form_3pl": "комменти́руют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Чита́тели акти́вно комменти́руют статью́ о кино́.",
+      "example_de": "Die Leser kommentieren aktiv den Artikel über das Kino.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v35",
+      "word": "рекомендова́ть",
+      "plain": "рекомендовать",
+      "transliteration": "rekomendovat'",
+      "german": "empfehlen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "biaspectual",
+        "aspect_pair": "порекомендова́ть",
+        "conjugation": "I",
+        "form_1sg": "рекоменду́ю",
+        "form_3pl": "рекоменду́ют",
+        "case_government": "что? (Akk.) кому́? (Dat.)"
+      },
+      "example_ru": "Я горячо́ рекоменду́ю э́тот подка́ст всем изуча́ющим ру́сский.",
+      "example_de": "Ich empfehle diesen Podcast allen Russischlernenden wärmstens.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v36",
+      "word": "дели́ться",
+      "plain": "делиться",
+      "transliteration": "delit'sya",
+      "german": "teilen (mit + Instr.)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "подели́ться",
+        "conjugation": "II",
+        "form_1sg": "делю́сь",
+        "form_3pl": "де́лятся",
+        "case_government": "чем? (Instr.) с кем? (Instr.)"
+      },
+      "example_ru": "Дели́тесь в коммента́риях люби́мыми ру́сскими фи́льмами!",
+      "example_de": "Teilt in den Kommentaren eure liebsten russischen Filme!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v37",
+      "word": "набира́ть",
+      "plain": "набирать",
+      "transliteration": "nabirat'",
+      "german": "sammeln, erreichen (Views/Follower)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "набра́ть",
+        "conjugation": "I",
+        "form_1sg": "набира́ю",
+        "form_3pl": "набира́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Хоро́ший конте́нт бы́стро набира́ет популя́рность.",
+      "example_de": "Guter Content gewinnt schnell an Popularität.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v38",
+      "word": "зависа́ть",
+      "plain": "зависать",
+      "transliteration": "zavisat'",
+      "german": "hängenbleiben / einfrieren (App, PC & umg.)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "зави́снуть",
+        "conjugation": "I",
+        "form_1sg": "зависа́ю",
+        "form_3pl": "зависа́ют",
+        "case_government": "в чём? / где? (Präp.)"
+      },
+      "example_ru": "Приложе́ние зависа́ет ка́ждый раз, когда́ я открыва́ю ви́део.",
+      "example_de": "Die App friert jedes Mal ein, wenn ich ein Video öffne.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v39",
+      "word": "скро́ллить",
+      "plain": "скроллить",
+      "transliteration": "skrollit'",
+      "german": "scrollen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "проскро́ллить",
+        "conjugation": "II",
+        "form_1sg": "скро́ллю",
+        "form_3pl": "скро́ллят",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Пе́ред сном лу́чше не скро́ллить ле́нту новосте́й.",
+      "example_de": "Vor dem Schlafen scrollt man besser nicht durch den Newsfeed.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v40",
+      "word": "в тре́нде",
+      "plain": "в тренде",
+      "transliteration": "v trende",
+      "german": "im Trend, angesagt",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "быть в тре́нде = im Trend liegen"
+      },
+      "example_ru": "А́удиоподкасты и коро́ткие сериа́лы сейча́с в тре́нде.",
+      "example_de": "Audiopodcasts und Kurzserien liegen derzeit im Trend.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v41",
+      "word": "коме́дия",
+      "plain": "комедия",
+      "transliteration": "komediya",
+      "german": "Komödie (Filmgenre)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "коме́дии",
+        "nominative_pl": "коме́дии",
+        "animate": false
+      },
+      "example_ru": "Ве́чером хо́чется посмотре́ть лёгкую коме́дию без дра́мы.",
+      "example_de": "Abends möchte ich eine leichte Komödie ohne Drama schauen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v42",
+      "word": "три́ллер",
+      "plain": "триллер",
+      "transliteration": "triller",
+      "german": "Thriller (Filmgenre)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "три́ллера",
+        "nominative_pl": "три́ллеры",
+        "animate": false
+      },
+      "example_ru": "Э́тот три́ллер де́ржит в напряже́нии до са́мого фина́ла.",
+      "example_de": "Dieser Thriller hält einen bis ganz zum Finale in Spannung.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v43",
+      "word": "боеви́к",
+      "plain": "боевик",
+      "transliteration": "boyevik",
+      "german": "Actionfilm",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "боевика́",
+        "nominative_pl": "боевики́",
+        "animate": false
+      },
+      "example_ru": "Мой брат обожа́ет ста́рые боевики́ девяно́стых годо́в.",
+      "example_de": "Mein Bruder liebt alte Actionfilme aus den neunziger Jahren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v44",
+      "word": "фанта́стика",
+      "plain": "фантастика",
+      "transliteration": "fantastika",
+      "german": "Science-Fiction, Fantasy",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "фанта́стики",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Нау́чная фанта́стика сно́ва ста́ла о́чень популя́рной в кино́.",
+      "example_de": "Science-Fiction ist im Kino wieder sehr populär geworden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v45",
+      "word": "плейли́ст",
+      "plain": "плейлист",
+      "transliteration": "pleylist",
+      "german": "Playlist",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "плейлиста́",
+        "nominative_pl": "плейлисты́",
+        "animate": false
+      },
+      "example_ru": "Скинь мне свой плейли́ст для пробе́жки, пожа́луйста!",
+      "example_de": "Schick mir bitte deine Playlist zum Joggen!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v46",
+      "word": "приложе́ние",
+      "plain": "приложение",
+      "transliteration": "prilozheniye",
+      "german": "App, Anwendung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "приложе́ния",
+        "nominative_pl": "приложе́ния",
+        "animate": false
+      },
+      "example_ru": "Я слу́шаю подка́сты в удо́бном приложе́нии по доро́ге на рабо́ту.",
+      "example_de": "Ich höre auf dem Weg zur Arbeit Podcasts in einer praktischen App.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l42_v47",
+      "word": "обновле́ние",
+      "plain": "обновление",
+      "transliteration": "obnovleniye",
+      "german": "Update, Aktualisierung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "обновле́ния",
+        "nominative_pl": "обновле́ния",
+        "animate": false
+      },
+      "example_ru": "По́сле обновле́ния ле́нта ста́ла открыва́ться намно́го быстре́е.",
+      "example_de": "Nach dem Update öffnet sich der Feed viel schneller.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l42_v48",
+      "word": "скача́ть",
+      "plain": "скачать",
+      "transliteration": "skachat'",
+      "german": "herunterladen, downloaden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "ска́чивать",
+        "conjugation": "I",
+        "form_1sg": "скача́ю",
+        "form_3pl": "скача́ют",
+        "case_government": "что? (Akk.) с/из + Gen."
+      },
+      "example_ru": "Лу́чше скача́ть фильм зара́нее, что́бы смотре́ть его́ в самолёте.",
+      "example_de": "Es ist besser, den Film vorher herunterzuladen, um ihn im Flugzeug zu schauen.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l42_d01",
+      "title_de": "Im Podcast-Studio: Über Kino, Algorithmen & lebendige Sprache",
+      "title_ru": "В сту́дии подка́ста: кино́, алгори́тмы и живо́й язы́к",
+      "context_de": "Abschlussgespräch zwischen einer Podcast-Moderatorin, einem jungen Regisseur und einer Hörerin per Sprachnachricht.",
+      "lines": [
+        {
+          "speaker": "Еле́на (веду́щая)",
+          "voice": "female",
+          "ru": "Друзья́, всем приве́т! В эфи́ре но́вый вы́пуск на́шего подка́ста, и сего́дня у нас в гостя́х режиссёр Па́вел Соколо́в. Па́вел, твой сериа́л сейча́с в тре́нде!",
+          "de": "Hallo zusammen! Auf Sendung ist eine neue Folge unseres Podcasts, und heute ist der Regisseur Pawel Sokolow unser Gast. Pawel, deine Serie liegt gerade voll im Trend!",
+          "note_de": "в эфи́ре = auf Sendung; в тре́нде = angesagt"
+        },
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "Че́стно говоря́, я сам не ожида́л тако́го ха́йпа. Мы снима́ли на небольшо́й бюдже́т, но саундтре́к и сцена́рий зацепи́ли зри́телей.",
+          "de": "Ehrlich gesagt habe ich selbst nicht mit so einem Hype gerechnet. Wir haben mit kleinem Budget gedreht, aber Soundtrack und Drehbuch haben die Zuschauer gepackt.",
+          "note_de": "зацепи́ть (umg.) = packen, begeistern"
+        },
+        {
+          "speaker": "Еле́на (веду́щая)",
+          "voice": "female",
+          "ru": "А как ты ду́маешь, е́сли бы не стри́минги и соцсе́ти, сериа́л набра́л бы таку́ю аудито́рию?",
+          "de": "Und was meinst du — ohne Streaming-Dienste und soziale Netzwerke hätte die Serie solch ein Publikum erreicht?",
+          "note_de": "Irrealis: е́сли бы не… набра́л бы"
+        },
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "Вряд ли. Сего́дня репо́ст и па́ра уда́чных ме́мов работа́ют лу́чше, чем люба́я рекла́ма. Зато́ о́чень ва́жно, что́бы в сериа́ле звуча́ла настоя́щая речь.",
+          "de": "Wohl kaum. Heute wirken ein Repost und ein paar gelungene Memes besser als jede Werbung. Dafür ist es sehr wichtig, dass in der Serie echte Sprache erklingt.",
+          "note_de": "зато́ + что́бы + Präteritum (звуча́ла)"
+        },
+        {
+          "speaker": "Еле́на (веду́щая)",
+          "voice": "female",
+          "ru": "Кста́ти, нам пришёл вопро́с от подпи́счицы: «Сто́ит ли смотре́ть ру́сские фи́льмы с субти́трами и́ли в озву́чке?»",
+          "de": "Übrigens haben wir eine Frage von einer Abonnentin bekommen: „Lohnt es sich, russische Filme mit Untertiteln oder synchronisiert zu schauen?“",
+          "note_de": "кста́ти + indirekte Entscheidungsfrage mit сто́ит ли"
+        },
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "Коне́чно, в оригина́ле с субти́трами! И́наче вы про́сто потеря́ете и́менно те живы́е отте́нки и интона́цию, ра́ди кото́рых мы всё снима́ли.",
+          "de": "Natürlich im Original mit Untertiteln! Sonst verliert man genau jene lebendigen Nuancen und die Intonation, für die wir das alles gedreht haben.",
+          "note_de": "ра́ди кото́рых = um derentwillen (Gen. Pl. wegen ра́ди!)"
+        },
+        {
+          "speaker": "Еле́на (веду́щая)",
+          "voice": "female",
+          "ru": "Прекра́сный сове́т! Дели́тесь э́тим вы́пуском в коммента́риях — и до встре́чи на сле́дующей неде́ле!",
+          "de": "Ein wunderbarer Rat! Teilt diese Folge in den Kommentaren — und bis nächste Woche!",
+          "note_de": "дели́ться в коммента́риях / до встре́чи!"
+        }
+      ]
+    },
+    {
+      "id": "ru_l42_d02",
+      "title_de": "Nach dem Kurs: Pläne für den B2-Alltag",
+      "title_ru": "По́сле ку́рса: пла́ны на бу́дущее",
+      "context_de": "Zwei Lernpartner feiern ihren B1-Abschluss im Café und besprechen, wie sie Russisch im Alltag weiterpflegen.",
+      "lines": [
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "Неуже́ли мы всё-таки зако́нчили девя́тый мо́дуль! По́мнишь, как сло́жно бы́ло да́же с кири́ллицей?",
+          "de": "Haben wir tatsächlich das neunte Modul abgeschlossen! Weißt du noch, wie schwer sogar das Kyrillische war?",
+          "note_de": "неуже́ли + всё-таки = freudiges Erstaunen"
+        },
+        {
+          "speaker": "Ива́н",
+          "voice": "male",
+          "ru": "Да уж! А щас я слу́шаю подка́сты по доро́ге на рабо́ту и почти́ не зависа́ю на но́вых слова́х.",
+          "de": "Ja wirklich! Und jetzt höre ich Podcasts auf dem Weg zur Arbeit und bleibe bei neuen Wörtern kaum noch hängen.",
+          "note_de": "щас (umg.) + зависа́ть на чём? (hier umg. für „stocken“)"
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "Кста́ти, я подписа́лась на оди́н кни́жный кана́л, где ка́ждый день выкла́дывают коро́ткие реце́нзии. Хо́чешь, ски́ну ссы́лку?",
+          "de": "Übrigens habe ich einen Buchkanal abonniert, auf dem jeden Tag kurze Rezensionen gepostet werden. Soll ich dir den Link schicken?",
+          "note_de": "ски́нуть (umg.) = schnell zuschicken"
+        },
+        {
+          "speaker": "Ива́н",
+          "voice": "male",
+          "ru": "Коне́чно! Е́сли мы бу́дем чита́ть хотя́ бы по одно́му посту́ в день, к о́сени дорастём и до B2.",
+          "de": "Klar! Wenn wir wenigstens einen Post pro Tag lesen, wachsen wir bis zum Herbst sogar auf B2.",
+          "note_de": "reale Bedingung: е́сли бу́дем чита́ть … дорастём"
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "Звучи́т разу́мно! Тогда́ дава́й раз в неде́лю обсужда́ть фильм и́ли вы́пуск подка́ста за ко́фе?",
+          "de": "Klingt vernünftig! Lass uns dann einmal pro Woche bei einem Kaffee einen Film oder eine Podcast-Folge besprechen?",
+          "note_de": "дава́й + Inf. (обсужда́ть = regelmäßig wiederkehrend!)"
+        },
+        {
+          "speaker": "Ива́н",
+          "voice": "male",
+          "ru": "Договори́лись! На свя́зи — и поздравля́ю нас с B1!",
+          "de": "Abgemacht! Wir bleiben in Kontakt — und herzlichen Glückwunsch uns beiden zu B1!",
+          "note_de": "поздравля́ть с + Instr. = gratulieren zu"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l42_r01",
+    "title_de": "Wie ein Song und ein Podcast Sprachen öffnen",
+    "title_ru": "Как пе́сня и подка́ст открыва́ют язы́к",
+    "text_ru": "За после́дние де́сять лет путь к живо́му ру́сскому языку́ си́льно измени́лся. Ра́ньше студе́нт, изуча́вший ру́сский, иска́л кассе́ты и́ли бума́жные газе́ты, кото́рые привози́ли из поездо́к. Сего́дня же доста́точно откры́ть приложе́ние — и пе́ред тобо́й це́лый мир: документа́льные сериа́лы, вы́шедшие на стри́мингах, ты́сячи подка́стов о нау́ке и иску́сстве, а та́кже кана́лы, где а́вторы де́лятся ре́дкими кни́гами и кинорекоменда́циями. Коне́чно, алгори́тм мо́жет увле́чь так, что ты про́сто скро́ллишь ле́нту вме́сто пра́ктики. Одна́ко, е́сли вы́брать две-три интере́сные площа́дки и отключи́ть ли́шние уведомле́ния, интерне́т превраща́ется в лу́чшего учи́теля. Ведь настоя́щее владе́ние языко́м начина́ется в тот моме́нт, когда́ ты смеёшься над ме́мом, спо́ришь в коммента́риях и понима́ешь фильм без словаря́.",
+    "translation_de": "In den letzten zehn Jahren hat sich der Weg zum lebendigen Russisch stark verändert. Früher suchte ein Student, der Russisch lernte, Kassetten oder Papierzeitungen, die man von Reisen mitbrachte. Heute jedoch reicht es aus, eine App zu öffnen — und vor einem liegt eine ganze Welt: Dokumentarserien, die auf Streaming-Plattformen erschienen sind, tausende Podcasts über Wissenschaft und Kunst sowie Kanäle, in denen Autoren seltene Bücher und Filmempfehlungen teilen. Natürlich kann einen der Algorithmus so mitreißen, dass man einfach den Feed scrollt statt zu üben. Doch wenn man zwei bis drei interessante Plattformen auswählt und unnötige Benachrichtigungen abschaltet, verwandelt sich das Internet in den besten Lehrer. Denn echte Sprachbeherrschung beginnt in dem Moment, in dem man über ein Meme lacht, in den Kommentaren mitdiskutiert und einen Film ohne Wörterbuch versteht.",
+    "notes_de": "Diese Abschlusslektüre vereint fast alle Grammatikthemen aus Modul 9: Aktivpartizipien (**изуча́вший**, **вы́шедшие**), Relativsätze (**кото́рые привози́ли**, **где а́вторы де́лятся**), Diskurspartikeln (**же**, **ведь**), Konjunktionen (**одна́ко**, **е́сли**, **когда́**) und modernen Kulturwortschatz."
+  },
+  "exercises": [
+    {
+      "id": "ru_l42_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Präposition für „einen Kanal abonnieren“.",
+      "sentence_ru": "Я вчера́ подписа́лся ___ интере́сный подка́ст о кино́.",
+      "sentence_de": "Ich habe gestern einen interessanten Podcast über Kino abonniert.",
+      "options": [
+        "к",
+        "на",
+        "в",
+        "о"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "подписа́ться (abonnieren/folgen) regiert immer на + Akkusativ → на подка́ст, на кана́л."
+    },
+    {
+      "id": "ru_l42_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze die korrekte Partizip-Entsprechung im Kontext „Film“.",
+      "sentence_ru": "Нам о́чень понра́вился фильм, ___ в Санкт-Петербу́рге.",
+      "sentence_de": "Uns gefiel der Film, der in Sankt Petersburg gedreht wurde, sehr gut.",
+      "options": [
+        "снима́ющий",
+        "сня́вший",
+        "сня́тый",
+        "снима́ть"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Ein Film wird gedreht (Passiv Präteritum) → сня́тый (-т-)."
+    },
+    {
+      "id": "ru_l42_e03",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die korrekte Bedeutung.",
+      "audio_text_ru": "Е́сли бы не сове́т дру́га, я бы никогда́ не послу́шал э́тот альбо́м.",
+      "voice": "male",
+      "options": [
+        "Weil mein Freund das Album mochte, kaufte ich zwei Karten.",
+        "Ohne den Rat meines Freundes hätte ich dieses Album nie gehört.",
+        "Wenn der Freund mir rät, höre ich das Album sofort.",
+        "Obwohl das Album viral ging, habe ich es gelöscht."
+      ],
+      "correct_index": 1,
+      "explanation_de": "е́сли бы не … бы + Präteritum bedeutet „ohne … / wenn nicht gewesen wäre, hätte ich…“."
+    },
+    {
+      "id": "ru_l42_e04",
+      "type": "word_bank",
+      "prompt_de": "Baue den Satz: „Der Moderator fragte, ob mir die neue Staffel gefallen hat.“",
+      "target_tokens": [
+        "Веду́щий",
+        "спроси́л,",
+        "понра́вился",
+        "ли",
+        "мне",
+        "но́вый",
+        "сезо́н."
+      ],
+      "distractors": [
+        "е́сли",
+        "что",
+        "меня́"
+      ],
+      "translation_ru": "Веду́щий спроси́л, понра́вился ли мне но́вый сезо́н.",
+      "voice": "female",
+      "explanation_de": "Indirekte Ja/Nein-Frage: Verb (понра́вился) + ли; нра́виться regiert Dativ (мне)."
+    },
+    {
+      "id": "ru_l42_e05",
+      "type": "word_bank",
+      "prompt_de": "Baue den Satz: „Schalt die Benachrichtigungen aus, damit sie dich nicht ablenken!“",
+      "target_tokens": [
+        "Отключи́",
+        "уведомле́ния,",
+        "что́бы",
+        "они́",
+        "не",
+        "меша́ли!"
+      ],
+      "distractors": [
+        "меша́ют",
+        "меша́ть",
+        "е́сли"
+      ],
+      "translation_ru": "Отключи́ уведомле́ния, что́бы они́ не меша́ли!",
+      "voice": "male",
+      "explanation_de": "Verschiedene Subjekte (ты vs. они́) verlangen nach что́бы immer das Präteritum: меша́ли."
+    },
+    {
+      "id": "ru_l42_e06",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den Abschlussausschnitt und beantworte die Frage.",
+      "passage_ru": "Сего́дня пе́сня, вы́ложенная в соцсе́ть вчера́, мо́жет к ве́черу ста́ть ви́русной благода́ря алгори́тмам. Одна́ко режиссёры и веду́щие подка́стов подчёркивают: да́же в э́поху ха́йпа побежда́ет ка́чественный сцена́рий и жива́я речь.",
+      "question_de": "Was ist laut Text trotz Algorithmen und Hype langfristig entscheidend?",
+      "options": [
+        "Ein hochwertiges Drehbuch und lebendige Sprache.",
+        "Dass man jede Stunde ein neues Meme postet.",
+        "Ein möglichst teures staatliches Studio.",
+        "Dass man vollständig auf Podcasts verzichtet."
+      ],
+      "correct_index": 0,
+      "explanation_de": "«да́же в э́поху ха́йпа побежда́ет ка́чественный сцена́рий и жива́я речь»."
+    },
+    {
+      "id": "ru_l42_e07",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Begriffe der modernen Medienkultur zu.",
+      "pairs": [
+        {
+          "left": "подпи́счик",
+          "right": "Abonnent / Follower"
+        },
+        {
+          "left": "озву́чка",
+          "right": "Synchronisation"
+        },
+        {
+          "left": "вы́пуск",
+          "right": "Folge / Ausgabe"
+        },
+        {
+          "left": "уведомле́ние",
+          "right": "Benachrichtigung"
+        },
+        {
+          "left": "ле́нта",
+          "right": "Feed / Newsfeed"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Zentraler Alltagswortschatz für digitale Medien, Podcasts und soziale Netzwerke."
+    },
+    {
+      "id": "ru_l42_e08",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "снять",
+      "voice": "male",
+      "phonetic_focus_de": "Weiches vs. hartes н/т sowie Lautstruktur: снять vs. знать",
+      "options": [
+        {
+          "ru": "снять",
+          "plain": "снять",
+          "german": "drehen, filmen; abnehmen"
+        },
+        {
+          "ru": "знать",
+          "plain": "знать",
+          "german": "wissen, kennen"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "снять beginnt stimmlos mit [сн'] („einen Film drehen“), знать stimmhaft mit [зн] („wissen“)."
+    },
+    {
+      "id": "ru_l42_e09",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Form von кото́рый nach ра́ди.",
+      "sentence_ru": "Вот отте́нки и интона́ции, ра́ди ___ сто́ит смотре́ть оригина́л.",
+      "sentence_de": "Das sind die Nuancen und Intonationen, um derentwillen es sich lohnt, das Original zu schauen.",
+      "options": [
+        "кото́рым",
+        "кото́рые",
+        "кото́рых",
+        "кото́рыми"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "отте́нки и интона́ции = Plural; die Präposition ра́ди regiert den Genitiv → ра́ди кото́рых."
+    },
+    {
+      "id": "ru_l42_e10",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die beste Reaktion.",
+      "audio_text_ru": "Кста́ти, ты уже́ ви́дел но́вый сериа́л, кото́рый все обсужда́ют?",
+      "voice": "female",
+      "options": [
+        "Извини́те, здесь запрещено́ паркова́ться.",
+        "Да, уже́ досмотре́л пе́рвый сезо́н — саундтре́к про́сто су́пер!",
+        "Пожа́луйста, подтверди́те бронь.",
+        "Нет, у меня́ протека́ет кран на ку́хне."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Auf eine Serienempfehlung reagiert man natürlich mit Rückmeldung zur Staffel und Musik."
+    },
+    {
+      "id": "ru_l42_e11",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre zu und ordne jede Aufnahme dem passenden Begriff zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "режиссёр",
+          "audio_ru": "режиссёр"
+        },
+        {
+          "left": "Audio 2",
+          "right": "сцена́рий",
+          "audio_ru": "сцена́рий"
+        },
+        {
+          "left": "Audio 3",
+          "right": "коммента́рий",
+          "audio_ru": "коммента́рий"
+        },
+        {
+          "left": "Audio 4",
+          "right": "алгори́тм",
+          "audio_ru": "алгори́тм"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Achte auf die exakte Betonung: режиссёр, сцена́рий, коммента́рий, алгори́тм."
+    },
+    {
+      "id": "ru_l42_e12",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze das passende Wort in der festen Kollokation.",
+      "sentence_ru": "Ро́лик за оди́н ве́чер ___ миллио́н просмо́тров.",
+      "sentence_de": "Der Clip sammelte an einem einzigen Abend eine Million Aufrufe.",
+      "options": [
+        "зави́с",
+        "перенёс",
+        "набра́л",
+        "отмени́л"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "набра́ть просмо́тры / популя́рность / подпи́счиков ist die feste russische Medienkollokation."
+    },
+    {
+      "id": "ru_l42_e13",
+      "type": "reading_comprehension",
+      "prompt_de": "Gesamtverständnis B1: Lies die kurze Rezension.",
+      "passage_ru": "Хотя́ пе́рвая се́рия показа́лась мне немно́го затя́нутой, зато́ пото́м сюже́т так увлёк, что я не заме́тил, как пролете́ли три часа́. Рекоменду́ю всем, кто лю́бит детекти́вы, сня́тые без ли́шнего ха́йпа.",
+      "question_de": "Wie fällt das Gesamturteil des Rezensenten aus?",
+      "options": [
+        "Er hält die Serie nur für ein kurzes Internet-Meme.",
+        "Er bricht die Serie nach der ersten Folge gelangweilt ab.",
+        "Er kritisiert den Soundtrack als völlig unpassend.",
+        "Trotz eines etwas langsamen Starts fesselt ihn die Handlung und er empfiehlt die Serie."
+      ],
+      "correct_index": 3,
+      "explanation_de": "хотя́ (obwohl) + зато́ (dafür) + рекоменду́ю всем = klares positives Gesamtfazit."
+    },
+    {
+      "id": "ru_l42_e14",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre genau zu und wähle den exakten russischen Satz.",
+      "audio_text_ru": "Дели́тесь в коммента́риях, каки́е подка́сты вы слу́шаете!",
+      "voice": "female",
+      "options": [
+        "Выкла́дывайте в ле́нту, каки́е ме́мы вам нра́вятся!",
+        "Сове́туйте друзья́м, каки́е сериа́лы вы снима́ете!",
+        "Подпи́сывайтесь на кана́л, где выхо́дят но́вые фи́льмы!",
+        "Дели́тесь в коммента́риях, каки́е подка́сты вы слу́шаете!"
+      ],
+      "correct_index": 3,
+      "explanation_de": "Achte auf дели́тесь в коммента́риях und каки́е подка́сты вы слу́шаете."
+    },
+    {
+      "id": "ru_l42_e15",
+      "type": "word_bank",
+      "prompt_de": "B1-Abschlusssatz: „Das ist der Podcast, über den ich dir gestern erzählt habe.“",
+      "target_tokens": [
+        "Э́то",
+        "подка́ст,",
+        "о",
+        "кото́ром",
+        "я",
+        "тебе́",
+        "вчера́",
+        "расска́зывал."
+      ],
+      "distractors": [
+        "кото́рый",
+        "кото́рому",
+        "кото́рой"
+      ],
+      "translation_ru": "Э́то подка́ст, о кото́ром я тебе́ вчера́ расска́зывал.",
+      "voice": "male",
+      "explanation_de": "подка́ст (m. Sg.) + расска́зывать о ком?/о чём? (Präp.) → о кото́ром."
+    }
+  ]
+}

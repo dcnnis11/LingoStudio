@@ -1,0 +1,148 @@
+{
+  "id": 5,
+  "slug": "dative",
+  "filename": "05_Dativ",
+  "title_de": "Der Dativ (Да́тельный паде́ж)",
+  "level_range": "A1–B1",
+  "summary_de": "Vollständiges Lehrbuchkapitel zum russischen Dativ: Endungen in Singular und Plural für Substantive, Adjektive und Pronomen, indirektes Objekt und typische Dativverben, unpersönliche Gefühls- und Modalkonstruktionen (мне хо́лодно, мне ну́жно), нра́виться und ну́жен, Altersangaben sowie die Präpositionen к, по, благодаря́ und вопреки́.",
+  "sections": [
+    {
+      "heading_de": "1. Bildung des Dativs (Singular & Plural)",
+      "body_md": "Der **Dativ** (*да́тельный паде́ж* — „Gebefall“, Frage: **`кому́?` / `чему́?`**) markiert den **Empfänger einer Handlung** sowie in vielen typisch russischen Sätzen die **erlebende Person** (Gefühle, Alter, Bedarf, *gefallen*).\n\nSeine Endungen gehören zu den **einprägsamsten im ganzen System**:\n- **Maskulina & Neutra Singular:** **`-у / -ю`**\n- **Feminina Singular (`-а / -я`):** **`-е`** (bei `-ия` → **`-ии`**), identisch mit dem Präpositiv!\n- **Feminina 3. Deklination (`-ь`):** **`-и`** (wie Gen. & Präp.!)\n- **Plural (alle Genera!):** **`-ам / -ям`**",
+      "tables": [
+        {
+          "caption_de": "Dativendungen im Singular und Plural",
+          "headers": ["Kategorie", "Nominativ", "Dativ", "Endung", "Hinweis"],
+          "rows": [
+            ["m. hart (Sg.)", "но́вый стол / брат", "но́вому столу́ / бра́ту", "-ому + -у", "identisch mit n. Sg.!"],
+            ["m. weich (Sg.)", "си́ний музе́й / слова́рь / учи́тель", "си́нему музе́ю / словарю́ / учи́телю", "-ему + -ю", "5-Regel: unbet. `-ему`"],
+            ["n. hart / weich (Sg.)", "большо́е окно́ / мо́ре / зда́ние / и́мя", "большо́му окну́ / мо́рю / зда́нию / и́мени", "-ому/-ему + -у/-ю", "`-мя` → `-мени`"],
+            ["f. hart / weich (Sg.)", "э́та до́брая кни́га / неде́ля / ста́нция", "э́той до́брой кни́ге / неде́ле / ста́нции", "-ой/-ей + -е/-ии", "identisch mit Präpositiv Sg.!"],
+            ["f. 3. Dekl. (Sg.)", "моя́ тетра́дь / мать / дочь", "мое́й тетра́ди / ма́тери / до́чери", "-ей + -и", "Gen. = Dat. = Präp. = **`-и`**"],
+            ["Plural (alle Genera)", "но́вые бра́тья / кни́ги / о́кна / де́ти", "но́вым бра́тьям / кни́гам / о́кнам / де́тям", "-ым/-им + -ам/-ям", "Ausnahme: `лю́ди → лю́дям`"],
+            ["Personalpronomen", "я, ты, он/оно́, она́, мы, вы, они́", "**мне, тебе́, ему́ (нему́), ей (ней), нам, вам, им (ним)**", "—", "nach Präp. `к, по` mit **`н-`**!"]
+          ]
+        },
+        {
+          "caption_de": "Possessiv- und Demonstrativpronomen im Dativ",
+          "headers": ["Nominativ", "мой / моё / моя́ / мои́", "твой / твоё / твоя́ / твои́", "наш / на́ше / на́ша / на́ши", "э́тот / э́то / э́та / э́ти", "кто / что"],
+          "rows": [
+            ["**Dativ**", "моему́ / мое́й / мои́м", "твоему́ / твое́й / твои́м", "на́шему / на́шей / на́шим", "э́тому / э́той / э́тим", "**кому́ / чему́**"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Indirektes Objekt & wichtige Verben mit Dativrektion",
+      "body_md": "Viele russische Verben entsprechen in ihrer Dativrektion direkt dem Deutschen (*geben, helfen, schreiben, glauben*). Achte jedoch besonders auf **Verben, die vom Deutschen abweichen** — vor allem **`звони́ть` (anrufen + Dat.)**, **`меша́ть` (stören + Dat.)**, **`зави́довать` (beneiden + Dat.)** und **`учи́ться` (lernen + Dat., z. B. einem Fach)**!",
+      "tables": [
+        {
+          "caption_de": "Hochfrequente Verben mit Dativrektion",
+          "headers": ["Verb (impf. / pf.)", "Bedeutung", "Beispiel", "Übersetzung / Abweichung vom Dt."],
+          "rows": [
+            ["дава́ть / дать", "geben", "Дай **мне** э́ту кни́гу.", "Gib mir dieses Buch."],
+            ["говори́ть / сказа́ть", "sagen", "Он сказа́л **подру́ге** пра́вду.", "Er sagte seiner Freundin die Wahrheit."],
+            ["писа́ть / написа́ть", "schreiben", "Я пишу́ письмо́ **роди́телям**.", "Ich schreibe den Eltern einen Brief."],
+            ["звони́ть / позвони́ть", "**anrufen** *(Achtung!)*", "Позвони́ **мне** ве́чером!", "Ruf mich abends an! *(Dt. Akk., Ru. Dat.!)*"],
+            ["помога́ть / помо́чь", "helfen", "Брат помога́ет **сестре́**.", "Der Bruder hilft seiner Schwester."],
+            ["меша́ть / помеша́ть", "**stören** *(Achtung!)*", "Шум меша́ет **студе́нтам**.", "Der Lärm stört die Studenten. *(Ru. Dat.!)*"],
+            ["объясня́ть / объясни́ть", "erklären", "Учи́тель объясня́ет **ученика́м** пра́вило.", "Der Lehrer erklärt den Schülern die Regel."],
+            ["дари́ть / подари́ть", "schenken", "Мы подари́ли **ма́ме** цветы́.", "Wir haben Mama Blumen geschenkt."],
+            ["сове́товать / посове́товать", "raten", "Врач сове́тует **ему́** отдохну́ть.", "Der Arzt rät ihm, sich auszuruhen."],
+            ["ве́рить / пове́рить", "glauben", "Я **тебе́** ве́рю.", "Ich glaube dir."],
+            ["улыба́ться / улыбну́ться", "zulächeln", "Она́ улыбну́лась **ребёнку**.", "Sie lächelte das Kind an."],
+            ["ра́доваться / обра́доваться", "sich freuen über", "Мы ра́дуемся **успе́ху / ле́ту**.", "Wir freuen uns über den Erfolg / auf den Sommer."],
+            ["принадлежа́ть", "gehören", "Э́тот дом принадлежи́т **семье́**.", "Dieses Haus gehört der Familie."],
+            ["зави́довать / позави́довать", "**beneiden** *(Achtung!)*", "Не зави́дуй **други́м**.", "Beneide andere nicht. *(Ru. Dat.!)*"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Unpersönliche Konstruktionen: Gefühle, Zustände & Modale",
+      "body_md": "Eine der charakteristischsten Eigenheiten des Russischen sind **subjektlose Sätze**, in denen die erlebende Person im **Dativ** steht (wo das Deutsche ein Subjekt im Nominativ nutzt: *„**Ich** bin müde / **Ich** muss gehen“*).\n\nDas feste Satzbau-Schema lautet:\n**`Person (Dativ) + Prädikativ / Modalwort (+ Infinitiv)`**\n- **Vergangenheit:** + **`бы́ло`** (`Мне **бы́ло** хо́лодно.` — *Mir war kalt.*)\n- **Zukunft:** + **`бу́дет`** (`Тебе́ **бу́дет** интере́сно.` — *Es wird dir gefallen / interessant sein.*)",
+      "tables": [
+        {
+          "caption_de": "Zustands-, Gefühls- und Modalkonstruktionen mit Dativ",
+          "headers": ["Gruppe", "Prädikative", "Beispielsatz", "Übersetzung"],
+          "rows": [
+            ["**Körper & Wetter**", "хо́лодно, жа́рко, тепло́, пло́хо, хорошо́, бо́льно", "**Мне** о́чень **хо́лодно**.", "Mir ist sehr kalt."],
+            ["**Gefühle & Bewertung**", "ску́чно, ве́село, гру́стно, интере́сно, прия́тно, стра́шно, сты́дно, удо́бно, тру́дно, легко́, поня́тно, всё равно́", "**Ему́** **ску́чно** до́ма. / **Нам** **тру́дно** поня́ть.", "Ihm ist zu Hause langweilig. / Es fällt uns schwer zu verstehen."],
+            ["**Notwendigkeit (Modale)**", "**на́до, ну́жно, необходи́мо** *(müssen / brauchen)*", "**Тебе́** **ну́жно** спать. / **Мне** **на́до** идти́.", "Du musst schlafen. / Ich muss gehen."],
+            ["**Erlaubnis / Verbot**", "**мо́жно** *(dürfen/können)*, **нельзя́** *(nicht dürfen/unmöglich)*", "Здесь **мо́жно** кури́ть? — Нет, **нельзя́**.", "Darf man hier rauchen? — Nein, das ist verboten."],
+            ["**Zeit / Empfehlung**", "**пора́** *(es ist Zeit)*, **сто́ит** *(es lohnt sich)*, **жаль / жа́лко** *(schade / Leid tun)*", "**Нам** **пора́** домо́й. / **Мне** **жаль**.", "Wir müssen los (es ist Zeit nach Hause). / Es tut mir leid."]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "4. ‚нра́виться / понра́виться‘ und ‚ну́жен / нужна́ / ну́жно / нужны́‘",
+      "body_md": "Beide Verben/Kurzformen folgen der **logischen Perspektive des Deutschen ‚gefallen‘**:\n- Die **Person** (der Empfänger des Gefühls/Bedarfs) steht im **Dativ**.\n- Die **Sache oder Person**, die gefällt bzw. gebraucht wird, ist das **grammatische Subjekt im Nominativ** — und das Verb bzw. Adjektiv richtet sich **nach diesem Subjekt**!\n\n**Unterschied `люби́ть` vs. `нра́виться`:**\n- **`люби́ть` (+ Akk.)** = dauerhafte, tiefe Zuneigung / generelle Vorliebe (`Я люблю́ ко́фе / ма́му / Москву́`).\n- **`нра́виться / понра́виться` (+ Nom., Person im Dat.)** = konkreter Eindruck / „gefällt (mir)“ (`Мне нра́вится э́тот ко́фе / Мне понра́вился фильм`).",
+      "tables": [
+        {
+          "caption_de": "Kongruenzschema von нра́виться (impf.) / понра́виться (pf.) und ну́жен",
+          "headers": ["Subjekt (Nominativ!)", "Präsens (нра́виться)", "Vergangenheit (понра́виться)", "Bedarf (ну́жен — Kurzform!)"],
+          "rows": [
+            ["Maskulinum Sg. (**фильм / биле́т**)", "Мне **нра́вится** фильм.", "Мне **понра́вился** фильм.", "Мне **ну́жен** биле́т."],
+            ["Femininum Sg. (**кни́га / ру́чка**)", "Тебе́ **нра́вится** кни́га.", "Тебе́ **понра́вилась** кни́га.", "Тебе́ **нужна́** ру́чка."],
+            ["Neutrum Sg. (**пла́тье / вре́мя**)", "Ему́ **нра́вится** пла́тье.", "Ему́ **понра́вилось** пла́тье.", "Ему́ **ну́жно** вре́мя."],
+            ["Plural (**кни́ги / де́ньги**)", "Нам **нра́вятся** кни́ги.", "Нам **понра́вились** кни́ги.", "Нам **нужны́** де́ньги."],
+            ["Infinitiv (**чита́ть / рабо́тать**)", "Ей **нра́вится** чита́ть.", "Ей **понра́вилось** чита́ть.", "Ей **ну́жно** рабо́тать. *(unpersönlich!)*"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "5. Altersangaben im Dativ",
+      "body_md": "Das Lebensalter wird im Russischen immer mit **Person (Dativ) + Zahl + `год / го́да / лет`** ausgedrückt — wörtlich: *„Mir sind 25 Jahre“*.\n- **1, 21, 31 …** → **`год`** (`Ему́ два́дцать оди́н год.`)\n- **2–4, 22–24 …** → **`го́да`** (`Ей три го́да.` / `Мне два́дцать два го́да.`)\n- **5–20, 25–30, 0 …** → **`лет`** (`Ско́лько тебе́ лет?` — `Мне три́дцать лет.`)\n\nIn **Vergangenheit und Zukunft** bleibt das Alter im Singular neutral (**`бы́ло` / `бу́дет`**), wenn die Zahl mit `5+` endet (`Мне **бы́ло** 10 лет`, `Ему́ **бу́дет** 30 лет`), bei `1` entsprechend `был / бу́дет` (`Ему́ **был** оди́н год`).",
+      "tables": [
+        {
+          "caption_de": "Altersangaben in Gegenwart, Vergangenheit und Zukunft",
+          "headers": ["Frage / Aussage", "Russisch", "Wörtliche Struktur", "Übersetzung"],
+          "rows": [
+            ["Frage", "**Ско́лько тебе́ / вам лет?**", "Wie viele [sind] dir/Ihnen Jahre?", "Wie alt bist du / sind Sie?"],
+            ["Präsens (1 / 2–4 / 5+)", "**Мне** 21 **год** / 24 **го́да** / 28 **лет**.", "Mir [sind] … Jahre.", "Ich bin 21 / 24 / 28 Jahre alt."],
+            ["Vergangenheit", "В про́шлом году́ **бра́ту бы́ло** 18 лет.", "Dem Bruder waren 18 Jahre.", "Letztes Jahr war mein Bruder 18."],
+            ["Zukunft", "За́втра **А́нне бу́дет** 30 лет.", "Anna werden 30 Jahre sein.", "Morgen wird Anna 30 Jahre alt."],
+            ["Altersunterschied", "Он **на два го́да** ста́рше / моло́же меня́.", "Um zwei Jahre älter/jünger.", "Er ist zwei Jahre älter / jünger als ich."]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "6. Präpositionen mit Dativ: к, по, благодаря́, вопреки́",
+      "body_md": "Der Dativ kennt nur wenige, aber extrem häufige Präpositionen — allen voran **`к` (*zu*)** und das vielseitige **`по` (*entlang, auf, nach, über, per*)**.",
+      "tables": [
+        {
+          "caption_de": "Die wichtigsten Dativpräpositionen und ihre Hauptbedeutungen",
+          "headers": ["Präposition", "Bedeutungen", "Beispiele", "Übersetzung"],
+          "rows": [
+            ["**к (ко)** + Dat.", "1. Bewegung **zu Personen** (`куда́?`)\n2. Näherung an Orte/Gegenstände\n3. Zeitfrist (*bis zu*)", "идти́ **к врачу́ / к дру́гу / к ма́ме**\nподойти́ **к окну́ / к столу́**\n**к ве́черу / к пя́тнице / к ле́ту**", "zum Arzt / Freund / zu Mama gehen\nans Fenster / an den Tisch herantreten\nbis zum Abend / bis Freitag / bis zum Sommer"],
+            ["**по** + Dat.", "1. Bewegung *entlang / über / durch*\n2. **Kommunikationsmittel**\n3. **Fachgebiet / Thema**\n4. **Wiederkehrende Zeit**\n5. Verteilung (*je*)", "гуля́ть **по у́лице / по па́рку / по го́роду**\nговори́ть **по телефо́ну**, **по интерне́ту**, смотре́ть **по телеви́зору**\nэкза́мен **по исто́рии**, кни́га **по ру́сскому языку́**\n**по понеде́льникам / по утра́м / по вечера́м**\nдать **по одно́му** я́блоку", "durch die Straße / den Park / die Stadt spazieren\nam Telefon / im Internet sprechen, im Fernsehen schauen\nPrüfung in Geschichte, Buch über Russisch\nmontags / morgens / abends\nje einen Apfel geben"],
+            ["**благодаря́** + Dat.", "*dank* (positiver Grund)", "**Благодаря́** ва́шей по́мощи мы всё успе́ли.", "Dank Ihrer Hilfe haben wir alles geschafft."],
+            ["**вопреки́** + Dat.", "*entgegen / trotz*", "**Вопреки́** прогно́зу пого́да хоро́шая.", "Entgegen der Vorhersage ist das Wetter gut."],
+            ["**согла́сно** + Dat.", "*gemäß / laut* (formell)", "**Согла́сно** зако́ну / расписа́нию.", "Gemäß dem Gesetz / laut Fahrplan."]
+          ]
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die Personen-Trias: ‚к / у / от‘",
+      "body_md": "Bei **Personen** verwendest du im Russischen **NIEMALS `в / из`**, sondern konsequent diese drei Präpositionen:\n- **Wohin? (`куда́?`):** **`к`** + **Dativ** → `к врачу́, к дру́гу, ко мне`\n- **Wo? (`где?`):** **`у`** + **Genitiv** → `у врача́, у дру́га, у меня́`\n- **Woher? (`отку́да?`):** **`от`** + **Genitiv** → `от врача́, от дру́га, от меня́`"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "‚ну́жен‘ (Kurzform) vs. ‚ну́жно‘ (unpersönlich)",
+      "body_md": "Verwechsle niemals diese beiden Konstruktionen:\n- **`ну́жно` + Infinitiv** = *müssen / sollen* (unveränderlich!): `Мне **ну́жно** купи́ть биле́т.` *(Ich muss ein Ticket kaufen.)*\n- **`ну́жен / нужна́ / ну́жно / нужны́` + Substantiv (Nom.!)** = *brauchen*: `Мне **ну́жен** биле́т. / Мне **нужна́** маши́на. / Мне **нужны́** очки́.` *(Ich brauche ein Ticket / ein Auto / eine Brille.)*"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Das ‚по‘-Prinzip für Medien & Routine",
+      "body_md": "Alles, was über **Leitungen, Wellen oder Bildschirme** kommt, läuft im Russischen mit **`по` + Dativ**: **`по телефо́ну, по ра́дио, по телеви́зору, по по́чте, по интерне́ту`**. Und regelmäßige Tage stehen mit **`по` + Dativ Plural**: **`по понеде́льникам`** (*montags*), **`по выходны́м`** (*am Wochenende*)."
+    }
+  ],
+  "related_lessons": [20, 21, 22, 23]
+}

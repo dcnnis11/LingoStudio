@@ -1,0 +1,134 @@
+{
+  "id": 3,
+  "language_code": "ru",
+  "slug": "besitz-herkunft-genitiv",
+  "title_de": "Besitz, Herkunft, Mengen & Genitiv",
+  "title_ru": "Принадле́жность, коли́чество и роди́тельный паде́ж",
+  "level": "A1",
+  "summary_de": "In Modul 3 erschließen Sie sich den wohl vielseitigsten Kasus des Russischen: den Genitiv (роди́тельный паде́ж). Sie lernen zunächst, wie man Besitz mit «у меня́ есть» und Abwesenheit oder Mangel mit «нет» plus Genitiv ausdrückt. Darauf aufbauend beherrschen Sie die Endungen des Genitiv Singular, zentrale Präpositionen für Herkunft, Ziel, Ausschluss und Nähe sowie mehrgliedrige Genitivketten für Familie und Materialien. Anschließend verbinden Sie die Grundzahlen von 1 bis 1000 und alltägliche Mengenangaben souverän mit der berühmten 1 / 2–4 / 5+-Regel. Den krönenden Abschluss bildet der Genitiv Plural mit seinen drei Endungstypen – einschließlich der Nullendung und flüchtiger Vokale – direkt im Praxiskontext eines russischen Wochenmarkts.",
+  "learning_goals": [
+    "Besitz, Eigentum und das Fehlen von Dingen oder Personen mit «у меня́ есть» und «нет + Genitiv» sicher formulieren.",
+    "Den Genitiv Singular bei Nomen, Adjektiven und Possessivpronomen bilden und ihn mit den Präpositionen из, от, до, без, для und о́коло korrekt einsetzen.",
+    "Die Grundzahlen von 1 bis 1000 verstehen, Preise angeben und Mengenwörter wie мно́го, ма́ло oder не́сколько mit der 1 / 2–4 / 5+-Regel verknüpfen.",
+    "Den Genitiv Plural (-ов/-ев, -ей, Nullendung sowie flüchtige Vokale wie окно́ → о́кон und де́ньги → де́нег) systematisch ableiten und anwenden.",
+    "Sich auf einem russischen Markt (ры́нок) nach Preisen, Herkunft und Frische erkundigen, Mengen bestellen und alltägliche Verkaufsgespräche führen."
+  ],
+  "lesson_ids": [12, 13, 14, 15],
+  "reading_essay": {
+    "id": "ru_m03_essay",
+    "title_de": "Morgens auf dem Samstagsmarkt",
+    "title_ru": "У́тром на суббо́тнем ры́нке",
+    "theme": "Auf dem russischen Markt (ры́нок): Einkaufen, Feilschen und saisonale Küche",
+    "text_ru": "Ка́ждую суббо́ту у́тром я иду́ на ста́рый ры́нок о́коло на́шего до́ма. В суперма́ркете то́же мно́го проду́ктов, но у овоще́й и фру́ктов на ры́нке совсе́м друго́й вкус и а́ромат. У меня́ с собо́й две больши́е су́мки из хло́пка и немно́го нали́чных де́нег, потому́ что у не́которых продавцо́в нет термина́ла для ка́рты.\n\nСнача́ла я останавлива́юсь у прила́вка зна́комой ба́бушки из дере́вни. У неё сего́дня све́жая зе́лень: пучо́к укро́па, петру́шка и зелёный лук. Я беру́ килогра́мм кра́сных помидо́ров, полкило́ ма́леньких огурцо́в и пять слив для про́бы. Ба́бушка улыба́ется, даёт мне ещё одну́ гру́шу и говори́т: «Э́то от на́шего са́да, без хи́мии!» Пото́м мы выбира́ем я́блоки. Ско́лько сто́ит килогра́мм? Сто пятьдеся́т рубле́й. Е́сли я беру́ три килогра́мма, продаве́ц де́лает небольшу́ю ски́дку: всего́ четы́реста рубле́й вме́сто четырёхсот пяти́десяти.\n\nО́коло вы́хода стои́т ма́ленький стол с дома́шним творо́гом, смета́ной и ме́дом из Башки́рии. Без ба́нки густо́й смета́ны и па́чки творо́га я никогда́ не возвраща́юсь домо́й. О́чередь коро́ткая, всего́ три-четы́ре челове́ка, и пока́ мы ждём, лю́ди обсужда́ют пого́ду, но́вости и реце́пты борща́. У одно́й же́нщины нет ме́лких моне́т, и продаве́ц споко́йно отвеча́ет: «Ничего́, в сле́дующий раз отдади́те».\n\nДо́ма на ку́хне сра́зу па́хнет ле́том. На столе́ нет пусты́х таре́лок, зато́ мно́го све́жих овоще́й, я́блок, ви́шен и арома́тных трав. Хоро́ший ры́нок — э́то не про́сто ме́сто для поку́пок, а живо́й ритм го́рода, где у ка́ждого прила́вка есть своя́ исто́рия.",
+    "translation_de": "Jeden Samstagmorgen gehe ich auf den alten Markt in der Nähe unseres Hauses. Im Supermarkt gibt es auch viele Lebensmittel, aber das Gemüse und Obst auf dem Markt hat einen ganz anderen Geschmack und Duft. Ich habe zwei große Taschen aus Baumwolle und etwas Bargeld dabei, weil einige Verkäufer kein Kartenterminal haben.\n\nZuerst bleibe ich am Stand einer bekannten älteren Frau vom Dorf stehen. Sie hat heute frische Kräuter: ein Bund Dill, Petersilie und Frühlingszwiebeln. Ich nehme ein Kilogramm rote Tomaten, ein halbes Kilogramm kleine Gurken und fünf Pflaumen zum Probieren. Die Großmutter lächelt, gibt mir noch eine Birne und sagt: „Das ist aus unserem Garten, ohne Chemie!“ Danach wählen wir Äpfel aus. Wie viel kostet ein Kilogramm? Hundertfünfzig Rubel. Wenn ich drei Kilogramm nehme, macht der Verkäufer einen kleinen Rabatt: nur vierhundert Rubel statt vierhundertfünfzig.\n\nIn der Nähe des Ausgangs steht ein kleiner Tisch mit hausgemachtem Quark, Schmand und Honig aus Baschkirien. Ohne ein Glas dickflüssigen Schmand und ein Päckchen Quark kehre ich niemals nach Hause zurück. Die Schlange ist kurz, nur drei bis vier Personen, und während wir warten, unterhalten sich die Leute über das Wetter, Neuigkeiten und Borschtsch-Rezepte. Eine Frau hat kein Kleingeld, und der Verkäufer antwortet gelassen: „Macht nichts, das geben Sie mir beim nächsten Mal.“\n\nZu Hause in der Küche duftet es sofort nach Sommer. Auf dem Tisch stehen keine leeren Teller, dafür aber viel frisches Gemüse, Äpfel, Kirschen und aromatische Kräuter. Ein guter Markt ist nicht einfach ein Ort zum Einkaufen, sondern ein lebendiger Rhythmus der Stadt, in dem jeder Stand seine eigene Geschichte hat.",
+    "cultural_context_de": "Der klassische ры́нок (Markt) spielt im russischen Alltag trotz moderner Supermarktketten nach wie vor eine zentrale Rolle. Besonders beliebt sind saisonale Wochenendmärkte (я́рмарки выходно́го дня) und traditionelle Markthallen, in denen Händler aus südlichen Regionen wie Krasnodar, Aserbaidschan oder Usbekistan ihre Ware direkt anbieten. Charakteristisch sind das Probieren vor dem Kauf (на про́бу), persönliche Stammkundenbeziehungen zu einzelnen Verkäuferinnen (своя́ ба́бушка, свой продаве́ц) sowie die reiche Kräuterkultur mit viel Dill (укро́п) und Petersilie (петру́шка). Während in Supermärkten Festpreise gelten, darf man auf dem Markt freundlich fragen, ob es bei größerer Menge einen kleinen Preisnachlass (ски́дка) gibt — entscheidend ist dabei ein respektvoller, herzlicher Ton.",
+    "glossary": [
+      {
+        "word": "прила́вок",
+        "plain": "прилавок",
+        "german": "Verkaufsstand, Ladentisch",
+        "note": "m., Gen. Sg. прила́вка, Nom. Pl. прила́вки"
+      },
+      {
+        "word": "нали́чные",
+        "plain": "наличные",
+        "german": "Bargeld",
+        "note": "Pluralwort (Pl.), Gen. Pl. нали́чных (де́нег)"
+      },
+      {
+        "word": "зе́лень",
+        "plain": "зелень",
+        "german": "frische Kräuter (Dill, Petersilie u. Ä.)",
+        "note": "f., nur Sg., Gen. Sg. зе́лени"
+      },
+      {
+        "word": "пучо́к",
+        "plain": "пучок",
+        "german": "Bund, Sträußchen (Kräuter, Radieschen)",
+        "note": "m., Gen. Sg. пучка́ (flüchtiges -о-)"
+      },
+      {
+        "word": "ски́дка",
+        "plain": "скидка",
+        "german": "Rabatt, Preisnachlass",
+        "note": "f., Gen. Sg. ски́дки, Gen. Pl. ски́док"
+      },
+      {
+        "word": "творо́г",
+        "plain": "творог",
+        "german": "Quark (körnige Konsistenz)",
+        "note": "m., Gen. Sg. творога́ (auch тво́рога)"
+      },
+      {
+        "word": "смета́на",
+        "plain": "сметана",
+        "german": "Schmand, saure Sahne",
+        "note": "f., Gen. Sg. смета́ны"
+      },
+      {
+        "word": "о́чередь",
+        "plain": "очередь",
+        "german": "Warteschlange",
+        "note": "f., Gen. Sg. о́череди, Gen. Pl. очереде́й"
+      },
+      {
+        "word": "ме́лкие моне́ты",
+        "plain": "мелкие монеты",
+        "german": "Kleingeld, kleine Münzen",
+        "note": "Pl., Gen. Pl. ме́лких моне́т (Nullendung)"
+      },
+      {
+        "word": "я́рмарка",
+        "plain": "ярмарка",
+        "german": "Jahrmarkt, Wochenendmarkt",
+        "note": "f., Gen. Sg. я́рмарки, Gen. Pl. я́рмарок"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question_de": "Warum nimmt der Erzähler Bargeld mit auf den Markt?",
+        "options": [
+          "Weil man im Supermarkt nicht mit Karte zahlen darf.",
+          "Weil einige Marktverkäufer kein Kartenterminal haben.",
+          "Weil man mit Bargeld immer genau die Hälfte zahlt.",
+          "Weil der Markt nur für Stammkunden ohne Karte geöffnet ist."
+        ],
+        "correct_index": 1,
+        "explanation_de": "Im ersten Absatz heißt es ausdrücklich: «потому́ что у не́которых продавцо́в нет термина́ла для ка́рты»."
+      },
+      {
+        "question_de": "Was bezahlt der Erzähler für drei Kilogramm Äpfel?",
+        "options": [
+          "150 Rubel",
+          "450 Rubel",
+          "400 Rubel",
+          "300 Rubel"
+        ],
+        "correct_index": 2,
+        "explanation_de": "Ein Kilogramm kostet 150 Rubel, drei Kilogramm regulär 450 Rubel, aber mit kleinem Rabatt zahlt er nur 400 Rubel («всего́ четы́реста рубле́й вместо четырёхсот пяти́десяти»)."
+      },
+      {
+        "question_de": "Ohne welche beiden Produkte kehrt der Erzähler niemals nach Hause zurück?",
+        "options": [
+          "Ohne Schmand und Quark",
+          "Ohne Honig und Äpfel",
+          "Ohne Tomaten und Gurken",
+          "Ohne Dill und Petersilie"
+        ],
+        "correct_index": 0,
+        "explanation_de": "Im dritten Absatz steht: «Без ба́нки густо́й смета́ны и па́чки творо́га я никогда́ не возвраща́юсь домо́й.»"
+      },
+      {
+        "question_de": "Wie reagiert der Verkäufer, als eine Kundin kein Kleingeld hat?",
+        "options": [
+          "Er schickt sie sofort zur Bank gegenüber.",
+          "Er gibt ihr keine Ware mit.",
+          "Er verlangt einen höheren Preis für die Wartezeit.",
+          "Er bleibt gelassen und sagt, sie könne es beim nächsten Mal bezahlen."
+        ],
+        "correct_index": 3,
+        "explanation_de": "Er sagt freundlich: «Ничего́, в сле́дующий раз отдади́те» (Macht nichts, das geben Sie mir beim nächsten Mal) — ein typisches Zeichen für Vertrauen auf dem Stammmarkt."
+      }
+    ]
+  }
+}

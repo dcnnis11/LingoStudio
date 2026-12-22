@@ -1,0 +1,1399 @@
+{
+  "id": 17,
+  "module_id": 4,
+  "language_code": "ru",
+  "title_de": "Lokativ-Ausnahmen auf -у́/-ю́ & Präpositiv Plural",
+  "title_ru": "Исключе́ния на -у́/-ю́ и мно́жественное число́",
+  "subtitle_de": "Der sogenannte zweite Präpositiv (ме́стный паде́ж) nach в/на und die Pluralendungen -ах/-ях bei Natur- und Reisewortschatz",
+  "level": "A1–A2",
+  "estimated_minutes": 30,
+  "xp_reward": 145,
+  "summary_de": "Einige zentrale russische Maskulina — vor allem aus Natur, Stadt und Alltag wie лес, сад, бе́рег, аэропо́рт, у́гол, пол, шкаф, мост, снег und год — bilden nach в und на einen historischen Lokativ auf betontes -у́/-ю́. Nach о/об hingegen bleibt die reguläre Endung -е erhalten (в лесу́ vs. о ле́се). Zusätzlich erlernen Sie die klaren Regeln des Präpositiv Plural (-ах/-ях) und wenden beide Strukturen auf Reise- und Naturthemen an.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Die Lokativ-Ausnahmen auf betontes -у́/-ю́ (Второ́й предло́жный паде́ж)",
+      "body_md": "Eine geschlossene Gruppe vorwiegend einsilbiger Maskulina (plus *аэропо́рт*, *бе́рег*, *у́гол*) trägt im **örtlichen oder zeitlichen Präpositiv nach в und на** die immer betonte Endung **-у́** (bzw. **-ю́** nach -й). Die entscheidende Regel lautet: **Nach о/об/при kehrt die reguläre Endung -е zurück!**\n\n| Nominativ Sg. | Bedeutung | Lokativ (в/на: где? / когда́?) | Präpositiv (о/об: о чём?) |\n|---|---|---|---|\n| **лес** | Wald | **в лесу́** | о ле́се |\n| **сад** | Garten | **в саду́** | о са́де |\n| **бе́рег** | Ufer, Küste | **на берегу́** | о бе́реге |\n| **аэропо́рт** | Flughafen | **в аэропорту́** | об аэропо́рте |\n| **год** | Jahr | **в году́** (z. B. в э́том году́) | о го́де |\n| **у́гол** | Ecke | **в углу́ / на углу́** | об угле́ |\n| **пол** | Fußboden | **на полу́** | о по́ле |\n| **шкаф** | Schrank | **в шкафу́** | о шка́фе |\n| **мост** | Brücke | **на мосту́** | о мосте́ |\n| **снег** | Schnee | **в снегу́** | о сне́ге |\n| **край** | Rand, Gegend | **на краю́ / в краю́** | о кра́е |\n| **порт** | Hafen | **в порту́** | о по́рте |\n| **луг** | Wiese | **на лугу́** | о лу́ге |\n| **пруд** | Teich | **на пруду́ / в пруду́** | о пруде́ |\n| **ряд** | Reihe | **в ряду́** | о ря́де |\n| **нос / глаз / рот** | Nase / Auge / Mund | **на носу́ / в глазу́ / во рту** | о но́се / о гла́зе / о рте |",
+      "examples": [
+        {
+          "ru": "Мы до́лго гуля́ли в лесу́, а пото́м сиде́ли на берегу́ о́зера.",
+          "de": "Wir spazierten lange im Wald und saßen dann am Ufer des Sees.",
+          "note_de": "beides Lokativ auf -у́ nach в/на",
+          "voice": "female"
+        },
+        {
+          "ru": "Ба́бушка рабо́тает в саду́, а де́ти игра́ют в снегу́.",
+          "de": "Die Großmutter arbeitet im Garten, und die Kinder spielen im Schnee.",
+          "note_de": "сад → в саду́; снег → в снегу́",
+          "voice": "male"
+        },
+        {
+          "ru": "В э́том году́ мы лети́м в Со́чи — я уже́ в аэропорту́!",
+          "de": "Dieses Jahr fliegen wir nach Sotschi — ich bin schon am Flughafen!",
+          "note_de": "год → в году́; аэропо́рт → в аэропорту́",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы говори́м о ле́се и о бе́реге, кото́рые ви́дели ле́том.",
+          "de": "Wir sprechen über den Wald und über das Ufer, die wir im Sommer gesehen haben.",
+          "note_de": "Nach о steht reguläres -е: о ле́се, о бе́реге!",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Präpositiv Plural der Substantive (-ах / -ях)",
+      "body_md": "Im Plural ist der Präpositiv besonders lernfreundlich: Er kennt **kein Genus** und nur **zwei Endungen**.\n\n| Stamm im Nominativ Sg. | Endung Präpositiv Pl. | Beispiele (Nom. Sg. → Präp. Pl.) |\n|---|---|---|\n| **Harter Stamm** (Konsonant, -а, -о sowie ж/ш/ч/щ/г/к/х) | **-ах** | го́род → в города́х, лес → в леса́х, река́ → на река́х, гора́ → в гора́х, о́зеро → на озёрах |\n| **Weicher Stamm** (-ь, -й, -я, -е, -ий/-ия/-ие) | **-ях** | мо́ре → на моря́х, по́ле → в поля́х, дере́вня → в дере́внях, зда́ние → в зда́ниях, пло́щадь → на площадя́х |\n\n**Wichtige Betonungsverschiebung:** Bei einigen zweisilbigen Feminina springt die Betonung im Präpositiv Plural auf die Endung: *река́ → ре́ки → на река́х*, *гора́ → го́ры → в гора́х*, *пло́щадь → на площадя́х*. Auch viele Lokativ-Wörter haben im Plural Endungsbetonung: *в леса́х*, *на берега́х*, *в угла́х*, *на моста́х*.",
+      "examples": [
+        {
+          "ru": "Ле́том мы ча́сто отдыха́ем в гора́х и на озёрах.",
+          "de": "Im Sommer erholen wir uns oft in den Bergen und an Seen.",
+          "note_de": "гора́ → в гора́х (-ах); о́зеро → на озёрах (ё unakzentuiert!)",
+          "voice": "female"
+        },
+        {
+          "ru": "В больши́х города́х есть краси́вые па́рки и ста́рые мосты́.",
+          "de": "In großen Städten gibt es schöne Parks und alte Brücken.",
+          "note_de": "Adjektiv: -ых/-их + Substantiv: -ах/-ях",
+          "voice": "male"
+        },
+        {
+          "ru": "На поля́х и луга́х уже́ цвету́т ле́тние цветы́.",
+          "de": "Auf den Feldern und Wiesen blühen schon Sommerblumen.",
+          "note_de": "по́ле → на поля́х (-ях); луг → на луга́х (-ах)",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы ча́сто расска́зываем о на́ших пое́здках и путеше́ствиях.",
+          "de": "Wir erzählen oft von unseren Fahrten und Reisen.",
+          "note_de": "пое́здка → о пое́здках (-ах); путеше́ствие → о путеше́ствиях (-ях)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Adjektive und Possessivpronomen im Präpositiv Plural (-ых / -их)",
+      "body_md": "Auch begleitende Adjektive und Possessivpronomen sind im Präpositiv Plural genusunabhängig:\n\n| Typ | Endung | Beispiele |\n|---|---|---|\n| Harte Adjektive | **-ых** | в но́вых дома́х, в ста́рых шкафа́х, на дли́нных моста́х |\n| Weiche & Zischlaut-/Velar-Adjektive (г, к, х, ж, ш, ч, щ) | **-их** | в высо́ких гора́х, в ти́хих леса́х, в све́жих но́востях, на широ́ких берега́х |\n| Possessiv- & Demonstrativpronomen | **-их / -ех** | в **мои́х** чемода́нах, в **на́ших** края́х, в **э́тих** гости́ницах, в **тех** озёрах |\n\nBeachten Sie die Ausnahme **дом**: Normalerweise heißt es **в до́ме** (*im Haus*), **nicht** *в дому́*! Die Form *на дому́* bedeutet ausschließlich „in Heimarbeit / zu Hause“ (z. B. *учи́тель на дому́* = Hauslehrer).",
+      "examples": [
+        {
+          "ru": "В э́тих живопи́сных края́х мно́го глубо́ких озёр.",
+          "de": "In diesen malerischen Gegenden gibt es viele tiefe Seen.",
+          "note_de": "э́тих + живопи́сных + края́х",
+          "voice": "female"
+        },
+        {
+          "ru": "Тури́сты живу́т в ма́леньких гости́ницах на морски́х берега́х.",
+          "de": "Die Touristen wohnen in kleinen Hotels an den Meeresküsten.",
+          "note_de": "ма́леньких (-их), морски́х (-их)",
+          "voice": "male"
+        },
+        {
+          "ru": "В мои́х рюкзака́х всегда́ есть ка́рта и тёплые ве́щи.",
+          "de": "In meinen Rucksäcken sind immer eine Karte und warme Sachen.",
+          "note_de": "мои́х + рюкзака́х",
+          "voice": "female"
+        },
+        {
+          "ru": "Кни́ги лежа́т в ста́рых шкафа́х в углу́ ко́мнаты.",
+          "de": "Die Bücher liegen in den alten Schränken in der Ecke des Zimmers.",
+          "note_de": "Präp. Pl. в ста́рых шкафа́х vs. Lokativ Sg. в углу́",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die goldene Lokativ-Regel: в/на → -у́, о/об → -е",
+      "body_md": "Die Sonderendung **-у́/-ю́** existiert **nur** nach **в** und **на** bei räumlicher oder zeitlicher Bedeutung (*в лесу́*, *в аэропорту́*, *в году́*). Sobald **о/об** steht, tritt die normale Endung **-е** ein: *Я ду́маю о ле́се* (nicht ~~о лесу́~~!)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Falle bei дом, стол und стул!",
+      "body_md": "Nicht jedes einsilbige Maskulinum hat -у́! Es heißt immer **в до́ме**, **на столе́**, **на сту́ле** — niemals ~~в дому́~~ für „im Haus“. (Merke: *на дому́* ist ein Idiom für „zu Hause / in Heimarbeit“.) Ebenso hat *пол* (Fußboden) *на полу́*, aber *пол* (Geschlecht) hat *о по́ле*."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Die Urlaubs-Geschichte für -у́",
+      "body_md": "Stell dir einen Ausflug vor: **В э́том году́** treffe ich dich **в аэропорту́**. Wir fahren über einen Fluss (**на мосту́**) und sitzen **на берегу́**. Später wandern wir **в лесу́**, ruhen **на лугу́** aus und finden im Winter Spuren **в снегу́**."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "«Э́кзамен на носу́» — Redewendungen mit Lokativ",
+      "body_md": "Einige Lokativformen sind feste Idiome: **на носу́** heißt wörtlich „auf der Nase“, bedeutet aber „unmittelbar bevorstehend“ (*ле́то на носу́* = der Sommer steht vor der Tür). **в глазу́** (*что-то в глазу́* = ich habe etwas im Auge) und **во рту** (*во́да во рту* / *ни кро́шки во рту*) hört man im Alltag ständig."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Natur und Weite im russischen Bewusstsein: лес, бе́рег und да́льний край",
+    "body_md": "Dass gerade Wörter wie **лес** (Wald), **сад** (Garten), **бе́рег** (Ufer), **луг** (Wiese), **снег** (Schnee), **мост** (Brücke) und **край** (Gegend/Rand) die altertümliche, tief in der Volkssprache verankerte Endung **-у́/-ю́** bewahrt haben, ist kein Zufall. Sie bezeichnen urtümliche, alltägliche Lebensräume. Im heutigen Russland prägt diese Naturverbundenheit weiterhin die Freizeitkultur: Wochenendausflüge *в лес за гриба́ми* (in den Wald zum Pilzesammeln), Zelten *в пала́тках на берегу́ о́зера* (in Zelten am Seeufer) oder das Lagerfeuer (*костёр*) gehören zu den beliebtesten Sommertraditionen."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l17_v01",
+      "word": "лес",
+      "plain": "лес",
+      "transliteration": "les",
+      "german": "Wald",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ле́са",
+        "nominative_pl": "леса́",
+        "animate": false,
+        "notes": "Lokativ: в лесу́; Präp. Pl.: в леса́х"
+      },
+      "example_ru": "О́сенью в лесу́ о́чень мно́го грибо́в.",
+      "example_de": "Im Herbst gibt es im Wald sehr viele Pilze.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v02",
+      "word": "аэропо́рт",
+      "plain": "аэропорт",
+      "transliteration": "aeroport",
+      "german": "Flughafen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "аэропо́рта",
+        "nominative_pl": "аэропо́рты",
+        "animate": false,
+        "notes": "Lokativ: в аэропорту́; об аэропо́рте"
+      },
+      "example_ru": "Мы встреча́ем госте́й в аэропорту́.",
+      "example_de": "Wir holen die Gäste am Flughafen ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v03",
+      "word": "бе́рег",
+      "plain": "берег",
+      "transliteration": "bereg",
+      "german": "Ufer, Küste",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "бе́рега",
+        "nominative_pl": "берега́",
+        "animate": false,
+        "notes": "Lokativ: на берегу́; о бе́реге"
+      },
+      "example_ru": "Наш дом стои́т на высо́ком берегу́ реки́.",
+      "example_de": "Unser Haus steht am hohen Flussufer.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v04",
+      "word": "год",
+      "plain": "год",
+      "transliteration": "god",
+      "german": "Jahr",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "го́да",
+        "nominative_pl": "го́ды",
+        "animate": false,
+        "notes": "Lokativ: в году́ (temporal); о го́де"
+      },
+      "example_ru": "В про́шлом году́ мы е́здили на Байка́л.",
+      "example_de": "Letztes Jahr sind wir an den Baikalsee gefahren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v05",
+      "word": "у́гол",
+      "plain": "угол",
+      "transliteration": "ugol",
+      "german": "Ecke, Winkel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "угла́",
+        "nominative_pl": "углы́",
+        "animate": false,
+        "notes": "Lokativ: в углу́ / на углу́; об угле́"
+      },
+      "example_ru": "Магази́н нахо́дится на углу́ э́той у́лицы.",
+      "example_de": "Das Geschäft befindet sich an der Ecke dieser Straße.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v06",
+      "word": "пол",
+      "plain": "пол",
+      "transliteration": "pol",
+      "german": "Fußboden",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "по́ла",
+        "nominative_pl": "полы́",
+        "animate": false,
+        "notes": "Lokativ: на полу́; о по́ле"
+      },
+      "example_ru": "Игру́шки лежа́т на полу́ в де́тской.",
+      "example_de": "Die Spielsachen liegen auf dem Boden im Kinderzimmer.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v07",
+      "word": "шкаф",
+      "plain": "шкаф",
+      "transliteration": "shkaf",
+      "german": "Schrank",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "шка́фа",
+        "nominative_pl": "шкафы́",
+        "animate": false,
+        "notes": "Lokativ: в шкафу́; о шка́фе"
+      },
+      "example_ru": "Зи́мнее пальто́ виси́т в шкафу́.",
+      "example_de": "Der Wintermantel hängt im Schrank.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v08",
+      "word": "сад",
+      "plain": "сад",
+      "transliteration": "sad",
+      "german": "Garten, Parkanlage",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "са́да",
+        "nominative_pl": "сады́",
+        "animate": false,
+        "notes": "Lokativ: в саду́; о са́де"
+      },
+      "example_ru": "Весно́й в саду́ цвету́т я́блони.",
+      "example_de": "Im Frühling blühen im Garten die Apfelbäume.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v09",
+      "word": "мост",
+      "plain": "мост",
+      "transliteration": "most",
+      "german": "Brücke",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "моста́",
+        "nominative_pl": "мосты́",
+        "animate": false,
+        "notes": "Lokativ: на мосту́; о мосте́"
+      },
+      "example_ru": "Мы стои́м на мосту́ и смо́трим на ре́ку.",
+      "example_de": "Wir stehen auf der Brücke und schauen auf den Fluss.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v10",
+      "word": "снег",
+      "plain": "снег",
+      "transliteration": "sneg",
+      "german": "Schnee",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сне́га",
+        "nominative_pl": "снега́",
+        "animate": false,
+        "notes": "Lokativ: в снегу́; о сне́ге"
+      },
+      "example_ru": "Вся доро́га в глубо́ком снегу́.",
+      "example_de": "Der ganze Weg liegt im tiefen Schnee.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v11",
+      "word": "край",
+      "plain": "край",
+      "transliteration": "kray",
+      "german": "Rand, Kante; Gegend, Region",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "кра́я",
+        "nominative_pl": "края́",
+        "animate": false,
+        "notes": "Lokativ: на краю́ / в краю́"
+      },
+      "example_ru": "До́мик стои́т на краю́ дере́вни.",
+      "example_de": "Das Häuschen steht am Rand des Dorfes.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v12",
+      "word": "порт",
+      "plain": "порт",
+      "transliteration": "port",
+      "german": "Hafen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "по́рта",
+        "nominative_pl": "по́рты",
+        "animate": false,
+        "notes": "Lokativ: в порту́"
+      },
+      "example_ru": "Большо́й кора́бль стои́т в порту́.",
+      "example_de": "Ein großes Schiff liegt im Hafen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v13",
+      "word": "луг",
+      "plain": "луг",
+      "transliteration": "lug",
+      "german": "Wiese",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "лу́га",
+        "nominative_pl": "луга́",
+        "animate": false,
+        "notes": "Lokativ: на лугу́"
+      },
+      "example_ru": "На зелёном лугу́ пасу́тся коро́вы.",
+      "example_de": "Auf der grünen Wiese weiden Kühe.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v14",
+      "word": "пруд",
+      "plain": "пруд",
+      "transliteration": "prud",
+      "german": "Teich",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пруда́",
+        "nominative_pl": "пруды́",
+        "animate": false,
+        "notes": "Lokativ: на пруду́ / в пруду́"
+      },
+      "example_ru": "У́тки пла́вают на пруду́ в па́рке.",
+      "example_de": "Die Enten schwimmen auf dem Teich im Park.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v15",
+      "word": "ряд",
+      "plain": "ряд",
+      "transliteration": "ryad",
+      "german": "Reihe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ря́да",
+        "nominative_pl": "ряды́",
+        "animate": false,
+        "notes": "Lokativ: в ряду́ (im Kino/Saal)"
+      },
+      "example_ru": "Мы сиди́м в пе́рвом ряду́ у сце́ны.",
+      "example_de": "Wir sitzen in der ersten Reihe an der Bühne.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v16",
+      "word": "нос",
+      "plain": "нос",
+      "transliteration": "nos",
+      "german": "Nase",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "но́са",
+        "nominative_pl": "носы́",
+        "animate": false,
+        "notes": "Lokativ: на носу́ (auch fig.: steht bevor)"
+      },
+      "example_ru": "У него́ ма́ленькие очки́ на носу́.",
+      "example_de": "Er hat eine kleine Brille auf der Nase.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v17",
+      "word": "глаз",
+      "plain": "глаз",
+      "transliteration": "glaz",
+      "german": "Auge",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "гла́за",
+        "nominative_pl": "глаза́",
+        "animate": false,
+        "notes": "Lokativ: в глазу́; Präp. Pl.: в глаза́х"
+      },
+      "example_ru": "В её глаза́х све́тится ра́дость.",
+      "example_de": "In ihren Augen leuchtet Freude.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v18",
+      "word": "лёд",
+      "plain": "лёд",
+      "transliteration": "lyod",
+      "german": "Eis",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "льда",
+        "nominative_pl": "льды",
+        "animate": false,
+        "notes": "Lokativ: на льду / во льду"
+      },
+      "example_ru": "Осторо́жно, на тротуа́ре о́чень ско́льзко — всё на льду!",
+      "example_de": "Vorsicht, auf dem Gehweg ist es sehr glatt — alles ist vereist!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v19",
+      "word": "о́зеро",
+      "plain": "озеро",
+      "transliteration": "ozero",
+      "german": "See (Binnensee)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "о́зера",
+        "nominative_pl": "озёра",
+        "animate": false
+      },
+      "example_ru": "На озёрах Каре́лии ти́хая и чи́стая вода́.",
+      "example_de": "In den Seen Kareliens ist das Wasser still und sauber.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v20",
+      "word": "река́",
+      "plain": "река",
+      "transliteration": "reka",
+      "german": "Fluss",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "реки́",
+        "nominative_pl": "ре́ки",
+        "animate": false
+      },
+      "example_ru": "На река́х Сиби́ри стои́т лёд до ма́я.",
+      "example_de": "Auf den Flüssen Sibiriens liegt bis Mai Eis.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v21",
+      "word": "мо́ре",
+      "plain": "море",
+      "transliteration": "more",
+      "german": "Meer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "мо́ря",
+        "nominative_pl": "моря́",
+        "animate": false
+      },
+      "example_ru": "В ию́ле мы отдыха́ем на Чёрном мо́ре.",
+      "example_de": "Im Juli machen wir Urlaub am Schwarzen Meer.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v22",
+      "word": "гора́",
+      "plain": "гора",
+      "transliteration": "gora",
+      "german": "Berg",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "горы́",
+        "nominative_pl": "го́ры",
+        "animate": false
+      },
+      "example_ru": "Зимо́й мы ката́емся на лы́жах в гора́х.",
+      "example_de": "Im Winter fahren wir in den Bergen Ski.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v23",
+      "word": "о́стров",
+      "plain": "остров",
+      "transliteration": "ostrov",
+      "german": "Insel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "о́строва",
+        "nominative_pl": "острова́",
+        "animate": false
+      },
+      "example_ru": "На э́тих острова́х нет больши́х доро́г.",
+      "example_de": "Auf diesen Inseln gibt es keine großen Straßen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v24",
+      "word": "по́ле",
+      "plain": "поле",
+      "transliteration": "pole",
+      "german": "Feld",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "по́ля",
+        "nominative_pl": "поля́",
+        "animate": false
+      },
+      "example_ru": "На поля́х уже́ убра́ли урожа́й.",
+      "example_de": "Auf den Feldern wurde die Ernte schon eingebracht.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v25",
+      "word": "пляж",
+      "plain": "пляж",
+      "transliteration": "plyazh",
+      "german": "Strand",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пля́жа",
+        "nominative_pl": "пля́жи",
+        "animate": false
+      },
+      "example_ru": "На пля́же сего́дня совсе́м нет ве́тра.",
+      "example_de": "Am Strand gibt es heute überhaupt keinen Wind.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v26",
+      "word": "приро́да",
+      "plain": "природа",
+      "transliteration": "priroda",
+      "german": "Natur",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "приро́ды",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "На приро́де всегда́ легко́ ды́шится.",
+      "example_de": "In der Natur atmet man immer leicht.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v27",
+      "word": "путеше́ствие",
+      "plain": "путешествие",
+      "transliteration": "puteshestvie",
+      "german": "Reise",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "путеше́ствия",
+        "nominative_pl": "путеше́ствия",
+        "animate": false
+      },
+      "example_ru": "В на́шем путеше́ствии мы уви́дели три го́рода.",
+      "example_de": "Auf unserer Reise haben wir drei Städte gesehen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v28",
+      "word": "пое́здка",
+      "plain": "поездка",
+      "transliteration": "poyezdka",
+      "german": "Fahrt, Ausflug",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "пое́здки",
+        "nominative_pl": "пое́здки",
+        "animate": false
+      },
+      "example_ru": "Мы до́лго вспомина́ли об э́той пое́здке.",
+      "example_de": "Wir haben uns lange an diesen Ausflug erinnert.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v29",
+      "word": "пала́тка",
+      "plain": "палатка",
+      "transliteration": "palatka",
+      "german": "Zelt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "пала́тки",
+        "nominative_pl": "пала́тки",
+        "animate": false
+      },
+      "example_ru": "Мы спа́ли в пала́тках на берегу́ о́зера.",
+      "example_de": "Wir haben in Zelten am Seeufer geschlafen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v30",
+      "word": "костёр",
+      "plain": "костёр",
+      "transliteration": "kostyor",
+      "german": "Lagerfeuer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "костра́",
+        "nominative_pl": "костры́",
+        "animate": false
+      },
+      "example_ru": "Ве́чером тури́сты сиде́ли у костра́.",
+      "example_de": "Abends saßen die Touristen am Lagerfeuer.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v31",
+      "word": "рюкза́к",
+      "plain": "рюкзак",
+      "transliteration": "ryukzak",
+      "german": "Rucksack",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "рюкзака́",
+        "nominative_pl": "рюкзаки́",
+        "animate": false
+      },
+      "example_ru": "Вода́ и ка́рта лежа́т в рюкзаке́.",
+      "example_de": "Wasser und Karte liegen im Rucksack.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v32",
+      "word": "чемода́н",
+      "plain": "чемодан",
+      "transliteration": "chemodan",
+      "german": "Koffer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "чемода́на",
+        "nominative_pl": "чемода́ны",
+        "animate": false
+      },
+      "example_ru": "В мои́х чемода́нах то́лько ле́тние ве́щи.",
+      "example_de": "In meinen Koffern sind nur Sommersachen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v33",
+      "word": "гости́ница",
+      "plain": "гостиница",
+      "transliteration": "gostinitsa",
+      "german": "Hotel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "гости́ницы",
+        "nominative_pl": "гости́ницы",
+        "animate": false
+      },
+      "example_ru": "Мы останови́лись в ти́хой гости́нице.",
+      "example_de": "Wir haben in einem ruhigen Hotel übernachtet.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v34",
+      "word": "перро́н",
+      "plain": "перрон",
+      "transliteration": "perron",
+      "german": "Bahnsteig",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "перро́на",
+        "nominative_pl": "перро́ны",
+        "animate": false
+      },
+      "example_ru": "Встреча́емся на второ́м перро́не.",
+      "example_de": "Wir treffen uns auf dem zweiten Bahnsteig.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v35",
+      "word": "тропа́",
+      "plain": "тропа",
+      "transliteration": "tropa",
+      "german": "Pfad, Wanderweg",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "тропы́",
+        "nominative_pl": "тро́пы",
+        "animate": false
+      },
+      "example_ru": "Мы шли по у́зкой тропе́ в лесу́.",
+      "example_de": "Wir gingen auf einem schmalen Pfad im Wald.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v36",
+      "word": "отдыха́ть",
+      "plain": "отдыхать",
+      "transliteration": "otdykhat'",
+      "german": "sich erholen, Urlaub machen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "отдохну́ть",
+        "conjugation": "I",
+        "form_1sg": "отдыха́ю",
+        "form_3pl": "отдыха́ют",
+        "case_government": "где? (Präp.)"
+      },
+      "example_ru": "В а́вгусте мы отдыха́ем на мо́ре.",
+      "example_de": "Im August machen wir Urlaub am Meer.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v37",
+      "word": "гуля́ть",
+      "plain": "гулять",
+      "transliteration": "gulyat'",
+      "german": "spazieren gehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "погуля́ть",
+        "conjugation": "I",
+        "form_1sg": "гуля́ю",
+        "form_3pl": "гуля́ют",
+        "case_government": "где? (Präp.)"
+      },
+      "example_ru": "По вечера́м они́ гуля́ют в саду́.",
+      "example_de": "Abends gehen sie im Garten spazieren.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v38",
+      "word": "купа́ться",
+      "plain": "купаться",
+      "transliteration": "kupat'sya",
+      "german": "baden, schwimmen gehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "искупа́ться",
+        "conjugation": "I",
+        "form_1sg": "купа́юсь",
+        "form_3pl": "купа́ются",
+        "case_government": "в чём? (Präp.)"
+      },
+      "example_ru": "Де́ти лю́бят купа́ться в пруду́.",
+      "example_de": "Die Kinder baden gern im Teich.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v39",
+      "word": "живопи́сный",
+      "plain": "живописный",
+      "transliteration": "zhivopisnyy",
+      "german": "malerisch",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Präp. Pl.: живопи́сных"
+      },
+      "example_ru": "Мы бы́ли в живопи́сных места́х на се́вере.",
+      "example_de": "Wir waren an malerischen Orten im Norden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v40",
+      "word": "глубо́кий",
+      "plain": "глубокий",
+      "transliteration": "glubokiy",
+      "german": "tief",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Präp. Pl.: глубо́ких (nach к → -их)"
+      },
+      "example_ru": "В глубо́ких озёрах вода́ всегда́ прохла́дная.",
+      "example_de": "In tiefen Seen ist das Wasser immer kühl.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v41",
+      "word": "зима́",
+      "plain": "зима",
+      "transliteration": "zima",
+      "german": "Winter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "зимы́",
+        "nominative_pl": "зи́мы",
+        "animate": false,
+        "notes": "Zeitangabe: зимо́й (im Winter); Akk. Sg.: зи́му"
+      },
+      "example_ru": "Зимо́й в гора́х и на се́вере мно́го сне́га.",
+      "example_de": "Im Winter gibt es in den Bergen und im Norden viel Schnee.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v42",
+      "word": "ле́то",
+      "plain": "лето",
+      "transliteration": "leto",
+      "german": "Sommer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "ле́та",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "ohne gebräuchlichen Plural; Zeitangabe: ле́том (im Sommer)"
+      },
+      "example_ru": "Ле́том мы ча́сто отдыха́ем на берегу́ о́зера.",
+      "example_de": "Im Sommer erholen wir uns oft am Ufer des Sees.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v43",
+      "word": "о́сень",
+      "plain": "осень",
+      "transliteration": "osen'",
+      "german": "Herbst",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "о́сени",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "Präp. Sg.: об о́сени; Zeitangabe: о́сенью (im Herbst)"
+      },
+      "example_ru": "О́сенью в лесу́ ти́хо, прохла́дно и о́чень краси́во.",
+      "example_de": "Im Herbst ist es im Wald ruhig, kühl und sehr schön.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v44",
+      "word": "куро́рт",
+      "plain": "курорт",
+      "transliteration": "kurort",
+      "german": "Kurort, Urlaubsort",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "куро́рта",
+        "nominative_pl": "куро́рты",
+        "animate": false,
+        "notes": "Präp. Sg.: на куро́рте (mit на!)"
+      },
+      "example_ru": "На ю́жных куро́ртах сезо́н начина́ется уже́ в ма́е.",
+      "example_de": "In den südlichen Urlaubsorten beginnt die Saison schon im Mai.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v45",
+      "word": "маршру́т",
+      "plain": "маршрут",
+      "transliteration": "marshrut",
+      "german": "Route, Strecke",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "маршру́та",
+        "nominative_pl": "маршру́ты",
+        "animate": false,
+        "notes": "Präp. Sg.: на маршру́те / в маршру́те"
+      },
+      "example_ru": "На э́том маршру́те тури́сты ви́дят ста́рые мосты́ и луга́.",
+      "example_de": "Auf dieser Route sehen Touristen alte Brücken und Wiesen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v46",
+      "word": "водопа́д",
+      "plain": "водопад",
+      "transliteration": "vodopad",
+      "german": "Wasserfall",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "водопа́да",
+        "nominative_pl": "водопа́ды",
+        "animate": false,
+        "notes": "Präp. Pl.: на водопа́дах / о водопа́дах"
+      },
+      "example_ru": "К большо́му водопа́ду ведёт у́зкая лесна́я тропа́.",
+      "example_de": "Zum großen Wasserfall führt ein schmaler Waldpfad.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l17_v47",
+      "word": "доли́на",
+      "plain": "долина",
+      "transliteration": "dolina",
+      "german": "Tal",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "доли́ны",
+        "nominative_pl": "доли́ны",
+        "animate": false,
+        "notes": "Präp. Sg.: в доли́не"
+      },
+      "example_ru": "В доли́не ме́жду гора́ми стои́т ма́ленькая дере́вня.",
+      "example_de": "Im Tal zwischen den Bergen liegt ein kleines Dorf.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l17_v48",
+      "word": "собо́р",
+      "plain": "собор",
+      "transliteration": "sobor",
+      "german": "Kathedrale",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "собо́ра",
+        "nominative_pl": "собо́ры",
+        "animate": false,
+        "notes": "Präp. Sg.: в собо́ре"
+      },
+      "example_ru": "В ста́рых собо́рах всегда́ прохла́дно да́же ле́том.",
+      "example_de": "In alten Kathedralen ist es selbst im Sommer immer kühl.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l17_d01",
+      "title_de": "Ankunft am Flughafen",
+      "title_ru": "Встре́ча в аэропорту́",
+      "context_de": "Pawel ist gerade gelandet und ruft Olja an, die ihn abholt.",
+      "lines": [
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "О́ля, приве́т! Я уже́ в аэропорту́, забира́ю чемода́н.",
+          "de": "Olja, hallo! Ich bin schon am Flughafen und hole meinen Koffer.",
+          "note_de": "Lokativ auf -у́: в аэропорту́"
+        },
+        {
+          "speaker": "О́ля",
+          "voice": "female",
+          "ru": "Су́пер! А я стою́ у вы́хода на углу́ гла́вного за́ла.",
+          "de": "Super! Und ich stehe am Ausgang an der Ecke der Haupthalle.",
+          "note_de": "на углу́ (Lokativ)"
+        },
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "Отли́чно. Пое́дем сра́зу на приро́ду?",
+          "de": "Ausgezeichnet. Fahren wir sofort ins Grüne?",
+          "note_de": "на приро́ду (Akk. Richtung)"
+        },
+        {
+          "speaker": "О́ля",
+          "voice": "female",
+          "ru": "Да, в э́том году́ ле́то ра́ннее, мы уже́ поста́вили пала́тку на берегу́.",
+          "de": "Ja, dieses Jahr ist der Sommer früh, wir haben das Zelt schon am Ufer aufgebaut.",
+          "note_de": "в э́том году́ + на берегу́"
+        },
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "Како́е сча́стье! А в лесу́ сейча́с не хо́лодно?",
+          "de": "Was für ein Glück! Ist es im Wald jetzt nicht kalt?",
+          "note_de": "в лесу́ (Lokativ)"
+        },
+        {
+          "speaker": "О́ля",
+          "voice": "female",
+          "ru": "Нет, но́чью сиди́м у костра́, а днём купа́емся в о́зере.",
+          "de": "Nein, nachts sitzen wir am Lagerfeuer, und tagsüber baden wir im See.",
+          "note_de": "у костра́ (Gen.) vs. в о́зере (Präp.)"
+        },
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "Ме́чта! Я иду́ к вы́ходу.",
+          "de": "Ein Traum! Ich gehe zum Ausgang.",
+          "note_de": ""
+        }
+      ]
+    },
+    {
+      "id": "ru_l17_d02",
+      "title_de": "Im Wald und in den Bergen",
+      "title_ru": "В лесу́ и в гора́х",
+      "context_de": "Zwei Kollegen unterhalten sich über ihre liebsten Urlaubsziele.",
+      "lines": [
+        {
+          "speaker": "Ири́на",
+          "voice": "female",
+          "ru": "Макси́м, где ты обы́чно отдыха́ешь в о́тпуске?",
+          "de": "Maxim, wo machst du normalerweise Urlaub?",
+          "note_de": ""
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "В про́шлом году́ мы бы́ли в гора́х и спа́ли в ма́леньких гости́ницах.",
+          "de": "Letztes Jahr waren wir in den Bergen und schliefen in kleinen Hotels.",
+          "note_de": "Präp. Pl.: в гора́х, в гости́ницах"
+        },
+        {
+          "speaker": "Ири́на",
+          "voice": "female",
+          "ru": "А я ча́ще е́зжу к роди́телям: у них дом в ти́хих края́х, на берегу́ реки́.",
+          "de": "Ich fahre öfter zu meinen Eltern: Sie haben ein Haus in einer ruhigen Gegend am Flussufer.",
+          "note_de": "в ти́хих края́х (Präp. Pl.)"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Звучи́т здо́рово! В мои́х рюкзака́х всегда́ есть ка́рта э́тих мест.",
+          "de": "Klingt toll! In meinen Rucksäcken ist immer eine Karte dieser Orte.",
+          "note_de": "в мои́х рюкзака́х (Präp. Pl.)"
+        },
+        {
+          "speaker": "Ири́на",
+          "voice": "female",
+          "ru": "Приезжа́й! Ле́том мы там гуля́ем в леса́х и на луга́х.",
+          "de": "Komm vorbei! Im Sommer spazieren wir dort in den Wäldern und auf den Wiesen.",
+          "note_de": "в леса́х, на луга́х"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Обяза́тельно! Кста́ти, я давно́ чита́ю кни́гу о том ле́се.",
+          "de": "Unbedingt! Übrigens lese ich schon lange ein Buch über jenen Wald.",
+          "note_de": "о ле́се (reguläres -е nach о!)"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l17_r01",
+    "title_de": "Sommer in Karelien",
+    "title_ru": "Ле́то в Каре́лии",
+    "text_ru": "В э́том году́ мы реши́ли отдыха́ть на се́вере Росси́и. В аэропорту́ нас встре́тил друг и повёз на бе́рег глубо́кого о́зера. До́мик стоя́л на краю́ дере́вни, а вокру́г шуме́ли густы́е леса́.\n\nКа́ждое у́тро мы гуля́ли в лесу́ и на луга́х, а днём купа́лись в прохла́дном пруду́. На река́х и озёрах Каре́лии удиви́тельно ти́хо. Ве́чером мы сиде́ли на мосту́ и́ли у костра́ и говори́ли о путеше́ствиях, о жи́зни и о ста́ром ле́се. Когда́ наступа́ет о́сень, я достаю́ тёплую ку́ртку, кото́рая виси́т в шкафу́, и вспомина́ю о на́ших днях на живопи́сных берега́х.",
+    "translation_de": "Dieses Jahr beschlossen wir, im Norden Russlands Urlaub zu machen. Am Flughafen holte uns ein Freund ab und fuhr uns ans Ufer eines tiefen Sees. Das Häuschen stand am Rand des Dorfes, und rundherum rauschten dichte Wälder.\n\nJeden Morgen spazierten wir im Wald und auf den Wiesen, und tagsüber badeten wir im kühlen Teich. Auf den Flüssen und Seen Kareliens ist es erstaunlich still. Abends saßen wir auf der Brücke oder am Lagerfeuer und sprachen über Reisen, über das Leben und über den alten Wald. Wenn der Herbst kommt, hole ich die warme Jacke heraus, die im Schrank hängt, und erinnere mich an unsere Tage an den malerischen Ufern.",
+    "notes_de": "Vergleichen Sie im Text gezielt die Lokativformen auf -у́/-ю́ mit den regulären Präpositivformen nach о: «в лесу́» vs. «о ста́ром ле́се»; außerdem «в э́том году́», «в аэропорту́», «на краю́», «на луга́х», «в пруду́», «на мосту́», «в шкафу́»."
+  },
+  "exercises": [
+    {
+      "id": "ru_l17_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Lokativform nach в.",
+      "sentence_ru": "О́сенью мы ча́сто гуля́ем в ___ и собира́ем грибы́.",
+      "sentence_de": "Im Herbst spazieren wir oft im Wald und sammeln Pilze.",
+      "options": [
+        "лесу́",
+        "ле́се",
+        "леса́",
+        "лес"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Nach в in räumlicher Bedeutung verlangt лес den Lokativ auf betontes -у́: в лесу́."
+    },
+    {
+      "id": "ru_l17_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Achtung: Präposition о! Welche Endung gilt hier?",
+      "sentence_ru": "Профе́ссор интере́сно расска́зывает о ___ и его́ живо́тных.",
+      "sentence_de": "Der Professor erzählt interessant über den Wald und seine Tiere.",
+      "options": [
+        "лесу́",
+        "ле́се",
+        "ле́су",
+        "леса́х"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Nach о/об steht niemals -у́! Es gilt die reguläre Präpositivendung -е: о ле́се."
+    },
+    {
+      "id": "ru_l17_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Bilde den Präpositiv Plural von гора́.",
+      "sentence_ru": "Зимо́й тури́сты лю́бят отдыха́ть в высо́ких ___.",
+      "sentence_de": "Im Winter erholen sich Touristen gern in den hohen Bergen.",
+      "options": [
+        "го́рах",
+        "гора́х",
+        "гора́ми",
+        "гора́м"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Bei гора́ springt die Betonung im Präpositiv Plural auf die Endung -а́х: в гора́х."
+    },
+    {
+      "id": "ru_l17_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Prüfe die Falle bei дом!",
+      "sentence_ru": "В э́том ста́ром ___ живу́т мои́ ба́бушка и де́душка.",
+      "sentence_de": "In diesem alten Haus wohnen meine Großmutter und mein Großvater.",
+      "options": [
+        "дому́",
+        "до́ме",
+        "дома́",
+        "до́мом"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "дом ist KEINE normale -у́-Ausnahme! Für „im Haus“ heißt es regulär в до́ме."
+    },
+    {
+      "id": "ru_l17_e05",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Mein Freund wartet schon am Flughafen.“",
+      "target_tokens": [
+        "Мой",
+        "друг",
+        "уже́",
+        "ждёт",
+        "в",
+        "аэропорту́."
+      ],
+      "distractors": [
+        "аэропо́рте",
+        "на",
+        "аэропо́рт"
+      ],
+      "translation_ru": "Мой друг уже́ ждёт в аэропорту́.",
+      "voice": "female",
+      "explanation_de": "аэропо́рт bildet den Lokativ nach в auf betontes -у́: в аэропорту́."
+    },
+    {
+      "id": "ru_l17_e06",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Die Spielsachen liegen auf dem Fußboden.“",
+      "target_tokens": [
+        "Игру́шки",
+        "лежа́т",
+        "на",
+        "полу́."
+      ],
+      "distractors": [
+        "по́ле",
+        "пол",
+        "в"
+      ],
+      "translation_ru": "Игру́шки лежа́т на полу́.",
+      "voice": "male",
+      "explanation_de": "пол (Fußboden) bildet nach на den Lokativ auf -у́: на полу́ (nicht verwechseln mit по́ле = Feld!)."
+    },
+    {
+      "id": "ru_l17_e07",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die korrekte Bedeutung.",
+      "audio_text_ru": "Пальто́ виси́т в шкафу́, а кни́ги лежа́т на полу́ в углу́.",
+      "voice": "female",
+      "options": [
+        "Der Mantel hängt im Schrank, und die Bücher liegen auf dem Boden in der Ecke.",
+        "Die Jacke liegt auf dem Tisch, und die Bücher stehen im Regal in der Küche.",
+        "Der Mantel hängt an der Tür, und der Koffer steht am Flughafen.",
+        "Das Kleid hängt im Schrank, und die Hefte liegen auf dem Sofa."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Der Satz vereint drei typische -у́-Lokative: в шкафу́ (im Schrank), на полу́ (auf dem Boden) und в углу́ (in der Ecke)."
+    },
+    {
+      "id": "ru_l17_e08",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den kurzen Satz und wähle die exakt passende russische Schreibweise.",
+      "audio_text_ru": "Мы сиди́м на мосту́ и смо́трим на бе́рег.",
+      "voice": "male",
+      "options": [
+        "Мы сиди́м на мосте́ и смо́трим на берегу́.",
+        "Мы сиди́м на мосту́ и смо́трим на бе́рег.",
+        "Мы стоя́ли на мосту́ и смо́трим в лес.",
+        "Мы сиди́м в саду́ и смо́трим на мост."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Ort (где?): на мосту́ (Lokativ -у́); Richtung des Blicks (куда́?/на что?): на бе́рег (Akkusativ)."
+    },
+    {
+      "id": "ru_l17_e09",
+      "type": "matching_pairs",
+      "mode": "nom_case",
+      "prompt_de": "Ordne dem Nominativ die korrekte Lokativ-Form auf -у́/-ю́ zu.",
+      "pairs": [
+        {
+          "left": "бе́рег",
+          "right": "на берегу́"
+        },
+        {
+          "left": "у́гол",
+          "right": "в углу́"
+        },
+        {
+          "left": "сад",
+          "right": "в саду́"
+        },
+        {
+          "left": "край",
+          "right": "на краю́"
+        },
+        {
+          "left": "год",
+          "right": "в году́"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Beachte den Vokalausfall bei у́гол → в углу́ und die weiche Variante -ю́ bei край → на краю́."
+    },
+    {
+      "id": "ru_l17_e10",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre die Plural-Präpositivform und ordne sie richtig zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "в леса́х",
+          "audio_ru": "в леса́х"
+        },
+        {
+          "left": "Audio 2",
+          "right": "на озёрах",
+          "audio_ru": "на озёрах"
+        },
+        {
+          "left": "Audio 3",
+          "right": "в поля́х",
+          "audio_ru": "в поля́х"
+        },
+        {
+          "left": "Audio 4",
+          "right": "на река́х",
+          "audio_ru": "на река́х"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Harte Stämme bilden -ах (леса́х, озёрах, река́х), weiche Stämme -ях (поля́х)."
+    },
+    {
+      "id": "ru_l17_e11",
+      "type": "minimal_pair",
+      "prompt_de": "Welchen Ausdruck hörst du?",
+      "audio_text_ru": "в лесу́",
+      "voice": "female",
+      "phonetic_focus_de": "Lokativ -у́ vs. reguläres -е",
+      "options": [
+        {
+          "ru": "в лесу́",
+          "plain": "в лесу",
+          "german": "im Wald (Ort)"
+        },
+        {
+          "ru": "о ле́се",
+          "plain": "о лесе",
+          "german": "über den Wald"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Endungsbetontes [u] in в лесу́ steht in klarem Kontrast zu stammbetontem [e] in о ле́се."
+    },
+    {
+      "id": "ru_l17_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welchen Ausdruck hörst du?",
+      "audio_text_ru": "на полу́",
+      "voice": "male",
+      "phonetic_focus_de": "Endungsbetonung на полу́ vs. Stammbetonung на по́ле",
+      "options": [
+        {
+          "ru": "на по́ле",
+          "plain": "на поле",
+          "german": "auf dem Feld"
+        },
+        {
+          "ru": "на полу́",
+          "plain": "на полу",
+          "german": "auf dem Fußboden"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "на полу́ trägt die Betonung auf der letzten Silbe (-у́), während на по́ле auf der ersten Silbe betont wird."
+    },
+    {
+      "id": "ru_l17_e13",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die kurze Notiz und beantworte die Frage.",
+      "passage_ru": "В ию́ле мы спа́ли в пала́тках на берегу́ о́зера. Днём мы гуля́ли по у́зкой тропе́ в лесу́, а ве́чером сиде́ли у костра́ и пе́ли пе́сни.",
+      "question_de": "Wo haben die Reisenden im Juli geschlafen?",
+      "options": [
+        "In einem kleinen Hotel im Dorf.",
+        "In Zelten am Seeufer.",
+        "Auf der Veranda der Datscha.",
+        "In der Nähe des Bahnhofs."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Im Text steht: «мы спа́ли в пала́тках на берегу́ о́зера» (in Zelten am Seeufer)."
+    },
+    {
+      "id": "ru_l17_e14",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „In diesen tiefen Seen ist das Wasser kalt.“",
+      "target_tokens": [
+        "В",
+        "э́тих",
+        "глубо́ких",
+        "озёрах",
+        "вода́",
+        "холо́дная."
+      ],
+      "distractors": [
+        "э́том",
+        "глубо́кых",
+        "о́зере"
+      ],
+      "translation_ru": "В э́тих глубо́ких озёрах вода́ холо́дная.",
+      "voice": "female",
+      "explanation_de": "Nach к (глубо́кий) steht im Präpositiv Plural -их (Rechtschreibregel!), und о́зеро hat im Plural озёра → в озёрах."
+    },
+    {
+      "id": "ru_l17_e15",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Reise- und Naturwörter ihrer deutschen Übersetzung zu.",
+      "pairs": [
+        {
+          "left": "пала́тка",
+          "right": "Zelt"
+        },
+        {
+          "left": "костёр",
+          "right": "Lagerfeuer"
+        },
+        {
+          "left": "тропа́",
+          "right": "Pfad, Wanderweg"
+        },
+        {
+          "left": "рюкза́к",
+          "right": "Rucksack"
+        },
+        {
+          "left": "перро́н",
+          "right": "Bahnsteig"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Diese fünf Wörter bilden den Kernwortschatz für Zugreisen und Naturausflüge."
+    }
+  ]
+}

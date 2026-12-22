@@ -1,0 +1,1383 @@
+{
+  "id": 36,
+  "module_id": 8,
+  "language_code": "ru",
+  "title_de": "Räumliche Präfixe II: пере-, про-, за-, до-, об-, по-",
+  "title_ru": "Приста́вки пере-, про-, за-, до-, об-, по-",
+  "subtitle_de": "Überqueren, Durchgehen, Vorbeischauen, Erreichen, Umgehen und Aufbrechen im Stadtverkehr",
+  "level": "B1",
+  "estimated_minutes": 40,
+  "xp_reward": 170,
+  "summary_de": "Mit dem zweiten Set räumlicher Präfixe gewinnen Sie volle Bewegungsfreiheit im russischen Alltag und bei Wegbeschreibungen: Sie lernen пере- (überqueren, umziehen), про- (vorbei-/durchgehen, verpassen), за- (kurz vorbeischauen, abholen), до- (das Endziel erreichen), об-/обо- (herumgehen, umfahren) und das besondere Präfix по- (Aufbruch zu einem Ziel). Dazu üben Sie praxisnahe Stadtverkehrs-, Metro- und Orientierungswendungen.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Überqueren, Durchqueren und Umgehen: пере-, про-, об-/обо-",
+      "body_md": "Diese drei Präfixe beschreiben Bewegungen **über ein Hindernis hinweg**, **durch etwas hindurch / an etwas vorbei** oder **rings herum**:\n\n| Präfix | Kernbedeutung | Pf. / Impf. Beispiele | Typische Konstruktion |\n|---|---|---|---|\n| **пере-** | **hinüber-, überqueren; umziehen** | **перейти́ / переходи́ть**<br>**перее́хать / переезжа́ть** | **че́рез + Akk.** oder direkter **Akk.** (*перейти́ у́лицу / че́рез мост*) |\n| **про-** | **durchgehen; vorbeigehen; verpassen** | **пройти́ / проходи́ть**<br>**прое́хать / проезжа́ть** | **ми́мо + Gen.** (vorbei); **че́рез + Akk.** (durch); **Akk.** (Haltestelle verpassen!) |\n| **об-/обо-** | **um etwas herumgehen / umfahren** | **обойти́ / обходи́ть**<br>**объе́хать / объезжа́ть** | **вокру́г + Gen.** oder direkter **Akk.** (*обойти́ лу́жу, объе́хать про́бку*) |\n\nWichtig: Bei **объе́хать / объезжа́ть** steht wieder das **Härtezeichen ъ** nach dem Konsonantenpräfix *об-*! Und **прое́хать свою́ остано́вку** bedeutet „seine Haltestelle verpassen / zu weit fahren“.",
+      "examples": [
+        {
+          "ru": "Перейди́те пло́щадь и поверни́те напра́во.",
+          "de": "Überqueren Sie den Platz und biegen Sie rechts ab.",
+          "note_de": "перейти́ + Akk. (ohne че́рез möglich)",
+          "voice": "female"
+        },
+        {
+          "ru": "В про́шлом году́ они́ перее́хали в Каза́нь.",
+          "de": "Letztes Jahr sind sie nach Kasan umgezogen.",
+          "note_de": "перее́хать = umziehen (Wohnort wechseln)",
+          "voice": "male"
+        },
+        {
+          "ru": "Я зачита́лся и прое́хал свою́ остано́вку!",
+          "de": "Ich war ins Lesen vertieft und bin an meiner Haltestelle vorbeigefahren!",
+          "note_de": "прое́хать + Akk. = verpassen",
+          "voice": "female"
+        },
+        {
+          "ru": "Нави́гатор помо́г нам объе́хать огро́мную про́бку.",
+          "de": "Das Navi half uns, einen riesigen Stau zu umfahren.",
+          "note_de": "объе́хать (mit ъ!) + Akk.",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Abstecher, Erreichen und Aufbruch: за-, до-, по-",
+      "body_md": "Diese drei Präfixe sind im Alltag besonders häufig und decken zeitlich-räumliche Nuancen ab:\n\n| Präfix | Kernbedeutung | Pf. / Impf. Beispiele | Präposition & Besonderheit |\n|---|---|---|---|\n| **за-** | **kurz vorbeischauen, abbiegen, abholen** | **зайти́ / заходи́ть**<br>**зае́хать / заезжа́ть** | **к + Dat.** (Person), **в/на + Akk.** (Ort), **за + Instr.** (abholen!) |\n| **до-** | **bis zum Endziel gelangen, erreichen** | **дойти́ / доходи́ть**<br>**дое́хать / доезжа́ть** | **до + Genitiv** (*Как дое́хать до це́нтра?*) |\n| **по-** | **losgehen / losfahren (Aufbruch)** | **пойти́, пое́хать, полете́ть, побежа́ть** | *Nur perfektiv!* (bildet kein echtes räumliches impf. Paar zu *идти́* — drückt den **Beginn** der Bewegung aus!) |\n\nBeachten Sie den doppelten Einsatz von **за-**:\n- **Зае́хать к дру́гу** = kurz beim Freund vorbeifahren.\n- **Зае́хать за дру́гом** = den Freund (mit dem Auto) abholen (**за + Instrumental**!).",
+      "examples": [
+        {
+          "ru": "По доро́ге домо́й я зайду́ в пека́рню за хле́бом.",
+          "de": "Auf dem Nachhauseweg schaue ich kurz in der Bäckerei vorbei, um Brot zu holen.",
+          "note_de": "зайти́ в + Akk. + за + Instr.",
+          "voice": "female"
+        },
+        {
+          "ru": "Скажи́те, как дое́хать до Яросла́вского вокза́ла?",
+          "de": "Sagen Sie, wie kommt man zum Jaroslawler Bahnhof?",
+          "note_de": "дое́хать до + Genitiv (Standardfrage!)",
+          "voice": "male"
+        },
+        {
+          "ru": "Мы дошли́ до мо́ста за пятна́дцать мину́т.",
+          "de": "Wir haben die Brücke in fünfzehn Minuten erreicht.",
+          "note_de": "дошли́ до + Gen. + за + Akk. (Dauer)",
+          "voice": "female"
+        },
+        {
+          "ru": "Е́сли хо́чешь, я зае́ду за тобо́й в во́семь.",
+          "de": "Wenn du möchtest, hole ich dich um acht ab.",
+          "note_de": "зае́хать за кем? (Instrumental!)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Wegbeschreibungen & Stadtverkehr auf einen Blick",
+      "body_md": "Für souveräne Wegbeschreibungen in russischen Städten kombinieren Sie die Präfixverben mit festen Richtungswendungen:\n\n| Frage / Anweisung | Russische Musterformulierung |\n|---|---|\n| **Nach dem Weg fragen** | *Как **дойти́ / дое́хать до** …?* (Gen.) / *Как **пройти́ к** …?* (Dat.) |\n| **Geradeaus & Vorbeigehen** | *Иди́те пря́мо, **пройди́те ми́мо** апте́ки (Gen.).* |\n| **Überqueren** | ***Перейди́те** доро́гу / перекрёсток / **че́рез** парк.* |\n| **Abbiegen** | ***Поверни́те** нале́во / напра́во (на углу́ / у светофо́ра).* |\n| **Umsteigen** | ***Переся́дьте** на си́нюю ве́тку / сде́лайте **переса́дку** на ста́нции…* |\n| **Etwas umfahren / umgehen** | *Там ремо́нт, **обойди́те** э́тот дом сле́ва.* |",
+      "examples": [
+        {
+          "ru": "Пройди́те ми́мо теа́тра, перейди́те перекрёсток и поверни́те нале́во.",
+          "de": "Gehen Sie am Theater vorbei, überqueren Sie die Kreuzung und biegen Sie links ab.",
+          "note_de": "ми́мо + Gen.; перейти́ + Akk.",
+          "voice": "female"
+        },
+        {
+          "ru": "Вам ну́жно прое́хать три ста́нции и сде́лать переса́дку.",
+          "de": "Sie müssen drei Stationen fahren und umsteigen.",
+          "note_de": "прое́хать + Akk. (Strecke)",
+          "voice": "male"
+        },
+        {
+          "ru": "Заходи́те к нам на чай, мы всегда́ ра́ды!",
+          "de": "Schaut doch mal auf einen Tee bei uns vorbei, wir freuen uns immer!",
+          "note_de": "заходи́те = herzliche Einladung",
+          "voice": "female"
+        },
+        {
+          "ru": "Дое́дьте до кольцево́й ли́нии и вы́йдите на «Комсомо́льской».",
+          "de": "Fahren Sie bis zur Ringlinie und steigen Sie an „Komsomolskaja“ aus.",
+          "note_de": "дое́дьте (Imperativ von дое́хать)",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "«Зае́хать к» vs. «зае́хать за»",
+      "body_md": "Eine der praktischsten Unterscheidungen der russischen Alltagssprache:\n- **зае́хать к Ма́ше** = kurz bei Mascha **vorbeifahren** (Besuch).\n- **зае́хать за Ма́шей** = Mascha **abholen** (und mitnehmen!)"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Präfix по- mit doppeltem Gesicht",
+      "body_md": "Bei **zielgerichteten** Verben bedeutet **по-** den **Aufbruch** (*Он пошёл домо́й* = Er ist losgegangen). Bei **nicht zielgerichteten** Verben bedeutet **по-** dagegen **ein bisschen / eine Weile** (*Он походи́л по ко́мнате* = Er ging ein wenig im Zimmer auf und ab; *полета́ть, побе́гать, попла́вать*)."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Всеми́рная фо́рмула: «Как пройти́ к…?»",
+      "body_md": "Wenn Sie nach dem Weg fragen, können Sie zwischen zwei Standardformeln wählen: **Как дойти́/дое́хать ДО (+ Gen.)?** (*до музе́я, до ста́нции*) oder **Как пройти́ К (+ Dat.)?** (*к музе́ю, к ста́нции*). Beide klingen absolut natürlich und höflich!"
+    },
+    {
+      "kind": "kultur",
+      "title_de": "«Перехо́д» in russischen Großstädten",
+      "body_md": "An großen Prospekten (Проспе́кт) in Moskau und anderen Millionenstädten gibt es oft keine ebenerdigen Zebrastreifen, sondern **подзе́мный перехо́д** (Unterführung) oder **надзе́мный перехо́д** (Fußgängerbrücke). Dort findet man häufig kleine Läden, Blumenstände und Straßenmusiker."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Orientierung in der Moskauer Metro: Ве́тка, кольцо́ und переса́дка",
+    "body_md": "Die Moskauer Metro ist das Rückgrat des Stadtverkehrs. Linien nennt man im Alltag nicht nur *ли́ния*, sondern sehr häufig **ве́тка** (wörtlich „Zweig“), meist identifiziert durch ihre Farbe (*кра́сная ве́тка, зелёная ве́тка, кольцева́я ли́ния*). Beim Umsteigen spricht man von **переса́дка** (*сде́лать переса́дку* oder *пересе́сть на…*). Ein charakteristischer Höflichkeitscode in der Metro und auf Rolltreppen: Rechts stehen, links vorbeigehen (**проходи́ть сле́ва**)."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l36_v01",
+      "word": "перейти́",
+      "plain": "перейти",
+      "transliteration": "pereyti",
+      "german": "überqueren, hinübergehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "переходи́ть",
+        "conjugation": "I",
+        "form_1sg": "перейду́",
+        "form_3pl": "перейду́т",
+        "case_government": "че́рез + Akk. / Akk."
+      },
+      "example_ru": "Мы перешли́ у́лицу на зелёный свет.",
+      "example_de": "Wir haben die Straße bei Grün überquert.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v02",
+      "word": "переходи́ть",
+      "plain": "переходить",
+      "transliteration": "perekhodit'",
+      "german": "überqueren (wiederholt/Verlauf)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "перейти́",
+        "conjugation": "II",
+        "form_1sg": "перехожу́",
+        "form_3pl": "перехо́дят",
+        "case_government": "че́рез + Akk. / Akk."
+      },
+      "example_ru": "Осто́рожно, не переходи́те доро́гу на кра́сный!",
+      "example_de": "Vorsicht, überqueren Sie die Straße nicht bei Rot!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v03",
+      "word": "перее́хать",
+      "plain": "переехать",
+      "transliteration": "pereyekhat'",
+      "german": "umziehen; überfahren, hinüberfahren",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "переезжа́ть",
+        "conjugation": "I",
+        "form_1sg": "перее́ду",
+        "form_3pl": "перее́дут",
+        "case_government": "в/на + Akk.; из + Gen."
+      },
+      "example_ru": "Мы перее́хали из То́мска в Санкт-Петербу́рг.",
+      "example_de": "Wir sind von Tomsk nach Sankt Petersburg umgezogen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v04",
+      "word": "переезжа́ть",
+      "plain": "переезжать",
+      "transliteration": "pereyezzhat'",
+      "german": "umziehen (wiederholt/Verlauf)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "перее́хать",
+        "conjugation": "I",
+        "form_1sg": "переезжа́ю",
+        "form_3pl": "переезжа́ют",
+        "case_government": "в/на + Akk."
+      },
+      "example_ru": "На сле́дующей неде́ле мы переезжа́ем.",
+      "example_de": "Nächste Woche ziehen wir um.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v05",
+      "word": "пройти́",
+      "plain": "пройти",
+      "transliteration": "proyti",
+      "german": "durchgehen, vorbeigehen, zurücklegen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "проходи́ть",
+        "conjugation": "I",
+        "form_1sg": "пройду́",
+        "form_3pl": "пройду́т",
+        "case_government": "ми́мо + Gen.; че́рез + Akk.; к + Dat."
+      },
+      "example_ru": "Пройди́те ми́мо по́чты и сверни́те нале́во.",
+      "example_de": "Gehen Sie an der Post vorbei und biegen Sie links ab.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v06",
+      "word": "проходи́ть",
+      "plain": "проходить",
+      "transliteration": "prokhodit'",
+      "german": "vorbeigehen, stattfinden (Verlauf)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пройти́",
+        "conjugation": "II",
+        "form_1sg": "прохожу́",
+        "form_3pl": "прохо́дят",
+        "case_government": "ми́мо + Gen."
+      },
+      "example_ru": "Проходи́те, пожа́луйста, в середи́ну ваго́на!",
+      "example_de": "Gehen Sie bitte in die Mitte des Waggons durch!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v07",
+      "word": "прое́хать",
+      "plain": "проехать",
+      "transliteration": "proyekhat'",
+      "german": "durch-/vorbeifahren; Haltestelle verpassen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "проезжа́ть",
+        "conjugation": "I",
+        "form_1sg": "прое́ду",
+        "form_3pl": "прое́дут",
+        "case_government": "Akk.; ми́мо + Gen."
+      },
+      "example_ru": "Мы случа́йно прое́хали свою́ ста́нцию.",
+      "example_de": "Wir haben versehentlich unsere Station verpasst.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v08",
+      "word": "проезжа́ть",
+      "plain": "проезжать",
+      "transliteration": "proyezzhat'",
+      "german": "durch-/vorbeifahren (wiederholt)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "прое́хать",
+        "conjugation": "I",
+        "form_1sg": "проезжа́ю",
+        "form_3pl": "проезжа́ют",
+        "case_government": "ми́мо + Gen."
+      },
+      "example_ru": "Ка́ждое у́тро я проезжа́ю ми́мо Кремля́.",
+      "example_de": "Jeden Morgen fahre ich am Kreml vorbei.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v09",
+      "word": "зайти́",
+      "plain": "зайти",
+      "transliteration": "zayti",
+      "german": "kurz vorbeischauen, eintreten (zu Fuß)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "заходи́ть",
+        "conjugation": "I",
+        "form_1sg": "зайду́",
+        "form_3pl": "зайду́т",
+        "case_government": "в/на + Akk.; к + Dat.; за + Instr."
+      },
+      "example_ru": "Зайди́ ко мне ве́чером на пять мину́т.",
+      "example_de": "Schau abends kurz auf fünf Minuten bei mir vorbei.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v10",
+      "word": "заходи́ть",
+      "plain": "заходить",
+      "transliteration": "zakhodit'",
+      "german": "vorbeischauen (wiederholt; Sonne: untergehen)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "зайти́",
+        "conjugation": "II",
+        "form_1sg": "захожу́",
+        "form_3pl": "захо́дят",
+        "case_government": "в/на + Akk.; к + Dat."
+      },
+      "example_ru": "Заходи́те ча́ще, мы всегда́ ра́ды гостя́м!",
+      "example_de": "Schauen Sie öfter vorbei, wir freuen uns immer über Gäste!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v11",
+      "word": "зае́хать",
+      "plain": "заехать",
+      "transliteration": "zayekhat'",
+      "german": "kurz vorbeifahren; abholen (Fahrzeug)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "заезжа́ть",
+        "conjugation": "I",
+        "form_1sg": "зае́ду",
+        "form_3pl": "зае́дут",
+        "case_government": "к + Dat.; за + Instr."
+      },
+      "example_ru": "Я зае́ду за тобо́й по́сле рабо́ты.",
+      "example_de": "Ich hole dich nach der Arbeit ab.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v12",
+      "word": "заезжа́ть",
+      "plain": "заезжать",
+      "transliteration": "zayezzhat'",
+      "german": "vorbeifahren, abholen (wiederholt)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "зае́хать",
+        "conjugation": "I",
+        "form_1sg": "заезжа́ю",
+        "form_3pl": "заезжа́ют",
+        "case_government": "к + Dat.; за + Instr."
+      },
+      "example_ru": "По пя́тницам он заезжа́ет в суперма́ркет.",
+      "example_de": "Freitags fährt er kurz im Supermarkt vorbei.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v13",
+      "word": "дойти́",
+      "plain": "дойти",
+      "transliteration": "doyti",
+      "german": "bis zu etwas gelangen (zu Fuß)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "доходи́ть",
+        "conjugation": "I",
+        "form_1sg": "дойду́",
+        "form_3pl": "дойду́т",
+        "case_government": "до + Gen."
+      },
+      "example_ru": "Мы бы́стро дошли́ до гла́вной пло́щади.",
+      "example_de": "Wir haben den Hauptplatz schnell erreicht.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v14",
+      "word": "дое́хать",
+      "plain": "доехать",
+      "transliteration": "doyekhat'",
+      "german": "bis zu etwas fahren, erreichen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "доезжа́ть",
+        "conjugation": "I",
+        "form_1sg": "дое́ду",
+        "form_3pl": "дое́дут",
+        "case_government": "до + Gen."
+      },
+      "example_ru": "Как дое́хать до аэропо́рта на авто́бусе?",
+      "example_de": "Wie kommt man mit dem Bus zum Flughafen?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v15",
+      "word": "обойти́",
+      "plain": "обойти",
+      "transliteration": "oboyti",
+      "german": "herumgehen, umgehen (zu Fuß)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "обходи́ть",
+        "conjugation": "I",
+        "form_1sg": "обойду́",
+        "form_3pl": "обойду́т",
+        "case_government": "Akk. / вокру́г + Gen."
+      },
+      "example_ru": "Мы обошли́ о́зеро за два часа́.",
+      "example_de": "Wir sind in zwei Stunden um den See herumgegangen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v16",
+      "word": "объе́хать",
+      "plain": "объехать",
+      "transliteration": "obyekhat'",
+      "german": "umfahren (Hindernis, Stau)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "объезжа́ть",
+        "conjugation": "I",
+        "form_1sg": "объе́ду",
+        "form_3pl": "объе́дут",
+        "case_government": "Akk."
+      },
+      "example_ru": "Води́тель объе́хал про́бку по друго́й у́лице.",
+      "example_de": "Der Fahrer umfuhr den Stau über eine andere Straße.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v17",
+      "word": "пересе́сть",
+      "plain": "пересесть",
+      "transliteration": "peresest'",
+      "german": "umsteigen (Verkehrsmittel)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "переса́живаться",
+        "conjugation": "I",
+        "form_1sg": "переся́ду",
+        "form_3pl": "переся́дут",
+        "case_government": "на + Akk."
+      },
+      "example_ru": "Здесь на́до пересе́сть на зелёную ве́тку.",
+      "example_de": "Hier muss man in die grüne Linie umsteigen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v18",
+      "word": "поверну́ть",
+      "plain": "повернуть",
+      "transliteration": "povernut'",
+      "german": "abbiegen, wenden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "повора́чивать",
+        "conjugation": "I",
+        "form_1sg": "поверну́",
+        "form_3pl": "поверну́т",
+        "case_government": "нале́во / напра́во / в + Akk."
+      },
+      "example_ru": "Поверни́те напра́во за э́тим зда́нием.",
+      "example_de": "Biegen Sie hinter diesem Gebäude rechts ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v19",
+      "word": "перекрёсток",
+      "plain": "перекрёсток",
+      "transliteration": "perekryostok",
+      "german": "Kreuzung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "перекрёстка",
+        "nominative_pl": "перекрёстки",
+        "animate": false
+      },
+      "example_ru": "На перекрёстке стои́т но́вый светофо́р.",
+      "example_de": "An der Kreuzung steht eine neue Ampel.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v20",
+      "word": "светофо́р",
+      "plain": "светофор",
+      "transliteration": "svetofor",
+      "german": "Ampel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "светофо́ра",
+        "nominative_pl": "светофо́ры",
+        "animate": false
+      },
+      "example_ru": "Жди́те зелёного све́та на светофо́ре.",
+      "example_de": "Warten Sie an der Ampel auf Grün.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v21",
+      "word": "подзе́мный перехо́д",
+      "plain": "подземный переход",
+      "transliteration": "podzemnyy perekhod",
+      "german": "Unterführung (Fußgänger)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "m., Gen. подзе́много перехо́да"
+      },
+      "example_ru": "Перейди́те проспе́кт че́рез подзе́мный перехо́д.",
+      "example_de": "Überqueren Sie den Prospekt durch die Unterführung.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v22",
+      "word": "зе́бра",
+      "plain": "зебра",
+      "transliteration": "zebra",
+      "german": "Zebrastreifen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "зе́бры",
+        "nominative_pl": "зе́бры",
+        "animate": false
+      },
+      "example_ru": "Пешехо́ды перехо́дят у́лицу по зе́бре.",
+      "example_de": "Die Fußgänger überqueren die Straße auf dem Zebrastreifen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v23",
+      "word": "тротуа́р",
+      "plain": "тротуар",
+      "transliteration": "trotuar",
+      "german": "Bürgersteig, Gehweg",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "тротуа́ра",
+        "nominative_pl": "тротуа́ры",
+        "animate": false
+      },
+      "example_ru": "Иди́те по широ́кому тротуа́ру вдоль па́рка.",
+      "example_de": "Gehen Sie auf dem breiten Bürgersteig am Park entlang.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v24",
+      "word": "проспе́кт",
+      "plain": "проспект",
+      "transliteration": "prospekt",
+      "german": "Prospekt, große Prachtstraße",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "проспе́кта",
+        "nominative_pl": "проспе́кты",
+        "animate": false
+      },
+      "example_ru": "Мы гуля́ем по Не́вскому проспе́кту.",
+      "example_de": "Wir spazieren über den Newski-Prospekt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v25",
+      "word": "переу́лок",
+      "plain": "переулок",
+      "transliteration": "pereulok",
+      "german": "Gasse, Querstraße",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "переу́лка",
+        "nominative_pl": "переу́лки",
+        "animate": false
+      },
+      "example_ru": "Кафе́ пря́чется в ти́хом переу́лке.",
+      "example_de": "Das Café versteckt sich in einer ruhigen Gasse.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v26",
+      "word": "у́гол",
+      "plain": "угол",
+      "transliteration": "ugol",
+      "german": "Ecke",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "угла́",
+        "nominative_pl": "углы́",
+        "animate": false
+      },
+      "example_ru": "Апте́ка нахо́дится на углу́ у́лицы.",
+      "example_de": "Die Apotheke befindet sich an der Straßenecke.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v27",
+      "word": "поворо́т",
+      "plain": "поворот",
+      "transliteration": "povorot",
+      "german": "Kurve, Abzweigung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "поворо́та",
+        "nominative_pl": "поворо́ты",
+        "animate": false
+      },
+      "example_ru": "Не пропусти́те пе́рвый поворо́т напра́во!",
+      "example_de": "Verpassen Sie nicht die erste Abzweigung nach rechts!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v28",
+      "word": "кварта́л",
+      "plain": "квартал",
+      "transliteration": "kvartal",
+      "german": "Häuserblock, Stadtviertel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "кварта́ла",
+        "nominative_pl": "кварта́лы",
+        "animate": false
+      },
+      "example_ru": "Пройди́те два кварта́ла пря́мо.",
+      "example_de": "Gehen Sie zwei Häuserblocks geradeaus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v29",
+      "word": "ве́тка",
+      "plain": "ветка",
+      "transliteration": "vetka",
+      "german": "Metrolinie (umgangsspr.); Zweig",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ве́тки",
+        "nominative_pl": "ве́тки",
+        "animate": false
+      },
+      "example_ru": "Переся́дьте на си́нюю ве́тку метро́.",
+      "example_de": "Steigen Sie in die blaue Metrolinie um.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v30",
+      "word": "кольцева́я ли́ния",
+      "plain": "кольцевая линия",
+      "transliteration": "kol'tsevaya liniya",
+      "german": "Ringlinie (Metro)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "f., Gen. кольцево́й ли́нии"
+      },
+      "example_ru": "По кольцево́й ли́нии удо́бно дое́хать до вокза́лов.",
+      "example_de": "Über die Ringlinie erreicht man bequem die Bahnhöfe.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v31",
+      "word": "переса́дка",
+      "plain": "пересадка",
+      "transliteration": "peresadka",
+      "german": "Umsteigen, Anschluss",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "переса́дки",
+        "nominative_pl": "переса́дки",
+        "animate": false
+      },
+      "example_ru": "Пое́здка с одно́й переса́дкой займёт полчаса́.",
+      "example_de": "Die Fahrt mit einmal Umsteigen dauert eine halbe Stunde.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v32",
+      "word": "перее́зд",
+      "plain": "переезд",
+      "transliteration": "pereyezd",
+      "german": "Umzug; Bahnübergang",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "перее́зда",
+        "nominative_pl": "перее́зды",
+        "animate": false
+      },
+      "example_ru": "Перее́зд в друго́й го́род — это большо́й шаг.",
+      "example_de": "Der Umzug in eine andere Stadt ist ein großer Schritt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v33",
+      "word": "прохо́жий",
+      "plain": "прохожий",
+      "transliteration": "prokhozhiy",
+      "german": "Passant",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "прохо́жего",
+        "nominative_pl": "прохо́жие",
+        "animate": true
+      },
+      "example_ru": "Я спроси́л доро́гу у прохо́жего.",
+      "example_de": "Ich habe einen Passanten nach dem Weg gefragt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v34",
+      "word": "эскала́тор",
+      "plain": "эскалатор",
+      "transliteration": "eskalator",
+      "german": "Rolltreppe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "эскала́тора",
+        "nominative_pl": "эскала́торы",
+        "animate": false
+      },
+      "example_ru": "На эскала́торе сто́йте спра́ва, проходи́те сле́ва.",
+      "example_de": "Auf der Rolltreppe stehen Sie rechts und gehen links vorbei.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v35",
+      "word": "навига́тор",
+      "plain": "навигатор",
+      "transliteration": "navigator",
+      "german": "Navigationsgerät, Navi-App",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "навига́тора",
+        "nominative_pl": "навига́торы",
+        "animate": false
+      },
+      "example_ru": "Включи́ навига́тор, что́бы объе́хать про́бку.",
+      "example_de": "Schalte das Navi ein, um den Stau zu umfahren.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v36",
+      "word": "ми́мо",
+      "plain": "мимо",
+      "transliteration": "mimo",
+      "german": "vorbei an",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "häufig mit пройти́ / прое́хать"
+      },
+      "example_ru": "Мы прое́хали ми́мо ста́рой ба́шни.",
+      "example_de": "Wir sind am alten Turm vorbeigefahren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v37",
+      "word": "че́рез",
+      "plain": "через",
+      "transliteration": "cherez",
+      "german": "durch, über (hinweg); in (Zeit)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Akk."
+        ],
+        "notes": "häufig mit перейти́ / пройти́"
+      },
+      "example_ru": "Перейди́те че́рез мост и иди́те пря́мо.",
+      "example_de": "Gehen Sie über die Brücke und dann geradeaus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v38",
+      "word": "вокру́г",
+      "plain": "вокруг",
+      "transliteration": "vokrug",
+      "german": "um … herum",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "häufig mit обойти́ / объе́хать"
+      },
+      "example_ru": "Де́ти бе́гают вокру́г фонта́на.",
+      "example_de": "Die Kinder rennen um den Springbrunnen herum.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v39",
+      "word": "нале́во",
+      "plain": "налево",
+      "transliteration": "nalevo",
+      "german": "nach links (Richtung)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Ort = сле́ва"
+      },
+      "example_ru": "На перекрёстке поверни́те нале́во.",
+      "example_de": "Biegen Sie an der Kreuzung links ab.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v40",
+      "word": "напра́во",
+      "plain": "направо",
+      "transliteration": "napravo",
+      "german": "nach rechts (Richtung)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Ort = спра́ва"
+      },
+      "example_ru": "По́сле мо́ста сверни́те напра́во.",
+      "example_de": "Biegen Sie nach der Brücke rechts ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v41",
+      "word": "обхо́д",
+      "plain": "обход",
+      "transliteration": "obkhod",
+      "german": "Umweg, Umgehung; Rundgang",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "обхо́да",
+        "nominative_pl": "обхо́ды",
+        "animate": false
+      },
+      "example_ru": "Из-за ремо́нта мы пошли́ в обхо́д че́рез парк.",
+      "example_de": "Wegen der Bauarbeiten sind wir auf einem Umweg durch den Park gegangen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v42",
+      "word": "разви́лка",
+      "plain": "развилка",
+      "transliteration": "razvilka",
+      "german": "Weggabelung, Abzweigung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "разви́лки",
+        "nominative_pl": "разви́лки",
+        "animate": false
+      },
+      "example_ru": "На разви́лке держи́тесь пра́вой доро́ги в сто́рону о́зера.",
+      "example_de": "Halten Sie sich an der Weggabelung rechts in Richtung See.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v43",
+      "word": "съезд",
+      "plain": "съезд",
+      "transliteration": "s''yezd",
+      "german": "Ausfahrt, Abfahrt (Straße); Kongress",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "съе́зда",
+        "nominative_pl": "съе́зды",
+        "animate": false
+      },
+      "example_ru": "Не пропусти́ сле́дующий съезд на центр го́рода.",
+      "example_de": "Verpass nicht die nächste Abfahrt ins Stadtzentrum.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v44",
+      "word": "прое́зд",
+      "plain": "проезд",
+      "transliteration": "proyezd",
+      "german": "Durchfahrt; Fahrt, Fahrpreis (ÖPNV)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "прое́зда",
+        "nominative_pl": "прое́зды",
+        "animate": false
+      },
+      "example_ru": "Оплати́те прое́зд ка́ртой на вхо́де в авто́бус.",
+      "example_de": "Bezahlen Sie die Fahrt beim Einsteigen in den Bus mit Karte.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v45",
+      "word": "проездно́й",
+      "plain": "проездной",
+      "transliteration": "proyezdnoy",
+      "german": "Monatskarte, Zeitkarte (ÖPNV)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "проездно́го",
+        "nominative_pl": "проездны́е",
+        "animate": false,
+        "notes": "substantiviertes Adjektiv (eig. проездно́й биле́т)"
+      },
+      "example_ru": "Я купи́л проездно́й на ме́сяц, так выхо́дит деше́вле.",
+      "example_de": "Ich habe eine Monatskarte gekauft, so kommt es günstiger.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v46",
+      "word": "парко́вка",
+      "plain": "парковка",
+      "transliteration": "parkovka",
+      "german": "Parkplatz; Parken",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "парко́вки",
+        "nominative_pl": "парко́вки",
+        "animate": false
+      },
+      "example_ru": "В це́нтре го́рода почти́ вся парко́вка пла́тная.",
+      "example_de": "Im Stadtzentrum ist fast das gesamte Parken kostenpflichtig.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l36_v47",
+      "word": "перемеща́ться",
+      "plain": "перемещаться",
+      "transliteration": "peremeshchat'sya",
+      "german": "sich fortbewegen, sich bewegen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "перемести́ться",
+        "conjugation": "I",
+        "form_1sg": "перемеща́юсь",
+        "form_3pl": "перемеща́ются",
+        "case_government": "по + Dat.; на + Präp."
+      },
+      "example_ru": "Ле́том по го́роду удо́бно перемеща́ться на велосипе́де.",
+      "example_de": "Im Sommer bewegt man sich in der Stadt bequem mit dem Fahrrad fort.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l36_v48",
+      "word": "вдоль",
+      "plain": "вдоль",
+      "transliteration": "vdol'",
+      "german": "entlang",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "Ortspräposition für Linien (Straße, Fluss, Ufer)"
+      },
+      "example_ru": "Мы до́лго гуля́ли вдоль реки́ до са́мого зака́та.",
+      "example_de": "Wir sind lange bis zum Sonnenuntergang am Fluss entlangspaziert.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l36_d01",
+      "title_de": "Nach dem Weg zur Galerie fragen",
+      "title_ru": "Как пройти́ к галере́е?",
+      "context_de": "Eine Touristin fragt in der Innenstadt einen Passanten nach dem kürzesten Weg zu einer Kunstgalerie.",
+      "lines": [
+        {
+          "speaker": "Кла́ра",
+          "voice": "female",
+          "ru": "Извини́те, подскажи́те, пожа́луйста, как дойти́ до Третьяко́вской галере́и?",
+          "de": "Entschuldigen Sie, können Sie mir bitte sagen, wie man zur Tretjakow-Galerie gelangt?",
+          "note_de": "дойти́ до + Gen."
+        },
+        {
+          "speaker": "Прохо́жий",
+          "voice": "male",
+          "ru": "Снача́ла перейди́те э́тот проспе́кт че́рез подзе́мный перехо́д.",
+          "de": "Überqueren Sie zuerst diesen Prospekt durch die Unterführung.",
+          "note_de": "перейти́ + Akk. + че́рез"
+        },
+        {
+          "speaker": "Кла́ра",
+          "voice": "female",
+          "ru": "Поня́тно. А пото́м пря́мо?",
+          "de": "Verstanden. Und dann geradeaus?"
+        },
+        {
+          "speaker": "Прохо́жий",
+          "voice": "male",
+          "ru": "Да, пройди́те два кварта́ла ми́мо па́рка и поверни́те нале́во в ти́хий переу́лок.",
+          "de": "Ja, gehen Sie zwei Häuserblocks am Park vorbei und biegen Sie links in eine ruhige Gasse ab.",
+          "note_de": "пройти́ ми́мо + Gen."
+        },
+        {
+          "speaker": "Кла́ра",
+          "voice": "female",
+          "ru": "А на метро́ дое́хать не быстре́е?",
+          "de": "Und ist es mit der Metro nicht schneller dorthin zu fahren?"
+        },
+        {
+          "speaker": "Прохо́жий",
+          "voice": "male",
+          "ru": "Не́т, пешко́м всего́ деся́ть мину́т! А на обра́тном пути́ мо́жете зайти́ в кафе́ на углу́.",
+          "de": "Nein, zu Fuß sind es nur zehn Minuten! Und auf dem Rückweg können Sie kurz im Café an der Ecke vorbeischauen.",
+          "note_de": "зайти́ в + Akk. (kurzer Abstecher)"
+        },
+        {
+          "speaker": "Кла́ра",
+          "voice": "female",
+          "ru": "Огро́мное спаси́бо за по́мощь!",
+          "de": "Vielen herzlichen Dank für die Hilfe!"
+        }
+      ]
+    },
+    {
+      "id": "ru_l36_d02",
+      "title_de": "Abholung mit dem Auto und Stau umfahren",
+      "title_ru": "Я зае́ду за тобо́й!",
+      "context_de": "Zwei Freunde telefonieren vor einem Treffen abends in der Stadt.",
+      "lines": [
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "Дми́трий, ты уже́ вы́ехал из о́фиса?",
+          "de": "Dmitri, bist du schon aus dem Büro losgefahren?"
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "Да, я как раз зае́ду за тобо́й че́рез два́дцать мину́т.",
+          "de": "Ja, ich hole dich gerade in zwanzig Minuten ab.",
+          "note_de": "зае́хать за + Instr. = abholen!"
+        },
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "Здо́рово! Но на проспе́кте сейча́с ремо́нт, лу́чше объе́хать его́ че́рез на́бережную.",
+          "de": "Super! Aber auf dem Prospekt sind gerade Bauarbeiten, umfahre ihn besser über die Uferstraße.",
+          "note_de": "объе́хать (mit ъ!)"
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "Да, навига́тор мне уже́ показа́л, как объе́хать про́бку. Мы ещё зае́дем в магази́н за то́ртом?",
+          "de": "Ja, das Navi hat mir schon gezeigt, wie ich den Stau umfahre. Fahren wir noch kurz im Laden vorbei, um eine Torte zu holen?",
+          "note_de": "зае́дем в … за …"
+        },
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "Коне́чно! То́лько не прое́дь поворо́т у светофо́ра!",
+          "de": "Natürlich! Verpass nur nicht die Abzweigung an der Ampel!",
+          "note_de": "прое́хать = verpassen"
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "Не волну́йся, до ско́рого!",
+          "de": "Keine Sorge, bis gleich!"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l36_r01",
+    "title_de": "Die erste Fahrt mit der Moskauer Metro",
+    "title_ru": "Пе́рвая пое́здка на моско́вском метро́",
+    "text_ru": "Когда́ Макс перее́хал в Москву́, он сначала́ боя́лся заблуди́ться в метро́. В пе́рвый день он зашёл на ста́нцию, спусти́лся на эскала́торе и дое́хал до кольцево́й ли́нии. Там ему́ ну́жно было пересе́сть на си́нюю ве́тку. Из-за спе́шки он чуть не прое́хал свою́ остано́вку, но ве́жливый пассажи́р подсказа́л ему́ во́время вы́йти. По́сле э́того Макс перешёл че́рез у́лицу по зе́бре, прошёл ми́мо ста́рого теа́тра и наконе́ц дошёл до свое́й но́вой рабо́ты.",
+    "translation_de": "Als Max nach Moskau umzog, hatte er anfangs Angst, sich in der Metro zu verirren. Am ersten Tag ging er kurz in eine Station hinein, fuhr auf der Rolltreppe hinunter und gelangte bis zur Ringlinie. Dort musste er in die blaue Linie umsteigen. Aus Eile hätte er fast seine Haltestelle verpasst, aber ein höflicher Fahrgast gab ihm rechtzeitig Bescheid auszusteigen. Danach überquerte Max die Straße auf dem Zebrastreifen, ging an einem alten Theater vorbei und erreichte schließlich seine neue Arbeitsstelle.",
+    "notes_de": "Beachten Sie die dichte Präfixkette: *перее́хал* (umziehen), *зашёл* (kurz hineingehen), *дое́хал до* (bis hin fahren), *пересе́сть на* (umsteigen), *прое́хал остано́вку* (verpassen), *перешёл че́рез* (überqueren), *прошёл ми́мо* (vorbeigehen), *дошёл до* (zu Fuß erreichen)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l36_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das passende Präfix für „eine Haltestelle verpassen“.",
+      "sentence_ru": "Я слу́шал му́зыку и ___ свою́ остано́вку!",
+      "sentence_de": "Ich habe Musik gehört und meine Haltestelle verpasst!",
+      "options": [
+        "прое́хал",
+        "перее́хал",
+        "объе́хал",
+        "дое́хал"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "„zu weit fahren / seine Haltestelle verpassen“ heißt прое́хать (+ Akkusativ)."
+    },
+    {
+      "id": "ru_l36_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Unterscheide zwischen „vorbeischauen bei“ und „abholen“.",
+      "sentence_ru": "В шесть часо́в я ___ за сестро́й на вокза́л.",
+      "sentence_de": "Um sechs Uhr hole ich meine Schwester am Bahnhof ab.",
+      "options": [
+        "зае́ду",
+        "перее́ду",
+        "объе́ду",
+        "прое́ду"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "зае́хать за кем? (Instrumental) bedeutet „jemanden (mit dem Fahrzeug) abholen“."
+    },
+    {
+      "id": "ru_l36_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze die richtige Form für „den Stau umfahren“.",
+      "sentence_ru": "Мы включи́ли навига́тор, что́бы ___ большу́ю про́бку.",
+      "sentence_de": "Wir haben das Navi eingeschaltet, um einen großen Stau zu umfahren.",
+      "options": [
+        "объе́хать",
+        "перее́хать",
+        "дое́хать",
+        "зае́хать"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "„um ein Hindernis herumfahren“ → объе́хать (mit Härtezeichen ъ!) + Akkusativ."
+    },
+    {
+      "id": "ru_l36_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Präposition nach дойти́ / дое́хать.",
+      "sentence_ru": "Скажи́те, пожа́луйста, как дое́хать ___ це́нтра го́рода?",
+      "sentence_de": "Sagen Sie bitte, wie kommt man ins Stadtzentrum?",
+      "options": [
+        "до",
+        "к",
+        "че́рез",
+        "ми́мо"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Nach дойти́/дое́хать steht obligatorisch до + Genitiv (до це́нтра)."
+    },
+    {
+      "id": "ru_l36_e05",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die passende Präposition für „an der Post vorbeigehen“.",
+      "sentence_ru": "Пройди́те ___ ста́рой по́чты и поверни́те нале́во.",
+      "sentence_de": "Gehen Sie an der alten Post vorbei und biegen Sie links ab.",
+      "options": [
+        "ми́мо",
+        "че́рез",
+        "до",
+        "в"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "„vorbei an“ heißt ми́мо + Genitiv (ми́мо ста́рой по́чты)."
+    },
+    {
+      "id": "ru_l36_e06",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die korrekte Übersetzung.",
+      "audio_text_ru": "Перейди́те у́лицу по зе́бре и зайди́те в апте́ку на углу́.",
+      "voice": "female",
+      "options": [
+        "Überqueren Sie die Straße auf dem Zebrastreifen und schauen Sie kurz in der Apotheke an der Ecke vorbei.",
+        "Fahren Sie um die Apotheke herum und halten Sie an der Ampel.",
+        "Gehen Sie an der Apotheke vorbei und biegen Sie rechts in die Gasse ab.",
+        "Verlassen Sie die Apotheke und warten Sie an der Unterführung."
+      ],
+      "correct_index": 0,
+      "explanation_de": "перейди́те = überqueren Sie; зайди́те = gehen Sie kurz hinein/vorbei."
+    },
+    {
+      "id": "ru_l36_e07",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den kurzen Satz und bestimme die Bedeutung von перее́хать.",
+      "audio_text_ru": "Про́шлым ле́том они́ перее́хали в Новосиби́рск.",
+      "voice": "male",
+      "options": [
+        "Letzten Sommer sind sie nach Nowosibirsk umgezogen.",
+        "Letzten Sommer sind sie kurz an Nowosibirsk vorbeigefahren.",
+        "Letzten Sommer haben sie Nowosibirsk im Stau umfahren.",
+        "Letzten Sommer sind sie in Nowosibirsk umgestiegen."
+      ],
+      "correct_index": 0,
+      "explanation_de": "перее́хать в + Stadt bedeutet im Russischen „in eine andere Stadt umziehen“."
+    },
+    {
+      "id": "ru_l36_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Hier muss man in die blaue Metrolinie umsteigen.“",
+      "target_tokens": [
+        "Здесь",
+        "на́до",
+        "пересе́сть",
+        "на",
+        "си́нюю",
+        "ве́тку",
+        "метро́."
+      ],
+      "distractors": [
+        "перейти́",
+        "в",
+        "си́няя"
+      ],
+      "translation_ru": "Здесь на́до пересе́сть на си́нюю ве́тку метро́.",
+      "voice": "female",
+      "explanation_de": "umsteigen in = пересе́сть на + Akkusativ (на си́нюю ве́тку)."
+    },
+    {
+      "id": "ru_l36_e09",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Gehen Sie zwei Häuserblocks geradeaus!“",
+      "target_tokens": [
+        "Пройди́те",
+        "два",
+        "кварта́ла",
+        "пря́мо!"
+      ],
+      "distractors": [
+        "Перейди́те",
+        "кварта́лов",
+        "нале́во"
+      ],
+      "translation_ru": "Пройди́те два кварта́ла пря́мо!",
+      "voice": "male",
+      "explanation_de": "Eine Strecke zurücklegen → пройти́ + Akk.; nach два folgt der Genitiv Singular (кварта́ла)."
+    },
+    {
+      "id": "ru_l36_e10",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Auf dem Heimweg schaue ich kurz beim Freund vorbei.“",
+      "target_tokens": [
+        "По",
+        "доро́ге",
+        "домо́й",
+        "я",
+        "зайду́",
+        "к",
+        "дру́гу."
+      ],
+      "distractors": [
+        "дойду́",
+        "за",
+        "дру́гом"
+      ],
+      "translation_ru": "По доро́ге домо́й я зайду́ к дру́гу.",
+      "voice": "female",
+      "explanation_de": "kurz vorbeischauen bei einer Person = зайти́ к + Dativ (к дру́гу)."
+    },
+    {
+      "id": "ru_l36_e11",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die Wegbeschreibung und beantworte die Frage.",
+      "passage_ru": "От метро́ иди́те пря́мо по тротуа́ру. Дойди́те до большо́го перекрёстка, перейди́те че́рез подзе́мный перехо́д и поверни́те напра́во. Наш дом стои́т сра́зу за кни́жным магази́ном.",
+      "question_de": "Was soll man direkt nach dem großen Überqueren durch die Unterführung tun?",
+      "options": [
+        "Nach rechts abbiegen.",
+        "Nach links in eine Gasse abbiegen.",
+        "In die grüne Metrolinie umsteigen.",
+        "Zwei Häuserblocks zurückgehen."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Es heißt ausdrücklich: «перейди́те че́рез подзе́мный перехо́д и поверни́те напра́во»."
+    },
+    {
+      "id": "ru_l36_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Präfixverb hörst du? (hinüber vs. vorbei/durch)",
+      "audio_text_ru": "перейти́",
+      "voice": "female",
+      "phonetic_focus_de": "Präfix пере- vs. про-: перейти́ vs. пройти́",
+      "options": [
+        {
+          "ru": "перейти́",
+          "plain": "перейти",
+          "german": "überqueren"
+        },
+        {
+          "ru": "пройти́",
+          "plain": "пройти",
+          "german": "vorbei-/durchgehen"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Zu hören ist das zweisilbige Präfix пере- in перейти́."
+    },
+    {
+      "id": "ru_l36_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Präfixverb hörst du? (erreichen vs. kurz vorbeischauen)",
+      "audio_text_ru": "дойти́",
+      "voice": "male",
+      "phonetic_focus_de": "Anlaut д vs. з: дойти́ vs. зайти́",
+      "options": [
+        {
+          "ru": "дойти́",
+          "plain": "дойти",
+          "german": "bis hin gelangen, erreichen"
+        },
+        {
+          "ru": "зайти́",
+          "plain": "зайти",
+          "german": "kurz vorbeischauen"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Zu hören ist дойти́ (mit anlautendem д: das Ziel erreichen)."
+    },
+    {
+      "id": "ru_l36_e14",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Präpositionen und Verkehrsbegriffe ihrer Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "перекрёсток",
+          "right": "Kreuzung"
+        },
+        {
+          "left": "светофо́р",
+          "right": "Ampel"
+        },
+        {
+          "left": "подзе́мный перехо́д",
+          "right": "Unterführung"
+        },
+        {
+          "left": "переса́дка",
+          "right": "Umsteigen"
+        },
+        {
+          "left": "ми́мо (+ Gen.)",
+          "right": "vorbei an"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Diese Wörter machen Wegbeschreibungen in jeder russischen Stadt mühelos."
+    },
+    {
+      "id": "ru_l36_e15",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre das Audio und ordne es dem passenden Präfixverb zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "перее́хать",
+          "audio_ru": "перее́хать"
+        },
+        {
+          "left": "Audio 2",
+          "right": "прое́хать",
+          "audio_ru": "прое́хать"
+        },
+        {
+          "left": "Audio 3",
+          "right": "зае́хать",
+          "audio_ru": "зае́хать"
+        },
+        {
+          "left": "Audio 4",
+          "right": "объе́хать",
+          "audio_ru": "объе́хать"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Alle vier Verben teilen den Stamm -е́хать; allein das Präfix bestimmt die gesamte räumliche Bedeutung."
+    }
+  ]
+}

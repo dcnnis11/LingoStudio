@@ -1,0 +1,195 @@
+{
+  "id": 10,
+  "slug": "prefixes-word-formation",
+  "filename": "10_Praefixe_und_Wortbildung",
+  "title_de": "Präfixe und Wortbildung (Приста́вки и словообразова́ние)",
+  "level_range": "A2–B1",
+  "summary_de": "Das russische Lexikon ist außergewöhnlich transparent: Aus wenigen hundert Wurzeln entstehen durch systematische Präfigierung und Suffigierung Tausende neuer Wörter. Dieses Kapitel erklärt alle 16 produktiven Verbal- und Raumpräfixe, die Laut- und Rechtschreibregeln an der Präfixgrenze (з/с, и→ы, Fugenvokal о, hartes Zeichen ъ) sowie zentrale Substantiv- und Adjektivsuffixe.",
+  "sections": [
+    {
+      "heading_de": "1. Die 16 zentralen Verbal- und Raumpräfixe",
+      "body_md": "Russische Präfixe (**приста́вки**) erfüllen eine Doppelfunktion: Sie verändern erstens die **lexikalische Bedeutung** eines Verbs (oft räumlich oder zeitlich, z. B. *писа́ть* schreiben → *переписа́ть* abschreiben, *подписа́ть* unterschreiben, *записа́ть* notieren) und überführen zweitens ein einfaches НСВ-Verb in den **vollendeten Aspekt (СВ)**.\n\nWährend einige Präfixe primär räumlich orientiert sind (**в-**, **вы-**, **при-**, **у-**, **под-**, **от-**, **до-**), entwickeln andere ausgeprägte **Aktionsart-Bedeutungen** (z. B. **по-** für begrenzte Dauer *eine Weile*, **за-** für den Beginn *loslegen*, **про-** für ein vollständiges Durchlaufen einer Zeitspanne, **на-** für eine große Menge / Sättigung). Ein einzelnes Präfix hat deshalb fast immer ein kohärentes Bedeutungsnetz, das sich von der räumlichen Grundvorstellung ableitet.",
+      "tables": [
+        {
+          "caption_de": "Die 16 wichtigsten russischen Präfixe mit Bedeutungsfeldern und Beispielen",
+          "headers": [
+            "Präfix (Varianten)",
+            "Kernbedeutung (räumlich / aktional)",
+            "Beispiele außerhalb von Bewegungsverben",
+            "Gegenpräfix / Hinweis"
+          ],
+          "rows": [
+            ["при-", "herbei, an, leicht/ein wenig, befestigen", "пригото́вить (zubereiten), прикле́ить (ankleben), приоткры́ть (einen Spalt öffnen)", "Gegenstück: у- / от-"],
+            ["у-", "weg, hinaus, entfernen, erfolgreich bewältigen", "убра́ть (wegräumen), узна́ть (erfahren), услы́шать (vernehmen)", "Gegenstück: при-"],
+            ["в- (во-, въ-)", "hinein, einwärts, aufmerksam eindringen", "включи́ть (einschalten), всмотре́ться (genau hinschauen), вкле́ить (einkleben)", "Gegenstück: вы-"],
+            ["вы-", "hinaus, völlig/gründlich ausschöpfen", "вы́ключить (ausschalten), вы́учить (auswendig lernen), вы́пить (austrinken)", "Im СВ stets betont: вы́-!"],
+            ["под- (подо-, подъ-)", "heran, darunter, heimlich/etwas hinzu", "подписа́ть (unterschreiben), подгото́вить (vorbereiten), подсказа́ть (vorsagen)", "Gegenstück: от-"],
+            ["от- (ото-, отъ-)", "weg (Distanz), ab-, beantworten, zurückgeben", "отве́тить (antworten), откры́ть (öffnen), отда́ть (zurückgeben), отдохну́ть (sich ausruhen)", "Gegenstück: под- / при-"],
+            ["пере-", "hinüber, durch, neu machen, übermäßig, gegenseitig", "перевести́ (übersetzen), переписа́ть (umschreiben), перекуси́ть (einen Imbiss nehmen), перезвони́ть (zurückrufen)", "Entspricht oft dt. über-, um-, neu-"],
+            ["про-", "durch, vorbei, ganze Zeitspanne, verpassen", "прочита́ть (durchlesen), прове́рить (prüfen), пропусти́ть (verpassen), проговори́ть час (eine Stunde durchsprechen)", "Sehr produktiv für Zeitdauer"],
+            ["за-", "hinter, vorbei, Beginn, fixieren/notieren", "записа́ть (aufnotieren), закры́ть (schließen), запла́кать (losweinen), зарабо́тать (verdienen / anspringen)", "Oft inchoativ (Handlungsbeginn)"],
+            ["до-", "bis zum Ende, erreichen, hinzufügen", "дочита́ть (zu Ende lesen), договори́ться (sich einigen), дописа́ть (fertig schreiben), доба́вить (hinzufügen)", "Meist mit до + Gen."],
+            ["об- (о-, обо-, объ-)", "ringsum, um etwas herum, versehentlich, be-", "объясни́ть (erklären), обсуди́ть (besprechen), осмотре́ть (besichtigen), ошиби́ться (sich irren)", "Vor Vokalen е, ё, ю, я → объ-"],
+            ["с- (со-, съ-)", "herab, zusammen, völlig/fertig", "сде́лать (machen), собра́ть (sammeln), спусти́ться (hinabsteigen), съесть (aufessen)", "Immer mit с-, niemals mit *з-!"],
+            ["раз- (рас-, разо-, разъ-)", "auseinander, entfalten, intensiv (mit -ся)", "рассказа́ть (erzählen), откры́ть/разверну́ть (entfalten), разби́ть (zerbrechen), разговори́ться (ins Plaudern kommen)", "Vor Stimmlosen → рас-"],
+            ["по-", "kurze Weile, etwas/ein bisschen, Beginn, rein perfektivierend", "порабо́тать (eine Weile arbeiten), почита́ть (etwas lesen), полюби́ть (lieb gewinnen), позвони́ть (anrufen)", "Häufigstes neutrales СВ-Präfix"],
+            ["на-", "auf/drauf, große Menge/Sättigung (mit -ся)", "написа́ть (aufschreiben), нали́ть (einschenken), накупи́ть (in Menge kaufen), нае́сться (sich satt essen)", "Genitiv bei Mengenangabe (*накупи́ть книг*)"],
+            ["из- (ис-, изо-, изъ-)", "heraus, verbrauchen, bis ins Äußerste", "изучи́ть (studieren/erforschen), испра́вить (korrigieren), извини́ть (entschuldigen), истра́тить (ausgeben)", "Vor Stimmlosen → ис-"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Morphophonemik an der Präfixgrenze (з/с, и→ы, Fugenvokal о)",
+      "body_md": "An der Nahtstelle zwischen Präfix und Wurzel wirken im Russischen strenge phonetische und orthografische Gesetze. Wer diese vier Regeln beherrscht, vermeidet systematische Rechtschreibfehler beim Bilden neuer Wörter:\n\n1. **Präfixe auf -з / -с (Stimmhaftigkeitsangleichung):** Die Präfixe **раз-/рас-**, **из-/ис-**, **без-/бес-**, **воз-/вос-**, **низ-/нис-**, **через-/черес-** werden rein *phonetisch* geschrieben: vor stimmhaften Konsonanten und Vokalen steht **з**, vor stimmlosen Konsonanten (**к, п, с, т, ф, х, ц, ч, ш, щ**) steht **с** (*разби́ть* vs. *расписа́ть*, *избежа́ть* vs. *испра́вить*, *безда́рный* vs. *беспла́тный*).\n2. **Das Präfix с- ist unveränderlich!** Es wird **immer** mit **с** geschrieben – auch wenn es vor einem stimmhaften Konsonanten wie [z] ausgesprochen wird (*сде́лать* [zdʲélətʲ], *сда́ча*, *сбор*, *сбе́гать*). Wörter wie **здесь** (hier), **зда́ние** (Gebäude) und **здоро́вье** (Gesundheit) tragen **kein Präfix** – das *з* gehört dort zur Wurzel!\n3. **Fugenvokal -о-:** Endet ein Präfix auf einen Konsonanten und beginnt die Wurzel mit einer schwer aussprechbaren Konsonantengruppe, wird **-о-** eingeschoben: *во-йти́*, *подо-жда́ть*, *ото-сла́ть*, *обо-гна́ть*, *со-бра́ть*, *разо-бра́ть*, *изо-гну́ть*.\n4. **Vokalwechsel и → ы:** Folgt auf ein **russisches konsonantisch auslautendes Präfix** (außer **меж-** und **сверх-**) eine Wurzel mit anlautendem **и**, wandelt sich das **и** orthografisch und lautlich zu **ы**: *игра́ть → сыгра́ть*, *иска́ть → отыска́ть*, *исто́рия → предысто́рия*, *инте́ресный → безынте́ресный*.",
+      "tables": [
+        {
+          "caption_de": "Laut- und Rechtschreibregeln an der Präfixgrenze",
+          "headers": [
+            "Regel",
+            "Bedingung",
+            "Korrekte Beispiele",
+            "Ausnahmen / Stolperfallen"
+          ],
+          "rows": [
+            [
+              "-з vs. -с",
+              "Vor Vokal / stimmhaft (б, в, г, д, ж, з, л, м, н, р) → з; vor stimmlos (к, п, с, т, ф, х, ц, ч, ш, щ) → с",
+              "разгово́р, разбежа́ться, избежа́ть, безвку́сный vs. расска́з, расписа́ние, испра́вить, беспла́тный",
+              "Wörter mit Doppel-с: *расстоя́ние*, *расска́з*, *бессо́нница*"
+            ],
+            [
+              "Unveränderliches с-",
+              "Echtes Präfix с- bleibt immer с-",
+              "сде́лать, сдать, сгоре́ть, сбежа́ть, сбор",
+              "Kein Präfix (з zur Wurzel gehörig!): *здесь*, *зда́ние*, *здоро́вье*, *здра́вствуй*"
+            ],
+            [
+              "Fugenvokal -о-",
+              "Präfix auf Konsonant + schwierige Konsonantengruppe der Wurzel",
+              "войти́, подойти́, подожда́ть, отосла́ть, собра́ть, обойти́, разойти́сь",
+              "Vergleiche: *посла́ть* (kein -о-), aber *отосла́ть* (mit -о-!)"
+            ],
+            [
+              "и → ы nach Präfix",
+              "Russisches Präfix auf Konsonant + Wurzel mit и-",
+              "сыгра́ть (← игра́ть), отыска́ть (← иска́ть), предысто́рия, безымя́нный, поды́тожить",
+              "Bleibt и nach: **меж-** (*межинститу́тский*), **сверх-** (*сверхинтере́сный*), Fremdpräfixen (*дезинформа́ция*, *контригра́*, *постиндустриа́льный*, *суперма́ркет*) sowie *взима́ть*"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Das harte Zeichen (ъ) vs. das weiche Zeichen (ь)",
+      "body_md": "Das **harte Zeichen (ъ – твёрдый знак)** ist ein reines **Trennungszeichen** an der Morphemgrenze nach Präfixen. Es verhindert, dass der auslautende Konsonant eines Präfixes mit einem nachfolgenden jotierten Vokal (**е, ё, ю, я**) verschmilzt und diesen palatalisiert.\n\n**Die exakte Regel für ъ:** Es steht **ausschließlich** nach einem **konsonantisch auslautenden Präfix** (z. B. *под-*, *об-*, *от-*, *в-*, *с-*, *раз-*, *из-*, *пред-*, *над-*) und **nur vor den vier jotierten Vokalen е, ё, ю, я**. Vor den nicht-jotierten Vokalen **а, о, у, э, и** steht **niemals** ein ъ (*сэконо́мить*, *отучи́ть*, *безава́рийный*, *собра́ть*, *поигра́ть*).\n\nDas **weiche Zeichen (ь)** steht als Trennungszeichen hingegen **niemals nach Präfixen**, sondern **im Inneren des Wortstammes** (Wurzel oder Suffix) vor **е, ё, ю, я, и** (*семья́*, *пла́тье*, *друзья́*, *соловьи́*, *вью́га*, *серьёзный*).",
+      "tables": [
+        {
+          "caption_de": "Kontrast: Hartes Zeichen (ъ) nach Präfix vs. weiches Zeichen (ь) im Stamm",
+          "headers": [
+            "Position / Regel",
+            "Zeichen",
+            "Beispiele",
+            "Aussprachewirkung"
+          ],
+          "rows": [
+            [
+              "Präfix auf Konsonant + е",
+              "ъ",
+              "подъе́зд, въезд, съесть, объе́кт, отъе́зд",
+              "Konsonant bleibt hart, dann deutlicher [j]-Laut: [pɐdˈjest]"
+            ],
+            [
+              "Präfix auf Konsonant + ё",
+              "ъ",
+              "съёмка, подъём, разъём, объём",
+              "Harter Konsonant + [jo]: [ˈsjomkə]"
+            ],
+            [
+              "Präfix auf Konsonant + ю",
+              "ъ",
+              "предъюбиле́йный, инъю́нкция (selten)",
+              "Harter Konsonant + [ju]"
+            ],
+            [
+              "Präfix auf Konsonant + я",
+              "ъ",
+              "объявле́ние, объясни́ть, разъясни́ть, съязви́ть",
+              "Harter Konsonant + [ja]: [ɐbjɪsˈnʲitʲ]"
+            ],
+            [
+              "Präfix auf Konsonant + а, о, у, э",
+              "kein ъ!",
+              "сэконо́мить, су́зить, безоби́дный, подо́пытный, отучи́ть",
+              "Kein [j]-Laut → kein Trennungszeichen nötig"
+            ],
+            [
+              "Zusammengesetzte Zahlwörter (двух-, трёх-, четырёх-) + е/ё/ю/я",
+              "ъ",
+              "трёхъя́русный, двухъя́русный, четырёхъя́зычный (aber: двухэта́жный!)",
+              "Vor э kein ъ (*двухэта́жный*), vor я/е/ё/ю mit ъ"
+            ],
+            [
+              "Wortinneres / Stamm + е, ё, ю, я, и",
+              "ь",
+              "семья́, пла́тье, друзья́, воробьи́, серьёзный, интервью́",
+              "Konsonant wird weich + [j]-Laut: [sʲɪˈmʲja]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "4. Wichtige Suffixe zur Bildung von Substantiven und Adjektiven",
+      "body_md": "Sobald du die produktivsten Suffixe (**су́ффиксы**) kennst, kannst du Genus, Bedeutungskategorie und Wortart neuer Wörter auf einen Blick erschließen. Im Russischen gilt insbesondere:\n- Substantive auf **-ость** sind **immer Femininum** (wie dt. *-keit / -heit*).\n- Substantive auf **-ение / -ание / -тие / -ство** sind **immer Neutrum** (wie dt. *-ung / -tum*).\n- Substantive auf **-тель / -ник / -щик / -чик / -ист** bezeichnen meist männliche Personen (oder Werkzeuge/Geräte) und sind **Maskulinum**.\n\nBei den Adjektivsuffixen drücken **-н-**, **-ск-** und **-ов-/-ев-** meist eine **relative Beziehung** aus (Material, Zugehörigkeit, Herkunft, Ort), während **-лив-**, **-ив-** und **-тельн-** häufig **qualitative Eigenschaften** bilden.",
+      "tables": [
+        {
+          "caption_de": "Produktive Substantiv- und Adjektivsuffixe im Überblick",
+          "headers": [
+            "Suffix",
+            "Wortart / Genus",
+            "Bedeutungsfunktion",
+            "Beispiele (mit Ausgangswort)"
+          ],
+          "rows": [
+            ["-ник (-ница f.)", "Subst. m. (f.)", "Person, Beruf, Anhänger, Gefäß", "учени́к (← учи́ть), рабо́тник (← рабо́та), слова́рник, ча́йник (← чай), учени́ца"],
+            ["-тель (-тельница f.)", "Subst. m. (f.)", "Handelnde Person oder Gerät", "учи́тель (← учи́ть), писа́тель (← писа́ть), жи́тель (← жить), выключа́тель (← выключа́ть)"],
+            ["-щик / -чик (-щица/-чица)", "Subst. m. (f.)", "Handwerk, Beruf, Tätigkeit", "перево́дчик (← переводи́ть), лётчик (← лета́ть), продаве́ц (vgl. -ец), гардеро́бщик"],
+            ["-ость / -есть", "Subst. f. (immer!)", "Abstrakte Eigenschaft (-keit/-heit)", "мо́лодость (← молодо́й), но́вость (← но́вый), возмо́жность (← возмо́жный), све́жесть"],
+            ["-ение / -ание / -тие", "Subst. n. (immer!)", "Prozess oder Resultat (-ung)", "реше́ние (← реши́ть), образова́ние (← образова́ть), чте́ние (← чита́ть), откры́тие (← откры́ть)"],
+            ["-ство", "Subst. n. (immer!)", "Abstraktum, Sammelbegriff, Bereich", "де́тство (← ребёнок/де́ти), госуда́рство, иску́сство, строи́тельство (← стро́ить)"],
+            ["-к(а)", "Subst. f.", "Weibliche Person, Handlung, Verkleinerung", "студе́нтка, пое́здка (← пое́хать), запи́ска (← записа́ть), ча́шка, ко́мнатка"],
+            ["-ск- (-овск-, -инск-)", "Adjektiv", "Zugehörigkeit, Herkunft, Epoche", "ру́сский, неме́цкий, моско́вский, университе́тский, де́тский, истори́ческий (← исто́рия)"],
+            ["-н-", "Adjektiv", "Allgemeine Beziehung, Material, Zeit", "кни́жный (← кни́га), у́тренний (← у́тро), зи́мний, ле́тний, желе́зный, ва́жный"],
+            ["-ов- / -ев-", "Adjektiv", "Material, Objektbezug, Art", "фрукто́вый (← фрукт), дождево́й (← дождь), мирово́й (← мир), ключево́й (← ключ)"],
+            ["-тельн-", "Adjektiv", "Fähigkeit / Wirkung (oft aus Verben)", "удиви́тельный (← удиви́ть), образова́тельный, замеча́тельный, спаси́тельный"],
+            ["-лив- / -ив-", "Adjektiv", "Neigung oder reiche Eigenschaft", "счастли́вый (← сча́стье), краси́вый, ве́жливый, терпели́вый (← терпе́ть), лени́вый"]
+          ]
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Drei Buchstaben, die das Genus sofort verraten",
+      "body_md": "Unbekanntes Wort im Text? Schau auf das Suffix:\n- **-ость** → **immer Femininum** (*ра́дость*, *ско́рость*, *возмо́жность*)\n- **-ение / -ание / -ство** → **immer Neutrum** (*собы́тие*, *зада́ние*, *о́бщество*)\n- **-тель / -ник / -чик / -щик** → **immer Maskulinum** (*води́тель*, *помо́щник*, *перево́дчик*)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Die Z-Falle bei с-, здесь, зда́ние und здоро́вье",
+      "body_md": "Es gibt im Russischen **kein** Präfix *з-*! Wenn du ein Wort mit stimmhaftem Anlaut [z] hörst, prüfe: Ist es ein Präfix wie in *сде́лать*, *сда́ча*, *сбе́гать*? Dann wird es **immer mit с** geschrieben! Bei *здесь*, *зда́ние*, *здоро́вье*, *здра́вствуй* gehört das **з** fest zur Wurzel."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "ъ vs. ь in einem einzigen Satz",
+      "body_md": "**ъ** = *Trenner nach dem Präfix vor е, ё, ю, я* (**объявле́ние**, **съесть**, **подъе́хать**).\n**ь** = *Weichmacher oder Trenner im Wortstamm* (**семья́**, **пла́тье**, **друзья́**).\nKommt ein **а, о, у, э** nach dem Präfix, brauchst du **gar kein** Zeichen (**сэконо́мить**, **отучи́ть**)."
+    },
+    {
+      "kind": "merksatz",
+      "title_de": "Wortfamilien-Methode: Mit einer Wurzel zehn Wörter lernen",
+      "body_md": "Das Russische belohnt strukturiertes Lernen enorm: Aus der einzigen Wurzel **-пис-** (schreiben) entstehen *писа́ть, написа́ть, подписа́ть, записа́ть, переписа́ть, описа́ть, расписа́ние, запи́ска, пи́сьменный, писа́тель, по́дпись*. Kombiniere dieses Kapitel immer mit der Wurzelsammlung in LingoStudio!"
+    }
+  ],
+  "related_lessons": [28, 29, 30, 31, 32]
+}

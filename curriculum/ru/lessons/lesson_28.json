@@ -1,0 +1,1189 @@
+{
+  "id": 28,
+  "module_id": 7,
+  "language_code": "ru",
+  "title_de": "Vergangenheit (-л/-ла/-ло/-ли), Ausnahmen & Biografien",
+  "title_ru": "Проше́дшее вре́мя и биогра́фия",
+  "subtitle_de": "Bildung des Präteritums nach Genus und Numerus, konsonantische Ausnahmen, bewegliche Betonung sowie Lebensstationen und Zeitausdrücke",
+  "level": "A2",
+  "estimated_minutes": 35,
+  "xp_reward": 150,
+  "summary_de": "Das russische Präteritum ist auf den ersten Blick verblüffend einfach: Statt sechs Personalendungen richtet es sich ausschließlich nach Genus (m./f./n.) und Numerus (Pl.) des Subjekts. Gleichzeitig birgt es charakteristische Tücken — allen voran konsonantische Stämme ohne -л im Maskulinum (мог, нёс, рос, у́мер), den Suppletivstamm шёл/шла/шло/шли und bewegliche Betonungssprünge im Femininum (была́, дала́, жила́, начала́). In dieser Lektion erarbeiten Sie alle Formen systematisch und wenden sie sofort auf realistische Biografien und Lebensmeilensteine an.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Regelmäßige Bildung: Genus und Numerus statt Person",
+      "body_md": "Das russische Präteritum entsteht historisch aus einem Partizip. Deshalb wird es **nicht nach der Person** (1./2./3.), sondern ausschließlich nach **Genus und Numerus** des Subjekts gebildet. Man entfernt die Infinitivendung **-ть** und hängt die jeweilige Endung an:\n\n| Subjekt (Genus / Numerus) | Endung | рабо́тать (arbeiten) | говори́ть (sprechen) | жить (leben) |\n|---|---|---|---|---|\n| **Maskulinum Sg.** (я/ты [Mann], он, студе́нт) | **-л** | рабо́тал | говори́л | жил |\n| **Femininum Sg.** (я/ты [Frau], она́, студе́нтка) | **-ла** | рабо́тала | говори́ла | жила́ |\n| **Neutrum Sg.** (оно́, э́то, письмо́) | **-ло** | рабо́тало | говори́ло | жи́ло |\n| **Plural** (мы, вы, они́ — **вы immer Plural!**) | **-ли** | рабо́тали | говори́ли | жи́ли |\n\nBeachte bei **я** und **ты**: Spricht ein Mann, wählt er **-л** (*я роди́лся*); spricht eine Frau, wählt sie **-ла** (*я родила́сь*). Bei der Höflichkeitsform **вы** steht selbst für eine einzelne Person **immer der Plural -ли** (*Вы уже́ были в Москве́?*). Reflexive Verben behalten nach Konsonant **-ся**, nach Vokal **-сь**: *учи́лся*, *учи́лась*, *учи́лось*, *учи́лись*.",
+      "examples": [
+        {
+          "ru": "Я роди́лся в Каза́ни, а моя́ сестра́ родила́сь в Сама́ре.",
+          "de": "Ich bin in Kasan geboren (m.), und meine Schwester ist in Samara geboren (f.).",
+          "note_de": "-ся nach -л, -сь nach -ла; Endbetonung bei родила́сь!",
+          "voice": "male"
+        },
+        {
+          "ru": "Де́тство прошло́ споко́йно: мы ле́том жи́ли у ба́бушки.",
+          "de": "Die Kindheit verlief ruhig: Im Sommer lebten wir bei der Großmutter.",
+          "note_de": "де́тство (n.) → прошло́; мы → жи́ли",
+          "voice": "female"
+        },
+        {
+          "ru": "Вы учи́лись в э́том университе́те?",
+          "de": "Haben Sie an dieser Universität studiert?",
+          "note_de": "Höfliches вы verlangt immer -ли!",
+          "voice": "male"
+        },
+        {
+          "ru": "Вчера́ весь ве́чер шёл си́льный дождь, и мы оста́лись до́ма.",
+          "de": "Gestern fiel den ganzen Abend starker Regen, und wir blieben zu Hause.",
+          "note_de": "дождь (m.) → шёл (Ausnahme von идти́!)",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Konsonantische Ausnahmen und fehlendes -л im Maskulinum",
+      "body_md": "Verben auf **-ти, -чь, -зть, -сть** sowie Verben auf **-нуть** (mit Stammschwund) und **-ереть** verlieren im **Maskulinum Singular** das **-л**; im Femininum, Neutrum und Plural kehrt das **-л** regulär zurück:\n\n| Infinitiv | m. Sg. (ohne -л!) | f. Sg. | n. Sg. | Plural | Bedeutung |\n|---|---|---|---|---|---|\n| **идти́** | **шёл** | шла | шло | шли | gehen (zu Fuß) |\n| **прийти́ / уйти́** | **пришёл / ушёл** | пришла́ / ушла́ | пришло́ / ушло́ | пришли́ / ушли́ | kommen / weggehen |\n| **мочь / смочь** | **мог / смог** | могла́ / смогла́ | могло́ / смогло́ | могли́ / смогли́ | können / schaffen |\n| **нести́** | **нёс** | несла́ | несло́ | несли́ | tragen (in den Händen) |\n| **везти́** | **вёз** | везла́ | везло́ | везли́ | fahren, befördern |\n| **расти́** | **рос** | росла́ | росло́ | росли́ | wachsen, aufwachsen |\n| **умере́ть** | **у́мер** | умерла́ | у́мерло | у́мерли | sterben |\n| **помо́чь** | **помо́г** | помогла́ | помогло́ | помогли́ | helfen |\n| **привы́кнуть** | **привы́к** | привы́кла | привы́кло | привы́кли | sich gewöhnen |\n| **дости́чь** | **дости́г** | дости́гла | дости́гло | дости́гли | erreichen |\n| **лечь** | **лёг** | легла́ | легло́ | легли́ | sich hinlegen |\n| **жечь / сжечь** | **жёг / сжёг** | жгла / сожгла́ | жгло / сожгло́ | жгли / сожгли́ | (ver)brennen |\n\nBei **есть** (essen), **сесть** (sich setzen) und **класть** (legen) entfällt das **-с-/-д-** im gesamten Präteritum: *ел/е́ла/е́ло/е́ли*, *сел/се́ла/се́ло/се́ли*, *клал/кла́ла/кла́ло/кла́ли*. Beachte zudem den **ё/е-Wechsel**: Im Maskulinum bleibt **ё** betont (*шёл, нёс, вёз, лёг*), in den endbetonten Formen entfällt es (*шла, несла́, везла́, легла́*).",
+      "examples": [
+        {
+          "ru": "Он рос в небольшо́м городке́ на Во́лге, но ра́но уе́хал в столи́цу.",
+          "de": "Er wuchs in einer kleinen Stadt an der Wolga auf, zog aber früh in die Hauptstadt.",
+          "note_de": "расти́ → он рос (kein -л im m. Sg.!)",
+          "voice": "male"
+        },
+        {
+          "ru": "Без ва́шей подде́ржки она́ не смогла́ бы поступи́ть в вуз.",
+          "de": "Ohne Ihre Unterstützung hätte sie es nicht an die Hochschule geschafft.",
+          "note_de": "смочь → она́ смогла́ (mit бы = Konjunktiv)",
+          "voice": "female"
+        },
+        {
+          "ru": "Его́ пра́дед у́мер в ты́сяча девятьсо́т восемьдеся́т пя́том году́.",
+          "de": "Sein Urgroßvater starb im Jahr 1985.",
+          "note_de": "Betonung beachten: он у́мер vs. она́ умерла́!",
+          "voice": "male"
+        },
+        {
+          "ru": "К де́сяти часа́м ве́чера де́ти уже́ легли́ спать.",
+          "de": "Um zehn Uhr abends hatten sich die Kinder schon schlafen gelegt.",
+          "note_de": "лечь → лёг / легла́ / легли́",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Bewegliche Betonung im Femininum & biografische Zeitangaben",
+      "body_md": "Eine kleine, hochfrequente Gruppe einsilbiger Verben und präfigierter Ableitungen verschiebt im **Femininum Singular** die Betonung auf die Endung **-ла́** (und oft mit **не** sogar auf die Verneinungspartikel!):\n\n| Verb | m. Sg. | **f. Sg. (Endbetonung!)** | n. Sg. | Pl. | mit **не** (m. / n. / Pl.) |\n|---|---|---|---|---|---|\n| **быть** | был | **была́** | бы́ло | бы́ли | **не́ был / не́ было / не́ были** (aber: **не была́!**) |\n| **дать** | дал | **дала́** | да́ло | да́ли | **не́ дал / не́ дало / не́ дали** (aber: **не дала́!**) |\n| **жить** | жил | **жила́** | жи́ло | жи́ли | **не́ жил / не́ жило / не́ жили** (aber: **не жила́!**) |\n| **брать** | брал | **брала́** | бра́ло | бра́ли | не брал / не брала́ |\n| **спать** | спал | **спала́** | спа́ло | спа́ли | не спал / не спала́ |\n| **нача́ть** | **на́чал** | **начала́** | **на́чало** | **на́чали** | не на́чал / не начала́ |\n| **приня́ть** | **при́нял** | **приняла́** | **при́няло** | **при́няли** | не при́нял / не приняла́ |\n| **прожи́ть** | **про́жил** | **прожила́** | **про́жило** | **про́жили** | не про́жил / не прожила́ |\n\n**Wichtige Zeitangaben für Biografien:**\n- **в + Jahr (Präp. auf -у́!):** *в две ты́сячи деся́том году́* (im Jahr 2010)\n- **в + Monat (Präp.):** *в апре́ле* (im April)\n- **че́рез + Zeitraum (Akk.):** *че́рез два го́да* (zwei Jahre später / in zwei Jahren)\n- **Zeitraum + наза́д (Akk.):** *пять лет наза́д* (vor fünf Jahren)\n- **по́сле + Genitiv:** *по́сле оконча́ния шко́лы* (nach dem Schulabschluss)",
+      "examples": [
+        {
+          "ru": "А́нна не была́ на э́той конфере́нции, а её брат там был.",
+          "de": "Anna war nicht auf dieser Konferenz, aber ihr Bruder war dort.",
+          "note_de": "была́ (Endbetonung) vs. был",
+          "voice": "female"
+        },
+        {
+          "ru": "Он на́чал изуча́ть медици́ну в две ты́сячи пятна́дцатом году́.",
+          "de": "Er begann 2015 Medizin zu studieren.",
+          "note_de": "Präteritum: на́чал (Anfangsbetonung!), Inf.: нача́ть",
+          "voice": "male"
+        },
+        {
+          "ru": "Ба́бушка прожила́ в э́том до́ме бо́лее сорока́ лет.",
+          "de": "Die Großmutter lebte mehr als vierzig Jahre in diesem Haus.",
+          "note_de": "прожи́ть → прожила́ (f.) vs. про́жил (m.)",
+          "voice": "female"
+        },
+        {
+          "ru": "Че́рез три го́да по́сле вы́пуска он перее́хал за грани́цу.",
+          "de": "Drei Jahre nach dem Abschluss zog er ins Ausland.",
+          "note_de": "че́рез + Akk., по́сле + Gen.",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Das Präteritum kennt keine Personen — nur Genus und Numerus!",
+      "body_md": "Vergiss im Russischen *ich/du/er* für die Vergangenheit! Es zählt nur, **wer** (oder **was**) handelt: **он/я(m.)/ты(m.) → -л**, **она́/я(f.)/ты(f.) → -ла**, **оно́ → -ло**, **мы/вы/они́ → -ли**. Für eine einzelne respektvoll angesprochene Person (**вы**) steht **immer -ли**."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Kein *-л* bei konsonantischen Stämmen im Maskulinum!",
+      "body_md": "Fehlerquelle Nr. 1: ~~он могл~~, ~~он росл~~, ~~он нёсл~~, ~~он умерл~~ gibt es nicht! Das Maskulinum verliert das *-л*: **он мог**, **он рос**, **он нёс**, **он вёз**, **он у́мер**, **он шёл**. Aber sobald eine Frau oder eine Gruppe spricht, ist das *-л-* wieder da: **она́ могла́**, **они́ росли́**, **она́ умерла́**."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Das betonte -ла́ im Femininum",
+      "body_md": "Bei den kurzen Klassikern **быть, дать, жить, брать, спать** zieht das Femininum die Betonung magnetisch nach hinten: **была́, дала́, жила́, брала́, спала́**. Und die wichtigen Biografie-Verben **роди́ться → родила́сь**, **нача́ть → начала́**, **приня́ть → приняла́**, **умере́ть → умерла́** machen es genauso!"
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Jahreszahlen in russischen Lebensläufen",
+      "body_md": "In Biografien (автобиогра́фия / резюме́) wird die Jahreszahl **als Ordnungszahl im Präpositiv** mit der Lokativform **году́** angegeben: *в ты́сяча девятьсо́т девяно́сто пя́том году́* (1995). Nur das **letzte** Wort der Jahreszahl wird dekliniert — alle vorderen Ziffern bleiben im Nominativ!"
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Wie man in Russland über Lebenswege und Patronymika spricht",
+    "body_md": "Wenn Russen ihre Familiengeschichte oder ihren Lebenslauf erzählen, spielen drei kulturelle Marker eine große Rolle: Erstens werden **Geburts- und Studienorte** meist samt Epoche verortet (*в сове́тские го́ды*, *в девяно́стые*), da Umzüge zwischen Regionen (z. B. vom Ural nach Moskau oder St. Petersburg) ganze Familiengeschichten prägen. Zweitens zeigt die **Studienbiografie** (шко́ла → вуз/институ́т → аспиранту́ра) eine traditionell hohe Wertschätzung klassischer Hochschulabschlüsse; man sagt *поступи́ть в университе́т* (aufgenommen werden) und *око́нчить университе́т* (abschließen — für Bildungseinrichtungen **immer** *око́нчить*, nicht *зако́нчить* im strengen Stil!). Drittens verknüpft das **Vatersnamen-System (о́тчество)** jede Biografie automatisch mit der Generation der Eltern."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l28_v01",
+      "word": "проше́дшее вре́мя",
+      "plain": "прошедшее время",
+      "transliteration": "proshedsheye vremya",
+      "german": "Vergangenheit, Präteritum",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "n. Sg.; Gen. проше́дшего вре́мени"
+      },
+      "example_ru": "Сего́дня мы изуча́ем проше́дшее вре́мя ру́сского глаго́ла.",
+      "example_de": "Heute lernen wir das Präteritum des russischen Verbs.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v02",
+      "word": "биогра́фия",
+      "plain": "биография",
+      "transliteration": "biografiya",
+      "german": "Biografie, Lebenslauf",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "биогра́фии",
+        "nominative_pl": "биогра́фии",
+        "animate": false
+      },
+      "example_ru": "Эта биогра́фия учёного чита́ется как рома́н.",
+      "example_de": "Diese Biografie des Wissenschaftlers liest sich wie ein Roman.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v03",
+      "word": "де́тство",
+      "plain": "детство",
+      "transliteration": "detstvo",
+      "german": "Kindheit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "де́тства",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Моё де́тство прошло́ в ти́хом сиби́рском го́роде.",
+      "example_de": "Meine Kindheit verging in einer ruhigen sibirischen Stadt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v04",
+      "word": "ю́ность",
+      "plain": "юность",
+      "transliteration": "yunost'",
+      "german": "Jugend, Jugendzeit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ю́ности",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "В ю́ности де́душка мечта́л стать архите́ктором.",
+      "example_de": "In seiner Jugend träumte der Großvater davon, Architekt zu werden.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v05",
+      "word": "рожде́ние",
+      "plain": "рождение",
+      "transliteration": "rozhdeniye",
+      "german": "Geburt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "рожде́ния",
+        "nominative_pl": "рожде́ния",
+        "animate": false
+      },
+      "example_ru": "По́сле рожде́ния до́чери они́ купи́ли но́вую кварти́ру.",
+      "example_de": "Nach der Geburt der Tochter kauften sie eine neue Wohnung.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v06",
+      "word": "поколе́ние",
+      "plain": "поколение",
+      "transliteration": "pokoleniye",
+      "german": "Generation",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "поколе́ния",
+        "nominative_pl": "поколе́ния",
+        "animate": false
+      },
+      "example_ru": "Ка́ждое поколе́ние по-сво́ему смотри́т на исто́рию.",
+      "example_de": "Jede Generation blickt auf ihre eigene Weise auf die Geschichte.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v07",
+      "word": "собы́тие",
+      "plain": "событие",
+      "transliteration": "sobytiye",
+      "german": "Ereignis, Begebenheit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "собы́тия",
+        "nominative_pl": "собы́тия",
+        "animate": false
+      },
+      "example_ru": "Перее́зд в друго́й го́род стал ва́жным собы́тием.",
+      "example_de": "Der Umzug in eine andere Stadt wurde zu einem wichtigen Ereignis.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v08",
+      "word": "судьба́",
+      "plain": "судьба",
+      "transliteration": "sud'ba",
+      "german": "Schicksal, Lebensweg",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "судьбы́",
+        "nominative_pl": "су́дьбы",
+        "animate": false
+      },
+      "example_ru": "У э́той актри́сы бы́ла удиви́тельная судьба́.",
+      "example_de": "Diese Schauspielerin hatte ein erstaunliches Schicksal.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v09",
+      "word": "вы́пуск",
+      "plain": "выпуск",
+      "transliteration": "vypusk",
+      "german": "Abschluss(jahrgang); Ausgabe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "вы́пуска",
+        "nominative_pl": "вы́пуски",
+        "animate": false
+      },
+      "example_ru": "По́сле вы́пуска из лице́я он пое́хал учи́ться в Томск.",
+      "example_de": "Nach dem Abschluss am Lyzeum fuhr er zum Studieren nach Tomsk.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v10",
+      "word": "карье́ра",
+      "plain": "карьера",
+      "transliteration": "kar'yera",
+      "german": "Karriere, Laufbahn",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "карье́ры",
+        "nominative_pl": "карье́ры",
+        "animate": false
+      },
+      "example_ru": "Её нау́чная карье́ра начала́сь в лаборато́рии фи́зики.",
+      "example_de": "Ihre wissenschaftliche Karriere begann im Physiklabor.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v11",
+      "word": "перее́зд",
+      "plain": "переезд",
+      "transliteration": "pereyezd",
+      "german": "Umzug, Übersiedlung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "перее́зда",
+        "nominative_pl": "перее́зды",
+        "animate": false
+      },
+      "example_ru": "Перее́зд в Берли́н занял почти́ ме́сяц.",
+      "example_de": "Der Umzug nach Berlin dauerte fast einen Monat.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v12",
+      "word": "сва́дьба",
+      "plain": "свадьба",
+      "transliteration": "svad'ba",
+      "german": "Hochzeit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "сва́дьбы",
+        "nominative_pl": "сва́дьбы",
+        "animate": false
+      },
+      "example_ru": "Сва́дьба ста́ршего бра́та была́ ле́том на о́зере.",
+      "example_de": "Die Hochzeit des älteren Bruders war im Sommer am See.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v13",
+      "word": "пе́нсия",
+      "plain": "пенсия",
+      "transliteration": "pensiya",
+      "german": "Rente, Ruhestand",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "пе́нсии",
+        "nominative_pl": "пе́нсии",
+        "animate": false
+      },
+      "example_ru": "По́сле вы́хода на пе́нсию па́па на́чал рисова́ть.",
+      "example_de": "Nach dem Renteneintritt begann Papa zu malen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v14",
+      "word": "па́мять",
+      "plain": "память",
+      "transliteration": "pamyat'",
+      "german": "Gedächtnis, Erinnerung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "па́мяти",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "В па́мяти оста́лись са́мые тёплые шко́льные го́ды.",
+      "example_de": "In der Erinnerung blieben die wärmsten Schuljahre.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v15",
+      "word": "награ́да",
+      "plain": "награда",
+      "transliteration": "nagrada",
+      "german": "Auszeichnung, Preis",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "награ́ды",
+        "nominative_pl": "награ́ды",
+        "animate": false
+      },
+      "example_ru": "За свой прое́кт инжене́р получи́л прести́жную награ́ду.",
+      "example_de": "Für sein Projekt erhielt der Ingenieur eine angesehene Auszeichnung.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v16",
+      "word": "у́спех",
+      "plain": "успех",
+      "transliteration": "uspekh",
+      "german": "Erfolg",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "успе́ха",
+        "nominative_pl": "успе́хи",
+        "animate": false
+      },
+      "example_ru": "Пье́са име́ла большо́й успе́х у пу́блики.",
+      "example_de": "Das Theaterstück hatte großen Erfolg beim Publikum.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v17",
+      "word": "о́пыт",
+      "plain": "опыт",
+      "transliteration": "opyt",
+      "german": "Erfahrung; Experiment",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "о́пыта",
+        "nominative_pl": "о́пыты",
+        "animate": false
+      },
+      "example_ru": "Работа́я в больни́це, она́ приобрела́ це́нный о́пыт.",
+      "example_de": "Durch die Arbeit im Krankenhaus erwarb sie wertvolle Erfahrung.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v18",
+      "word": "роди́ться",
+      "plain": "родиться",
+      "transliteration": "rodit'sya",
+      "german": "geboren werden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "рожда́ться",
+        "conjugation": "II",
+        "form_1sg": "рожу́сь",
+        "form_3pl": "родя́тся",
+        "case_government": "где? (в + Präp.)"
+      },
+      "example_ru": "Моя́ ма́ма родила́сь в конце́ октября́.",
+      "example_de": "Meine Mutter wurde Ende Oktober geboren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v19",
+      "word": "расти́",
+      "plain": "расти",
+      "transliteration": "rasti",
+      "german": "wachsen, aufwachsen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "вы́расти",
+        "conjugation": "I",
+        "form_1sg": "расту́",
+        "form_3pl": "расту́т",
+        "case_government": "где? (в + Präp.); кем? (Instr.)"
+      },
+      "example_ru": "Я рос в семье́ учителе́й, поэ́тому до́ма всегда́ бы́ли кни́ги.",
+      "example_de": "Ich wuchs in einer Lehrerfamilie auf, deshalb gab es zu Hause immer Bücher.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v20",
+      "word": "вы́расти",
+      "plain": "вырасти",
+      "transliteration": "vyrasti",
+      "german": "heranwachsen, groß werden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "расти́",
+        "conjugation": "I",
+        "form_1sg": "вы́расту",
+        "form_3pl": "вы́растут",
+        "case_government": "где? (в + Präp.)"
+      },
+      "example_ru": "Де́ти вы́росли о́чень бы́стро и уе́хали учи́ться.",
+      "example_de": "Die Kinder wurden sehr schnell groß und zogen zum Studium weg.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v21",
+      "word": "поступи́ть",
+      "plain": "поступить",
+      "transliteration": "postupit'",
+      "german": "eintreten, aufgenommen werden (Uni/Schule); handeln",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "поступа́ть",
+        "conjugation": "II",
+        "form_1sg": "поступлю́",
+        "form_3pl": "посту́пят",
+        "case_government": "куда́? (в/на + Akk.)"
+      },
+      "example_ru": "По́сле шко́лы она́ поступи́ла на истори́ческий факульте́т.",
+      "example_de": "Nach der Schule wurde sie an der historischen Fakultät aufgenommen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v22",
+      "word": "око́нчить",
+      "plain": "окончить",
+      "transliteration": "okonchit'",
+      "german": "abschließen (Schule, Hochschule)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "ока́нчивать",
+        "conjugation": "II",
+        "form_1sg": "око́нчу",
+        "form_3pl": "око́нчат",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Он око́нчил университе́т с кра́сным дипло́мом.",
+      "example_de": "Er schloss die Universität mit Auszeichnung ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v23",
+      "word": "перее́хать",
+      "plain": "переехать",
+      "transliteration": "pereyekhat'",
+      "german": "umziehen, übersiedeln",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "переезжа́ть",
+        "conjugation": "I",
+        "form_1sg": "перее́ду",
+        "form_3pl": "перее́дут",
+        "case_government": "куда́? (в/на + Akk.)"
+      },
+      "example_ru": "В две ты́сячи восемна́дцатом году́ мы перее́хали в Ни́жний Но́вгород.",
+      "example_de": "Im Jahr 2018 sind wir nach Nischni Nowgorod umgezogen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v24",
+      "word": "жени́ться",
+      "plain": "жениться",
+      "transliteration": "zhenit'sya",
+      "german": "heiraten (vom Mann; auch beide: они́ жени́лись)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "biaspectual",
+        "aspect_pair": "жени́ться",
+        "conjugation": "II",
+        "form_1sg": "женю́сь",
+        "form_3pl": "же́нятся",
+        "case_government": "на ком? (Präp.)"
+      },
+      "example_ru": "Дми́трий жени́лся на Еле́не че́рез два го́да по́сле знако́мства.",
+      "example_de": "Dmitri heiratete Jelena zwei Jahre nach dem Kennenlernen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v25",
+      "word": "вы́йти за́муж",
+      "plain": "выйти замуж",
+      "transliteration": "vyti zamuzh",
+      "german": "heiraten (von der Frau)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "выходи́ть за́муж",
+        "conjugation": "irreg",
+        "form_1sg": "вы́йду за́муж",
+        "form_3pl": "вы́йдут за́муж",
+        "case_government": "за кого́? (Akk.)"
+      },
+      "example_ru": "Сестра́ вы́шла за́муж за инжене́ра из Ту́лы.",
+      "example_de": "Die Schwester heiratete einen Ingenieur aus Tula.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v26",
+      "word": "умере́ть",
+      "plain": "умереть",
+      "transliteration": "umeret'",
+      "german": "sterben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "умира́ть",
+        "conjugation": "I",
+        "form_1sg": "умру́",
+        "form_3pl": "умру́т",
+        "case_government": "от чего́? (Gen.)"
+      },
+      "example_ru": "Поэ́т у́мер молоды́м, но его́ стихи́ оста́лись с на́ми.",
+      "example_de": "Der Dichter starb jung, doch seine Gedichte blieben bei uns.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v27",
+      "word": "прожи́ть",
+      "plain": "прожить",
+      "transliteration": "prozhit'",
+      "german": "verbringen, eine Zeitlang leben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "прожива́ть",
+        "conjugation": "I",
+        "form_1sg": "проживу́",
+        "form_3pl": "проживу́т",
+        "case_government": "где? (в/на + Präp.); ско́лько вре́мени? (Akk.)"
+      },
+      "example_ru": "Праба́бушка прожила́ о́чень до́лгую и интере́сную жизнь.",
+      "example_de": "Die Urgroßmutter lebte ein sehr langes und interessantes Leben.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v28",
+      "word": "дости́чь",
+      "plain": "достичь",
+      "transliteration": "dostich'",
+      "german": "erreichen, erzielen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "достига́ть",
+        "conjugation": "I",
+        "form_1sg": "дости́гну",
+        "form_3pl": "дости́гнут",
+        "case_government": "чего́? (Gen.)"
+      },
+      "example_ru": "Благода́ря трудолю́бию он дости́г большо́го успе́ха.",
+      "example_de": "Dank seines Fleißes erreichte er großen Erfolg.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v29",
+      "word": "нести́",
+      "plain": "нести",
+      "transliteration": "nesti",
+      "german": "tragen (gerichtet, in den Händen)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "понести́",
+        "conjugation": "I",
+        "form_1sg": "несу́",
+        "form_3pl": "несу́т",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Курье́р нёс тяжёлую коро́бку на пя́тый эта́ж.",
+      "example_de": "Der Kurier trug den schweren Karton in den fünften Stock.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v30",
+      "word": "везти́",
+      "plain": "везти",
+      "transliteration": "vezti",
+      "german": "fahren, befördern (mit Fahrzeug)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "повезти́",
+        "conjugation": "I",
+        "form_1sg": "везу́",
+        "form_3pl": "везу́т",
+        "case_government": "кого́?/что? (Akk.)"
+      },
+      "example_ru": "Оте́ц вёз нас на да́чу че́рез весь лес.",
+      "example_de": "Der Vater fuhr uns durch den ganzen Wald zur Datscha.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v31",
+      "word": "привы́кнуть",
+      "plain": "привыкнуть",
+      "transliteration": "privyknut'",
+      "german": "sich gewöhnen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "привыка́ть",
+        "conjugation": "I",
+        "form_1sg": "привы́кну",
+        "form_3pl": "привы́кнут",
+        "case_government": "к кому́?/к чему́? (Dat.)"
+      },
+      "example_ru": "Он бы́стро привы́к к се́верному кли́мату.",
+      "example_de": "Er gewöhnte sich schnell an das nördliche Klima.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v32",
+      "word": "лечь",
+      "plain": "лечь",
+      "transliteration": "lech'",
+      "german": "sich hinlegen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "ложи́ться",
+        "conjugation": "I",
+        "form_1sg": "ля́гу",
+        "form_3pl": "ля́гут",
+        "case_government": "куда́? (в/на + Akk.)"
+      },
+      "example_ru": "По́сле до́лгой доро́ги я лёг спать в де́вять ве́чера.",
+      "example_de": "Nach dem langen Weg legte ich mich um neun Uhr abends schlafen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v33",
+      "word": "мочь",
+      "plain": "мочь",
+      "transliteration": "moch'",
+      "german": "können, imstande sein",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "смочь",
+        "conjugation": "I",
+        "form_1sg": "могу́",
+        "form_3pl": "мо́гут",
+        "case_government": "+ Infinitiv"
+      },
+      "example_ru": "В ю́ности де́душка мог проплы́ть це́лое о́зеро.",
+      "example_de": "In seiner Jugend konnte der Großvater durch den ganzen See schwimmen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v34",
+      "word": "нача́ть",
+      "plain": "начать",
+      "transliteration": "nachat'",
+      "german": "beginnen, anfangen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "начина́ть",
+        "conjugation": "I",
+        "form_1sg": "начну́",
+        "form_3pl": "начну́т",
+        "case_government": "что? (Akk.) / + Infinitiv (impf.)"
+      },
+      "example_ru": "Она́ начала́ писа́ть дневни́к в четы́рнадцать лет.",
+      "example_de": "Sie begann mit vierzehn Jahren, ein Tagebuch zu schreiben.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v35",
+      "word": "про́шлый",
+      "plain": "прошлый",
+      "transliteration": "proshlyy",
+      "german": "vergangen, vorig, letzt",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "в про́шлом году́ = letztes Jahr; на про́шлой неде́ле = letzte Woche"
+      },
+      "example_ru": "В про́шлом году́ мы встре́тились в Петерго́фе.",
+      "example_de": "Letztes Jahr trafen wir uns in Peterhof.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v36",
+      "word": "наза́д",
+      "plain": "назад",
+      "transliteration": "nazad",
+      "german": "vor (zeitlich nach Akk.); zurück",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "immer nachgestellt: три го́да наза́д (vor drei Jahren)"
+      },
+      "example_ru": "Де́сять лет наза́д на э́том ме́сте был парк.",
+      "example_de": "Vor zehn Jahren war an dieser Stelle ein Park.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v37",
+      "word": "ра́ньше",
+      "plain": "раньше",
+      "transliteration": "ran'she",
+      "german": "früher, eher",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Komparativ zu ра́но"
+      },
+      "example_ru": "Ра́ньше на́ша семья́ жила́ в ста́ром до́ме у реки́.",
+      "example_de": "Früher wohnte unsere Familie in einem alten Haus am Fluss.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v38",
+      "word": "по́зже",
+      "plain": "позже",
+      "transliteration": "pozzhe",
+      "german": "später",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Komparativ zu по́здно (synonym: поздне́е)"
+      },
+      "example_ru": "Чуть по́зже он откры́л со́бственную мастерску́ю.",
+      "example_de": "Etwas später eröffnete er seine eigene Werkstatt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l28_v39",
+      "word": "одна́жды",
+      "plain": "однажды",
+      "transliteration": "odnazhdy",
+      "german": "eines Tages, einmal (früher)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Signalwort für einmaliges Ereignis in der Vergangenheit"
+      },
+      "example_ru": "Одна́жды зимо́й мы заблуди́лись в лесу́.",
+      "example_de": "Eines Winters verirrten wir uns im Wald.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l28_v40",
+      "word": "до сих пор",
+      "plain": "до сих пор",
+      "transliteration": "do sikh por",
+      "german": "bis heute, immer noch",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "unveränderliche Zeitwendung"
+      },
+      "example_ru": "Он до сих пор храни́т пи́сьма из студе́нческих лет.",
+      "example_de": "Er bewahrt bis heute die Briefe aus seinen Studienjahren auf.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l28_d01",
+      "title_de": "Gespräch über die Familiengeschichte",
+      "title_ru": "Разгово́р об исто́рии семьи́",
+      "context_de": "Olga und Maxim schauen gemeinsam alte Familienfotos in einem Album an.",
+      "lines": [
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "Макси́м, э́то твой де́душка на фо́то? Где он роди́лся?",
+          "de": "Maxim, ist das dein Großvater auf dem Foto? Wo ist er geboren?",
+          "note_de": "роди́лся (m.) vs. родила́сь (f.)"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Да, он роди́лся в Во́логде в ты́сяча девятьсо́т сороково́м году́. Он рос там до восемна́дцати лет.",
+          "de": "Ja, er wurde 1940 in Wologda geboren. Er wuchs dort bis zu seinem achtzehnten Lebensjahr auf.",
+          "note_de": "рос ohne -л im Maskulinum!"
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "А твоя́ ба́бушка то́же жила́ в Во́логде?",
+          "de": "Und wohnte deine Großmutter auch in Wologda?",
+          "note_de": "Bewegliche Betonung: жила́"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Нет, она́ не жила́ там. Она́ поступи́ла в ленингра́дский институ́т, а по́сле вы́пуска перее́хала к нему́.",
+          "de": "Nein, sie lebte nicht dort. Sie wurde an einem Leningrader Institut aufgenommen und zog nach dem Abschluss zu ihm.",
+          "note_de": "не жила́: Betonung bleibt auf -ла́!"
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "Как они́ вообще́ познако́мились?",
+          "de": "Wie haben sie sich überhaupt kennengelernt?",
+          "note_de": "Plural -ли (они́)"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Де́душка был в командиро́вке и нёс тяжёлый чемода́н на вокза́ле. Ба́бушка помогла́ ему́, и че́рез год они́ жени́лись.",
+          "de": "Opa war auf Dienstreise und trug einen schweren Koffer am Bahnhof. Oma half ihm, und ein Jahr später heirateten sie.",
+          "note_de": "нёс (ohne -л), помогла́ (f. von помо́чь)"
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "Кака́я тёплая исто́рия! И ско́лько лет они́ прожи́ли вме́сте?",
+          "de": "Was für eine herzerwärmende Geschichte! Und wie viele Jahre lebten sie zusammen?",
+          "note_de": "прожи́ли (Pl. von прожи́ть)"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Почти́ пятьдеся́т пять лет! Ба́бушка до сих пор живёт в том же до́ме, а де́душка у́мер пять лет наза́д.",
+          "de": "Fast fünfundfünfzig Jahre! Oma lebt bis heute in demselben Haus, und Opa starb vor fünf Jahren.",
+          "note_de": "у́мер (Anfangsbetonung, ohne -л); пять лет наза́д"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l28_r01",
+    "title_de": "Die Geschichte meiner Großmutter",
+    "title_ru": "Исто́рия мое́й ба́бушки",
+    "text_ru": "Моя́ ба́бушка Ни́на родила́сь в Сиби́ри в ты́сяча девятьсо́т пятьдеся́т второ́м году́. Её де́тство бы́ло нелёгким, но о́чень дру́жным. Она́ ра́но начала́ помога́ть роди́телям, а по́сле шко́лы поступи́ла в медици́нский институ́т. Снача́ла ба́бушка не могла́ привы́кнуть к большо́му го́роду, но че́рез полго́да она́ нашла́ подру́г и полюби́ла студе́нческую жизнь. В ты́сяча девятьсо́т семьдеся́т шесто́м году́ она́ око́нчила институ́т и вы́шла за́муж за моего́ де́душку. Вме́сте они́ перее́хали в Яросла́вль и прожи́ли там всю жизнь. На пе́нсии ба́бушка не сиди́т без де́ла: она́ до сих пор чита́ет кни́ги по исто́рии и пи́шет мемуа́ры для на́шей семьи́.",
+    "translation_de": "Meine Großmutter Nina wurde 1952 in Sibirien geboren. Ihre Kindheit war nicht leicht, aber von großem Zusammenhalt geprägt. Sie begann früh, den Eltern zu helfen, und nach der Schule wurde sie am medizinischen Institut aufgenommen. Anfangs konnte sich die Großmutter nicht an die große Stadt gewöhnen, doch nach einem halben Jahr fand sie Freundinnen und gewann das Studentenleben lieb. 1976 schloss sie das Institut ab und heiratete meinen Großvater. Gemeinsam zogen sie nach Jaroslawl und verbrachten dort ihr ganzes Leben. Im Ruhestand sitzt die Großmutter nicht untätig herum: Sie liest bis heute Geschichtsbücher und schreibt Memoiren für unsere Familie.",
+    "notes_de": "Achten Sie auf die Betonungssprünge im Femininum: родила́сь, начала́, могла́, нашла́, вы́шла (Präfix вы́- zieht beim vollendeten Aspekt stets den Ton auf sich!). Dagegen trägt прожи́ли im Plural den Akzent auf dem Stamm, im Maskulinum hieße es про́жил, im Femininum прожила́."
+  },
+  "exercises": [
+    {
+      "id": "ru_l28_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Präteritumform von расти́ (aufwachsen).",
+      "sentence_ru": "Мой оте́ц ___ в небольшо́м городке́ на реке́.",
+      "sentence_de": "Mein Vater wuchs in einer kleinen Stadt am Fluss auf.",
+      "options": [
+        "рос",
+        "росла́",
+        "росли́",
+        "росл"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "расти́ verliert im Maskulinum Singular das -л: он рос (nie росл!)."
+    },
+    {
+      "id": "ru_l28_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Präteritumform für das höfliche вы.",
+      "sentence_ru": "Ива́н Петро́вич, где вы ___ университе́т?",
+      "sentence_de": "Iwan Petrowitsch, wo haben Sie die Universität abgeschlossen?",
+      "options": [
+        "око́нчило",
+        "око́нчили",
+        "око́нчил",
+        "око́нчила"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Auch wenn вы eine einzelne männliche Person anredet, steht das Präteritum im Russischen immer im Plural (-ли): вы око́нчили."
+    },
+    {
+      "id": "ru_l28_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Präteritumform von умере́ть (sterben).",
+      "sentence_ru": "Знамени́тый писа́тель ___ в ты́сяча девятьсо́т сороково́м году́.",
+      "sentence_de": "Der berühmte Schriftsteller starb im Jahr 1940.",
+      "options": [
+        "умерла́",
+        "у́мерли",
+        "у́мер",
+        "умерл"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "умере́ть bildet im Maskulinum Singular die Form ohne -л mit Anfangsbetonung: он у́мер. Im Femininum dagegen: она́ умерла́."
+    },
+    {
+      "id": "ru_l28_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze das passende Verb für „heiraten“ (Subjekt: Frau).",
+      "sentence_ru": "В про́шлом году́ моя́ сестра́ ___ за́муж за врача́.",
+      "sentence_de": "Letztes Jahr heiratete meine Schwester einen Arzt.",
+      "options": [
+        "вы́шел",
+        "ушла́",
+        "жени́лась",
+        "вы́шла"
+      ],
+      "correct_index": 3,
+      "voice": "female",
+      "explanation_de": "Für Frauen verwendet man die Wendung вы́йти за́муж за + Akkusativ: она́ вы́шла за́муж. жени́ться на + Präp. gilt für Männer."
+    },
+    {
+      "id": "ru_l28_e05",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Präteritumform von мочь (können).",
+      "sentence_ru": "Вчера́ из-за дождя́ мы не ___ пойти́ в парк.",
+      "sentence_de": "Gestern konnten wir wegen des Regens nicht in den Park gehen.",
+      "options": [
+        "могли́",
+        "мо́жем",
+        "мог",
+        "могла́"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Das Subjekt мы verlangt den Plural auf -ли: могли́. мо́жем ist Präsens."
+    },
+    {
+      "id": "ru_l28_e06",
+      "type": "minimal_pair",
+      "prompt_de": "Höre genau hin: Welche Form von нача́ть (beginnen) wird gesprochen?",
+      "audio_text_ru": "начала́",
+      "voice": "female",
+      "phonetic_focus_de": "Bewegliche Betonung im Präteritum: m. на́чал vs. f. начала́",
+      "options": [
+        {
+          "ru": "на́чал",
+          "plain": "начал",
+          "german": "er begann"
+        },
+        {
+          "ru": "начала́",
+          "plain": "начала",
+          "german": "sie begann"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Bei нача́ть wandert die Betonung im Femininum auf die Endung -ла́ (начала́), während Maskulinum, Neutrum und Plural auf dem Präfix betont sind (на́чал, на́чало, на́чали)."
+    },
+    {
+      "id": "ru_l28_e07",
+      "type": "minimal_pair",
+      "prompt_de": "Höre genau hin: Wird die Form mit oder ohne -л am Ende gesprochen?",
+      "audio_text_ru": "нёс",
+      "voice": "male",
+      "phonetic_focus_de": "Konsonantisches Präteritum: он нёс vs. она́ несла́",
+      "options": [
+        {
+          "ru": "нёс",
+          "plain": "нёс",
+          "german": "er trug"
+        },
+        {
+          "ru": "несла́",
+          "plain": "несла",
+          "german": "sie trug"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Im Maskulinum fällt -л weg und die Betonung liegt auf ё (нёс). Im Femininum kehrt -л zurück und die Endung ist betont (несла́)."
+    },
+    {
+      "id": "ru_l28_e08",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die korrekte deutsche Übersetzung.",
+      "audio_text_ru": "Че́рез два го́да по́сле вы́пуска она́ перее́хала в Санкт-Петербу́рг.",
+      "voice": "female",
+      "options": [
+        "Vor zwei Jahren schloss sie die Schule in Sankt Petersburg ab.",
+        "Zwei Jahre nach dem Abschluss zog sie nach Sankt Petersburg um.",
+        "In zwei Jahren wird sie ihr Studium in Sankt Petersburg beginnen.",
+        "Nach zwei Jahren Studium verließ sie Sankt Petersburg für immer."
+      ],
+      "correct_index": 1,
+      "explanation_de": "че́рез два го́да по́сле вы́пуска = zwei Jahre nach dem Abschluss; она́ перее́хала = sie zog um."
+    },
+    {
+      "id": "ru_l28_e09",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die grammatisch und inhaltlich passende Antwort.",
+      "audio_text_ru": "Когда́ родила́сь ва́ша ста́ршая сестра́?",
+      "voice": "male",
+      "options": [
+        "Она́ роди́лся в ма́е.",
+        "Она́ родила́сь в де́вять часо́в на вокза́ле.",
+        "Она́ родила́сь в две ты́сячи пе́рвом году́.",
+        "Мы роди́лись в про́шлом ме́сяце в университе́те."
+      ],
+      "correct_index": 2,
+      "explanation_de": "Auf die Frage nach der älteren Schwester (f.) antwortet man mit она́ родила́сь und einer Jahreszahl im Präpositiv mit году́."
+    },
+    {
+      "id": "ru_l28_e10",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Mein Großvater wuchs in Sibirien auf.“",
+      "target_tokens": [
+        "Мой",
+        "де́душка",
+        "рос",
+        "в",
+        "Сиби́ри."
+      ],
+      "distractors": [
+        "росла́",
+        "росл",
+        "Сиби́рь"
+      ],
+      "translation_ru": "Мой де́душка рос в Сиби́ри.",
+      "voice": "male",
+      "explanation_de": "де́душка ist grammatisch maskulin → мой und рос (ohne -л!). Auf die Frage где? steht Сиби́рь im Präpositiv auf -и (в Сиби́ри)."
+    },
+    {
+      "id": "ru_l28_e11",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Sie war gestern nicht auf der Konferenz.“",
+      "target_tokens": [
+        "Она́",
+        "не",
+        "была́",
+        "вчера́",
+        "на",
+        "конфере́нции."
+      ],
+      "distractors": [
+        "не́ был",
+        "в",
+        "конфере́нция"
+      ],
+      "translation_ru": "Она́ не была́ вчера́ на конфере́нции.",
+      "voice": "female",
+      "explanation_de": "Im Femininum lautet das Präteritum von быть immer была́ (auch mit не!). Die Präposition zu конфере́нция ist immer на + Präpositiv auf -ии."
+    },
+    {
+      "id": "ru_l28_e12",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die unregelmäßigen Präteritumformen ihren deutschen Bedeutungen zu.",
+      "pairs": [
+        {
+          "left": "он шёл",
+          "right": "er ging (zu Fuß)"
+        },
+        {
+          "left": "он нёс",
+          "right": "er trug"
+        },
+        {
+          "left": "он вёз",
+          "right": "er fuhr / beförderte"
+        },
+        {
+          "left": "он мог",
+          "right": "er konnte"
+        },
+        {
+          "left": "он лёг",
+          "right": "er legte sich hin"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Alle fünf Formen gehören zu den konsonantischen bzw. suppletiven Ausnahmen ohne -л im Maskulinum Singular."
+    },
+    {
+      "id": "ru_l28_e13",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre die Aufnahmen und ordne sie den richtigen russischen Präteritumformen zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "у́мер",
+          "audio_ru": "у́мер"
+        },
+        {
+          "left": "Audio 2",
+          "right": "умерла́",
+          "audio_ru": "умерла́"
+        },
+        {
+          "left": "Audio 3",
+          "right": "при́нял",
+          "audio_ru": "при́нял"
+        },
+        {
+          "left": "Audio 4",
+          "right": "приняла́",
+          "audio_ru": "приняла́"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Achte auf die klare Gegenüberstellung von Anfangsbetonung im Maskulinum (у́мер, при́нял) und Endbetonung im Femininum (умерла́, приняла́)."
+    },
+    {
+      "id": "ru_l28_e14",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den kurzen biografischen Abschnitt und beantworte die Frage.",
+      "passage_ru": "В ты́сяча девятьсо́т девяно́сто пя́том году́ Андре́й око́нчил шко́лу в Омске. По́сле вы́пуска он поступи́л в университе́т в Новосиби́рске, а че́рез пять лет перее́хал в Москву́, где и на́чал карье́ру инжене́ра.",
+      "question_de": "In welchem Jahr zog Andrej laut dem Text nach Moskau?",
+      "options": [
+        "2005",
+        "1990",
+        "1995",
+        "2000"
+      ],
+      "correct_index": 3,
+      "explanation_de": "Er machte 1995 seinen Schulabschluss und zog fünf Jahre später («че́рез пять лет») nach Moskau: 1995 + 5 = 2000."
+    },
+    {
+      "id": "ru_l28_e15",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle den richtigen Zeitausdruck für „vor fünf Jahren“.",
+      "sentence_ru": "Э́ту шко́лу постро́или пять лет ___.",
+      "sentence_de": "Diese Schule wurde vor fünf Jahren gebaut.",
+      "options": [
+        "наза́д",
+        "по́зже",
+        "ра́ньше",
+        "че́рез"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "„vor + Zeitraum“ heißt im Russischen Zeitraum (Akk.) + наза́д, wobei наза́д immer nachgestellt wird: пять лет наза́д."
+    }
+  ]
+}

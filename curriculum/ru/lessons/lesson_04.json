@@ -1,0 +1,1144 @@
+{
+  "id": 4,
+  "module_id": 1,
+  "language_code": "ru",
+  "title_de": "Begrüßungen, ты vs. вы & Sich vorstellen",
+  "title_ru": "Приве́тствия и знако́мство",
+  "subtitle_de": "Registergerecht grüßen, sich verabschieden und das dreiteilige russische Namenssystem",
+  "level": "A0–A1",
+  "estimated_minutes": 30,
+  "xp_reward": 140,
+  "summary_de": "In dieser Lektion lernst du die wichtigsten Begrüßungs-, Abschieds- und Höflichkeitsformeln des Russischen für informelle und formelle Situationen. Du verstehst die pragmatische Grenze zwischen ты und вы, kannst dich mit «Меня́ зову́т ...» vorstellen und bildest deine ersten russischen Vatersnamen (о́тчества).",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Begrüßen und Verabschieden nach Register und Tageszeit",
+      "body_md": "Im Russischen hängt die Wahl der Begrüßung stark vom **Register** (informell `ты` vs. formell `вы`) und von der **Tageszeit** ab. Anders als im Deutschen gibt es für *Guten Abend* und *Gute Nacht* klare Grenzen: `До́брый ве́чер` sagt man beim Zusammentreffen am Abend, `Споко́йной но́чи` ausschließlich beim Schlafengehen oder späten Abschied.\n\n| Situation | Informell (`ты`) | Formell / Neutral (`вы`) |\n|---|---|---|\n| Allgemeine Begrüßung | Приве́т! | Здра́вствуйте! |\n| Morgen (bis ca. 11–12 Uhr) | До́брое у́тро! | До́брое у́тро! |\n| Tag (ca. 12–17 Uhr) | До́брый день! | До́брый день! |\n| Abend (ab ca. 17–18 Uhr) | До́брый ве́чер! | До́брый ве́чер! |\n| Abschied | Пока́! | До свида́ния! |\n| Nach dem Befinden fragen | Как дела́? | Как у вас дела́? |\n\nBeachte die Aussprache von `Здра́вствуйте`: Das erste **`в`** ist stumm, du sprichst ungefähr *zdrástwujte*.",
+      "examples": [
+        {
+          "ru": "Здра́вствуйте, А́нна Петро́вна! Как у вас дела́?",
+          "de": "Guten Tag, Anna Petrowna! Wie geht es Ihnen?",
+          "note_de": "Formelle Begrüßung mit Vorname + Vatersname und вы",
+          "voice": "male"
+        },
+        {
+          "ru": "Приве́т, Ди́ма! Как дела́?",
+          "de": "Hallo, Dima! Wie geht's?",
+          "note_de": "Informell unter Freunden, Kurzform Ди́ма von Дми́трий",
+          "voice": "female"
+        },
+        {
+          "ru": "До́брое у́тро! Ко́фе и́ли чай?",
+          "de": "Guten Morgen! Kaffee oder Tee?",
+          "note_de": "у́тро ist Neutrum, daher до́брое",
+          "voice": "female"
+        },
+        {
+          "ru": "До свида́ния! Всего́ до́брого!",
+          "de": "Auf Wiedersehen! Alles Gute!",
+          "note_de": "Höflicher Standardabschied",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Sich vorstellen: Die unpersönliche Wendung «Меня́ зову́т ...»",
+      "body_md": "Auf die Frage nach dem Namen verwendet das Russische **nicht** „Ich heiße“, sondern wörtlich **„Mich nennen sie …“** (3. Person Plural von `звать` – *rufen, nennen*). Das Pronomen steht daher im **Akkusativ**.\n\n| Frage | Antwort | Wörtliche Bedeutung |\n|---|---|---|\n| Как **тебя́** зову́т? (ты) | **Меня́** зову́т Ма́ша. | Wie nennt man dich? — Mich nennt man Mascha. |\n| Как **вас** зову́т? (вы) | **Меня́** зову́т Ива́н Серге́евич. | Wie nennt man Sie? — Mich nennt man Iwan Sergejewitsch. |\n| Как **его́** зову́т? | **Его́** зову́т Па́вел. | Wie heißt er? — Er heißt Pawel. |\n| Как **её** зову́т? | **Её** зову́т О́льга. | Wie heißt sie? — Sie heißt Olga. |\n| Как **их** зову́т? | **Их** зову́т А́нна и Макси́м. | Wie heißen sie (Pl.)? — Sie heißen Anna und Maxim. |\n\nBei der Vorstellung antwortet man üblicherweise mit **`О́чень прия́тно!`** (*Sehr angenehm!*) oder **`Прия́тно познако́миться!`** (*Angenehm, Sie/dich kennenzulernen!*). Beachte außerdem die Aussprache von **`его́`**: Das `г` wird hier als **`в`** [v] gesprochen (*jewó*).",
+      "examples": [
+        {
+          "ru": "Извини́те, как вас зову́т?",
+          "de": "Entschuldigen Sie, wie heißen Sie?",
+          "note_de": "Извини́те (вы) vs. извини́ (ты)",
+          "voice": "female"
+        },
+        {
+          "ru": "Меня́ зову́т Ната́лья. А как тебя́ зову́т?",
+          "de": "Ich heiße Natalja. Und wie heißt du?",
+          "note_de": "Меня́ / тебя́ sind Akkusativformen",
+          "voice": "female"
+        },
+        {
+          "ru": "О́чень прия́тно познако́миться!",
+          "de": "Sehr angenehm, Sie kennenzulernen!",
+          "note_de": "Standardreaktion nach dem Namen",
+          "voice": "male"
+        },
+        {
+          "ru": "Э́то мой колле́га. Его́ зову́т Андре́й.",
+          "de": "Das ist mein Kollege. Er heißt Andrej.",
+          "note_de": "его́ wird [jewó] ausgesprochen",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Das dreiteilige Namenssystem: И́мя – О́тчество – Фами́лия",
+      "body_md": "Jede russische Person trägt offiziell drei Namensbestandteile:\n\n1. **И́мя** (Vorname): z. B. `Ива́н`, `Мари́я`.\n2. **О́тчество** (Vatersname / Patronym): wird aus dem Vornamen des Vaters abgeleitet.\n3. **Фами́лия** (Nachname): meist geschlechtsspezifisch flektiert (`Петро́в` / `Петро́ва`, `Смирно́в` / `Смирно́ва`).\n\n| Vorname des Vaters | Stammauslaut | Männliches О́тчество | Weibliches О́тчество |\n|---|---|---|---|\n| Ива́н | harter Konsonant | Ива́н**ович** | Ива́н**овна** |\n| Алекса́ндр | harter Konsonant | Алекса́ндр**ович** | Алекса́ндр**овна** |\n| Серге́й | `-й` | Серге́**евич** | Серге́**евна** |\n| Андре́й | `-й` | Андре́**евич** | Андре́**евна** |\n| И́горь | `-ь` | И́гор**евич** | И́гор**евна** |\n| Дми́трий | `-ий` | Дми́три**евич** | Дми́три**евна** |\n\nWichtig: In formellen und beruflichen Gesprächen spricht man sein Gegenüber mit **Vorname + Vatersname** an — ohne «господи́н/госпожа́». Familiennamen allein werden im Alltag fast nie zur direkten Anrede benutzt.",
+      "examples": [
+        {
+          "ru": "Познако́мьтесь, э́то Серге́й Ива́нович Петро́в.",
+          "de": "Lernen Sie kennen, das ist Sergej Iwanowitsch Petrow.",
+          "note_de": "Vater hieß Ива́н → Ива́нович",
+          "voice": "female"
+        },
+        {
+          "ru": "До́брый день, Еле́на Серге́евна!",
+          "de": "Guten Tag, Jelena Sergejewna!",
+          "note_de": "Vater hieß Серге́й → Серге́евна",
+          "voice": "male"
+        },
+        {
+          "ru": "Ва́ше о́тчество Дми́триевич?",
+          "de": "Ist Ihr Vatersname Dmitrijewitsch?",
+          "note_de": "Vater hieß Дми́трий → Дми́триевич",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "ты vs. вы — immer kleingeschrieben in normalen Sätzen",
+      "body_md": "Das formelle `вы` entspricht dem deutschen *Sie* (sowie dem Plural *ihr*). Es wird im Fließtext normalerweise **kleingeschrieben** (`как у вас дела́?`). Großgeschriebenes **`Вы`** findet man nur in sehr formellen Briefen, Verträgen oder Urkunden gegenüber einer Einzelperson."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Falscher Freund bei «Пожа́луйста!»",
+      "body_md": "Das russische Wort **`пожа́луйста`** erfüllt gleich drei Funktionen: 1. *bitte* (bei einer Aufforderung: `Повтори́те, пожа́луйста!`), 2. *bitte sehr / gern geschehen* (als Antwort auf `спаси́бо`) und 3. *hier, bitte!* (beim Überreichen). Die richtige Reaktion auf `Спаси́бо` ist also fast immer `Пожа́луйста!` oder `Не́ за что!` (*Nichts zu danken!*)."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Vatersnamen-Suffixe merken",
+      "body_md": "Nach hartem Konsonanten kommt **`-ович / -овна`** (`Ива́н → Ива́нович, Ива́новна`), nach weichem Konsonanten, `-й` oder `-ь` kommt **`-евич / -евна`** (`Серге́й → Серге́евич, Серге́евна`). Denke an die Faustregel: **hart = о, weich = е**."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Nie die Hand über die Türschwelle reichen",
+      "body_md": "In Russland gilt es traditionell als schlechtes Omen, sich über die Türschwelle (**че́рез поро́г**) hinweg die Hand zu geben oder Gegenstände zu überreichen. Bei Begrüßungen tritt man deshalb entweder zuerst ins Zimmer oder bittet das Gegenüber heraus."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Zur Kultur des russischen Lächelns und der Frage «Как дела́?»",
+    "body_md": "Während im englischsprachigen Raum ein Lächeln gegenüber Fremden als automatische Höflichkeitsgeste gilt, wird es in Russland traditionell als Ausdruck echter Zuneigung reserviert. Ein ernster Gesichtsausdruck in der Metro bedeutet also keineswegs Unfreundlichkeit. Ähnlich verhält es sich mit **`Как дела́?`**: Während es im Small Talk unter Bekannten mit `Норма́льно`, `Хорошо́` oder `Всё отли́чно` beantwortet wird, sollte man gegenüber engen Freunden ehrlich antworten — ein rein oberflächliches „Great, thanks!“ wirkt im Russischen oft distanziert."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l04_v01",
+      "word": "приве́т",
+      "plain": "привет",
+      "transliteration": "privet",
+      "german": "hallo, hi (informell)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "informelle Begrüßung (ты)"
+      },
+      "example_ru": "Приве́т, О́ля! Рад тебя́ ви́деть.",
+      "example_de": "Hallo, Olja! Schön, dich zu sehen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v02",
+      "word": "здра́вствуйте",
+      "plain": "здравствуйте",
+      "transliteration": "zdravstvujte",
+      "german": "guten Tag, hallo (formell)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "formell/Plural (вы); erstes в ist stumm"
+      },
+      "example_ru": "Здра́вствуйте, профе́ссор!",
+      "example_de": "Guten Tag, Herr Professor!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v03",
+      "word": "здра́вствуй",
+      "plain": "здравствуй",
+      "transliteration": "zdravstvuj",
+      "german": "hallo, grüß dich (informell, gehoben)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Singular (ты); wörtl. ‚sei gesund‘"
+      },
+      "example_ru": "Здра́вствуй, ста́рый друг!",
+      "example_de": "Grüß dich, alter Freund!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v04",
+      "word": "до́брое у́тро",
+      "plain": "доброе утро",
+      "transliteration": "dobroje utro",
+      "german": "guten Morgen",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "neutral; bis ca. 11–12 Uhr"
+      },
+      "example_ru": "До́брое у́тро! Как вы спа́ли?",
+      "example_de": "Guten Morgen! Wie haben Sie geschlafen?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v05",
+      "word": "до́брый день",
+      "plain": "добрый день",
+      "transliteration": "dobryj den'",
+      "german": "guten Tag",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "neutral; ca. 12–17 Uhr"
+      },
+      "example_ru": "До́брый день! Мо́жно войти́?",
+      "example_de": "Guten Tag! Darf man hereinkommen?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v06",
+      "word": "до́брый ве́чер",
+      "plain": "добрый вечер",
+      "transliteration": "dobryj vecher",
+      "german": "guten Abend",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "neutral; ab ca. 17–18 Uhr"
+      },
+      "example_ru": "До́брый ве́чер, доро́гие го́сти!",
+      "example_de": "Guten Abend, liebe Gäste!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v07",
+      "word": "споко́йной но́чи",
+      "plain": "спокойной ночи",
+      "transliteration": "spokojnoj nochi",
+      "german": "gute Nacht",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Genitiv-Wunschformel beim Schlafengehen"
+      },
+      "example_ru": "Уже́ по́здно. Споко́йной но́чи!",
+      "example_de": "Es ist schon spät. Gute Nacht!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v08",
+      "word": "пока́",
+      "plain": "пока",
+      "transliteration": "poka",
+      "german": "tschüss, bis dann",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "informeller Abschied (ты)"
+      },
+      "example_ru": "Пока́! Уви́димся за́втра.",
+      "example_de": "Tschüss! Wir sehen uns morgen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v09",
+      "word": "до свида́ния",
+      "plain": "до свидания",
+      "transliteration": "do svidanija",
+      "german": "auf Wiedersehen",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "formeller Abschied (до + Gen.)"
+      },
+      "example_ru": "До свида́ния, Мари́я Ива́новна!",
+      "example_de": "Auf Wiedersehen, Marija Iwanowna!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v10",
+      "word": "до ско́рой встре́чи",
+      "plain": "до скорой встречи",
+      "transliteration": "do skoroj vstrechi",
+      "german": "bis bald, bis zum nächsten Treffen",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "до + Gen."
+      },
+      "example_ru": "Спаси́бо за разгово́р! До ско́рой встре́чи!",
+      "example_de": "Danke für das Gespräch! Bis bald!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v11",
+      "word": "спаси́бо",
+      "plain": "спасибо",
+      "transliteration": "spasibo",
+      "german": "danke",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "neutral; oft mit за + Akk."
+      },
+      "example_ru": "Большо́е спаси́бо за по́мощь!",
+      "example_de": "Vielen Dank für die Hilfe!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v12",
+      "word": "благодарю́",
+      "plain": "благодарю",
+      "transliteration": "blagodarju",
+      "german": "ich danke (Ihnen)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поблагодари́ть",
+        "conjugation": "II",
+        "form_1sg": "благодарю́",
+        "form_3pl": "благодаря́т",
+        "case_government": "кого́? (Akk.) за что? (Akk.)"
+      },
+      "example_ru": "Благодарю́ вас за приглаше́ние.",
+      "example_de": "Ich danke Ihnen für die Einladung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v13",
+      "word": "пожа́луйста",
+      "plain": "пожалуйста",
+      "transliteration": "pozhalujsta",
+      "german": "bitte; gern geschehen",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Höflichkeits- und Antwortformel"
+      },
+      "example_ru": "Скажи́те, пожа́луйста, где вы́ход?",
+      "example_de": "Sagen Sie bitte, wo ist der Ausgang?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v14",
+      "word": "не́ за что",
+      "plain": "не за что",
+      "transliteration": "ne za chto",
+      "german": "nichts zu danken, keine Ursache",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Betonung liegt auf der Negation не́"
+      },
+      "example_ru": "— Спаси́бо! — Не́ за что!",
+      "example_de": "— Danke! — Keine Ursache!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v15",
+      "word": "извини́те",
+      "plain": "извините",
+      "transliteration": "izvinite",
+      "german": "entschuldigen Sie (formell)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Imperativ Plural/вы von извини́ть"
+      },
+      "example_ru": "Извини́те, мо́жно зада́ть вопро́с?",
+      "example_de": "Entschuldigen Sie, darf ich eine Frage stellen?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v16",
+      "word": "прости́те",
+      "plain": "простите",
+      "transliteration": "prostite",
+      "german": "verzeihen Sie, es tut mir leid",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "stärker als извини́те; auch bei ernsterer Entschuldigung"
+      },
+      "example_ru": "Прости́те, я опозда́л на встре́чу.",
+      "example_de": "Verzeihen Sie, ich habe mich zum Treffen verspätet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v17",
+      "word": "как дела́?",
+      "plain": "как дела?",
+      "transliteration": "kak dela?",
+      "german": "wie geht es (dir/Ihnen)?",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Standardfrage nach dem Befinden"
+      },
+      "example_ru": "Приве́т, Анто́н! Как дела́ на рабо́те?",
+      "example_de": "Hallo, Anton! Wie läuft es bei der Arbeit?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v18",
+      "word": "отли́чно",
+      "plain": "отлично",
+      "transliteration": "otlichno",
+      "german": "ausgezeichnet, hervorragend",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Zustandsadverb als Antwort auf как дела́?"
+      },
+      "example_ru": "Спаси́бо, всё отли́чно!",
+      "example_de": "Danke, alles bestens!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v19",
+      "word": "норма́льно",
+      "plain": "нормально",
+      "transliteration": "normal'no",
+      "german": "gut, es geht so, in Ordnung",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "häufigste neutrale Antwort"
+      },
+      "example_ru": "Дела́ норма́льно, спаси́бо.",
+      "example_de": "Es geht mir ganz gut, danke.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v20",
+      "word": "непло́хо",
+      "plain": "неплохо",
+      "transliteration": "neplokho",
+      "german": "nicht schlecht",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Gegenteil: пло́хо"
+      },
+      "example_ru": "Сего́дня непло́хо, спаси́бо.",
+      "example_de": "Heute nicht schlecht, danke.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v21",
+      "word": "о́чень прия́тно",
+      "plain": "очень приятно",
+      "transliteration": "ochen' prijatno",
+      "german": "sehr angenehm, freut mich",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Antwort bei der Vorstellung"
+      },
+      "example_ru": "Меня́ зову́т Кири́лл. — О́чень прия́тно!",
+      "example_de": "Ich heiße Kirill. — Sehr angenehm!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v22",
+      "word": "знако́миться",
+      "plain": "знакомиться",
+      "transliteration": "znakomit'sja",
+      "german": "sich kennenlernen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "познако́миться",
+        "conjugation": "II",
+        "form_1sg": "знако́млюсь",
+        "form_3pl": "знако́мятся",
+        "case_government": "с кем? (Instr.)"
+      },
+      "example_ru": "Мне прия́тно с ва́ми знако́миться.",
+      "example_de": "Es freut mich, Sie kennenzulernen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v23",
+      "word": "познако́мьтесь",
+      "plain": "познакомьтесь",
+      "transliteration": "poznakom'tes'",
+      "german": "lernen Sie sich kennen; darf ich vorstellen",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Imperativ Plural/вы von познако́миться"
+      },
+      "example_ru": "Познако́мьтесь, э́то мой партнёр Ви́ктор.",
+      "example_de": "Darf ich vorstellen, das ist mein Partner Wiktor.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v24",
+      "word": "звать",
+      "plain": "звать",
+      "transliteration": "zvat'",
+      "german": "rufen, nennen; heißen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "позва́ть",
+        "conjugation": "I",
+        "form_1sg": "зову́",
+        "form_3pl": "зову́т",
+        "case_government": "кого́? (Akk.)"
+      },
+      "example_ru": "Как зову́т ва́шу сестру́?",
+      "example_de": "Wie heißt Ihre Schwester?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v25",
+      "word": "представи́ться",
+      "plain": "представиться",
+      "transliteration": "predstavit'sja",
+      "german": "sich vorstellen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "представля́ться",
+        "conjugation": "II",
+        "form_1sg": "предста́влюсь",
+        "form_3pl": "предста́вятся",
+        "case_government": "кому́? (Dat.)"
+      },
+      "example_ru": "Разреши́те представи́ться: я Оле́г Петро́в.",
+      "example_de": "Erlauben Sie, dass ich mich vorstelle: Ich bin Oleg Petrow.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v26",
+      "word": "и́мя",
+      "plain": "имя",
+      "transliteration": "imja",
+      "german": "Vorname, Name",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "и́мени",
+        "nominative_pl": "имена́",
+        "animate": false
+      },
+      "example_ru": "У неё о́чень краси́вое и́мя.",
+      "example_de": "Sie hat einen sehr schönen Vornamen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v27",
+      "word": "о́тчество",
+      "plain": "отчество",
+      "transliteration": "otchestvo",
+      "german": "Vatersname, Patronym",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "о́тчества",
+        "nominative_pl": "о́тчества",
+        "animate": false
+      },
+      "example_ru": "Напиши́те, пожа́луйста, ва́ше и́мя и о́тчество.",
+      "example_de": "Schreiben Sie bitte Ihren Vor- und Vatersnamen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v28",
+      "word": "фами́лия",
+      "plain": "фамилия",
+      "transliteration": "familija",
+      "german": "Familienname, Nachname",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "фами́лии",
+        "nominative_pl": "фами́лии",
+        "animate": false
+      },
+      "example_ru": "Моя́ фами́лия Соколо́ва.",
+      "example_de": "Mein Nachname ist Sokolowa.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v29",
+      "word": "знако́мый",
+      "plain": "знакомый",
+      "transliteration": "znakomyj",
+      "german": "Bekannte (m.); bekannt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "знако́мого",
+        "nominative_pl": "знако́мые",
+        "animate": true
+      },
+      "example_ru": "Э́то мой хоро́ший знако́мый из Каза́ни.",
+      "example_de": "Das ist ein guter Bekannter von mir aus Kasan.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v30",
+      "word": "собесе́дник",
+      "plain": "собеседник",
+      "transliteration": "sobesednik",
+      "german": "Gesprächspartner",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "собесе́дника",
+        "nominative_pl": "собесе́дники",
+        "animate": true
+      },
+      "example_ru": "Уваже́ние к собесе́днику — осно́ва этике́та.",
+      "example_de": "Respekt vor dem Gesprächspartner ist die Grundlage der Etikette.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v31",
+      "word": "приглаше́ние",
+      "plain": "приглашение",
+      "transliteration": "priglashenije",
+      "german": "Einladung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "приглаше́ния",
+        "nominative_pl": "приглаше́ния",
+        "animate": false
+      },
+      "example_ru": "Большо́е спаси́бо за приглаше́ние на у́жин.",
+      "example_de": "Vielen Dank für die Einladung zum Abendessen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v32",
+      "word": "встре́ча",
+      "plain": "встреча",
+      "transliteration": "vstrecha",
+      "german": "Treffen, Begegnung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "встре́чи",
+        "nominative_pl": "встре́чи",
+        "animate": false
+      },
+      "example_ru": "У меня́ сего́дня ва́жная делова́я встре́ча.",
+      "example_de": "Ich habe heute ein wichtiges Geschäftstreffen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v33",
+      "word": "разгово́р",
+      "plain": "разговор",
+      "transliteration": "razgovor",
+      "german": "Gespräch, Unterhaltung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "разгово́ра",
+        "nominative_pl": "разгово́ры",
+        "animate": false
+      },
+      "example_ru": "Э́то был о́чень интере́сный разгово́р.",
+      "example_de": "Das war ein sehr interessantes Gespräch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v34",
+      "word": "ве́жливый",
+      "plain": "вежливый",
+      "transliteration": "vezhlivyj",
+      "german": "höflich",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "m. ве́жливый, f. ве́жливая, n. ве́жливое"
+      },
+      "example_ru": "Он всегда́ о́чень ве́жливый челове́к.",
+      "example_de": "Er ist immer ein sehr höflicher Mensch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v35",
+      "word": "уважи́тельный",
+      "plain": "уважительный",
+      "transliteration": "uvazhitel'nyj",
+      "german": "respektvoll; triftig",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "m. уважи́тельный, f. уважи́тельная, n. уважи́тельное"
+      },
+      "example_ru": "Уважи́тельный тон ва́жен в о́фисе.",
+      "example_de": "Ein respektvoller Ton ist im Büro wichtig.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v36",
+      "word": "обраща́ться",
+      "plain": "обращаться",
+      "transliteration": "obrashchat'sja",
+      "german": "sich wenden an, anreden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "обрати́ться",
+        "conjugation": "I",
+        "form_1sg": "обраща́юсь",
+        "form_3pl": "обраща́ются",
+        "case_government": "к кому́? (Dat.)"
+      },
+      "example_ru": "К преподава́телю всегда́ обраща́ются на «вы».",
+      "example_de": "Einen Dozenten spricht man immer mit ‚Sie‘ an.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v37",
+      "word": "повтори́ть",
+      "plain": "повторить",
+      "transliteration": "povtorit'",
+      "german": "wiederholen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "повторя́ть",
+        "conjugation": "II",
+        "form_1sg": "повторю́",
+        "form_3pl": "повторя́т",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Повтори́те, пожа́луйста, ва́шу фами́лию.",
+      "example_de": "Wiederholen Sie bitte Ihren Nachnamen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v38",
+      "word": "бу́дьте до́бры",
+      "plain": "будьте добры",
+      "transliteration": "bud'te dobry",
+      "german": "seien Sie so freundlich",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "sehr höfliche Bitte"
+      },
+      "example_ru": "Бу́дьте до́бры, скажи́те ва́ше и́мя.",
+      "example_de": "Seien Sie so freundlich und nennen Sie Ihren Vornamen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_v39",
+      "word": "всего́ до́брого",
+      "plain": "всего доброго",
+      "transliteration": "vsego dobrogo",
+      "german": "alles Gute (zum Abschied)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Genitiv-Abschiedsformel; г wird als [v] gesprochen"
+      },
+      "example_ru": "Спаси́бо за встре́чу! Всего́ до́брого!",
+      "example_de": "Danke für das Treffen! Alles Gute!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_v40",
+      "word": "рад / ра́да",
+      "plain": "рад / рада",
+      "transliteration": "rad / rada",
+      "german": "froh, erfreut",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "nur Kurzform: m. рад, f. ра́да, pl. ра́ды"
+      },
+      "example_ru": "Я о́чень ра́да на́шей встре́че!",
+      "example_de": "Ich freue mich sehr über unser Treffen!",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l04_d01",
+      "title_de": "Erste Begegnung im Büro (formell)",
+      "title_ru": "Пе́рвая встре́ча в о́фисе",
+      "context_de": "Zwei Geschäftspartner lernen sich am Morgen in einer Sankt Petersburger Firma kennen.",
+      "lines": [
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "До́брое у́тро! Извини́те, вы Дми́трий Андре́евич Соколо́в?",
+          "de": "Guten Morgen! Entschuldigen Sie, sind Sie Dmitrij Andrejewitsch Sokolow?",
+          "note_de": "Formelle Ansprache mit Vor- und Vatersnamen + Nachnamen."
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "До́брое у́тро! Да, э́то я. А как вас зову́т?",
+          "de": "Guten Morgen! Ja, das bin ich. Und wie heißen Sie?",
+          "note_de": "Gegenfrage im Sie-Register mit вас."
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "Меня́ зову́т О́льга Серге́евна Петро́ва. О́чень прия́тно!",
+          "de": "Ich heiße Olga Sergejewna Petrowa. Sehr angenehm!",
+          "note_de": "Vatersname Серге́евна vom Vater Серге́й."
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "Мне то́же о́чень прия́тно познако́миться, О́льга Серге́евна. Как у вас дела́?",
+          "de": "Es freut mich ebenfalls sehr, Sie kennenzulernen, Olga Sergejewna. Wie geht es Ihnen?",
+          "note_de": "Ab hier lässt man den Nachnamen weg und nutzt Vorname + Vatersname."
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "Спаси́бо, всё отли́чно! А как вы?",
+          "de": "Danke, alles bestens! Und wie geht es Ihnen?",
+          "note_de": "Kurze Rückfrage."
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "То́же непло́хо, спаси́бо. Бу́дьте до́бры, проходи́те в кабине́т.",
+          "de": "Auch nicht schlecht, danke. Seien Sie so freundlich, kommen Sie ins Büro.",
+          "note_de": "бу́дьте до́бры ist besonders höflich."
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "Благодарю́ вас!",
+          "de": "Ich danke Ihnen!",
+          "note_de": "Gehobene Alternative zu спаси́бо."
+        }
+      ]
+    },
+    {
+      "id": "ru_l04_d02",
+      "title_de": "Unter Studierenden in der Mensa (informell)",
+      "title_ru": "В столо́вой университе́та",
+      "context_de": "Max und Jelena treffen sich mittags und stellen ihren neuen Kommilitonen vor.",
+      "lines": [
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "Приве́т, Макси́м! Как дела́?",
+          "de": "Hallo, Maxim! Wie geht's?",
+          "note_de": "Ле́на ist die Kurzform von Еле́на."
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Приве́т, Ле́на! Норма́льно, спаси́бо. А у тебя́?",
+          "de": "Hallo, Lena! Ganz gut, danke. Und bei dir?",
+          "note_de": "Informell mit тебя́."
+        },
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "Отли́чно! Познако́мься, э́то мой друг. Его́ зову́т Кири́лл.",
+          "de": "Super! Lern ihn kennen, das ist mein Freund. Er heißt Kirill.",
+          "note_de": "Imperativ Singular познако́мься (bei вы: познако́мьтесь)."
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "О́чень прия́тно, Кири́лл! Меня́ зову́т Макси́м.",
+          "de": "Sehr angenehm, Kirill! Ich heiße Maxim.",
+          "note_de": "Locker, ohne Vatersnamen."
+        },
+        {
+          "speaker": "Кири́лл",
+          "voice": "male",
+          "ru": "Рад познако́миться! Извини́, а ты то́же у́чишься здесь?",
+          "de": "Freut mich! Entschuldige, studierst du auch hier?",
+          "note_de": "Imperativ Singular извини́."
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Да, на пе́рвом ку́рсе. Ла́дно, пока́! До ско́рой встре́чи!",
+          "de": "Ja, im ersten Studienjahr. Okay, tschüss! Bis bald!",
+          "note_de": "Ла́дно = ‚okay, na gut‘."
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l04_r01",
+    "title_de": "Wie man sich in Sankt Petersburg vorstellt",
+    "title_ru": "Знако́мство в Санкт-Петербу́рге",
+    "text_ru": "Сего́дня понеде́льник у́тро. Ната́лья Андре́евна за́втракает в кафе́, когда́ заходи́т её но́вый колле́га. «До́брое у́тро! Извини́те, мо́жно здесь сесть?» — спра́шивает он. Ната́лья улыба́ется: «Коне́чно, пожа́луйста!» Мужчи́на сади́тся и представля́ется: «Меня́ зову́т Алекса́ндр И́горевич Моро́зов. А как вас зову́т?» Ната́лья отвеча́ет: «О́чень прия́тно, Алекса́ндр И́горевич! Меня́ зову́т Ната́лья Андре́евна. Вы то́же рабо́таете в на́шем о́фисе?» Он кива́ет: «Да, э́то мой пе́рвый день. Большо́е спаси́бо за ве́жливый приём!» Они́ пьют ко́фе и разгова́ривают о но́вой рабо́те. Че́рез полчаса́ Алекса́ндр встаёт: «До свида́ния, Ната́лья Андре́евна! Всего́ до́брого!» Она́ отвеча́ет: «До ско́рой встре́чи!»",
+    "translation_de": "Heute ist Montagmorgen. Natalja Andrejewna frühstückt im Café, als ihr neuer Kollege hereinkommt. „Guten Morgen! Entschuldigen Sie, darf man sich hier setzen?“, fragt er. Natalja lächelt: „Natürlich, bitte!“ Der Mann setzt sich und stellt sich vor: „Ich heiße Aleksandr Igorewitsch Morosow. Und wie heißen Sie?“ Natalja antwortet: „Sehr angenehm, Aleksandr Igorewitsch! Ich heiße Natalja Andrejewna. Arbeiten Sie auch in unserem Büro?“ Er nickt: „Ja, das ist mein erster Tag. Vielen Dank für den höflichen Empfang!“ Sie trinken Kaffee und sprechen über die neue Arbeit. Nach einer halben Stunde steht Aleksandr auf: „Auf Wiedersehen, Natalja Andrejewna! Alles Gute!“ Sie antwortet: „Bis bald!“",
+    "notes_de": "Achte auf die durchgehende Sie-Form (`Извини́те`, `как вас зову́т`, `Вы`, `До свида́ния`) und auf die Anrede mit Vorname + Vatersname (`Алекса́ндр И́горевич`, `Ната́лья Андре́евна`). Beide Vatersnamen haben die Endung `-евич/-евна`, weil die Vornamen der Väter weich enden (`И́горь` auf `-ь`, `Андре́й` auf `-й`)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l04_e01",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die richtige Bedeutung.",
+      "audio_text_ru": "До́брый ве́чер, Еле́на Серге́евна! Как у вас дела́?",
+      "voice": "male",
+      "options": [
+        "Guten Abend, Jelena Sergejewna! Wie geht es Ihnen?",
+        "Guten Morgen, Jelena Sergejewna! Wo wohnen Sie?",
+        "Gute Nacht, Jelena Sergejewna! Alles Gute!",
+        "Hallo, Jelena! Wie heißt du?"
+      ],
+      "correct_index": 0,
+      "explanation_de": "«До́брый ве́чер» bedeutet ‚guten Abend‘, und «как у вас дела́?» ist die formelle Frage nach dem Befinden."
+    },
+    {
+      "id": "ru_l04_e02",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Entschuldigen Sie, wie heißen Sie?“",
+      "target_tokens": [
+        "Извини́те,",
+        "как",
+        "вас",
+        "зову́т?"
+      ],
+      "distractors": [
+        "тебя́",
+        "зову́",
+        "Извини́,"
+      ],
+      "translation_ru": "Извини́те, как вас зову́т?",
+      "voice": "female",
+      "explanation_de": "In der formellen Sie-Form stehen Imperativ und Pronomen im Plural/вы (`Извини́те`, `вас`). Das Verb ist immer die 3. Person Plural `зову́т`."
+    },
+    {
+      "id": "ru_l04_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Akkusativform für den Satz.",
+      "sentence_ru": "Познако́мься, э́то мой друг. ___ зову́т Макси́м.",
+      "sentence_de": "Lern ihn kennen, das ist mein Freund. Er heißt Maxim.",
+      "options": [
+        "Её",
+        "Его́",
+        "Он",
+        "Их"
+      ],
+      "correct_index": 1,
+      "explanation_de": "Bei `друг` (m.) lautet der Akkusativ von `он` in «зову́т» immer **`его́`** (gesprochen *jewó*), nicht der Nominativ `он`.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_e04",
+      "type": "minimal_pair",
+      "prompt_de": "Höre genau hin: Welche Form wird gesprochen?",
+      "audio_text_ru": "здра́вствуй",
+      "voice": "male",
+      "phonetic_focus_de": "Informell Singular (ты) vs. formell Plural (вы): -уй / -уйте",
+      "options": [
+        {
+          "ru": "здра́вствуй",
+          "plain": "здравствуй",
+          "german": "grüß dich (ты)"
+        },
+        {
+          "ru": "здра́вствуйте",
+          "plain": "здравствуйте",
+          "german": "guten Tag (вы)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Am Ende hörst du nur den Diphthong `-уй` ohne die Silbe `-те`. Das ist die informelle Singularform für `ты`."
+    },
+    {
+      "id": "ru_l04_e05",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Höflichkeitsformeln den deutschen Bedeutungen zu.",
+      "pairs": [
+        {
+          "left": "до свида́ния",
+          "right": "auf Wiedersehen"
+        },
+        {
+          "left": "не́ за что",
+          "right": "nichts zu danken"
+        },
+        {
+          "left": "прости́те",
+          "right": "verzeihen Sie"
+        },
+        {
+          "left": "о́чень прия́тно",
+          "right": "sehr angenehm"
+        },
+        {
+          "left": "споко́йной но́чи",
+          "right": "gute Nacht"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Alle fünf Wendungen gehören zum täglichen Grundbestand der russischen Höflichkeitsetikette."
+    },
+    {
+      "id": "ru_l04_e06",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Aussage und wähle die passendste Antwort.",
+      "audio_text_ru": "Большо́е спаси́бо за приглаше́ние!",
+      "voice": "female",
+      "options": [
+        "До свида́ния!",
+        "Пожа́луйста, не́ за что!",
+        "Меня́ зову́т Кири́лл.",
+        "Споко́йной но́чи!"
+      ],
+      "correct_index": 1,
+      "explanation_de": "Auf einen Dank (`спаси́бо`) antwortet man im Russischen mit «Пожа́луйста!» oder «Не́ за что!»."
+    },
+    {
+      "id": "ru_l04_e07",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle den richtig gebildeten Vatersnamen für die Tochter von Серге́й.",
+      "sentence_ru": "Его́ дочь зову́т А́нна ___.",
+      "sentence_de": "Seine Tochter heißt Anna Sergejewna.",
+      "options": [
+        "Серге́евна",
+        "Серге́овна",
+        "Серге́евич",
+        "Серге́йевна"
+      ],
+      "correct_index": 0,
+      "explanation_de": "Der Vatername `Серге́й` endet auf `-й` (weich). Deshalb wird `-й` gestrichen und das weibliche Suffix **`-евна`** angehängt → `Серге́евна`.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l04_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Mein Familienname ist Sokolowa.“",
+      "target_tokens": [
+        "Моя́",
+        "фами́лия",
+        "Соколо́ва."
+      ],
+      "distractors": [
+        "Мой",
+        "Соколо́в",
+        "и́мя"
+      ],
+      "translation_ru": "Моя́ фами́лия Соколо́ва.",
+      "voice": "female",
+      "explanation_de": "`фами́лия` ist feminin, daher braucht es das feminine Possessivpronomen `моя́` und die weibliche Nachnamenform `Соколо́ва`."
+    },
+    {
+      "id": "ru_l04_e09",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die kurze Notiz und beantworte die Frage.",
+      "passage_ru": "Здра́вствуйте! Меня́ зову́т Па́вел И́горевич Но́виков. Я живу́ в Москве́, а э́то моя́ колле́га Мари́я Дми́триевна. Она́ о́чень ве́жливый и внима́тельный челове́к. Сего́дня у нас ва́жная встре́ча в о́фисе.",
+      "question_de": "Wie heißt der Vater von Marija?",
+      "options": [
+        "Па́вел",
+        "И́горь",
+        "Дми́трий",
+        "Но́виков"
+      ],
+      "correct_index": 2,
+      "explanation_de": "Ihr Vatersname lautet `Дми́триевна`, der vom Vornamen `Дми́трий` abgeleitet ist. `И́горевич` ist hingegen Pawels Vatersname."
+    },
+    {
+      "id": "ru_l04_e10",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre jeden Ausdruck und ordne ihn dem passenden kyrillischen Text zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "пока́",
+          "audio_ru": "пока́"
+        },
+        {
+          "left": "Audio 2",
+          "right": "благодарю́",
+          "audio_ru": "благодарю́"
+        },
+        {
+          "left": "Audio 3",
+          "right": "встре́ча",
+          "audio_ru": "встре́ча"
+        },
+        {
+          "left": "Audio 4",
+          "right": "о́тчество",
+          "audio_ru": "о́тчество"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Achte auf die Betonung: `пока́` (2. Silbe), `благодарю́` (letzte Silbe), `встре́ча` (1. Silbe), `о́тчество` (1. Silbe)."
+    },
+    {
+      "id": "ru_l04_e11",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das passende Verb in der korrekten Form.",
+      "sentence_ru": "Как ___ ва́шу ма́му?",
+      "sentence_de": "Wie heißt Ihre Mutter?",
+      "options": [
+        "зову́",
+        "зовёт",
+        "зову́т",
+        "звать"
+      ],
+      "correct_index": 2,
+      "explanation_de": "In der Namensfrage steht immer die unpersönliche 3. Person Plural **`зову́т`** (wörtl. ‚Wie nennen sie Ihre Mutter?‘).",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l04_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "извини́те",
+      "voice": "female",
+      "phonetic_focus_de": "Imperativ Singular (ты) vs. Imperativ Plural/вы: -и / -ите",
+      "options": [
+        {
+          "ru": "извини́",
+          "plain": "извини",
+          "german": "entschuldige (ты)"
+        },
+        {
+          "ru": "извини́те",
+          "plain": "извините",
+          "german": "entschuldigen Sie (вы)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Die Endung **`-те`** markiert eindeutig die formelle Anrede `вы` bzw. den Plural."
+    },
+    {
+      "id": "ru_l04_e13",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Sehr angenehm, Sie kennenzulernen!“",
+      "target_tokens": [
+        "О́чень",
+        "прия́тно",
+        "познако́миться!"
+      ],
+      "distractors": [
+        "прия́тный",
+        "знако́мый",
+        "о́тчество"
+      ],
+      "translation_ru": "О́чень прия́тно познако́миться!",
+      "voice": "male",
+      "explanation_de": "Es steht die unpersönliche Adverbialform `прия́тно` (nicht das Adjektiv `прия́тный`) zusammen mit dem vollendeten Infinitiv `познако́миться`."
+    },
+    {
+      "id": "ru_l04_e14",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den Ausdruck und wähle die korrekte Schreibung.",
+      "audio_text_ru": "Всего́ до́брого!",
+      "voice": "female",
+      "options": [
+        "Всево́ до́брово!",
+        "Всего́ до́брого!",
+        "Всего́ до́браго!",
+        "Всех до́брых!"
+      ],
+      "correct_index": 1,
+      "explanation_de": "Auch wenn die Genitivendung `-ого/-его` als **`-ово/-ево`** gesprochen wird, schreibt man sie im Russischen immer mit **`г`**: `Всего́ до́брого!`."
+    },
+    {
+      "id": "ru_l04_e15",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den kurzen Dialog und beantworte die Frage.",
+      "passage_ru": "— Познако́мьтесь, пожа́луйста: э́то мой партнёр Алекса́ндр Ива́нович.\n— О́чень прия́тно! Меня́ зову́т О́льга. А скажи́те, пожа́луйста, вы то́же говори́те по-неме́цки?\n— Да, немно́го.",
+      "question_de": "Welches Register wird in diesem Dialog verwendet?",
+      "options": [
+        "Informell (ты), weil Olga ohne Vatersnamen antwortet",
+        "Formell (вы), erkennbar an Познако́мьтесь, скажи́те und вы",
+        "Scherzhaft unter Kindern",
+        "Altertümlich aus dem 19. Jahrhundert"
+      ],
+      "correct_index": 1,
+      "explanation_de": "Sowohl die Imperative mit `-те` (`Познако́мьтесь`, `скажи́те`) als auch der Vatersname (`Алекса́ндр Ива́нович`) und `вы` zeigen eindeutig das formelle Register."
+    }
+  ]
+}

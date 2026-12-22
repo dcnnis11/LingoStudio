@@ -1,0 +1,146 @@
+{
+  "id": 9,
+  "language_code": "ru",
+  "slug": "alltagsgespraeche-umgangssprache",
+  "title_de": "Echte Alltagsgespräche, Komplexere Sätze & Umgangssprache",
+  "title_ru": "Жива́я речь и сло́жные предложе́ния",
+  "level": "B1",
+  "summary_de": "Im abschließenden Modul 9 verbinden Sie die gesamte Grammatik der Niveaustufen A0 bis B1 zu flüssiger, authentischer Alltagskommunikation. Sie meistern komplexe Satzgefüge mit Relativpronomen, Partizipien, realen und irrealen Konditionalsätzen, indirekter Rede und Finalkonstruktionen mit что́бы. Darauf aufbauend erschließen Sie expressive Diskurspartikeln (же, ведь, ли, ну, дава́й) sowie typische Registerwechsel der gesprochenen Umgangssprache. Umfangreiche Mehrsprecher-Dialoge und ein Abschlussmodul zur modernen russischen Kino-, Musik- und Internetkultur führen Sie sicher auf das B1-Zielniveau.",
+  "learning_goals": [
+    "Komplexe Relativsätze mit кото́рый (Kasus nach Nebensatzrolle, Genus/Numerus nach Bezugswort), adverbiale Konjunktionen und häufige Partizipien sicher erkennen und bilden.",
+    "Reale (е́сли) und irreale (е́сли бы) Konditionalsätze, indirekte Rede mit russischer Tempuserhaltung sowie Finalsätze und Aufforderungen mit что́бы (Infinitiv vs. Präteritum) präzise anwenden.",
+    "Expressive Diskurspartikeln (же, ведь, ли, ну, дава́й) und gängige Ausdrücke der gesprochenen Umgangssprache (коро́че, кста́ти, ла́дно, щас, чё) kontext- und registergerecht verstehen.",
+    "Authentische Mehrsprecher-Dialoge zu Terminabsprachen, Reklamationen und höflichen Meinungsäußerungen flüssig verfolgen und situativ adäquat reagieren.",
+    "Anspruchsvollere B1-Lese- und Hörtexte über sowjetisches und modernes russisches Kino, Musikszene, Podcasts und Netzkultur selbstständig erschließen."
+  ],
+  "lesson_ids": [
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "reading_essay": {
+    "id": "ru_m09_essay",
+    "title_de": "Vom sowjetischen Klassiker bis zum modernen Podcast: Kino, Musik und Netzkultur in Russland",
+    "title_ru": "От сове́тской кла́ссики до совреме́нного подка́ста",
+    "theme": "Vom sowjetischen Klassiker bis zum modernen Podcast: Kino, Musik und Netzkultur in Russland",
+    "text_ru": "Е́сли спроси́ть жи́теля Росси́и о люби́мом фи́льме, мно́гие до сих пор вспо́мнят сове́тские коме́дии, кото́рые пока́зывают по телеви́зору ка́ждый Но́вый год. Э́ти ка́ртины, сня́тые полве́ка наза́д, давно́ ста́ли ча́стью обще́й па́мяти: их цита́ты зна́ет да́же молодёжь, кото́рая вы́росла уже́ в э́поху интерне́та. Ре́плики из фи́льмов Эльда́ра Ряза́нова и Леони́да Гайда́я звуча́т в живо́й ре́чи не ре́же, чем совреме́нные ме́мы.\n\nПаралле́льно с кла́ссикой акти́вно развива́ется но́вая культу́ра. Сего́дня зри́тели всё ча́ще смо́трят сериа́лы на стри́минговых платфо́рмах, где выхо́дят и а́вторские дра́мы, и нау́чно-фантасти́ческие прое́кты. В му́зыке гра́ницы ме́жду жа́нрами то́же стёрлись: моло́дые исполни́тели сме́шивают инди-рок, рэп и фолькло́рные моти́вы, записы́вая альбо́мы пря́мо в дома́шней сту́дии. Благодаря́ соцсетя́м и рекоменда́тельным алгори́тмам пе́сня, запу́щенная вчера́, мо́жет к ве́черу ста́ть хито́м по всей стране́.\n\nОсо́бую роль игра́ет руне́т — русскоязы́чный сегме́нт интерне́та. За после́дние го́ды огро́мную популя́рность набра́ли подка́сты и видеоинтервью́, в кото́рых журна́листы, учёные и блогеры обсужда́ют кни́ги, психоло́гию, техноло́гии и повседне́вную жизнь. Слу́шая тако́й разгово́р по доро́ге на рабо́ту, ты слы́шишь не уче́бный язы́к, а настоя́щую речь с пау́зами, части́цами и шу́тками. И́менно поэ́тому, е́сли бы ну́жно бы́ло вы́брать оди́н спосо́б вы́учить живо́й ру́сский, мно́гие преподава́тели посове́товали бы не то́лько чита́ть уче́бники, но и регуля́рно смотре́ть, слу́шать и обсужда́ть то, чем живёт совреме́нная культу́ра.",
+    "translation_de": "Wenn man einen Einwohner Russlands nach seinem Lieblingsfilm fragt, erinnern sich viele bis heute an sowjetische Komödien, die jedes Neujahr im Fernsehen gezeigt werden. Diese Filme, die vor einem halben Jahrhundert gedreht wurden, sind längst Teil des gemeinsamen Gedächtnisses geworden: Ihre Zitate kennt selbst die Jugend, die bereits im Zeitalter des Internets aufgewachsen ist. Sätze aus den Filmen von Eldar Rjasanow und Leonid Gaidai erklingen in der lebendigen Sprache nicht seltener als moderne Memes.\n\nParallel zur Klassik entwickelt sich aktiv eine neue Kultur. Heute schauen Zuschauer immer häufiger Serien auf Streaming-Plattformen, auf denen sowohl Autoren-Dramen als auch Science-Fiction-Projekte erscheinen. In der Musik sind die Grenzen zwischen den Genres ebenfalls verschwunden: Junge Interpreten mischen Indie-Rock, Rap und folkloristische Motive und nehmen Alben direkt im Heimstudio auf. Dank sozialer Netzwerke und Empfehlungsalgorithmen kann ein gestern veröffentlichter Song schon bis zum Abend landesweit zum Hit werden.\n\nEine besondere Rolle spielt das Runet — das russischsprachige Segment des Internets. In den letzten Jahren haben Podcasts und Videointerviews enorme Popularität gewonnen, in denen Journalisten, Wissenschaftler und Blogger über Bücher, Psychologie, Technologie und den Alltag diskutieren. Wenn man solch einem Gespräch auf dem Weg zur Arbeit zuhört, hört man keine Lehrbuchsprache, sondern echte Sprache mit Pausen, Partikeln und Witzen. Genau deshalb würden viele Lehrkräfte — müsste man eine einzige Methode wählen, um lebendiges Russisch zu lernen — raten, nicht nur Lehrbücher zu lesen, sondern regelmäßig das zu schauen, zu hören und zu besprechen, wovon die moderne Kultur lebt.",
+    "cultural_context_de": "Im russischen Alltag dient die gemeinsame Medienkultur als starker sozialer Kitt: Zitate aus sowjetischen Filmklassikern wie «Иро́ния судьбы́» (Rjazanov, 1975) oder «Бриллиа́нтовая рука́» (Gaidai, 1968) werden oft beiläufig im Gespräch genutzt, um Ironie, Zustimmung oder Überraschung auszudrücken. Gleichzeitig ist das Runet traditionell stark text-, kanal- und audioorientiert: Lange Telegram-Beiträge, mehrstündige Video-Podcasts und sorgfältig produzierte Serien prägen den Sprachgebrauch der jüngeren Generationen — ein ideales Lernfeld für authentische Partikeln, Ellipsen und Intonationsmuster.",
+    "glossary": [
+      {
+        "word": "сня́тый",
+        "plain": "снятый",
+        "german": "gedreht, gefilmt (Part. Prät. Pass.)",
+        "note": "von снять; hier: ка́ртины, сня́тые полве́ка наза́д"
+      },
+      {
+        "word": "полве́ка",
+        "plain": "полвека",
+        "german": "ein halbes Jahrhundert",
+        "note": "Genitivkonstruktion: пол- + век (m.)"
+      },
+      {
+        "word": "вы́росший",
+        "plain": "выросший",
+        "german": "aufgewachsen (vgl. вы́росла)",
+        "note": "von вы́расти (pf.), Prät. вы́рос, вы́росла"
+      },
+      {
+        "word": "ре́плика",
+        "plain": "реплика",
+        "german": "Replik, Filmzeile, Zwischenruf",
+        "note": "f., Gen. ре́плики, Pl. ре́плики"
+      },
+      {
+        "word": "стёрлись",
+        "plain": "стёрлись",
+        "german": "sind verschwunden / verwischt",
+        "note": "von стере́ться (pf.); Pl. Prät. ohne Akzent auf ё"
+      },
+      {
+        "word": "запу́щенный",
+        "plain": "запущенный",
+        "german": "gestartet, veröffentlicht (Part. Prät. Pass.)",
+        "note": "von запусти́ть (pf.)"
+      },
+      {
+        "word": "руне́т",
+        "plain": "рунет",
+        "german": "Runet (russischsprachiges Internet)",
+        "note": "m., Gen. руне́та; Kurzwort aus ру́сский + интерне́т"
+      },
+      {
+        "word": "набра́ть популя́рность",
+        "plain": "набрать популярность",
+        "german": "an Popularität gewinnen",
+        "note": "pf. Wendung; impf. набира́ть популя́рность"
+      },
+      {
+        "word": "подка́ст",
+        "plain": "подкаст",
+        "german": "Podcast",
+        "note": "m., Gen. подка́ста, Pl. подка́сты"
+      },
+      {
+        "word": "повседне́вный",
+        "plain": "повседневный",
+        "german": "alltäglich, Alltags-",
+        "note": "Adj.; повседне́вная жизнь = Alltag"
+      },
+      {
+        "word": "части́ца",
+        "plain": "частица",
+        "german": "Partikel (Wortart)",
+        "note": "f., Gen. части́цы, Pl. части́цы"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question_de": "Warum sind Zitate aus sowjetischen Komödien laut Text auch heute noch so präsent?",
+        "options": [
+          "Weil die Filme jedes Neujahr laufen und längst Teil der gemeinsamen Erinnerung sind.",
+          "Weil das Fernsehen heute keine neuen Programme mehr ausstrahlt.",
+          "Weil sie in den Schulen als Pflichtgedichte auswendig gelernt werden müssen.",
+          "Weil moderne Serien keine bekannten Schauspieler mehr haben."
+        ],
+        "correct_index": 0,
+        "explanation_de": "Im ersten Absatz heißt es, die Filme würden jedes Neujahr im Fernsehen gezeigt und seien Teil des gemeinsamen Gedächtnisses, sodass selbst die Internet-Generation ihre Zitate kennt."
+      },
+      {
+        "question_de": "Was beschreibt der Autor als Besonderheit der heutigen russischen Musikszene?",
+        "options": [
+          "Dass Genregrenzen verschwimmen und Songs durch Algorithmen sehr schnell bekannt werden.",
+          "Dass Musiker ausschließlich klassische Orchesterwerke aufnehmen.",
+          "Dass Alben nur noch in großen staatlichen Tonstudios entstehen dürfen.",
+          "Dass junge Künstler auf soziale Netzwerke vollständig verzichten."
+        ],
+        "correct_index": 0,
+        "explanation_de": "Der zweite Absatz betont, dass Indie-Rock, Rap und Folklore gemischt werden, Alben im Heimstudio entstehen und ein Song dank Empfehlungsalgorithmen binnen eines Tages zum Hit werden kann."
+      },
+      {
+        "question_de": "Was ist laut Text unter dem Begriff «руне́т» zu verstehen?",
+        "options": [
+          "Eine neue App zur Musikproduktion.",
+          "Das russischsprachige Segment des Internets.",
+          "Ein kostenloses Online-Lehrbuch für Phonetik.",
+          "Ein sowjetisches Filmfestival für Komödien."
+        ],
+        "correct_index": 1,
+        "explanation_de": "Im dritten Absatz wird «руне́т» ausdrücklich als «русскоязы́чный сегме́нт интерне́та» (russischsprachiges Segment des Internets) definiert."
+      },
+      {
+        "question_de": "Welchen Ratschlag geben viele Lehrkräfte laut dem Schlusssatz?",
+        "options": [
+          "Man sollte alle Lehrbücher wegwerfen und nur noch Memes lesen.",
+          "Man sollte sich neben Lehrbüchern regelmäßig mit echter Kultur wie Podcasts und Filmen beschäftigen.",
+          "Man sollte ausschließlich schriftliche Nachrichten analysieren.",
+          "Man sollte erst nach dem B2-Niveau authentische Gespräche anhören."
+        ],
+        "correct_index": 1,
+        "explanation_de": "Der Schlusssatz empfiehlt im Irrealis («е́сли бы ну́жно бы́ло вы́брать… посове́товали бы»), nicht nur Lehrbücher zu lesen, sondern regelmäßig moderne Kultur zu sehen, zu hören und zu diskutieren."
+      }
+    ]
+  }
+}

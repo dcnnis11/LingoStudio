@@ -1,0 +1,1355 @@
+{
+  "id": 33,
+  "module_id": 8,
+  "language_code": "ru",
+  "title_de": "Verben der Fortbewegung ohne Präfix: идти́/ходи́ть & е́хать/е́здить",
+  "title_ru": "Идти́/ходи́ть и е́хать/е́здить",
+  "subtitle_de": "Zielgerichtete vs. nicht zielgerichtete Bewegung, Hin- und Rückfahrten im Präteritum und übertragene Wendungen",
+  "level": "B1",
+  "estimated_minutes": 35,
+  "xp_reward": 160,
+  "summary_de": "Das Russische besitzt für die Grundarten der Fortbewegung jeweils ein imperfektives Verbpaar: eines für eine konkrete, zielgerichtete Bewegung in eine Richtung (unidirektional) und eines für wiederholte, gewohnheitsmäßige, ziellose oder hin-und-zurück führende Bewegungen (multidirektional). In dieser Lektion meistern Sie die beiden wichtigsten Paare идти́/ходи́ть (zu Fuß) und е́хать/е́здить (mit einem Fahrzeug), verstehen den feinen Unterschied im Präteritum (ходи́л vs. пошёл) und wenden zentrale übertragene Ausdrücke wie идёт дождь, вре́мя идёт und речь идёт о… sicher an.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Unidirektional vs. multidirektional: Das Grundprinzip",
+      "body_md": "Sowohl **идти́** als auch **ходи́ть** (sowie **е́хать** und **е́здить**) sind **imperfektiv**. Der Unterschied liegt allein in der *Art der Bewegung*:\n\n| Kriterium | Zielgerichtet (unidirektional): **идти́ / е́хать** | Nicht zielgerichtet (multidirektional): **ходи́ть / е́здить** |\n|---|---|---|\n| **Bildliche Vorstellung** | Ein Pfeil in eine Richtung: `A ────→ B` | Mehrere Richtungen / Pendel: `A ⇄ B` oder `↺` |\n| **Jetzt / im Verlauf** | Man ist **gerade unterwegs** zu einem konkreten Ziel. | — |\n| **Gewohnheit / Wiederholung** | (Ausnahme: klar einseitig als Sequenz) | **Regelmäßig, oft, jeden Tag, manchmal, selten** |\n| **Zielloses Umhergehen** | — | *ходи́ть по ко́мнате* (im Zimmer auf und ab gehen) |\n| **Fähigkeit allgemein** | — | *ребёнок уже́ хо́дит* (das Kind läuft schon) |\n| **Einmaliger Hin- und Rückweg (Präteritum!)** | *(пойти́ / пое́хать = Aufbruch)* | **ходи́л / е́здил** = ich war dort (und bin wieder zurück!) |\n\nWichtig für die Verkehrsmittelwahl: **идти́/ходи́ть** steht für Bewegung **zu Fuß** (пешко́м), **е́хать/е́здить** für **alle Landfahrzeuge** (Bus, Metro, Zug, Auto, Taxi, Fahrrad).",
+      "examples": [
+        {
+          "ru": "Куда́ ты сейча́с идёшь? — Я иду́ в библиоте́ку.",
+          "de": "Wohin gehst du gerade? — Ich gehe in die Bibliothek.",
+          "note_de": "einmalige, laufende Bewegung in eine Richtung",
+          "voice": "female"
+        },
+        {
+          "ru": "Я ка́ждый день хожу́ в библиоте́ку пешко́м.",
+          "de": "Ich gehe jeden Tag zu Fuß in die Bibliothek.",
+          "note_de": "regelmäßige Wiederholung (Hin- und Rückweg)",
+          "voice": "male"
+        },
+        {
+          "ru": "Сейча́с мы е́дем на вокза́л на метро́.",
+          "de": "Jetzt fahren wir mit der Metro zum Bahnhof.",
+          "note_de": "е́хать: gerade auf dem Weg (Fahrzeug)",
+          "voice": "female"
+        },
+        {
+          "ru": "Ка́ждое ле́то на́ша семья́ е́здит на мо́ре на по́езде.",
+          "de": "Jeden Sommer fährt unsere Familie mit dem Zug ans Meer.",
+          "note_de": "е́здить: Gewohnheit, Hin- und Rückfahrt",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Konjugation, Präteritum und die Abgrenzung zu пойти́ / пое́хать",
+      "body_md": "Beachten Sie die unregelmäßigen Präteritumformen von **идти́** sowie den Konsonantenwechsel (**д → ж / д → зж**) in der 1. Person Singular bei **ходи́ть** und **е́здить**:\n\n| Form | идти́ (I) | ходи́ть (II) | е́хать (I) | е́здить (II) |\n|---|---|---|---|---|\n| **я** | иду́ | **хожу́** | е́ду | **е́зжу** |\n| **ты** | идёшь | хо́дишь | е́дешь | е́здишь |\n| **он / она́** | идёт | хо́дит | е́дет | е́здит |\n| **мы** | идём | хо́дим | е́дем | е́здим |\n| **вы** | идёте | хо́дите | е́дете | е́здите |\n| **они́** | иду́т | хо́дят | е́дут | е́здят |\n| **Präteritum** | шёл, шла, шло, шли | ходи́л, ходи́ла, ходи́ли | е́хал, е́хала, е́хали | е́здил, е́здила, е́здили |\n| **Imperativ** | иди́ / иди́те! | ходи́ / ходи́те! | **поезжа́й / поезжа́йте!** | е́зди / е́здите! |\n\nIm **Präteritum** ergeben sich drei feine Bedeutungen:\n1. **Вчера́ я ходи́л в кино́.** — Ich war gestern im Kino (und bin längst wieder daheim — Synonym zu *был в кино́*!).\n2. **Вчера́, когда́ я шёл в кино́, я встре́тил дру́га.** — Gestern, als ich (gerade) auf dem Weg ins Kino war, traf ich einen Freund.\n3. **Вчера́ он пошёл в кино́.** — Gestern brach er ins Kino auf (er ist möglicherweise noch dort).",
+      "examples": [
+        {
+          "ru": "Вчера́ мы е́здили за́ город и верну́лись то́лько ве́чером.",
+          "de": "Gestern sind wir aufs Land gefahren und erst abends zurückgekehrt.",
+          "note_de": "е́здили = Hin- und Rückfahrt abgeschlossen",
+          "voice": "female"
+        },
+        {
+          "ru": "Когда́ я шёл домо́й, я заме́тил но́вое кафе́ на углу́.",
+          "de": "Als ich nach Hause ging, bemerkte ich ein neues Café an der Ecke.",
+          "note_de": "шёл = Verlauf der Bewegung als Hintergrund",
+          "voice": "male"
+        },
+        {
+          "ru": "Где А́нна? — Она́ уже́ пошла́ в магази́н.",
+          "de": "Wo ist Anna? — Sie ist schon in den Laden gegangen.",
+          "note_de": "пошла́ = ist aufgebrochen / noch unterwegs bzw. dort",
+          "voice": "female"
+        },
+        {
+          "ru": "Поезжа́й осто́рожно, на доро́ге гололёд!",
+          "de": "Fahr vorsichtig, auf der Straße ist Glatteis!",
+          "note_de": "Imperativ поезжа́й (niemals *едь!)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Übertragene Wendungen mit идти́ und ходи́ть",
+      "body_md": "In vielen festen Alltagsausdrücken wird ausschließlich **идти́** (seltener **ходи́ть**) verwendet, auch ohne wörtliches Gehen zu Fuß:\n\n| Wendung | Bedeutung | Beispiel |\n|---|---|---|\n| **идёт дождь / снег / град** | es regnet / schneit / hagelt | *На у́лице идёт си́льный дождь.* |\n| **вре́мя идёт** | die Zeit vergeht | *Вре́мя идёт о́чень бы́стро.* |\n| **часы́ иду́т (точно / спеша́т)** | die Uhr geht (genau / vor) | *Мои́ часы́ иду́т хорошо́.* |\n| **идёт фильм / спекта́кль / уро́к** | ein Film / Stück / Kurs läuft | *В кино́ идёт но́вая коме́дия.* |\n| **тебе́ идёт (+ Nom.)** | dir steht (Kleidung / Farbe) | *Э́то пла́тье тебе́ о́чень идёт!* |\n| **речь идёт о (+ Präp.)** | es geht um, die Rede ist von | *Речь идёт о но́вом прое́кте.* |\n| **идёт! / ла́дно, идёт** | abgemacht! / geht klar! | *Встреча́емся в шесть? — Идёт!* |\n| **дела́ иду́т хорошо́ / пло́хо** | die Geschäfte / Dinge laufen gut / schlecht | *Как иду́т дела́?* |\n| **по́езд / авто́бус идёт / хо́дит** | der Zug / Bus fährt (aktuell / planmäßig) | *По́езд идёт до Каза́ни.* |",
+      "examples": [
+        {
+          "ru": "Возьми́ зонт: с у́тра идёт холо́дный дождь.",
+          "de": "Nimm einen Regenschirm mit: Seit dem Morgen regnet es kalt.",
+          "note_de": "Wetter: immer идти́!",
+          "voice": "female"
+        },
+        {
+          "ru": "Э́то си́нее пальто́ тебе́ о́чень идёт!",
+          "de": "Dieser blaue Mantel steht dir sehr gut!",
+          "note_de": "Dativ + идёт + Nominativ",
+          "voice": "male"
+        },
+        {
+          "ru": "В э́той статье́ речь идёт о ро́ли обще́ственного тра́нспорта.",
+          "de": "In diesem Artikel geht es um die Rolle des öffentlichen Verkehrs.",
+          "note_de": "речь идёт о чём? (Präpositiv)",
+          "voice": "female"
+        },
+        {
+          "ru": "Како́й фильм сейча́с идёт в э́том кинотеа́тре?",
+          "de": "Welcher Film läuft gerade in diesem Kino?",
+          "note_de": "Programm / Veranstaltung = идти́",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die goldene Präteritum-Regel: ходи́л vs. пошёл",
+      "body_md": "Merken Sie sich für die Vergangenheit: **Я ходи́л в музе́й** = Ich war im Museum (und bin wieder zurück!). **Он пошёл в музе́й** = Er ist ins Museum gegangen (und ist noch dort oder auf dem Weg). Bei **ходи́л** und **е́здил** dürfen Sie statt **в/на** im Kopf einfach **был(а) в/на** einsetzen."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Kein *едь! als Imperativ von е́хать",
+      "body_md": "Die Form *едь* gilt in der Standardsprache als fehlerhaft. Der korrekte Imperativ für eine einmalige Fahrt lautet **поезжа́й!** (Pl./Sie: **поезжа́йте!**). Für wiederholte Aufforderungen („fahr öfter dorthin!“) verwendet man **е́зди / е́здите!**."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Öffentliche Verkehrsmittel: Zug & Bus „gehen“",
+      "body_md": "Im Russischen „gehen“ Busse, Straßenbahnen, Metros und Züge (**авто́бус идёт**, **по́езд хо́дит по расписа́нию**), obwohl Fahrgäste in ihnen **fahren** (**я е́ду на авто́бусе**). Merksatz: *Der Zug geht, der Mensch fährt!*"
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Идёт! — Kurze Zustimmung unter Freunden",
+      "body_md": "Wenn man sich auf einen Plan, einen Preis oder eine Uhrzeit einigt, reicht im gesprochenen Russisch oft ein knappes **«Идёт!»** (etwa: „Abgemacht! / Passt!“). Ebenso gebräuchlich ist die Begrüßung **«Как иду́т дела́?»** — wörtlich: „Wie gehen die Dinge?“."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "В гости́ и пешко́м по го́роду: Russische Spazier- und Ausflugskultur",
+    "body_md": "In russischen Großstädten ist **гуля́ть пешко́м** (zu Fuß spazieren gehen) und **ходи́ть в го́сти** (zu Besuch gehen) tief im Alltag verankert. Wer sagt **«Мы е́дем за́ город»**, meint damit keineswegs nur einen kurzen Spaziergang, sondern meist einen Ausflug in die Natur, in den Wald oder zur Datscha. Auffällig für Deutschsprachige ist auch die Präzision beim Verkehrsmittel: Man sagt nicht pauschal „Ich gehe nach Petersburg“, sondern **«Я е́ду в Петербу́рг»** — selbst wenn das Ziel sehr nah ist und man nur zwei Stationen mit der Metro fährt. Nur wenn man tatsächlich zu Fuß unterwegs ist, greift **идти́/ходи́ть**."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l33_v01",
+      "word": "идти́",
+      "plain": "идти",
+      "transliteration": "idti",
+      "german": "gehen (zu Fuß, zielgerichtet)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пойти́",
+        "conjugation": "I",
+        "form_1sg": "иду́",
+        "form_3pl": "иду́т",
+        "case_government": "куда́? (в/на + Akk.)"
+      },
+      "example_ru": "Я сейча́с иду́ на ста́нцию метро́.",
+      "example_de": "Ich gehe gerade zur Metrostation.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v02",
+      "word": "ходи́ть",
+      "plain": "ходить",
+      "transliteration": "khodit'",
+      "german": "gehen (zu Fuß, wiederholt / hin und zurück)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "сходи́ть",
+        "conjugation": "II",
+        "form_1sg": "хожу́",
+        "form_3pl": "хо́дят",
+        "case_government": "куда́? (в/на + Akk.)"
+      },
+      "example_ru": "По суббо́там мы хо́дим на ры́нок.",
+      "example_de": "Samstags gehen wir auf den Markt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v03",
+      "word": "е́хать",
+      "plain": "ехать",
+      "transliteration": "yekhat'",
+      "german": "fahren (zielgerichtet)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пое́хать",
+        "conjugation": "I",
+        "form_1sg": "е́ду",
+        "form_3pl": "е́дут",
+        "case_government": "куда́? (в/на + Akk.), на чём? (Präp.)"
+      },
+      "example_ru": "Они́ е́дут в це́нтр на трамва́е.",
+      "example_de": "Sie fahren mit der Straßenbahn ins Zentrum.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v04",
+      "word": "е́здить",
+      "plain": "ездить",
+      "transliteration": "yezdit'",
+      "german": "fahren (wiederholt / hin und zurück)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "съе́здить",
+        "conjugation": "II",
+        "form_1sg": "е́зжу",
+        "form_3pl": "е́здят",
+        "case_government": "куда́? (в/на + Akk.), на чём? (Präp.)"
+      },
+      "example_ru": "Он ча́сто е́здит в командиро́вки в Каза́нь.",
+      "example_de": "Er fährt oft auf Dienstreisen nach Kasan.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v05",
+      "word": "пойти́",
+      "plain": "пойти",
+      "transliteration": "poyti",
+      "german": "losgehen, hingehen (Aufbruch)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "идти́",
+        "conjugation": "I",
+        "form_1sg": "пойду́",
+        "form_3pl": "пойду́т",
+        "case_government": "куда́? (в/на + Akk.)"
+      },
+      "example_ru": "По́сле обе́да мы пойдём в парк.",
+      "example_de": "Nach dem Mittagessen gehen wir in den Park.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v06",
+      "word": "пое́хать",
+      "plain": "поехать",
+      "transliteration": "poyekhat'",
+      "german": "losfahren, abfahren (Aufbruch)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "е́хать",
+        "conjugation": "I",
+        "form_1sg": "пое́ду",
+        "form_3pl": "пое́дут",
+        "case_government": "куда́? (в/на + Akk.)"
+      },
+      "example_ru": "За́втра мы пое́дем на о́зеро.",
+      "example_de": "Morgen fahren wir an den See.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v07",
+      "word": "сходи́ть",
+      "plain": "сходить",
+      "transliteration": "skhodit'",
+      "german": "einmal hingehen und zurückkommen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "ходи́ть",
+        "conjugation": "II",
+        "form_1sg": "схожу́",
+        "form_3pl": "схо́дят",
+        "case_government": "куда́? (в/на + Akk.), за чем? (Instr.)"
+      },
+      "example_ru": "Сходи́, пожа́луйста, в апте́ку за лека́рством.",
+      "example_de": "Geh bitte kurz in die Apotheke Medizin holen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v08",
+      "word": "съе́здить",
+      "plain": "съездить",
+      "transliteration": "syezdit'",
+      "german": "einmal hinfahren und zurückkommen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "е́здить",
+        "conjugation": "II",
+        "form_1sg": "съе́зжу",
+        "form_3pl": "съе́здят",
+        "case_government": "куда́? (в/на + Akk.)"
+      },
+      "example_ru": "На выходны́х мы хоти́м съе́здить в Су́здаль.",
+      "example_de": "Am Wochenende wollen wir einen Abstecher nach Susdal machen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v09",
+      "word": "пешко́м",
+      "plain": "пешком",
+      "transliteration": "peshkom",
+      "german": "zu Fuß",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "unveränderliches Adverb"
+      },
+      "example_ru": "До офи́са всего́ деся́ть мину́т пешко́м.",
+      "example_de": "Bis zum Büro sind es nur zehn Minuten zu Fuß.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v10",
+      "word": "туда́",
+      "plain": "туда",
+      "transliteration": "tuda",
+      "german": "dorthin (Richtung)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Richtungsadverb (Antwort auf куда́?)"
+      },
+      "example_ru": "Я е́ду туда́ на авто́бусе.",
+      "example_de": "Ich fahre dorthin mit dem Bus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v11",
+      "word": "обра́тно",
+      "plain": "обратно",
+      "transliteration": "obratno",
+      "german": "zurück (Richtung)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "oft in туда́ и обра́тно (hin und zurück)"
+      },
+      "example_ru": "Два биле́та туда́ и обра́тно, пожа́луйста.",
+      "example_de": "Zwei Fahrkarten hin und zurück, bitte.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v12",
+      "word": "направле́ние",
+      "plain": "направление",
+      "transliteration": "napravleniye",
+      "german": "Richtung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "направле́ния",
+        "nominative_pl": "направле́ния",
+        "animate": false
+      },
+      "example_ru": "Мы идём в пра́вильном направле́нии.",
+      "example_de": "Wir gehen in die richtige Richtung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v13",
+      "word": "движе́ние",
+      "plain": "движение",
+      "transliteration": "dvizheniye",
+      "german": "Bewegung; Verkehr",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "движе́ния",
+        "nominative_pl": "движе́ния",
+        "animate": false
+      },
+      "example_ru": "Ве́чером в це́нтре пло́тное движе́ние.",
+      "example_de": "Abends ist im Zentrum dichter Verkehr.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v14",
+      "word": "пешехо́д",
+      "plain": "пешеход",
+      "transliteration": "peshekhod",
+      "german": "Fußgänger",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пешехо́да",
+        "nominative_pl": "пешехо́ды",
+        "animate": true
+      },
+      "example_ru": "Води́тель до́лжен пропусти́ть пешехо́да.",
+      "example_de": "Der Fahrer muss den Fußgänger passieren lassen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v15",
+      "word": "попу́тчица",
+      "plain": "попутчица",
+      "transliteration": "poputchitsa",
+      "german": "Mitreisende",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "попу́тчицы",
+        "nominative_pl": "попу́тчицы",
+        "animate": true
+      },
+      "example_ru": "Моя́ попу́тчица е́хала в Омск к сестре́.",
+      "example_de": "Meine Mitreisende fuhr nach Omsk zu ihrer Schwester.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v16",
+      "word": "прогу́лка",
+      "plain": "прогулка",
+      "transliteration": "progulka",
+      "german": "Spaziergang",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "прогу́лки",
+        "nominative_pl": "прогу́лки",
+        "animate": false
+      },
+      "example_ru": "Мы пойдём на прогу́лку по́сле у́жина.",
+      "example_de": "Wir gehen nach dem Abendessen spazieren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v17",
+      "word": "пое́здка",
+      "plain": "поездка",
+      "transliteration": "poyezdka",
+      "german": "Fahrt, Reise (meist kürzer)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "пое́здки",
+        "nominative_pl": "пое́здки",
+        "animate": false
+      },
+      "example_ru": "Пое́здка на мо́ре прошла́ замеча́тельно.",
+      "example_de": "Die Fahrt ans Meer verlief wunderbar.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v18",
+      "word": "доро́га",
+      "plain": "дорога",
+      "transliteration": "doroga",
+      "german": "Weg, Straße, Fahrtstrecke",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "доро́ги",
+        "nominative_pl": "доро́ги",
+        "animate": false
+      },
+      "example_ru": "Доро́га до аэропо́рта за́няла час.",
+      "example_de": "Der Weg zum Flughafen dauerte eine Stunde.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v19",
+      "word": "трамва́й",
+      "plain": "трамвай",
+      "transliteration": "tramvay",
+      "german": "Straßenbahn",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "трамва́я",
+        "nominative_pl": "трамва́и",
+        "animate": false
+      },
+      "example_ru": "Седьмо́й трамва́й идёт пря́мо до вокза́ла.",
+      "example_de": "Die Straßenbahn Linie 7 fährt direkt zum Bahnhof.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v20",
+      "word": "тролле́йбус",
+      "plain": "троллейбус",
+      "transliteration": "trolleybus",
+      "german": "Oberleitungsbus",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "тролле́йбуса",
+        "nominative_pl": "тролле́йбусы",
+        "animate": false
+      },
+      "example_ru": "Ра́ньше здесь ча́сто ходи́ли тролле́йбусы.",
+      "example_de": "Früher fuhren hier oft Oberleitungsbusse.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v21",
+      "word": "авто́бус",
+      "plain": "автобус",
+      "transliteration": "avtobus",
+      "german": "Bus",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "авто́буса",
+        "nominative_pl": "авто́бусы",
+        "animate": false
+      },
+      "example_ru": "По́сле полу́ночи авто́бусы хо́дят ре́дко.",
+      "example_de": "Nach Mitternacht fahren die Busse selten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v22",
+      "word": "маршру́тка",
+      "plain": "маршрутка",
+      "transliteration": "marshrutka",
+      "german": "Linientaxi, Kleinbus",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "маршру́тки",
+        "nominative_pl": "маршру́тки",
+        "animate": false
+      },
+      "example_ru": "Маршру́тка е́дет быстре́е, чем обы́чный авто́бус.",
+      "example_de": "Die Marschrutka fährt schneller als der normale Bus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v23",
+      "word": "электри́чка",
+      "plain": "электричка",
+      "transliteration": "elektrichka",
+      "german": "Vorortzug, S-Bahn",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "электри́чки",
+        "nominative_pl": "электри́чки",
+        "animate": false
+      },
+      "example_ru": "На да́чу мы всегда́ е́здим на электри́чке.",
+      "example_de": "Zur Datscha fahren wir immer mit dem Vorortzug.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v24",
+      "word": "велосипе́д",
+      "plain": "велосипед",
+      "transliteration": "velosiped",
+      "german": "Fahrrad",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "велосипе́да",
+        "nominative_pl": "велосипе́ды",
+        "animate": false
+      },
+      "example_ru": "Ле́том он е́здит на рабо́ту на велосипе́де.",
+      "example_de": "Im Sommer fährt er mit dem Fahrrad zur Arbeit.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v25",
+      "word": "самока́т",
+      "plain": "самокат",
+      "transliteration": "samokat",
+      "german": "Roller, E-Scooter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "самока́та",
+        "nominative_pl": "самока́ты",
+        "animate": false
+      },
+      "example_ru": "Мно́гие го́рожане е́здят по го́роду на самока́те.",
+      "example_de": "Viele Stadtbewohner fahren mit dem E-Scooter durch die Stadt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v26",
+      "word": "про́бка",
+      "plain": "пробка",
+      "transliteration": "probka",
+      "german": "Verkehrsstau (auch: Korken)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "про́бки",
+        "nominative_pl": "про́бки",
+        "animate": false
+      },
+      "example_ru": "Из-за про́бки мы е́хали домо́й два часа́.",
+      "example_de": "Wegen eines Staus sind wir zwei Stunden nach Hause gefahren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v27",
+      "word": "расписа́ние",
+      "plain": "расписание",
+      "transliteration": "raspisaniye",
+      "german": "Fahrplan, Stundenplan",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "расписа́ния",
+        "nominative_pl": "расписа́ния",
+        "animate": false
+      },
+      "example_ru": "Поезда́ хо́дят стро́го по расписа́нию.",
+      "example_de": "Die Züge verkehren streng nach Fahrplan.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v28",
+      "word": "дождь",
+      "plain": "дождь",
+      "transliteration": "dozhd'",
+      "german": "Regen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "дождя́",
+        "nominative_pl": "дожди́",
+        "animate": false
+      },
+      "example_ru": "За окно́м идёт ме́лкий осе́нний дождь.",
+      "example_de": "Vor dem Fenster fällt feiner Herbstregen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v29",
+      "word": "снег",
+      "plain": "снег",
+      "transliteration": "sneg",
+      "german": "Schnee",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сне́га",
+        "nominative_pl": "снега́",
+        "animate": false
+      },
+      "example_ru": "Вчера́ весь день шёл густо́й снег.",
+      "example_de": "Gestern hat es den ganzen Tag dicht geschneit.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v30",
+      "word": "гололёд",
+      "plain": "гололёд",
+      "transliteration": "gololyod",
+      "german": "Glatteis",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "гололёда",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Иди́ ме́дленно: на тротуа́ре гололёд!",
+      "example_de": "Geh langsam: Auf dem Bürgersteig ist Glatteis!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v31",
+      "word": "речь",
+      "plain": "речь",
+      "transliteration": "rech'",
+      "german": "Rede, Sprache (in: речь идёт о)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ре́чи",
+        "nominative_pl": "ре́чи",
+        "animate": false
+      },
+      "example_ru": "Речь идёт о ва́жном догово́ре.",
+      "example_de": "Es geht um einen wichtigen Vertrag.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v32",
+      "word": "спекта́кль",
+      "plain": "спектакль",
+      "transliteration": "spektakl'",
+      "german": "Theaterstück, Aufführung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "спекта́кля",
+        "nominative_pl": "спекта́кли",
+        "animate": false
+      },
+      "example_ru": "В суббо́ту идёт класси́ческий спекта́кль Че́хова.",
+      "example_de": "Am Samstag läuft ein klassisches Tschechow-Stück.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v33",
+      "word": "привы́чка",
+      "plain": "привычка",
+      "transliteration": "privychka",
+      "german": "Gewohnheit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "привы́чки",
+        "nominative_pl": "привы́чки",
+        "animate": false
+      },
+      "example_ru": "Ходи́ть пешко́м по утра́м — поле́зная привы́чка.",
+      "example_de": "Morgens zu Fuß zu gehen ist eine gesunde Gewohnheit.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v34",
+      "word": "регуля́рно",
+      "plain": "регулярно",
+      "transliteration": "regulyarno",
+      "german": "regelmäßig",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Signalwort für ходи́ть / е́здить"
+      },
+      "example_ru": "Мы регуля́рно хо́дим в бассе́йн.",
+      "example_de": "Wir gehen regelmäßig ins Schwimmbad.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v35",
+      "word": "пря́мо",
+      "plain": "прямо",
+      "transliteration": "pryamo",
+      "german": "geradeaus, direkt",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Richtungsangabe"
+      },
+      "example_ru": "Иди́те пря́мо до све́тофора.",
+      "example_de": "Gehen Sie geradeaus bis zur Ampel.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v36",
+      "word": "идёт!",
+      "plain": "идёт!",
+      "transliteration": "idyot!",
+      "german": "abgemacht!, geht klar!",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "umgangssprachliche Zustimmung"
+      },
+      "example_ru": "Встреча́емся у метро́ в пять? — Идёт!",
+      "example_de": "Treffen wir uns um fünf an der Metro? — Abgemacht!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v37",
+      "word": "в го́сти",
+      "plain": "в гости",
+      "transliteration": "v gosti",
+      "german": "zu Besuch (Richtung)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Akk. Pl. nach в; Ort = в гостя́х"
+      },
+      "example_ru": "В воскресе́нье мы идём в го́сти к роди́телям.",
+      "example_de": "Am Sonntag gehen wir zu den Eltern zu Besuch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v38",
+      "word": "за́ город",
+      "plain": "за город",
+      "transliteration": "za gorod",
+      "german": "aufs Land / aus der Stadt hinaus (Richtung)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Akkusativ; Ort = за́ городом"
+      },
+      "example_ru": "На ма́йские пра́здники все е́дут за́ город.",
+      "example_de": "An den Maifeiertagen fahren alle aufs Land.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v39",
+      "word": "речь идёт о",
+      "plain": "речь идёт о",
+      "transliteration": "rech' idyot o",
+      "german": "es geht um, die Rede ist von",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "+ Präpositiv (о ком? о чём?)"
+      },
+      "example_ru": "В кни́ге речь идёт о ста́рой Москве́.",
+      "example_de": "In dem Buch geht es um das alte Moskau.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v40",
+      "word": "тебе́ идёт",
+      "plain": "тебе идёт",
+      "transliteration": "tebe idyot",
+      "german": "dir steht (Kleidung, Farbe)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Dativ der Person + Nominativ"
+      },
+      "example_ru": "Э́тот зелёный шарф тебе́ о́чень идёт!",
+      "example_de": "Dieser grüne Schal steht dir sehr gut!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v41",
+      "word": "ли́вень",
+      "plain": "ливень",
+      "transliteration": "liven'",
+      "german": "Platzregen, Wolkenbruch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ли́вня",
+        "nominative_pl": "ли́вни",
+        "animate": false,
+        "notes": "flüchtiger Vokal -е- in den obliquen Kasus"
+      },
+      "example_ru": "Внеза́пно пошёл си́льный ли́вень, и мы побежа́ли в метро́.",
+      "example_de": "Plötzlich setzte ein starker Platzregen ein, und wir rannten in die Metro.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v42",
+      "word": "сля́коть",
+      "plain": "слякоть",
+      "transliteration": "slyakot'",
+      "german": "Schneematsch, Matschwetter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "сля́коти",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "В ноябре́ на у́лицах ча́сто сля́коть, поэ́тому лу́чше идти́ в сапога́х.",
+      "example_de": "Im November gibt es auf den Straßen oft Schneematsch, daher geht man besser in Stiefeln.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v43",
+      "word": "мете́ль",
+      "plain": "метель",
+      "transliteration": "metel'",
+      "german": "Schneesturm, Schneetreiben",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "мете́ли",
+        "nominative_pl": "мете́ли",
+        "animate": false
+      },
+      "example_ru": "Из-за си́льной мете́ли на тра́ссе бы́ло тру́дно е́хать.",
+      "example_de": "Wegen des starken Schneesturms war es auf der Fernstraße schwer zu fahren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v44",
+      "word": "непого́да",
+      "plain": "непогода",
+      "transliteration": "nepogoda",
+      "german": "Unwetter, schlechtes Wetter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "непого́ды",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "В таку́ю непого́ду не хо́чется выходи́ть из до́ма.",
+      "example_de": "Bei so einem Unwetter möchte man nicht aus dem Haus gehen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v45",
+      "word": "попу́тчик",
+      "plain": "попутчик",
+      "transliteration": "poputchik",
+      "german": "Mitreisender, Reisebegleiter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "попу́тчика",
+        "nominative_pl": "попу́тчики",
+        "animate": true
+      },
+      "example_ru": "В купе́ мне попа́лся о́чень интере́сный попу́тчик.",
+      "example_de": "Im Abteil hatte ich einen sehr interessanten Mitreisenden.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v46",
+      "word": "велодоро́жка",
+      "plain": "велодорожка",
+      "transliteration": "velodorozhka",
+      "german": "Radweg",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "велодоро́жки",
+        "nominative_pl": "велодоро́жки",
+        "animate": false
+      },
+      "example_ru": "В на́шем па́рке появи́лась но́вая широ́кая велодоро́жка.",
+      "example_de": "In unserem Park gibt es jetzt einen neuen breiten Radweg.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l33_v47",
+      "word": "шоссе́",
+      "plain": "шоссе",
+      "transliteration": "shosse",
+      "german": "Landstraße, Schnellstraße, Chaussee",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "шоссе́",
+        "nominative_pl": "шоссе́",
+        "animate": false,
+        "notes": "undeklinierbares Lehnwort (Neutrum)"
+      },
+      "example_ru": "Мы ка́ждое ле́то е́здим на да́чу по Ленингра́дскому шоссе́.",
+      "example_de": "Jeden Sommer fahren wir über die Leningrader Chaussee zur Datscha.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l33_v48",
+      "word": "вперёд",
+      "plain": "вперёд",
+      "transliteration": "vperyod",
+      "german": "vorwärts, nach vorn",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Richtungsadverb; Gegenteil: наза́д"
+      },
+      "example_ru": "Проходи́те, пожа́луйста, вперёд по сало́ну авто́буса.",
+      "example_de": "Bitte gehen Sie im Bus weiter nach vorn.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l33_d01",
+      "title_de": "Unterwegs in der Stadt: Zufallstreffen im Regen",
+      "title_ru": "Случа́йная встре́ча под дождём",
+      "context_de": "Zwei Bekannte begegnen sich auf der Straße bei einsetzendem Regen und sprechen über ihre Pläne.",
+      "lines": [
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Приве́т, О́ля! Куда́ ты так бы́стро идёшь?",
+          "de": "Hallo, Olja! Wohin gehst du so schnell?",
+          "note_de": "идёшь = gerade in eine Richtung"
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "Приве́т! Я иду́ в кино́, там идёт но́вая дра́ма. А ты отку́да?",
+          "de": "Hallo! Ich gehe ins Kino, dort läuft ein neues Drama. Und woher kommst du?",
+          "note_de": "фильм/дра́ма идёт (übertragen)"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Я е́ду домо́й, про́сто вы́шел из авто́буса ра́ньше. Слу́шай, идёт си́льный дождь, а у тебя́ нет зо́нта!",
+          "de": "Ich fahre nach Hause, ich bin nur früher aus dem Bus ausgestiegen. Hör mal, es regnet stark, und du hast keinen Schirm!",
+          "note_de": "идёт дождь (Wetter)"
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "Да, я наде́ялась, что дождя́ не бу́дет. Но но́вое пальто́ не промока́ет.",
+          "de": "Ja, ich hatte gehofft, dass es keinen Regen gibt. Aber der neue Mantel lässt kein Wasser durch."
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Кста́ти, э́то пальто́ тебе́ о́чень идёт! А ты ча́сто хо́дишь в э́тот кинотеа́тр?",
+          "de": "Übrigens, dieser Mantel steht dir sehr gut! Gehst du oft in dieses Kino?",
+          "note_de": "тебе́ идёт + хо́дишь (Gewohnheit)"
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "Да, почти́ ка́ждую пя́тницу хожу́. Вчера́ то́же ходи́ла на вы́ставку неподалёку.",
+          "de": "Ja, ich gehe fast jeden Freitag hin. Gestern war ich auch in einer Ausstellung gleich hier in der Nähe.",
+          "note_de": "ходи́ла = war dort und bin wieder da"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Пойдём вме́сте по́сле кино́ в кафе́? Поговори́м о на́шей пое́здке на Байка́л.",
+          "de": "Wollen wir nach dem Kino zusammen ins Café gehen? Wir reden über unsere Reise an den Baikal.",
+          "note_de": "пойдём = Vorschlag (pf.)"
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "Идёт! Встреча́емся у вхо́да в во́семь.",
+          "de": "Abgemacht! Wir treffen uns um acht am Eingang.",
+          "note_de": "идёт! = umgangsspr. „geht klar“"
+        }
+      ]
+    },
+    {
+      "id": "ru_l33_d02",
+      "title_de": "Wie kommst du zur Arbeit und ins Wochenende?",
+      "title_ru": "Как ты е́здишь на рабо́ту и на да́чу?",
+      "context_de": "Zwei Kollegen unterhalten sich in der Mittagspause über ihre Arbeitswege und Wochenendpläne.",
+      "lines": [
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "Ле́на, ты обы́чно е́здишь в о́фис на метро́ и́ли на авто́бусе?",
+          "de": "Lena, fährst du normalerweise mit der Metro oder mit dem Bus ins Büro?",
+          "note_de": "е́здишь = regelmäßig"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Ле́том я ча́сто е́зжу на велосипе́де, но сего́дня шёл снег, поэ́тому я пое́хала на электри́чке и метро́.",
+          "de": "Im Sommer fahre ich oft mit dem Fahrrad, aber heute hat es geschneit, deshalb bin ich mit dem Vorortzug und der Metro gefahren.",
+          "note_de": "е́зжу (1. Sg. Wechsel д→зж); шёл снег"
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "А куда́ вы е́дете на э́ти выходны́е?",
+          "de": "Und wohin fahrt ihr dieses Wochenende?",
+          "note_de": "е́дете = konkrete bevorstehende Fahrt"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Мы е́дем за́ город к роди́телям. А вы?",
+          "de": "Wir fahren aufs Land zu den Eltern. Und ihr?"
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "Вчера́ мы уже́ е́здили к сестре́ в го́сти, а за́втра пойдём в теа́тр.",
+          "de": "Gestern sind wir schon zu meiner Schwester zu Besuch gefahren, und morgen gehen wir ins Theater.",
+          "note_de": "е́здили = Hin- und Rückfahrt"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Здо́рово! Хоро́шего выходно́го и поезжа́й осто́рожно, на доро́ге гололёд!",
+          "de": "Toll! Schönes Wochenende und fahr vorsichtig, auf der Straße ist Glatteis!",
+          "note_de": "Imperativ поезжа́й!"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l33_r01",
+    "title_de": "Unterwegs in St. Petersburg",
+    "title_ru": "В пути́ по Петербу́ргу",
+    "text_ru": "Анто́н живёт в Санкт-Петербу́рге и о́чень лю́бит гуля́ть по го́роду. Ка́ждое у́тро он хо́дит на рабо́ту пешко́м че́рез ста́рый мост, потому́ что в э́то вре́мя авто́бусы и трамва́и ча́сто стоя́т в про́бках. Но сего́дня у́тром идёт си́льный дождь, поэ́тому Анто́н е́дет на метро́. В ваго́не он ду́мает о выходны́х: в суббо́ту они́ с жено́й е́дут в Петерго́ф на электри́чке. На про́шлой неде́ле они́ уже́ ходи́ли в Эрмита́ж и на но́вый спекта́кль, о кото́ром сего́дня речь идёт во всех газе́тах. Вре́мя идёт бы́стро, и ско́ро насту́пит весна́.",
+    "translation_de": "Anton lebt in Sankt Petersburg und spaziert sehr gerne durch die Stadt. Jeden Morgen geht er zu Fuß über eine alte Brücke zur Arbeit, weil Busse und Straßenbahnen zu dieser Zeit oft im Stau stehen. Doch heute Morgen regnet es stark, deshalb fährt Anton mit der Metro. Im Waggon denkt er an das Wochenende: Am Samstag fahren er und seine Frau mit dem Vorortzug nach Peterhof. Letzte Woche waren sie schon in der Eremitage und in einer neuen Aufführung, über die heute in allen Zeitungen gesprochen wird. Die Zeit vergeht schnell, und bald beginnt der Frühling.",
+    "notes_de": "Beachten Sie das perfekte Zusammenspiel der Verben: *хо́дит* (jeden Morgen, Gewohnheit), *идёт дождь* (Wetter), *е́дет на метро́* (jetzt, konkretes Fahrzeug), *е́дут в Петерго́ф* (geplante einmalige Fahrt), *ходи́ли в Эрмита́ж* (waren dort und sind wieder zurück), *речь идёт о* und *вре́мя идёт* (übertragene Bedeutungen)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l33_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die passende Verbform (Gewohnheit vs. jetzt).",
+      "sentence_ru": "Обы́чно я ___ на рабо́ту пешко́м, но сего́дня опа́здываю.",
+      "sentence_de": "Normalerweise gehe ich zu Fuß zur Arbeit, aber heute bin ich spät dran.",
+      "options": [
+        "хожу́",
+        "иду́",
+        "е́зжу",
+        "е́ду"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "«обы́чно» (normalerweise) und «пешко́м» (zu Fuß) verlangen das nicht zielgerichtete Verb ходи́ть: я хожу́."
+    },
+    {
+      "id": "ru_l33_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze das richtige Verb für eine gerade stattfindende Fahrt.",
+      "sentence_ru": "Извини́, не могу́ говори́ть: я сейча́с ___ в по́езде в Каза́нь.",
+      "sentence_de": "Entschuldige, ich kann nicht sprechen: Ich fahre gerade im Zug nach Kasan.",
+      "options": [
+        "е́ду",
+        "е́зжу",
+        "иду́",
+        "хожу́"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "«сейча́с» + konkrete Fahrt mit dem Zug → zielgerichtetes е́хать: я е́ду."
+    },
+    {
+      "id": "ru_l33_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Präteritumform für einen abgeschlossenen Ausflug.",
+      "sentence_ru": "Вчера́ мы ___ на да́чу, а ве́чером верну́лись домо́й.",
+      "sentence_de": "Gestern sind wir auf die Datscha gefahren und abends wieder nach Hause zurückgekehrt.",
+      "options": [
+        "е́здили",
+        "е́хали",
+        "пое́хали",
+        "ходи́ли"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Eine einmalige Hin- und Rückfahrt in der Vergangenheit wird im Russischen mit dem multidirektionalen Verb im Präteritum ausgedrückt: е́здили (= waren dort)."
+    },
+    {
+      "id": "ru_l33_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze den korrekten Imperativ von е́хать.",
+      "sentence_ru": "___ осто́рожно, на у́лице си́льный гололёд!",
+      "sentence_de": "Fahr vorsichtig, draußen ist starkes Glatteis!",
+      "options": [
+        "Поезжа́й",
+        "Едь",
+        "Иди́",
+        "Ходи́"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Der standardsprachliche Imperativ von е́хать/пое́хать lautet поезжа́й (Pl./Sie: поезжа́йте). *Едь ist inkorrekt."
+    },
+    {
+      "id": "ru_l33_e05",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Form für die übertragene Wendung.",
+      "sentence_ru": "В но́вой кни́ге речь ___ о путеше́ствии по Сиби́ри.",
+      "sentence_de": "In dem neuen Buch geht es um eine Reise durch Sibirien.",
+      "options": [
+        "идёт",
+        "хо́дит",
+        "е́дет",
+        "е́здит"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Die feste Wendung „es geht um / die Rede ist von“ heißt immer речь идёт о (+ Präpositiv)."
+    },
+    {
+      "id": "ru_l33_e06",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die richtige deutsche Bedeutung.",
+      "audio_text_ru": "Вчера́ я ходи́л в музе́й, а сего́дня иду́ на конце́рт.",
+      "voice": "male",
+      "options": [
+        "Gestern war ich im Museum, und heute gehe ich ins Konzert.",
+        "Gestern ging ich gerade ins Museum, als ich ins Konzert fuhr.",
+        "Ich gehe jeden Tag ins Museum und ins Konzert.",
+        "Gestern bin ich ins Museum aufgebrochen und noch immer dort."
+      ],
+      "correct_index": 0,
+      "explanation_de": "ходи́л bedeutet „war dort (hin und zurück)“, иду́ beschreibt die heutige zielgerichtete Bewegung ins Konzert."
+    },
+    {
+      "id": "ru_l33_e07",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die logischste Antwort.",
+      "audio_text_ru": "Как ты ду́маешь, э́тот си́ний пиджа́к мне идёт?",
+      "voice": "male",
+      "options": [
+        "Да, он тебе́ о́чень идёт!",
+        "Да, я е́зжу туда́ ка́ждый день.",
+        "Нет, авто́бус хо́дит по расписа́нию.",
+        "Да, мы уже́ сходи́ли в магази́н."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Die Frage bedeutet „Steht mir dieses blaue Sakko?“. Nur „Да, он тебе́ о́чень идёт!“ antwortet passend."
+    },
+    {
+      "id": "ru_l33_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Jeden Sommer fährt unsere Familie mit dem Zug ans Meer.“",
+      "target_tokens": [
+        "Ка́ждое",
+        "ле́то",
+        "на́ша",
+        "семья́",
+        "е́здит",
+        "на",
+        "мо́ре",
+        "на",
+        "по́езде."
+      ],
+      "distractors": [
+        "е́дет",
+        "в",
+        "по́езд"
+      ],
+      "translation_ru": "Ка́ждое ле́то на́ша семья́ е́здит на мо́ре на по́езде.",
+      "voice": "female",
+      "explanation_de": "Wiederholte Sommerfahrt → е́здит; ans Meer → на мо́ре (Akk.); mit dem Zug → на по́езде (Präp.)."
+    },
+    {
+      "id": "ru_l33_e09",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Zwei Fahrkarten hin und zurück, bitte.“",
+      "target_tokens": [
+        "Два",
+        "биле́та",
+        "туда́",
+        "и",
+        "обра́тно,",
+        "пожа́луйста."
+      ],
+      "distractors": [
+        "биле́тов",
+        "там",
+        "наза́д"
+      ],
+      "translation_ru": "Два биле́та туда́ и обра́тно, пожа́луйста.",
+      "voice": "male",
+      "explanation_de": "Nach два steht der Genitiv Singular (биле́та). Die feste Formel für „hin und zurück“ lautet туда́ и обра́тно."
+    },
+    {
+      "id": "ru_l33_e10",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Als ich nach Hause ging, regnete es stark.“",
+      "target_tokens": [
+        "Когда́",
+        "я",
+        "шёл",
+        "домо́й,",
+        "шёл",
+        "си́льный",
+        "дождь."
+      ],
+      "distractors": [
+        "ходи́л",
+        "пошёл",
+        "е́хал"
+      ],
+      "translation_ru": "Когда́ я шёл домо́й, шёл си́льный дождь.",
+      "voice": "male",
+      "explanation_de": "Sowohl die laufende Bewegung nach Hause als auch der Regen im Verlauf verlangen die zielgerichtete Präteritumform шёл."
+    },
+    {
+      "id": "ru_l33_e11",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den kurzen Text und beantworte die Frage.",
+      "passage_ru": "Ра́ньше И́горь е́здил в о́фис на маши́не, но из-за постоя́нных про́бок он купи́л самока́т. Сего́дня у́тром он е́хал на рабо́ту всего́ пятна́дцать мину́т, а ве́чером пойдёт на прогу́лку с друзья́ми.",
+      "question_de": "Warum fährt Igor heute nicht mehr mit dem Auto ins Büro?",
+      "options": [
+        "Wegen der ständigen Verkehrsstaus.",
+        "Weil es jeden Morgen stark schneit.",
+        "Weil sein Büro jetzt direkt neben seiner Wohnung liegt.",
+        "Weil er sein Fahrrad reparieren lassen muss."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Im Text steht: «из-за постоя́нных про́бок он купи́л самока́т» — wegen der ständigen Staus."
+    },
+    {
+      "id": "ru_l33_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? (Zielgerichtet vs. wiederholt)",
+      "audio_text_ru": "хо́дит",
+      "voice": "female",
+      "phonetic_focus_de": "Stammvokal o (betont) vs. i/yo: хо́дит vs. идёт",
+      "options": [
+        {
+          "ru": "хо́дит",
+          "plain": "ходит",
+          "german": "geht (wiederholt / regelmäßig)"
+        },
+        {
+          "ru": "идёт",
+          "plain": "идёт",
+          "german": "geht (gerade / in eine Richtung)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Zu hören ist хо́дит (mit betontem о und weichem -т am Ende)."
+    },
+    {
+      "id": "ru_l33_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? (Fahrzeug: aktuell vs. regelmäßig)",
+      "audio_text_ru": "е́зжу",
+      "voice": "male",
+      "phonetic_focus_de": "Konsonantenwechsel: е́ду vs. е́зжу",
+      "options": [
+        {
+          "ru": "е́ду",
+          "plain": "еду",
+          "german": "ich fahre (gerade)"
+        },
+        {
+          "ru": "е́зжу",
+          "plain": "езжу",
+          "german": "ich fahre (oft / regelmäßig)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Das charakteristische Zischen -зж- kennzeichnet die 1. Person Singular von е́здить: я е́зжу."
+    },
+    {
+      "id": "ru_l33_e14",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die russischen Fortbewegungsverben und Wendungen der passenden Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "пешко́м",
+          "right": "zu Fuß"
+        },
+        {
+          "left": "идёт дождь",
+          "right": "es regnet"
+        },
+        {
+          "left": "туда́ и обра́тно",
+          "right": "hin und zurück"
+        },
+        {
+          "left": "поезжа́й!",
+          "right": "fahr! (Imperativ)"
+        },
+        {
+          "left": "речь идёт о",
+          "right": "es geht um"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Diese fünf Ausdrücke bilden den Grundstock für idiomatisches Sprechen rund um идти́/ходи́ть und е́хать/е́здить."
+    },
+    {
+      "id": "ru_l33_e15",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre das Audio und ordne es dem richtigen russischen Ausdruck zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "иду́т",
+          "audio_ru": "иду́т"
+        },
+        {
+          "left": "Audio 2",
+          "right": "хо́дят",
+          "audio_ru": "хо́дят"
+        },
+        {
+          "left": "Audio 3",
+          "right": "е́дут",
+          "audio_ru": "е́дут"
+        },
+        {
+          "left": "Audio 4",
+          "right": "е́здят",
+          "audio_ru": "е́здят"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Alle vier 3.-Person-Plural-Formen unterscheiden sich deutlich in Stammvokal und Endungskonsonant."
+    }
+  ]
+}

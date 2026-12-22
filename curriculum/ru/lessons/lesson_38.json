@@ -1,0 +1,1206 @@
+{
+  "id": 38,
+  "module_id": 9,
+  "language_code": "ru",
+  "title_de": "Relativsätze mit кото́рый, Partizipien erkennen & Satzverbindungen",
+  "title_ru": "Прида́точные с кото́рый и прича́стия",
+  "subtitle_de": "Kongruenz von кото́рый, aktive und passive Partizipien im Leseverstehen sowie zentrale Konjunktionen",
+  "level": "B1",
+  "estimated_minutes": 40,
+  "xp_reward": 180,
+  "summary_de": "In dieser Lektion erlernen Sie das wichtigste Werkzeug für komplexe russische Sätze: das Relativpronomen кото́рый. Sie verstehen zuverlässig, wie sich Genus und Numerus nach dem Bezugswort im Hauptsatz richten, während der Kasus ausschließlich von der Rolle im Nebensatz abhängt. Zudem lernen Sie, häufige aktive und passive Partizipien in Zeitungs-, Kultur- und Sachtexten mühelos zu entschlüsseln, und erweitern Ihr Repertoire an Satzverbindungen (потому́ что, поэ́тому, хотя́, пока́, зато́, одна́ко).",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Relativsätze mit кото́рый: Genus/Numerus vs. Kasus",
+      "body_md": "Das Relativpronomen **кото́рый** wird wie ein hartstämmiges Adjektiv dekliniert und steht im Russischen **immer nach einem Komma** (oft auch nach einer Präposition). Entscheidend ist die doppelte Abhängigkeit:\n\n- **Genus & Numerus** übernimmt **кото́рый** vom **Bezugswort (антецеде́нт)** im Hauptsatz.\n- **Kasus** bestimmt ausschließlich seine **Funktion im Relativsatz** (Subjekt = Nom., direktes Objekt = Akk., Ort/Thema = Präp., usw.).\n\n| Kasus | m. | n. | f. | Plural |\n|---|---|---|---|---|\n| **Nom.** | кото́рый | кото́рое | кото́рая | кото́рые |\n| **Gen.** | кото́рого | кото́рого | кото́рой | кото́рых |\n| **Dat.** | кото́рому | кото́рому | кото́рой | кото́рым |\n| **Akk.** | *Nom./Gen.* | кото́рое | кото́рую | *Nom./Gen.* |\n| **Instr.** | кото́рым | кото́рым | кото́рой | кото́рыми |\n| **Präp.** | о кото́ром | о кото́ром | о кото́рой | о кото́рых |\n\nWichtig: Im Russischen dürfen **Genitivattribute** nach *кото́рый* stehen (*кни́га, а́втор кото́рой живёт в Берли́не* — „das Buch, dessen Autor in Berlin lebt“). Im Gegensatz zum Deutschen steht **кото́рый** hier hinter dem Substantiv, das es näher bestimmt!",
+      "examples": [
+        {
+          "ru": "Э́то фильм, кото́рый получи́л гла́вный приз на фестива́ле.",
+          "de": "Das ist der Film, der den Hauptpreis auf dem Festival gewonnen hat.",
+          "note_de": "фильм (m. Sg.) + Subjekt im Nebensatz → кото́рый (Nom. m. Sg.)",
+          "voice": "female"
+        },
+        {
+          "ru": "Вот колле́га, с кото́рым мы обсужда́ли но́вый прое́кт.",
+          "de": "Hier ist der Kollege, mit dem wir das neue Projekt besprochen haben.",
+          "note_de": "колле́га (m. Sg.!) + с + Instr. → с кото́рым",
+          "voice": "male"
+        },
+        {
+          "ru": "Кни́га, кото́рую ты мне посове́товала, оказа́лась о́чень интере́сной.",
+          "de": "Das Buch, das du mir empfohlen hast, hat sich als sehr interessant erwiesen.",
+          "note_de": "кни́га (f. Sg.) + direktes Objekt → кото́рую (Akk. f. Sg.)",
+          "voice": "female"
+        },
+        {
+          "ru": "Э́то режиссёр, фи́льмы кото́рого зна́ют во всём ми́ре.",
+          "de": "Das ist ein Regisseur, dessen Filme man auf der ganzen Welt kennt.",
+          "note_de": "Possessives Genitiv-кото́рого steht NACH dem Substantiv фи́льмы!",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Partizipien in B1-Texten erkennen (statt auswendig deklinieren)",
+      "body_md": "In geschriebenen und gehobenen gesprochenen Texten ersetzt das Russische *кото́рый*-Sätze häufig durch **Partizipien** (*прича́стия*). Auf B1-Niveau genügt es, die **vier Signale** sofort zu erkennen:\n\n| Typ | Typische Suffixe | Bedeutung | Beispiel & Paraphrase |\n|---|---|---|---|\n| **Aktiv Präsens** | **-ущ- / -ющ- / -ащ- / -ящ-** | *… der gerade tut* | **чита́ющий** = кото́рый чита́ет |\n| **Aktiv Präteritum** | **-вш- / -ш-** | *… der getan hat* | **написа́вший** = кото́рый написа́л |\n| **Passiv Präsens** *(seltener)* | **-ем- / -им-** | *… der getan wird* | **чита́емый** = кото́рый чита́ют |\n| **Passiv Präteritum** | **-нн- / -енн- / -т-** | *… der getan wurde* | **напи́санный** = кото́рый написа́ли; **откры́тый** = кото́рый откры́ли |\n\nBeachten Sie die **Kommasetzung**: Steht die Partizipialkonstruktion (*прича́стный оборо́т*) **nach** dem Bezugswort, wird sie durch Kommas abgetrennt (*кни́га, напи́санная изве́стным а́втором*). Steht sie **davor**, setzt man kein Komma (*напи́санная им кни́га*).",
+      "examples": [
+        {
+          "ru": "Студе́нты, живу́щие в общежи́тии, ка́ждый день хо́дят в библиоте́ку.",
+          "de": "Die Studenten, die im Wohnheim leben, gehen jeden Tag in die Bibliothek.",
+          "note_de": "живу́щие (-ущ-) = кото́рые живу́т (Aktiv Präsens)",
+          "voice": "female"
+        },
+        {
+          "ru": "Писа́тель, написа́вший э́тот рома́н, прие́дет на встре́чу с чита́телями.",
+          "de": "Der Schriftsteller, der diesen Roman geschrieben hat, kommt zum Lesertreffen.",
+          "note_de": "написа́вший (-вш-) = кото́рый написа́л (Aktiv Präteritum)",
+          "voice": "male"
+        },
+        {
+          "ru": "Э́то музе́й, осно́ванный в девятна́дцатом ве́ке.",
+          "de": "Das ist ein Museum, das im 19. Jahrhundert gegründet wurde.",
+          "note_de": "осно́ванный (-нн-) = кото́рый основа́ли (Passiv Präteritum)",
+          "voice": "female"
+        },
+        {
+          "ru": "Все докуме́нты, свя́занные с догово́ром, уже́ отпра́влены.",
+          "de": "Alle Dokumente, die mit dem Vertrag zusammenhängen, sind bereits abgeschickt.",
+          "note_de": "свя́занные (-нн-) + отпра́влены (Kurzform Passiv!)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Zentrale Konjunktionen für logische Satzverbindungen",
+      "body_md": "Für flüssiges Argumentieren auf B1-Niveau sind präzise Konjunktionen unverzichtbar. Im Russischen trennt fast jede unterordnende Konjunktion Hauptsatz und Nebensatz durch ein **Komma**.\n\n| Funktion | Konjunktion | Besonderheit / Register |\n|---|---|---|\n| **Grund (weil/da)** | **потому́ что** / **так как** | *потому́ что* steht nicht am Satzanfang; *так как* (formeller) schon |\n| **Folge (deshalb)** | **поэ́тому** | leitet die Konsequenz ein (*Ursache, поэ́тому Folge*) |\n| **Einräumung (obwohl)** | **хотя́** / **несмотря́ на то что** | *хотя́* im Alltag, *несмотря́ на то что* in Berichten |\n| **Zeit (während/bis/sobald)** | **пока́** / **как то́лько** / **пре́жде чем** / **по́сле того́ как** | *пока́* + impf. = *während/solange*; *пока́ не* + pf. = *solange nicht / bis* |\n| **Gegensatz / Ausgleich** | **одна́ко** / **зато́** | *одна́ко* = *jedoch*; *зато́* = *dafür (aber)* als positiver Ausgleich |",
+      "examples": [
+        {
+          "ru": "Мы опозда́ли на по́езд, потому́ что на доро́ге бы́ли про́бки.",
+          "de": "Wir haben den Zug verpasst, weil es auf der Straße Stau gab.",
+          "note_de": "потому́ что nach Komma zur Angabe des Grundes",
+          "voice": "female"
+        },
+        {
+          "ru": "На у́лице шёл си́льный дождь, поэ́тому мы оста́лись до́ма.",
+          "de": "Draußen regnete es stark, deshalb blieben wir zu Hause.",
+          "note_de": "поэ́тому leitet die Folge ein",
+          "voice": "male"
+        },
+        {
+          "ru": "Хотя́ фи́льм дли́лся три часа́, никто́ не ушёл из за́ла.",
+          "de": "Obwohl der Film drei Stunden dauerte, verließ niemand den Saal.",
+          "note_de": "хотя́ steht häufig am Satzanfang",
+          "voice": "female"
+        },
+        {
+          "ru": "Кварти́ра небольша́я, зато́ о́чень све́тлая и ря́дом с метро́.",
+          "de": "Die Wohnung ist klein, dafür aber sehr hell und nah an der Metro.",
+          "note_de": "зато́ drückt einen positiven Ausgleich aus",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die Goldene Regel für кото́рый",
+      "body_md": "Stellen Sie sich immer **zwei getrennte Fragen**:\n1. *Welches Geschlecht und welche Zahl hat das Bezugswort?* → entscheidet über **Genus & Numerus**.\n2. *Was wäre die Frage an кото́рый im Nebensatz?* → entscheidet über den **Kasus**.\nBeispiel: *де́вушка, о кото́рой я говори́л* (де́вушка = f. Sg.; говори́ть **о ком?** = Präp. → **о кото́рой**)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Stellung von „dessen / deren“ im Russischen",
+      "body_md": "Anders als im Deutschen (*dessen Buch*) steht der Genitiv von **кото́рый** **NACH** dem bezogenen Substantiv: *а́втор, **кни́гу кото́рого** мы чита́ем* (wörtlich: *der Autor, das Buch wessen wir lesen*). Merken Sie sich das feste Muster: **Substantiv (im Kasus des Nebensatzes) + кото́рого / кото́рой / кото́рых**."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Vier Partizip-Endungen auf einen Blick",
+      "body_md": "**Zischende (-ущ-/-ющ-/-ащ-/-ящ-) = Aktiv jetzt.** **Sch-V (-вш-/-ш-) = Aktiv vorbei.** **Doppel-N oder T (-нн-/-енн-/-т-) = Passiv gemacht.** Mit diesen drei Lautbrücken entschlüsseln Sie 90 % aller Partizipien in Zeitungen und Podcasts."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "потому́ что vs. поэ́тому — eine klassische Fehlerquelle",
+      "body_md": "Im gesprochenen Deutsch werden *weil* und *deshalb* oft locker umgestellt; im Russischen sind **потому́ что** (Grund) und **поэ́тому** (Folge) strikt getrennt. Beachten Sie außerdem die Interpunktion: In zusammengesetzten Konjunktionen wie *потому́ что* oder *по́сле того́ как* setzt das Russische in der Regel das Komma **vor dem ersten Teil** (*, потому́ что …*)."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Schriftliches vs. gesprochenes Satzgefüge im Russischen",
+    "body_md": "Während **Partizipien** (*чита́ющий*, *осно́ванный*, *напи́санный*) in Literatur, Presse, Wikipedia-Artikeln und Nachrichtensendungen extrem häufig sind, klingen sie in lockeren Alltagsgesprächen schnell buchsprachlich oder ironisch distanziert. Muttersprachler lösen sie beim Sprechen fast automatisch in **Relativsätze mit кото́рый** auf: statt *«челове́к, сидя́щий у окна́»* sagt man im Café eher *«вон тот челове́к, кото́рый сиди́т у окна́»*. Eine Ausnahme bilden fest lexikalisierte Partizipien wie *откры́тый*, *закры́тый*, *свя́занный*, *бу́дущий* oder *сле́дующий*, die wie ganz normale Adjektive im Alltag gebraucht werden."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l38_v01",
+      "word": "кото́рый",
+      "plain": "который",
+      "transliteration": "kotoryy",
+      "german": "der/die/das, welcher (Relativpronomen)",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "Relativpronomen; Genus/Numerus nach Bezugswort, Kasus nach Nebensatzrolle"
+      },
+      "example_ru": "Э́то город, о кото́ром я давно́ мечта́л.",
+      "example_de": "Das ist die Stadt, von der ich lange geträumt habe.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v02",
+      "word": "прича́стие",
+      "plain": "причастие",
+      "transliteration": "prichastiye",
+      "german": "Partizip",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "прича́стия",
+        "nominative_pl": "прича́стия",
+        "animate": false
+      },
+      "example_ru": "В кни́жной ре́чи ча́сто встреча́ются прича́стия.",
+      "example_de": "In der Schriftsprache begegnen häufig Partizipien.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v03",
+      "word": "прида́точное",
+      "plain": "придаточное",
+      "transliteration": "pridatochnoye",
+      "german": "Nebensatz",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "прида́точного",
+        "nominative_pl": "прида́точные",
+        "animate": false,
+        "notes": "substantiviertes Adjektiv (vollständig: прида́точное предложе́ние)"
+      },
+      "example_ru": "Прида́точное всегда́ отделя́ется запято́й.",
+      "example_de": "Ein Nebensatz wird immer durch ein Komma abgetrennt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v04",
+      "word": "сою́з",
+      "plain": "союз",
+      "transliteration": "soyuz",
+      "german": "Konjunktion; Bund, Union",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сою́за",
+        "nominative_pl": "сою́зы",
+        "animate": false
+      },
+      "example_ru": "Э́ти два предложе́ния соединя́ет сою́з «поэ́тому».",
+      "example_de": "Diese beiden Sätze verbindet die Konjunktion «поэ́тому».",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v05",
+      "word": "свя́зка",
+      "plain": "связка",
+      "transliteration": "svyazka",
+      "german": "Verknüpfung, Bindeglied, Kopula",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "свя́зки",
+        "nominative_pl": "свя́зки",
+        "animate": false
+      },
+      "example_ru": "В сло́жном предложе́нии важна́ логи́ческая свя́зка.",
+      "example_de": "In einem komplexen Satz ist eine logische Verknüpfung wichtig.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v06",
+      "word": "антецеде́нт",
+      "plain": "антецедент",
+      "transliteration": "antetsedent",
+      "german": "Bezugswort (Antecedens)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "антецеде́нта",
+        "nominative_pl": "антецеде́нты",
+        "animate": false
+      },
+      "example_ru": "Кото́рый берёт род и число́ от антецеде́нта.",
+      "example_de": "«Кото́рый» übernimmt Genus und Numerus vom Bezugswort.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v07",
+      "word": "запята́я",
+      "plain": "запятая",
+      "transliteration": "zapyataya",
+      "german": "Komma",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "запято́й",
+        "nominative_pl": "запяты́е",
+        "animate": false,
+        "notes": "substantiviertes Adjektiv"
+      },
+      "example_ru": "Пе́ред сло́вом «кото́рый» ну́жно поста́вить запяту́ю.",
+      "example_de": "Vor dem Wort «кото́рый» muss man ein Komma setzen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v08",
+      "word": "сло́жный",
+      "plain": "сложный",
+      "transliteration": "slozhnyy",
+      "german": "komplex, schwierig, zusammengesetzt",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "сло́жное предложе́ние = komplexer Satz / Satzgefüge"
+      },
+      "example_ru": "На у́ровне B1 мы у́чимся стро́ить сло́жные предложе́ния.",
+      "example_de": "Auf dem Niveau B1 lernen wir, komplexe Sätze zu bauen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v09",
+      "word": "гла́вный",
+      "plain": "главный",
+      "transliteration": "glavnyy",
+      "german": "Haupt-, wichtigst-",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "гла́вное предложе́ние = Hauptsatz"
+      },
+      "example_ru": "Снача́ла найди́ гла́вное предложе́ние и его́ глаго́л.",
+      "example_de": "Finde zuerst den Hauptsatz und sein Verb.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v10",
+      "word": "чита́ющий",
+      "plain": "читающий",
+      "transliteration": "chitayushchiy",
+      "german": "lesend (der gerade liest)",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizip Präsens Aktiv von чита́ть (-ющ-)"
+      },
+      "example_ru": "Де́вушка, чита́ющая у окна́, моя́ одногру́ппница.",
+      "example_de": "Das Mädchen, das am Fenster liest, ist meine Kommilitonin.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v11",
+      "word": "говоря́щий",
+      "plain": "говорящий",
+      "transliteration": "govoryashchiy",
+      "german": "sprechend (der gerade spricht)",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizip Präsens Aktiv von говори́ть (-ящ-)"
+      },
+      "example_ru": "Тури́сты, говоря́щие по-ру́сски, легко́ нахо́дят доро́гу.",
+      "example_de": "Touristen, die Russisch sprechen, finden leicht den Weg.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v12",
+      "word": "пи́шущий",
+      "plain": "пишущий",
+      "transliteration": "pishushchiy",
+      "german": "schreibend (der gerade schreibt)",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizip Präsens Aktiv von писа́ть (-ущ-); Stamm piš-"
+      },
+      "example_ru": "Журнали́ст, пи́шущий о культу́ре, взял у него́ интервью́.",
+      "example_de": "Der Journalist, der über Kultur schreibt, führte ein Interview mit ihm.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v13",
+      "word": "живу́щий",
+      "plain": "живущий",
+      "transliteration": "zhivushchiy",
+      "german": "lebend, wohnend",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizip Präsens Aktiv von жить (-ущ-)"
+      },
+      "example_ru": "Друзья́, живу́щие в Каза́ни, пригласи́ли нас в го́сти.",
+      "example_de": "Freunde, die in Kasan wohnen, haben uns zu Besuch eingeladen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v14",
+      "word": "написа́вший",
+      "plain": "написавший",
+      "transliteration": "napisavshiy",
+      "german": "geschrieben habend (der geschrieben hat)",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizip Präteritum Aktiv von написа́ть (-вш-)"
+      },
+      "example_ru": "Мы пригласи́ли а́втора, написа́вшего э́тот бестсе́ллер.",
+      "example_de": "Wir haben den Autor eingeladen, der diesen Bestseller geschrieben hat.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v15",
+      "word": "прочита́вший",
+      "plain": "прочитавший",
+      "transliteration": "prochitavshiy",
+      "german": "gelesen habend (der gelesen hat)",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizip Präteritum Aktiv von прочита́ть (-вш-)"
+      },
+      "example_ru": "Студе́нты, прочита́вшие текст, отве́тили на вопро́сы.",
+      "example_de": "Die Studenten, die den Text gelesen haben, beantworteten die Fragen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v16",
+      "word": "сде́лавший",
+      "plain": "сделавший",
+      "transliteration": "sdelavshiy",
+      "german": "gemacht habend (der gemacht hat)",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizip Präteritum Aktiv von сде́лать (-вш-)"
+      },
+      "example_ru": "Сотру́дник, сде́лавший отчёт ра́ньше сро́ка, получи́л пре́мию.",
+      "example_de": "Der Mitarbeiter, der den Bericht vor der Frist fertiggestellt hat, erhielt eine Prämie.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v17",
+      "word": "напи́санный",
+      "plain": "написанный",
+      "transliteration": "napisannyy",
+      "german": "geschrieben (worden)",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizip Präteritum Passiv von написа́ть (-нн-)"
+      },
+      "example_ru": "Письмо́, напи́санное вчера́, уже́ на столе́.",
+      "example_de": "Der Brief, der gestern geschrieben wurde, liegt schon auf dem Tisch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v18",
+      "word": "прочи́танный",
+      "plain": "прочитанный",
+      "transliteration": "prochitannyy",
+      "german": "gelesen (worden)",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizip Präteritum Passiv von прочита́ть (-нн-)"
+      },
+      "example_ru": "Я верну́л в библиоте́ку все прочи́танные кни́ги.",
+      "example_de": "Ich habe alle gelesenen Bücher in die Bibliothek zurückgebracht.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v19",
+      "word": "сде́ланный",
+      "plain": "сделанный",
+      "transliteration": "sdelannyy",
+      "german": "gemacht, angefertigt",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizip Präteritum Passiv von сде́лать (-нн-)"
+      },
+      "example_ru": "Э́то фотогра́фия, сде́ланная в Санкт-Петербу́рге.",
+      "example_de": "Das ist ein Foto, das in Sankt Petersburg aufgenommen wurde.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v20",
+      "word": "откры́тый",
+      "plain": "открытый",
+      "transliteration": "otkrytyy",
+      "german": "geöffnet, offen",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizip Präteritum Passiv von откры́ть (-т-); auch als Adjektiv gebräuchlich"
+      },
+      "example_ru": "Магази́н, откры́тый круглосу́точно, нахо́дится на углу́.",
+      "example_de": "Der rund um die Uhr geöffnete Laden befindet sich an der Ecke.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v21",
+      "word": "закры́тый",
+      "plain": "закрытый",
+      "transliteration": "zakrytyy",
+      "german": "geschlossen, verschlossen",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizip Präteritum Passiv von закры́ть (-т-)"
+      },
+      "example_ru": "Из-за ремо́нта ста́нция, закры́тая на неде́лю, не рабо́тает.",
+      "example_de": "Wegen Renovierung ist die für eine Woche geschlossene Station außer Betrieb.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v22",
+      "word": "осно́ванный",
+      "plain": "основанный",
+      "transliteration": "osnovannyy",
+      "german": "gegründet",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizip Präteritum Passiv von основа́ть (-нн-); Betonung zieht zurück!"
+      },
+      "example_ru": "Университе́т, осно́ванный в э́том го́роде, о́чень изве́стен.",
+      "example_de": "Die in dieser Stadt gegründete Universität ist sehr bekannt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v23",
+      "word": "свя́занный",
+      "plain": "связанный",
+      "transliteration": "svyazannyy",
+      "german": "verbunden, verknüpft (mit + Instr.)",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizip Präteritum Passiv von связа́ть; Rektion: с + Instr."
+      },
+      "example_ru": "Э́то вопро́с, свя́занный с на́шим бюдже́том.",
+      "example_de": "Das ist eine Frage, die mit unserem Budget verbunden ist.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v24",
+      "word": "потому́ что",
+      "plain": "потому что",
+      "transliteration": "potomu chto",
+      "german": "weil",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "kausale Konjunktion; steht meist nach dem Hauptsatz"
+      },
+      "example_ru": "Я не приду́, потому́ что гото́влюсь к экза́мену.",
+      "example_de": "Ich komme nicht, weil ich mich auf die Prüfung vorbereite.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v25",
+      "word": "так как",
+      "plain": "так как",
+      "transliteration": "tak kak",
+      "german": "da, weil (eher schriftlich/sachlich)",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "kann auch am Satzanfang stehen"
+      },
+      "example_ru": "Так как ме́ста не оста́лось, мы купи́ли биле́ты на за́втра.",
+      "example_de": "Da keine Plätze mehr frei waren, kauften wir Tickets für morgen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v26",
+      "word": "поэ́тому",
+      "plain": "поэтому",
+      "transliteration": "poetomu",
+      "german": "deshalb, deswegen",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "konsekutive Verbindung; leitet die Folge ein"
+      },
+      "example_ru": "Я уста́л, поэ́тому пое́ду домо́й на такси́.",
+      "example_de": "Ich bin müde, deshalb fahre ich mit dem Taxi nach Hause.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v27",
+      "word": "хотя́",
+      "plain": "хотя",
+      "transliteration": "khotya",
+      "german": "obwohl",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "konzessive Konjunktion; im Alltag häufig"
+      },
+      "example_ru": "Хотя́ уже́ по́здно, они́ продолжа́ют обсужда́ть план.",
+      "example_de": "Obwohl es schon spät ist, besprechen sie den Plan weiter.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v28",
+      "word": "несмотря́ на то что",
+      "plain": "несмотря на то что",
+      "transliteration": "nesmotrya na to chto",
+      "german": "trotz der Tatsache, dass / obwohl",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "gehobene/sachliche Variante von хотя́"
+      },
+      "example_ru": "Он вы́ступил отли́чно, несмотря́ на то что си́льно волнова́лся.",
+      "example_de": "Er trat ausgezeichnet auf, obwohl er sehr aufgeregt war.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v29",
+      "word": "пока́",
+      "plain": "пока",
+      "transliteration": "poka",
+      "german": "während; solange; bis (mit не); tschüss",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "пока́ + impf. = während; пока́ не + pf. = bis"
+      },
+      "example_ru": "Пока́ ты гото́вишь у́жин, я проверю́ по́чту.",
+      "example_de": "Während du das Abendessen zubereitest, schaue ich die Mails durch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v30",
+      "word": "когда́",
+      "plain": "когда",
+      "transliteration": "kogda",
+      "german": "als, wenn, wann",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "temporale Konjunktion für Vergangenheit, Gegenwart und Zukunft"
+      },
+      "example_ru": "Когда́ я учи́лся в университе́те, я подраба́тывал в кафе́.",
+      "example_de": "Als ich an der Universität studierte, jobbte ich in einem Café.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v31",
+      "word": "как то́лько",
+      "plain": "как только",
+      "transliteration": "kak tol'ko",
+      "german": "sobald",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "meist mit vollendetem Aspekt im Nebensatz"
+      },
+      "example_ru": "Как то́лько прие́дешь, напиши́ мне сообще́ние.",
+      "example_de": "Sobald du ankommst, schreib mir eine Nachricht.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v32",
+      "word": "пре́жде чем",
+      "plain": "прежде чем",
+      "transliteration": "prezhde chem",
+      "german": "bevor, ehe",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "bei gleichem Subjekt oft + Infinitiv (пре́жде чем уйти́)"
+      },
+      "example_ru": "Пре́жде чем подписа́ть догово́р, внима́тельно прочита́й его́.",
+      "example_de": "Bevor du den Vertrag unterschreibst, lies ihn sorgfältig durch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v33",
+      "word": "по́сле того́ как",
+      "plain": "после того как",
+      "transliteration": "posle togo kak",
+      "german": "nachdem",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "temporale Konjunktion mit vollendetem Aspekt"
+      },
+      "example_ru": "По́сле того́ как ле́кция зако́нчилась, все пошли́ обе́дать.",
+      "example_de": "Nachdem die Vorlesung zu Ende war, gingen alle essen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v34",
+      "word": "одна́ко",
+      "plain": "однако",
+      "transliteration": "odnako",
+      "german": "jedoch, allerdings",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "adversative Konjunktion (etwas formeller als но)"
+      },
+      "example_ru": "Иде́я звучи́т про́сто, одна́ко осуществи́ть её сло́жно.",
+      "example_de": "Die Idee klingt einfach, jedoch ist es schwer, sie umzusetzen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v35",
+      "word": "зато́",
+      "plain": "зато",
+      "transliteration": "zato",
+      "german": "dafür (aber), als Ausgleich",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "Zusammenschreibung! vs. за то (für jenes)"
+      },
+      "example_ru": "По́езд идёт до́лго, зато́ биле́т сто́ит недо́рого.",
+      "example_de": "Der Zug fährt lange, dafür kostet das Ticket wenig.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v36",
+      "word": "объясня́ть",
+      "plain": "объяснять",
+      "transliteration": "ob'yasnyat'",
+      "german": "erklären",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "объясни́ть",
+        "conjugation": "I",
+        "form_1sg": "объясня́ю",
+        "form_3pl": "объясня́ют",
+        "case_government": "что? (Akk.) кому́? (Dat.)"
+      },
+      "example_ru": "Преподава́тель поня́тно объясня́ет, как рабо́тает «кото́рый».",
+      "example_de": "Die Lehrkraft erklärt verständlich, wie «кото́рый» funktioniert.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v37",
+      "word": "соединя́ть",
+      "plain": "соединять",
+      "transliteration": "soyedinyat'",
+      "german": "verbinden, verknüpfen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "соедини́ть",
+        "conjugation": "I",
+        "form_1sg": "соединя́ю",
+        "form_3pl": "соединя́ют",
+        "case_government": "что? (Akk.) с чем? (Instr.)"
+      },
+      "example_ru": "Э́тот мост соединя́ет два бе́рега реки́.",
+      "example_de": "Diese Brücke verbindet die beiden Ufer des Flusses.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v38",
+      "word": "подчёркивать",
+      "plain": "подчёркивать",
+      "transliteration": "podcherkivat'",
+      "german": "betonen, unterstreichen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "подчеркну́ть",
+        "conjugation": "I",
+        "form_1sg": "подчёркиваю",
+        "form_3pl": "подчёркивают",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "А́втор осо́бенно подчёркивает роль живо́й ре́чи.",
+      "example_de": "Der Autor betont besonders die Rolle der lebendigen Sprache.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v39",
+      "word": "упомина́ть",
+      "plain": "упоминать",
+      "transliteration": "upominat'",
+      "german": "erwähnen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "упомяну́ть",
+        "conjugation": "I",
+        "form_1sg": "упомина́ю",
+        "form_3pl": "упомина́ют",
+        "case_government": "о ком?/о чём? (Präp.) / что? (Akk.)"
+      },
+      "example_ru": "В статье́ упомина́ется вы́ставка, откры́тая в ма́рте.",
+      "example_de": "Im Artikel wird die im März eröffnete Ausstellung erwähnt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v40",
+      "word": "уточня́ть",
+      "plain": "уточнять",
+      "transliteration": "utochnyat'",
+      "german": "präzisieren, genauer nachfragen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "уточни́ть",
+        "conjugation": "I",
+        "form_1sg": "уточня́ю",
+        "form_3pl": "уточня́ют",
+        "case_government": "что? (Akk.) у кого́? (Gen.)"
+      },
+      "example_ru": "Мо́жно уточни́ть дета́ль, кото́рую ты назва́л?",
+      "example_de": "Darf ich das Detail präzisieren, das du genannt hast?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v41",
+      "word": "поско́льку",
+      "plain": "поскольку",
+      "transliteration": "poskol'ku",
+      "german": "da, weil (kausal)",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "leitet kausale Nebensätze ein; etwas gehobener als потому́ что"
+      },
+      "example_ru": "Поско́льку биле́тов уже́ не оста́лось, мы пое́дем на по́езде.",
+      "example_de": "Da keine Tickets mehr übrig waren, fahren wir mit dem Zug.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v42",
+      "word": "причём",
+      "plain": "причём",
+      "transliteration": "prichyom",
+      "german": "wobei, und zwar",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "fügt eine überraschende oder präzisierende Zusatzinformation hinzu"
+      },
+      "example_ru": "Он реши́л зада́чу за пять мину́т, причём без еди́ной оши́бки.",
+      "example_de": "Er hat die Aufgabe in fünf Minuten gelöst, und zwar ohne einen einzigen Fehler.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v43",
+      "word": "наоборо́т",
+      "plain": "наоборот",
+      "transliteration": "naoborot",
+      "german": "im Gegenteil, umgekehrt",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "häufig als Schaltwort (durch Kommas abgetrennt)"
+      },
+      "example_ru": "Я не уста́л, наоборо́т, по́сле прогу́лки ста́ло бодре́е.",
+      "example_de": "Ich bin nicht müde; im Gegenteil, nach dem Spaziergang fühle ich mich munterer.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v44",
+      "word": "бо́лее того́",
+      "plain": "более того",
+      "transliteration": "boleye togo",
+      "german": "darüber hinaus, außerdem",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "argumentsteigernder Konnektor am Satzanfang (mit Komma)"
+      },
+      "example_ru": "Кварти́ра све́тлая, бо́лее того́, метро́ совсе́м ря́дом.",
+      "example_de": "Die Wohnung ist hell; darüber hinaus ist die Metro ganz in der Nähe.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v45",
+      "word": "вме́сто",
+      "plain": "вместо",
+      "transliteration": "vmesto",
+      "german": "anstatt, statt",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "вме́сто того́ что́бы + Inf. = anstatt zu"
+      },
+      "example_ru": "Вме́сто такси́ мы реши́ли пройти́сь пешко́м.",
+      "example_de": "Anstatt ein Taxi zu nehmen, haben wir beschlossen, zu Fuß zu gehen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v46",
+      "word": "окружа́ющий",
+      "plain": "окружающий",
+      "transliteration": "okruzhayushchiy",
+      "german": "umgebend, umliegend",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "ursprüngliches Partizip Präsens Aktiv von окружа́ть; окружа́ющая среда́ = Umwelt"
+      },
+      "example_ru": "Мы стара́емся бере́чь окружа́ющую приро́ду и сортирова́ть му́сор.",
+      "example_de": "Wir bemühen uns, die umliegende Natur zu schonen und Müll zu trennen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l38_v47",
+      "word": "бу́дущий",
+      "plain": "будущий",
+      "transliteration": "budushchiy",
+      "german": "zukünftig, künftig",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "oft in Zeitangaben: в бу́дущем году́ (nächstes Jahr), в бу́дущем (in Zukunft)"
+      },
+      "example_ru": "Статья́ объясня́ет, как развива́ются города́ бу́дущего.",
+      "example_de": "Der Artikel erklärt, wie sich die Städte der Zukunft entwickeln.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l38_v48",
+      "word": "причи́на",
+      "plain": "причина",
+      "transliteration": "prichina",
+      "german": "Grund, Ursache",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "причи́ны",
+        "nominative_pl": "причи́ны",
+        "animate": false,
+        "notes": "по причи́не + Gen. = aufgrund von"
+      },
+      "example_ru": "Он не уточни́л причи́ну, по кото́рой опозда́л на встре́чу.",
+      "example_de": "Er hat den Grund nicht präzisiert, aus dem er sich zum Treffen verspätet hat.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l38_d01",
+      "title_de": "Ein Buchtipp nach dem Seminar",
+      "title_ru": "Сове́т о кни́ге по́сле семина́ра",
+      "context_de": "Zwei Studierende unterhalten sich nach dem Seminar über einen Roman und dessen Verfilmung.",
+      "lines": [
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "Слу́шай, ты помни́шь кни́гу, о кото́рой преподава́тель говори́л на про́шлой неде́ле?",
+          "de": "Hör mal, erinnerst du dich an das Buch, über das der Dozent letzte Woche gesprochen hat?",
+          "note_de": "кни́гу (f. Sg.) → о кото́рой (Präp. f. Sg. wegen говори́ть о)"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Да, э́то рома́н, а́втор кото́рого живёт в Петербу́рге. Я его́ уже́ скача́л.",
+          "de": "Ja, das ist der Roman, dessen Autor in Petersburg lebt. Ich habe ihn mir schon heruntergeladen.",
+          "note_de": "а́втор кото́рого = dessen Autor (Genitiv hinter а́втор!)"
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "И как? Хотя́ объём большо́й, чита́ется легко́?",
+          "de": "Und wie ist er? Obwohl er umfangreich ist, liest er sich leicht?",
+          "note_de": "хотя́ = obwohl (einräumender Nebensatz)"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Че́стно говоря́, пе́рвые главы́ сло́жные, зато́ пото́м не оторва́ться!",
+          "de": "Ehrlich gesagt sind die ersten Kapitel schwierig, dafür kann man sich danach nicht mehr losreißen!",
+          "note_de": "зато́ = dafür (positiver Ausgleich)"
+        },
+        {
+          "speaker": "О́льга",
+          "voice": "female",
+          "ru": "Тогда́ скинь мне ссы́лку, как то́лько доберёшься до до́ма.",
+          "de": "Dann schick mir den Link, sobald du zu Hause ankommst.",
+          "note_de": "как то́лько + pf. (доберёшься) = sobald"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Конечно! А пока́ я в метро́, поищу́ ещё и фильм, сня́тый по э́тому рома́ну.",
+          "de": "Klar! Und während ich in der Metro bin, suche ich auch noch den Film, der nach diesem Roman gedreht wurde.",
+          "note_de": "пока́ = während; сня́тый = Partizip Präteritum Passiv"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l38_r01",
+    "title_de": "Die kleine Buchhandlung an der Fontanka",
+    "title_ru": "Ма́ленький кни́жный магази́н на Фонта́нке",
+    "text_ru": "Недалеко́ от реки́ Фонта́нки нахо́дится кни́жный магази́н, осно́ванный ещё в девяно́стых года́х. Э́то ме́сто, куда́ прихо́дят не то́лько за нови́нками, но и за ре́дкими изда́ниями, напи́санными на ра́зных языка́х. Хотя́ помеще́ние о́чень ма́ленькое, зато́ на по́лках мо́жно найти́ кни́ги, кото́рых нет да́же в кру́пных сетя́х. В углу́ стои́т сто́лик для чита́телей, жела́ющих сра́зу полиста́ть поку́пку с ча́шкой ча́я. Как то́лько начина́ется дождь, магази́н быстро наполня́ется лю́дьми, ищу́щими тишины́ и хоро́шей исто́рии. Продаве́ц, рабо́тающий там уже́ пятна́дцать лет, всегда́ посове́тует рома́н, по́сле кото́рого до́лго не хо́чется начина́ть но́вую кни́гу.",
+    "translation_de": "Unweit des Flusses Fontanka befindet sich eine Buchhandlung, die bereits in den Neunzigerjahren gegründet wurde. Es ist ein Ort, an den man nicht nur wegen Neuerscheinungen kommt, sondern auch wegen seltener Ausgaben, die in verschiedenen Sprachen geschrieben wurden. Obwohl der Raum sehr klein ist, kann man dafür in den Regalen Bücher finden, die es selbst in großen Ketten nicht gibt. In der Ecke steht ein Tischchen für Leser, die ihren Einkauf sofort bei einer Tasse Tee durchblättern möchten. Sobald es zu regnen beginnt, füllt sich der Laden schnell mit Menschen, die Ruhe und eine gute Geschichte suchen. Der Verkäufer, der dort schon seit fünfzehn Jahren arbeitet, empfiehlt immer einen Roman, nach dem man lange kein neues Buch beginnen möchte.",
+    "notes_de": "Achten Sie auf die Dichte typischer Schrift- und Kulturmittel: Passivpartizipien (**осно́ванный**, **напи́санные**), Aktivpartizipien (**жела́ющих**, **ищу́щими**, **рабо́тающий**) sowie Relativsätze mit **кото́рых** (Gen. Pl. nach *нет*) und **по́сле кото́рого** (Gen. m. Sg. nach *по́сле*) neben den Konjunktionen **хотя́**, **зато́** und **как то́лько**."
+  },
+  "exercises": [
+    {
+      "id": "ru_l38_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Form von кото́рый.",
+      "sentence_ru": "Э́то де́вушка, с ___ я познако́мился на конфере́нции.",
+      "sentence_de": "Das ist das Mädchen, das ich auf der Konferenz kennengelernt habe.",
+      "options": [
+        "кото́рым",
+        "кото́рой",
+        "кото́рая",
+        "кото́рую"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "де́вушка ist feminin Singular; познако́миться с кем? verlangt den Instrumental → с кото́рой."
+    },
+    {
+      "id": "ru_l38_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze die richtige Form des Relativpronomens.",
+      "sentence_ru": "Кни́га, ___ я давно́ иска́л, сто́ит на ве́рхней по́лке.",
+      "sentence_de": "Das Buch, das ich lange gesucht habe, steht im oberen Regal.",
+      "options": [
+        "кото́рая",
+        "кото́рой",
+        "кото́рую",
+        "кото́рое"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "кни́га (f. Sg.) ist im Relativsatz direktes Objekt von иска́ть (кого́?/что?) → Akkusativ f. Sg.: кото́рую."
+    },
+    {
+      "id": "ru_l38_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die passende logische Konjunktion.",
+      "sentence_ru": "Рестора́н был доро́гим, ___ ку́хня оказа́лась невероя́тно вку́сной.",
+      "sentence_de": "Das Restaurant war teuer, dafür erwies sich die Küche als unglaublich lecker.",
+      "options": [
+        "пока́",
+        "поэ́тому",
+        "потому́ что",
+        "зато́"
+      ],
+      "correct_index": 3,
+      "voice": "female",
+      "explanation_de": "зато́ drückt einen positiven Ausgleich für einen zuvor genannten Nachteil aus („dafür aber“)."
+    },
+    {
+      "id": "ru_l38_e04",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die richtige deutsche Bedeutung.",
+      "audio_text_ru": "Хотя́ по́езд опозда́л на час, мы успе́ли на спекта́кль.",
+      "voice": "male",
+      "options": [
+        "Während der Zug wartete, kauften wir Karten für die Vorstellung.",
+        "Weil der Zug eine Stunde Verspätung hatte, verpassten wir die Vorstellung.",
+        "Sobald der Zug eine Stunde später kommt, gehen wir zur Vorstellung.",
+        "Obwohl der Zug eine Stunde Verspätung hatte, schafften wir es rechtzeitig zur Vorstellung."
+      ],
+      "correct_index": 3,
+      "explanation_de": "хотя́ bedeutet „obwohl“ (einräumend), und успе́ть на спекта́кль heißt „es rechtzeitig zur Vorstellung schaffen“."
+    },
+    {
+      "id": "ru_l38_e05",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Das ist der Freund, über den ich dir erzählt habe.“",
+      "target_tokens": [
+        "Э́то",
+        "друг,",
+        "о",
+        "кото́ром",
+        "я",
+        "тебе́",
+        "расска́зывал."
+      ],
+      "distractors": [
+        "кото́рый",
+        "кото́рому",
+        "кото́рого"
+      ],
+      "translation_ru": "Э́то друг, о кото́ром я тебе́ расска́зывал.",
+      "voice": "female",
+      "explanation_de": "друг ist maskulin Singular; расска́зывать о ком? verlangt Präpositiv → о кото́ром."
+    },
+    {
+      "id": "ru_l38_e06",
+      "type": "word_bank",
+      "prompt_de": "Baue den Satz: „Wir blieben zu Hause, weil es regnete.“",
+      "target_tokens": [
+        "Мы",
+        "оста́лись",
+        "до́ма,",
+        "потому́",
+        "что",
+        "шёл",
+        "дождь."
+      ],
+      "distractors": [
+        "поэ́тому",
+        "хотя́",
+        "дождя́"
+      ],
+      "translation_ru": "Мы оста́лись до́ма, потому́ что шёл дождь.",
+      "voice": "male",
+      "explanation_de": "Der Grund wird mit потому́ что eingeleitet (nicht поэ́тому, das die Folge angibt)."
+    },
+    {
+      "id": "ru_l38_e07",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den kurzen Text und beantworte die Frage.",
+      "passage_ru": "Музе́й, осно́ванный изве́стным архите́ктором в 1912 году́, откры́лся по́сле ремо́нта. Посети́тели, уже́ побыва́вшие там, хва́лят но́вую вы́ставку, посвящённую совреме́нному кино́.",
+      "question_de": "Welche Aussage stimmt laut Text?",
+      "options": [
+        "Das Museum wird erst im nächsten Jahr renoviert.",
+        "Das Museum wurde 1912 wegen Renovierung geschlossen.",
+        "Besucher, die schon dort waren, loben die neue Ausstellung über modernes Kino.",
+        "Der Architekt hat die neue Ausstellung selbst gemalt."
+      ],
+      "correct_index": 2,
+      "explanation_de": "«Посети́тели, уже́ побыва́вшие там, хва́лят но́вую вы́ставку» — побыва́вшие (-вш-) ist ein aktives Präteritumpartizip („die schon dort gewesen sind“)."
+    },
+    {
+      "id": "ru_l38_e08",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Partizipien ihren deutschen Bedeutungen zu.",
+      "pairs": [
+        {
+          "left": "чита́ющий",
+          "right": "lesend (Aktiv Präs.)"
+        },
+        {
+          "left": "написа́вший",
+          "right": "geschrieben habend (Aktiv Prät.)"
+        },
+        {
+          "left": "напи́санный",
+          "right": "geschrieben worden (Passiv Prät.)"
+        },
+        {
+          "left": "осно́ванный",
+          "right": "gegründet (Passiv Prät.)"
+        },
+        {
+          "left": "живу́щий",
+          "right": "lebend / wohnend (Aktiv Präs.)"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "-ущ-/-ющ- markiert Aktiv Präsens, -вш- Aktiv Präteritum und -нн- Passiv Präteritum."
+    },
+    {
+      "id": "ru_l38_e09",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Relativkonstruktion für „dessen“.",
+      "sentence_ru": "Э́то писа́тель, рома́ны ___ перевели́ на де́сять языко́в.",
+      "sentence_de": "Das ist ein Schriftsteller, dessen Romane in zehn Sprachen übersetzt wurden.",
+      "options": [
+        "кото́рого",
+        "кото́рому",
+        "кото́рый",
+        "кото́рых"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Das Bezugswort von „dessen“ ist писа́тель (m. Sg.), nicht рома́ны! Daher Genitiv m. Sg.: кото́рого."
+    },
+    {
+      "id": "ru_l38_e10",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die logischste Antwort.",
+      "audio_text_ru": "Ты уже́ прочита́ла статью́, кото́рую я тебе́ присла́л?",
+      "voice": "female",
+      "options": [
+        "Спасибо, мне о́чень жа́рко.",
+        "Вчера́ я забы́л, где нахо́дится вокза́л.",
+        "Да, как то́лько прие́хала домо́й, сра́зу прочита́ла.",
+        "Нет, потому́ что я не люблю́ кра́сное яблоко."
+      ],
+      "correct_index": 2,
+      "explanation_de": "Die Frage betrifft das Lesen des geschickten Artikels; «как то́лько прие́хала домо́й, сра́зу прочита́ла» passt inhaltlich und grammatisch."
+    },
+    {
+      "id": "ru_l38_e11",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf die Lautverbindung.",
+      "audio_text_ru": "зато́",
+      "voice": "male",
+      "phonetic_focus_de": "Unterscheidung: Konjunktion зато́ vs. за́нято / Wortbetonung & Silbenzahl",
+      "options": [
+        {
+          "ru": "за́то",
+          "plain": "зато",
+          "german": "unübliche Betonung"
+        },
+        {
+          "ru": "зато́",
+          "plain": "зато",
+          "german": "dafür (aber)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Die Konjunktion зато́ („dafür aber“) ist immer auf der letzten Silbe betont."
+    },
+    {
+      "id": "ru_l38_e12",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze die richtige temporale Konjunktion.",
+      "sentence_ru": "___ она́ закончи́ла шко́лу, она́ поступи́ла в университе́т.",
+      "sentence_de": "Nachdem sie die Schule abgeschlossen hatte, begann sie an der Universität zu studieren.",
+      "options": [
+        "Пре́жде чем",
+        "Хотя́",
+        "По́сле того́ как",
+        "Потому́ что"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "по́сле того́ как bedeutet „nachdem“ und bezeichnet die zeitliche Abfolge nach dem Schulabschluss."
+    },
+    {
+      "id": "ru_l38_e13",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre genau zu und ordne jede Audioaufnahme dem passenden Wort zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "поэ́тому",
+          "audio_ru": "поэ́тому"
+        },
+        {
+          "left": "Audio 2",
+          "right": "одна́ко",
+          "audio_ru": "одна́ко"
+        },
+        {
+          "left": "Audio 3",
+          "right": "хотя́",
+          "audio_ru": "хотя́"
+        },
+        {
+          "left": "Audio 4",
+          "right": "пока́",
+          "audio_ru": "пока́"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Trainiere den Klang und die Betonung der wichtigsten Satzverbindungen: поэ́тому, одна́ко, хотя́, пока́."
+    },
+    {
+      "id": "ru_l38_e14",
+      "type": "reading_comprehension",
+      "prompt_de": "Entschlüssle den Satz mit Partizip.",
+      "passage_ru": "Колле́ги, рабо́тающие на удалёнке, раз в ме́сяц встреча́ются в о́фисе, что́бы обсуди́ть зада́чи, свя́занные с но́выми клие́нтами.",
+      "question_de": "Wie lässt sich «рабо́тающие на удалёнке» mit кото́рый umschreiben?",
+      "options": [
+        "кото́рые рабо́тают на удалёнке",
+        "о кото́рых рабо́тают на удалёнке",
+        "кото́рые рабо́тали на удалёнке",
+        "с кото́рыми рабо́тают на удалёнке"
+      ],
+      "correct_index": 0,
+      "explanation_de": "рабо́тающие hat das Suffix -ющ- (Aktiv Präsens Plural), entspricht also «кото́рые рабо́тают»."
+    },
+    {
+      "id": "ru_l38_e15",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Sobald du ankommst, ruf mich an!“",
+      "target_tokens": [
+        "Как",
+        "то́лько",
+        "прие́дешь,",
+        "позвони́",
+        "мне!"
+      ],
+      "distractors": [
+        "пока́",
+        "приезжа́л",
+        "меня́"
+      ],
+      "translation_ru": "Как то́лько прие́дешь, позвони́ мне!",
+      "voice": "female",
+      "explanation_de": "как то́лько + vollendetes Futur (прие́дешь) leitet „sobald du ankommst“ ein; позвони́ть regiert Dativ (мне)."
+    }
+  ]
+}

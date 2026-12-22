@@ -1,0 +1,1387 @@
+{
+  "id": 11,
+  "module_id": 2,
+  "language_code": "ru",
+  "title_de": "Richtung в/на + Akkusativ & Stadtleben",
+  "title_ru": "Направле́ние в/на и городска́я жизнь",
+  "subtitle_de": "Куда́? vs. Где?, die Wahl zwischen в und на, erste Einführung in идти́ und е́хать sowie öffentlicher Nahverkehr",
+  "level": "A1",
+  "estimated_minutes": 32,
+  "xp_reward": 150,
+  "summary_de": "In dieser Abschlusslektion von Modul 2 lernen Sie, Bewegungsrichtungen auf die Frage куда́? (wohin?) mit den Präpositionen в und на + Akkusativ auszudrücken. Sie vergleichen systematisch typische в-Orte (geschlossene Gebäude, Städte, Länder) mit на-Orten (Veranstaltungen, offene Flächen und klassische Ausnahmen wie на рабо́ту, на по́чту, на вокза́л, на ры́нок). Zudem erhalten Sie eine klare Einführung in die beiden zielgerichteten Fortbewegungsverben идти́ (zu Fuß) und е́хать (mit einem Verkehrsmittel) und bauen Ihren Stadtwortschatz aus.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Richtung (Куда́? + Akkusativ) vs. Ort (Где? + Präpositiv)",
+      "body_md": "Sobald eine Bewegung ein **Ziel** hat (Fragewort **куда́?** – wohin?), verlangen die Präpositionen **в** und **на** den **Akkusativ**. Eine bloße Ortsangabe ohne Zielrichtung (Fragewort **где?** – wo?) verlangt hingegen den **Präpositiv** (vgl. Modul 4).\n\n| Frage | Kasus | Beispiel (в) | Beispiel (на) |\n| :--- | :--- | :--- | :--- |\n| **Куда́?** (Wohin? → Richtung) | **в / на + Akkusativ** | Я иду́ **в парк** / **в библиоте́ку**. | Я иду́ **на по́чту** / **на стадио́н**. |\n| **Где?** (Wo? → Ort) | **в / на + Präpositiv** | Я гуля́ю **в па́рке** / **в библиоте́ке**. | Я рабо́таю **на по́чте** / **на стадио́не**. |\n\nDie Akkusativ-Endungen kennen Sie bereits aus Lektion 10: **Unbelebte Maskulina und Neutra** bleiben unverändert (`в парк, в музе́й, на вокза́л, в метро́`), während **Feminina auf -а/-я** zu **-у/-ю** werden (`в апте́ку, в больни́цу, на по́чту, на пло́щадь` bleibt `-ь`).",
+      "examples": [
+        {
+          "ru": "У́тром я иду́ в апте́ку, а пото́м в банк.",
+          "de": "Morgens gehe ich in die Apotheke und danach zur Bank.",
+          "note_de": "в + Akk.: апте́ку (f. -а → -у), банк (m. unverändert)",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы е́дем на вокза́л, пото́м на аэропо́рт? Нет, в аэропо́рт!",
+          "de": "Fahren wir zum Bahnhof, danach zum Flughafen? Nein, zum Flughafen!",
+          "note_de": "Klassischer Kontrast: на вокза́л vs. в аэропо́рт",
+          "voice": "male"
+        },
+        {
+          "ru": "В суббо́ту мы и́щем пода́рки и идём на ры́нок.",
+          "de": "Am Samstag suchen wir Geschenke und gehen auf den Markt.",
+          "note_de": "на ры́нок (feste Ausnahme mit на)",
+          "voice": "female"
+        },
+        {
+          "ru": "А́нна рабо́тает в о́фисе, а сейча́с она́ е́дет в о́фис.",
+          "de": "Anna arbeitet im Büro, und gerade fährt sie ins Büro.",
+          "note_de": "Direkter Kontrast: где? (в о́фисе) vs. куда́? (в о́фис)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Wann steht «в» und wann steht «на»?",
+      "body_md": "Für die meisten Orte gilt eine klare Raumlogik – ergänzt durch einige feste Ausnahmen, die man als Einheit mitlernen sollte:\n\n| Präposition **в** (geschlossen / umgrenzt) | Präposition **на** (offen / Veranstaltung / Ausnahme) |\n| :--- | :--- |\n| Städte & Länder: **в Москву́, в Росси́ю** | offene Flächen & Plätze: **на пло́щадь, на у́лицу, на проспе́кт** |\n| Gebäude & Räume: **в музе́й, в библиоте́ку, в банк, в апте́ку, в больни́цу, в о́фис, в магази́н, в парк, в аэропо́рт** | Veranstaltungen & Kurse: **на конце́рт, на вы́ставку, на уро́к, на футбо́л** |\n| | feste Ausnahmen (auswendig lernen!): **на рабо́ту, на по́чту, на вокза́л, на ста́нцию, на остано́вку, на ры́нок, на стадио́н, на ку́хню** |",
+      "examples": [
+        {
+          "ru": "Мы идём на Кра́сную пло́щадь.",
+          "de": "Wir gehen auf den Roten Platz.",
+          "note_de": "Offener Platz → на (пло́щадь f. auf -ь unverändert)",
+          "voice": "female"
+        },
+        {
+          "ru": "В понеде́льник я спешу́ на рабо́ту.",
+          "de": "Am Montag eile ich zur Arbeit.",
+          "note_de": "Feste Ausnahme: на рабо́ту",
+          "voice": "male"
+        },
+        {
+          "ru": "По́сле рабо́ты я заезжа́ю на по́чту и в библиоте́ку.",
+          "de": "Nach der Arbeit fahre ich kurz zur Post und in die Bibliothek.",
+          "note_de": "на по́чту (Ausnahme) vs. в библиоте́ку (Gebäude)",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Erste Einführung: идти́ (zu Fuß) vs. е́хать (mit Verkehrsmittel)",
+      "body_md": "Anders als das Deutsche (*gehen/fahren*) unterscheidet das Russische streng zwischen **zielgerichteter** Bewegung zu Fuß (**идти́**) und mit einem Verkehrsmittel (**е́хать**). Beide Verben gehören zur **I. Konjugation**, sind aber im Stamm besonders wichtig:\n\n| Person | идти́ (zu Fuß gehen, jetzt/zielgerichtet) | е́хать (fahren, jetzt/zielgerichtet) |\n| :--- | :--- | :--- |\n| я | **иду́** | **е́ду** |\n| ты | **идёшь** | **е́дешь** |\n| он / она́ | **идёт** | **е́дет** |\n| мы | **идём** | **е́дем** |\n| вы | **идёте** | **е́дете** |\n| они́ | **иду́т** | **е́дут** |\n\n**Verkehrsmittel** stehen im Russischen nach **на + Präpositiv**: `на метро́` (indeklinabel), `на авто́бусе`, `на трамва́е`, `на тролле́йбусе`, `на по́езде`, `на маши́не`, `на велосипе́де`, `на такси́` (indeklinabel). Zu Fuß heißt ohne Präposition: **пешко́м**.",
+      "examples": [
+        {
+          "ru": "Я иду́ в парк пешко́м, э́то бли́зко.",
+          "de": "Ich gehe zu Fuß in den Park, das ist nah.",
+          "note_de": "идти́ = zu Fuß; пешко́м verstärkt dies",
+          "voice": "male"
+        },
+        {
+          "ru": "Куда́ вы е́дете? — Мы е́дем на вокза́л на метро́.",
+          "de": "Wohin fahren Sie? – Wir fahren mit der Metro zum Bahnhof.",
+          "note_de": "е́хать + на вокза́л (Akk.) + на метро́ (Präp.)",
+          "voice": "female"
+        },
+        {
+          "ru": "Днём он е́дет в о́фис на трамва́е и́ли на авто́бусе.",
+          "de": "Tagsüber fährt er mit der Straßenbahn oder dem Bus ins Büro.",
+          "note_de": "Verkehrsmittel: на + Präpositiv",
+          "voice": "male"
+        },
+        {
+          "ru": "Мы идём пря́мо до светофо́ра, пото́м нале́во.",
+          "de": "Wir gehen geradeaus bis zur Ampel, dann nach links.",
+          "note_de": "Wegbeschreibung mit Adverbien",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Куда́? verlangt den Akkusativ",
+      "body_md": "Immer wenn Sie ein Ziel nennen (**куда́?**), setzen Sie **в** oder **на** mit dem **Akkusativ**: *Я иду́ в музе́й. Ты е́дешь на по́чту.*"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Die 6 wichtigsten «на»-Fallen im Stadtleben",
+      "body_md": "Deutsche Muttersprachler wählen hier oft intuitiv *в*, richtig ist aber **на**:\n- **на рабо́ту** (zur Arbeit)\n- **на по́чту** (zur Post)\n- **на вокза́л** (zum Bahnhof)\n- **на ры́нок** (auf den Markt)\n- **на ста́нцию / на остано́вку** (zur Station / Haltestelle)\n- **на стадио́н** (ins Stadion)\nAber Achtung: **в аэропо́рт** (zum Flughafen) und **в це́нтр** (ins Zentrum)!"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "идти́ = Beine, е́хать = Räder",
+      "body_md": "Bewegen Sie sich mit den **eigenen Beinen** zu einem Ziel → **идти́** (*иду́, идёшь, идёт*). Benutzen Sie **Räder, Schienen oder Flügel** (Bus, Metro, Zug, Taxi, Auto, Fahrrad) → **е́хать** (*е́ду, е́дешь, е́дет*)."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Die Moskauer Metro – ein Palast unter der Erde",
+      "body_md": "Die 1935 eröffnete Moskauer **метро́** zählt zu den meistgenutzten U-Bahn-Systemen der Welt. Viele Stationen im Zentrum – etwa *Комсомо́льская*, *Маяко́вская* oder *Пло́щадь Револю́ции* – sind mit Marmor, Mosaiken und Kronleuchtern geschmückt. Züge fahren zur Stoßzeit im Takt von unter 90 Sekunden."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Öffentlicher Nahverkehr und Stadtrhythmus",
+    "body_md": "In russischen Großstädten bildet die Kombination aus **метро́**, **трамва́й**, **авто́бус** und **тролле́йбус** das Rückgrat des Alltags. Das Wort **метро́** ist ebenso wie **такси́** ein indeklinables Neutrum – es ändert seine Endung in keinem Kasus (*в метро́, на метро́, о́коло метро́*). Für längere Strecken zwischen Städten sind Fernzüge ab dem **вокза́л** weiterhin äußerst beliebt und zuverlässig."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l11_v01",
+      "word": "пло́щадь",
+      "plain": "площадь",
+      "transliteration": "ploshchad'",
+      "german": "Platz (Stadtplatz)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "пло́щади",
+        "nominative_pl": "пло́щади",
+        "animate": false,
+        "notes": "Richtung: на пло́щадь"
+      },
+      "example_ru": "Тури́сты иду́т на Кра́сную пло́щадь.",
+      "example_de": "Die Touristen gehen auf den Roten Platz.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v02",
+      "word": "проспе́кт",
+      "plain": "проспект",
+      "transliteration": "prospekt",
+      "german": "Prospekt, Prachtstraße, Boulevard",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "проспе́кта",
+        "nominative_pl": "проспе́кты",
+        "animate": false,
+        "notes": "Richtung: на проспе́кт"
+      },
+      "example_ru": "Мы е́дем на Не́вский проспе́кт.",
+      "example_de": "Wir fahren zum Newski-Prospekt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v03",
+      "word": "у́лица",
+      "plain": "улица",
+      "transliteration": "ulitsa",
+      "german": "Straße",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "у́лицы",
+        "nominative_pl": "у́лицы",
+        "animate": false,
+        "notes": "Richtung: на у́лицу (auch: nach draußen)"
+      },
+      "example_ru": "По́сле дождя́ мы выхо́дим на у́лицу.",
+      "example_de": "Nach dem Regen gehen wir nach draußen auf die Straße.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v04",
+      "word": "парк",
+      "plain": "парк",
+      "transliteration": "park",
+      "german": "Park",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "па́рка",
+        "nominative_pl": "па́рки",
+        "animate": false,
+        "notes": "Richtung: в парк"
+      },
+      "example_ru": "Ве́чером я иду́ в парк пешко́м.",
+      "example_de": "Abends gehe ich zu Fuß in den Park.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v05",
+      "word": "музе́й",
+      "plain": "музей",
+      "transliteration": "muzey",
+      "german": "Museum",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "музе́я",
+        "nominative_pl": "музе́и",
+        "animate": false,
+        "notes": "Richtung: в музе́й"
+      },
+      "example_ru": "В воскресе́нье мы е́дем в музе́й.",
+      "example_de": "Am Sonntag fahren wir ins Museum.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v06",
+      "word": "библиоте́ка",
+      "plain": "библиотека",
+      "transliteration": "biblioteka",
+      "german": "Bibliothek",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "библиоте́ки",
+        "nominative_pl": "библиоте́ки",
+        "animate": false,
+        "notes": "Richtung: в библиоте́ку"
+      },
+      "example_ru": "Днём студе́нты иду́т в библиоте́ку.",
+      "example_de": "Tagsüber gehen die Studierenden in die Bibliothek.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v07",
+      "word": "апте́ка",
+      "plain": "аптека",
+      "transliteration": "apteka",
+      "german": "Apotheke",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "апте́ки",
+        "nominative_pl": "апте́ки",
+        "animate": false,
+        "notes": "Richtung: в апте́ку"
+      },
+      "example_ru": "Мне на́до зайти́ в апте́ку.",
+      "example_de": "Ich muss kurz in die Apotheke gehen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v08",
+      "word": "ры́нок",
+      "plain": "рынок",
+      "transliteration": "rynok",
+      "german": "Markt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ры́нка",
+        "nominative_pl": "ры́нки",
+        "animate": false,
+        "notes": "Ausnahme! Richtung: на ры́нок"
+      },
+      "example_ru": "В суббо́ту у́тром мы идём на ры́нок за све́жим сы́ром.",
+      "example_de": "Am Samstagmorgen gehen wir auf den Markt für frischen Käse.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v09",
+      "word": "по́чта",
+      "plain": "почта",
+      "transliteration": "pochta",
+      "german": "Post, Postamt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "по́чты",
+        "nominative_pl": "по́чты",
+        "animate": false,
+        "notes": "Ausnahme! Richtung: на по́чту"
+      },
+      "example_ru": "Я иду́ на по́чту отпра́вить письмо́.",
+      "example_de": "Ich gehe zur Post, um einen Brief abzuschicken.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v10",
+      "word": "вокза́л",
+      "plain": "вокзал",
+      "transliteration": "vokzal",
+      "german": "Bahnhof",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "вокза́ла",
+        "nominative_pl": "вокза́лы",
+        "animate": false,
+        "notes": "Ausnahme! Richtung: на вокза́л"
+      },
+      "example_ru": "Мы е́дем на вокза́л на такси́.",
+      "example_de": "Wir fahren mit dem Taxi zum Bahnhof.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v11",
+      "word": "аэропо́рт",
+      "plain": "аэропорт",
+      "transliteration": "aeroport",
+      "german": "Flughafen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "аэропо́рта",
+        "nominative_pl": "аэропо́рты",
+        "animate": false,
+        "notes": "Richtung: в аэропо́рт (Präp.: в аэропорту́)"
+      },
+      "example_ru": "Брат уже́ е́дет в аэропо́рт.",
+      "example_de": "Mein Bruder fährt schon zum Flughafen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v12",
+      "word": "больни́ца",
+      "plain": "больница",
+      "transliteration": "bol'nitsa",
+      "german": "Krankenhaus",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "больни́цы",
+        "nominative_pl": "больни́цы",
+        "animate": false,
+        "notes": "Richtung: в больни́цу"
+      },
+      "example_ru": "Ба́бушка е́дет в больни́цу на авто́бусе.",
+      "example_de": "Die Großmutter fährt mit dem Bus ins Krankenhaus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v13",
+      "word": "банк",
+      "plain": "банк",
+      "transliteration": "bank",
+      "german": "Bank",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ба́нка",
+        "nominative_pl": "ба́нки",
+        "animate": false,
+        "notes": "Richtung: в банк"
+      },
+      "example_ru": "Я иду́ в банк, пото́м в кафе́.",
+      "example_de": "Ich gehe zur Bank, danach ins Café.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v14",
+      "word": "стадио́н",
+      "plain": "стадион",
+      "transliteration": "stadion",
+      "german": "Stadion",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "стадио́на",
+        "nominative_pl": "стадио́ны",
+        "animate": false,
+        "notes": "Richtung: на стадио́н"
+      },
+      "example_ru": "В пя́тницу друзья́ иду́т на стадио́н.",
+      "example_de": "Am Freitag gehen die Freunde ins Stadion.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v15",
+      "word": "остано́вка",
+      "plain": "остановка",
+      "transliteration": "ostanovka",
+      "german": "Haltestelle",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "остано́вки",
+        "nominative_pl": "остано́вки",
+        "animate": false,
+        "notes": "Richtung: на остано́вку"
+      },
+      "example_ru": "Я спешу́ на остано́вку трамва́я.",
+      "example_de": "Ich eile zur Straßenbahnhaltestelle.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v16",
+      "word": "ста́нция",
+      "plain": "станция",
+      "transliteration": "stantsiya",
+      "german": "Station, U-Bahn-Station",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ста́нции",
+        "nominative_pl": "ста́нции",
+        "animate": false,
+        "notes": "Richtung: на ста́нцию"
+      },
+      "example_ru": "Мы идём на ста́нцию метро́ «Арба́тская».",
+      "example_de": "Wir gehen zur Metrostation „Arbatskaja“.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v17",
+      "word": "мост",
+      "plain": "мост",
+      "transliteration": "most",
+      "german": "Brücke",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "моста́",
+        "nominative_pl": "мосты́",
+        "animate": false,
+        "notes": "Richtung: на мост; Präp.: на мосту́"
+      },
+      "example_ru": "Тури́сты иду́т на ста́рый мост че́рез ре́ку.",
+      "example_de": "Die Touristen gehen auf die alte Brücke über den Fluss.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v18",
+      "word": "о́фис",
+      "plain": "офис",
+      "transliteration": "ofis",
+      "german": "Büro",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "о́фиса",
+        "nominative_pl": "о́фисы",
+        "animate": false,
+        "notes": "Richtung: в о́фис"
+      },
+      "example_ru": "По понеде́льникам я е́ду в о́фис.",
+      "example_de": "Montags fahre ich ins Büro.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v19",
+      "word": "метро́",
+      "plain": "метро",
+      "transliteration": "metro",
+      "german": "U-Bahn, Metro",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "метро́",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "indeklinabel; на метро́ = mit der Metro"
+      },
+      "example_ru": "В це́нтр удо́бнее е́хать на метро́.",
+      "example_de": "Ins Zentrum fährt man bequemer mit der Metro.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v20",
+      "word": "авто́бус",
+      "plain": "автобус",
+      "transliteration": "avtobus",
+      "german": "Bus",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "авто́буса",
+        "nominative_pl": "авто́бусы",
+        "animate": false
+      },
+      "example_ru": "Я е́ду на рабо́ту на авто́бусе.",
+      "example_de": "Ich fahre mit dem Bus zur Arbeit.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v21",
+      "word": "трамва́й",
+      "plain": "трамвай",
+      "transliteration": "tramvay",
+      "german": "Straßenbahn",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "трамва́я",
+        "nominative_pl": "трамва́и",
+        "animate": false
+      },
+      "example_ru": "Э́тот трамва́й идёт пря́мо к музе́ю.",
+      "example_de": "Diese Straßenbahn fährt direkt zum Museum.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v22",
+      "word": "тролле́йбус",
+      "plain": "троллейбус",
+      "transliteration": "trolleybus",
+      "german": "Oberleitungsbus, Obus",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "тролле́йбуса",
+        "nominative_pl": "тролле́йбусы",
+        "animate": false
+      },
+      "example_ru": "Мы ждём тролле́йбус на остано́вке.",
+      "example_de": "Wir warten an der Haltestelle auf den Obus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v23",
+      "word": "по́езд",
+      "plain": "поезд",
+      "transliteration": "poyezd",
+      "german": "Zug (Eisenbahn)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "по́езда",
+        "nominative_pl": "поезда́",
+        "animate": false
+      },
+      "example_ru": "Мы е́дем в Санкт-Петербу́рг на по́езде.",
+      "example_de": "Wir fahren mit dem Zug nach Sankt Petersburg.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v24",
+      "word": "такси́",
+      "plain": "такси",
+      "transliteration": "taksi",
+      "german": "Taxi",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "такси́",
+        "nominative_pl": "такси́",
+        "animate": false,
+        "notes": "indeklinabel; на такси́ = mit dem Taxi"
+      },
+      "example_ru": "По́здно ве́чером я е́ду домо́й на такси́.",
+      "example_de": "Spätabends fahre ich mit dem Taxi nach Hause.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v25",
+      "word": "маши́на",
+      "plain": "машина",
+      "transliteration": "mashina",
+      "german": "Auto",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "маши́ны",
+        "nominative_pl": "маши́ны",
+        "animate": false
+      },
+      "example_ru": "У́тром мно́го маши́н на проспе́кте.",
+      "example_de": "Morgens sind viele Autos auf dem Prospekt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v26",
+      "word": "велосипе́д",
+      "plain": "велосипед",
+      "transliteration": "velosiped",
+      "german": "Fahrrad",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "велосипе́да",
+        "nominative_pl": "велосипе́ды",
+        "animate": false
+      },
+      "example_ru": "Ле́том он е́дет в парк на велосипе́де.",
+      "example_de": "Im Sommer fährt er mit dem Fahrrad in den Park.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v27",
+      "word": "биле́т",
+      "plain": "билет",
+      "transliteration": "bilet",
+      "german": "Fahrkarte, Ticket",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "биле́та",
+        "nominative_pl": "биле́ты",
+        "animate": false
+      },
+      "example_ru": "Я покупа́ю биле́т на по́езд и на метро́.",
+      "example_de": "Ich kaufe eine Fahrkarte für den Zug und die Metro.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v28",
+      "word": "идти́",
+      "plain": "идти",
+      "transliteration": "idti",
+      "german": "gehen (zu Fuß, zielgerichtet)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пойти́",
+        "conjugation": "I",
+        "form_1sg": "иду́",
+        "form_3pl": "иду́т",
+        "case_government": "куда́? (в/на + Akk.)"
+      },
+      "example_ru": "Куда́ ты сейча́с идёшь? — В библиоте́ку.",
+      "example_de": "Wohin gehst du gerade? – In die Bibliothek.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v29",
+      "word": "е́хать",
+      "plain": "ехать",
+      "transliteration": "yekhat'",
+      "german": "fahren (mit Fahrzeug, zielgerichtet)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пое́хать",
+        "conjugation": "I",
+        "form_1sg": "е́ду",
+        "form_3pl": "е́дут",
+        "case_government": "куда́? (в/на + Akk.) / на + Präp."
+      },
+      "example_ru": "Мы е́дем в аэропо́рт на такси́.",
+      "example_de": "Wir fahren mit dem Taxi zum Flughafen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v30",
+      "word": "спеши́ть",
+      "plain": "спешить",
+      "transliteration": "speshit'",
+      "german": "eilen, es eilig haben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поспеши́ть",
+        "conjugation": "II",
+        "form_1sg": "спешу́",
+        "form_3pl": "спеша́т",
+        "case_government": "куда́? (в/на + Akk.)"
+      },
+      "example_ru": "Извини́те, я спешу́ на по́езд!",
+      "example_de": "Entschuldigen Sie, ich eile zum Zug!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v31",
+      "word": "иска́ть",
+      "plain": "искать",
+      "transliteration": "iskat'",
+      "german": "suchen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поиска́ть",
+        "conjugation": "I",
+        "form_1sg": "ищу́",
+        "form_3pl": "и́щут",
+        "case_government": "кого́? / что? (Akk.)"
+      },
+      "example_ru": "Тури́сты и́щут ста́нцию метро́.",
+      "example_de": "Die Touristen suchen die Metrostation.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v32",
+      "word": "куда́",
+      "plain": "куда",
+      "transliteration": "kuda",
+      "german": "wohin",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Fragewort für Richtung (в/на + Akkusativ)"
+      },
+      "example_ru": "Куда́ вы е́дете в воскресе́нье?",
+      "example_de": "Wohin fahren Sie am Sonntag?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v33",
+      "word": "пря́мо",
+      "plain": "прямо",
+      "transliteration": "pryamo",
+      "german": "geradeaus",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Richtungsadverb"
+      },
+      "example_ru": "Иди́те пря́мо до моста́.",
+      "example_de": "Gehen Sie geradeaus bis zur Brücke.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v34",
+      "word": "нале́во",
+      "plain": "налево",
+      "transliteration": "nalevo",
+      "german": "nach links",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Richtungsadverb; Antonym: напра́во"
+      },
+      "example_ru": "На перекрёстке поверни́те нале́во.",
+      "example_de": "Biegen Sie an der Kreuzung nach links ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v35",
+      "word": "напра́во",
+      "plain": "направо",
+      "transliteration": "napravo",
+      "german": "nach rechts",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Richtungsadverb; Antonym: нале́во"
+      },
+      "example_ru": "Апте́ка бу́дет спра́ва, иди́те напра́во.",
+      "example_de": "Die Apotheke wird rechts sein, gehen Sie nach rechts.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v36",
+      "word": "пешко́м",
+      "plain": "пешком",
+      "transliteration": "peshkom",
+      "german": "zu Fuß",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "ohne Präposition"
+      },
+      "example_ru": "Я люблю́ ходи́ть по це́нтру пешко́м.",
+      "example_de": "Ich gehe gern zu Fuß durch das Zentrum.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v37",
+      "word": "далеко́",
+      "plain": "далеко",
+      "transliteration": "daleko",
+      "german": "weit (entfernt)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Antonym: бли́зко"
+      },
+      "example_ru": "Аэропо́рт нахо́дится далеко́ от це́нтра.",
+      "example_de": "Der Flughafen liegt weit vom Zentrum entfernt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v38",
+      "word": "бли́зко",
+      "plain": "близко",
+      "transliteration": "blizko",
+      "german": "nah, in der Nähe",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Antonym: далеко́"
+      },
+      "example_ru": "Остано́вка о́чень бли́зко, всего́ две мину́ты.",
+      "example_de": "Die Haltestelle ist sehr nah, nur zwei Minuten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v39",
+      "word": "светофо́р",
+      "plain": "светофор",
+      "transliteration": "svetofor",
+      "german": "Verkehrsampel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "светофо́ра",
+        "nominative_pl": "светофо́ры",
+        "animate": false
+      },
+      "example_ru": "Перейди́те у́лицу на зелёный светофо́р.",
+      "example_de": "Überqueren Sie die Straße bei grüner Ampel.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v40",
+      "word": "перекрёсток",
+      "plain": "перекрёсток",
+      "transliteration": "perekryostok",
+      "german": "Kreuzung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "перекрёстка",
+        "nominative_pl": "перекрёстки",
+        "animate": false,
+        "notes": "flüchtiges о; ohne Akzent auf ё"
+      },
+      "example_ru": "За перекрёстком сра́зу ви́ден банк.",
+      "example_de": "Hinter der Kreuzung sieht man sofort die Bank.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v41",
+      "word": "магази́н",
+      "plain": "магазин",
+      "transliteration": "magazin",
+      "german": "Geschäft, Laden",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "магази́на",
+        "nominative_pl": "магази́ны",
+        "animate": false,
+        "notes": "Richtung: в магази́н (Akk.)"
+      },
+      "example_ru": "По́сле рабо́ты я иду́ в магази́н.",
+      "example_de": "Nach der Arbeit gehe ich in den Laden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v42",
+      "word": "пека́рня",
+      "plain": "пекарня",
+      "transliteration": "pekarnya",
+      "german": "Bäckerei",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "пека́рни",
+        "nominative_pl": "пека́рни",
+        "animate": false,
+        "notes": "Richtung: в пека́рню (Akk.)"
+      },
+      "example_ru": "У́тром мы зашли́ в пека́рню за хле́бом.",
+      "example_de": "Morgens sind wir in die Bäckerei gegangen, um Brot zu holen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v43",
+      "word": "бассе́йн",
+      "plain": "бассейн",
+      "transliteration": "basseyn",
+      "german": "Schwimmbad",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "бассе́йна",
+        "nominative_pl": "бассе́йны",
+        "animate": false,
+        "notes": "Richtung: в бассе́йн (Akk.)"
+      },
+      "example_ru": "Ка́ждый вто́рник я хожу́ в бассе́йн.",
+      "example_de": "Jeden Dienstag gehe ich ins Schwimmbad.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v44",
+      "word": "зоопа́рк",
+      "plain": "зоопарк",
+      "transliteration": "zoopark",
+      "german": "Zoo, Tierpark",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "зоопа́рка",
+        "nominative_pl": "зоопа́рки",
+        "animate": false,
+        "notes": "Richtung: в зоопа́рк (Akk.)"
+      },
+      "example_ru": "В выходны́е мы с детьми́ е́дем в зоопа́рк.",
+      "example_de": "Am Wochenende fahren wir mit den Kindern in den Zoo.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v45",
+      "word": "це́рковь",
+      "plain": "церковь",
+      "transliteration": "cerkov'",
+      "german": "Kirche",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "це́ркви",
+        "nominative_pl": "це́ркви",
+        "animate": false,
+        "notes": "flüchtiges о; Akk. Sg. = Nom. Sg. це́рковь"
+      },
+      "example_ru": "О́коло ста́рой пло́щади стои́т краси́вая це́рковь.",
+      "example_de": "In der Nähe des alten Platzes steht eine schöne Kirche.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v46",
+      "word": "со́лнце",
+      "plain": "солнце",
+      "transliteration": "solnce",
+      "german": "Sonne",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "со́лнца",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "das л ist stumm: [ˈsontsə]"
+      },
+      "example_ru": "Сего́дня све́тит я́ркое со́лнце, дава́й гуля́ть!",
+      "example_de": "Heute scheint die helle Sonne, lass uns spazieren gehen!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l11_v47",
+      "word": "ве́тер",
+      "plain": "ветер",
+      "transliteration": "veter",
+      "german": "Wind",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ве́тра",
+        "nominative_pl": "ве́тры",
+        "animate": false,
+        "notes": "flüchtiges е in allen obliquen Formen"
+      },
+      "example_ru": "На у́лице ду́ет си́льный ве́тер.",
+      "example_de": "Draußen weht ein starker Wind.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l11_v48",
+      "word": "тума́н",
+      "plain": "туман",
+      "transliteration": "tuman",
+      "german": "Nebel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "тума́на",
+        "nominative_pl": "тума́ны",
+        "animate": false
+      },
+      "example_ru": "У́тром над реко́й стои́т густо́й тума́н.",
+      "example_de": "Morgens liegt dichter Nebel über dem Fluss.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l11_d01",
+      "title_de": "Wohin gehst du?",
+      "title_ru": "Куда́ ты идёшь?",
+      "context_de": "Maksim und Irina treffen sich morgens an der Metrostation.",
+      "lines": [
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Приве́т, Ири́на! Ты так спеши́шь! Куда́ ты идёшь?",
+          "de": "Hallo Irina! Du hast es so eilig! Wohin gehst du?",
+          "note_de": "спеши́ть → спеши́шь (II. Konj.)"
+        },
+        {
+          "speaker": "Ири́на",
+          "voice": "female",
+          "ru": "Приве́т! Снача́ла я иду́ на по́чту, а пото́м е́ду на рабо́ту в о́фис.",
+          "de": "Hallo! Zuerst gehe ich zur Post und danach fahre ich zur Arbeit ins Büro.",
+          "note_de": "на по́чту, на рабо́ту (Ausnahmen) vs. в о́фис"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Ты е́дешь на авто́бусе и́ли на метро́?",
+          "de": "Fährst du mit dem Bus oder mit der Metro?",
+          "note_de": "Verkehrsmittel: на + Präpositiv"
+        },
+        {
+          "speaker": "Ири́на",
+          "voice": "female",
+          "ru": "На метро́, коне́чно! На проспе́кте у́тром больши́е про́бки. А ты куда́?",
+          "de": "Mit der Metro natürlich! Auf dem Prospekt gibt es morgens große Staus. Und wohin gehst du?",
+          "note_de": "А ты куда́? = typische Kurzfrage"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Я иду́ пешко́м в апте́ку и в банк. Они́ о́чень бли́зко.",
+          "de": "Ich gehe zu Fuß in die Apotheke und zur Bank. Sie sind sehr nah.",
+          "note_de": "пешко́м = zu Fuß; в апте́ку (f. → -у)"
+        },
+        {
+          "speaker": "Ири́на",
+          "voice": "female",
+          "ru": "А ве́чером? Мы идём на стадио́н и́ли в музе́й?",
+          "de": "Und abends? Gehen wir ins Stadion oder ins Museum?",
+          "note_de": "на стадио́н vs. в музе́й"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Дава́й в музе́й! Я там ещё не был.",
+          "de": "Lass uns ins Museum gehen! Ich war dort noch nicht.",
+          "note_de": "Дава́й (+ Richtung) = Lass uns … gehen!"
+        },
+        {
+          "speaker": "Ири́на",
+          "voice": "female",
+          "ru": "Отли́чно! До встре́чи на ста́нции!",
+          "de": "Ausgezeichnet! Bis zum Treffen an der Station!",
+          "note_de": "До встре́чи = Bis bald / bis zum Treffen"
+        }
+      ]
+    },
+    {
+      "id": "ru_l11_d02",
+      "title_de": "Wie kommt man zum Bahnhof?",
+      "title_ru": "Как пройти́ к вокза́лу?",
+      "context_de": "Ein Tourist fragt eine Moskauerin auf der Straße nach dem Weg zur Metro und zum Bahnhof.",
+      "lines": [
+        {
+          "speaker": "Тури́ст",
+          "voice": "male",
+          "ru": "Извини́те, пожа́луйста! Я ищу́ ста́нцию метро́. Она́ далеко́?",
+          "de": "Entschuldigen Sie bitte! Ich suche die Metrostation. Ist sie weit?",
+          "note_de": "иска́ть → ищу́ (ск → щ)"
+        },
+        {
+          "speaker": "Москви́чка",
+          "voice": "female",
+          "ru": "Нет, совсе́м бли́зко! Иди́те пря́мо до светофо́ра.",
+          "de": "Nein, ganz nah! Gehen Sie geradeaus bis zur Ampel.",
+          "note_de": "Иди́те пря́мо = Imperativ (Sie-Form)"
+        },
+        {
+          "speaker": "Тури́ст",
+          "voice": "male",
+          "ru": "А пото́м на перекрёстке нале́во и́ли напра́во?",
+          "de": "Und dann an der Kreuzung nach links oder nach rechts?",
+          "note_de": "на перекрёстке = an der Kreuzung"
+        },
+        {
+          "speaker": "Москви́чка",
+          "voice": "female",
+          "ru": "Нале́во! Сра́зу за мосто́м бу́дет вход в метро́.",
+          "de": "Nach links! Direkt hinter der Brücke ist der Eingang zur Metro.",
+          "note_de": "вход в метро́ = Metroeingang"
+        },
+        {
+          "speaker": "Тури́ст",
+          "voice": "male",
+          "ru": "Я е́ду на вокза́л. Лу́чше на метро́ и́ли на трамва́е?",
+          "de": "Ich fahre zum Bahnhof. Ist es besser mit der Metro oder mit der Straßenbahn?",
+          "note_de": "на вокза́л (Akk.); на метро́ / на трамва́е (Präp.)"
+        },
+        {
+          "speaker": "Москви́чка",
+          "voice": "female",
+          "ru": "На метро́ гора́здо быстре́е! Э́то всего́ три остано́вки.",
+          "de": "Mit der Metro viel schneller! Es sind nur drei Stationen.",
+          "note_de": "гора́здо быстре́е = viel schneller"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l11_r01",
+    "title_de": "Ein Morgen in der Großstadt",
+    "title_ru": "У́тро в большо́м го́роде",
+    "text_ru": "У́тром го́род просыпа́ется ра́но. В во́семь часо́в ты́сячи люде́й спеша́т на рабо́ту, на по́чту, в банк и в о́фисы. На широ́ком проспе́кте е́дут авто́бусы, тролле́йбусы и маши́ны, а на перекрёстках горя́т светофо́ры.\n\nМой брат не лю́бит про́бки, поэ́тому он идёт пешко́м на ста́нцию метро́ и е́дет в це́нтр на по́езде метро́. А я в понеде́льник е́ду в библиоте́ку на трамва́е, а пото́м иду́ че́рез ста́рый мост в парк.\n\nВ воскресе́нье всё споко́йно: мы с друзья́ми е́дем на вокза́л, покупа́ем биле́ты и гуля́ем по Кра́сной пло́щади. Городска́я жизнь шу́мная, но о́чень интере́сная.",
+    "translation_de": "Morgens wacht die Stadt früh auf. Um acht Uhr eilen Tausende Menschen zur Arbeit, zur Post, zur Bank und in die Büros. Auf dem breiten Prospekt fahren Busse, Obusse und Autos, und an den Kreuzungen leuchten die Ampeln.\n\nMein Bruder mag keine Staus, deshalb geht er zu Fuß zur Metrostation und fährt mit der U-Bahn ins Zentrum. Ich hingegen fahre am Montag mit der Straßenbahn in die Bibliothek und gehe danach über die alte Brücke in den Park.\n\nAm Sonntag ist alles ruhig: Meine Freunde und ich fahren zum Bahnhof, kaufen Fahrkarten und spazieren über den Roten Platz. Das Stadtleben ist laut, aber sehr interessant.",
+    "notes_de": "Der Text fasst alle Kernregeln der Lektion zusammen: в vs. на + Akkusativ (на рабо́ту, на по́чту, на ста́нцию, на вокза́л vs. в банк, в о́фисы, в це́нтр, в библиоте́ку, в парк), идти́ vs. е́хать sowie Verkehrsmittel im Präpositiv (на трамва́е, на метро́) gegenüber пешко́м."
+  },
+  "exercises": [
+    {
+      "id": "ru_l11_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Achtung, klassische «на»-Ausnahme! Wähle die richtige Fügung.",
+      "sentence_ru": "У́тром я спешу́ ___.",
+      "sentence_de": "Morgens eile ich zur Arbeit.",
+      "options": [
+        "в рабо́ту",
+        "на рабо́ту",
+        "на рабо́те",
+        "в рабо́те"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Bei Richtung («куда́?») steht mit рабо́та immer die Präposition на + Akkusativ: на рабо́ту."
+    },
+    {
+      "id": "ru_l11_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle zwischen «в» und «на» sowie dem korrekten Kasus.",
+      "sentence_ru": "Мы е́дем ___ на такси́.",
+      "sentence_de": "Wir fahren mit dem Taxi zum Bahnhof.",
+      "options": [
+        "в вокза́л",
+        "на вокза́л",
+        "на вокза́ле",
+        "в вокза́ле"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "вокза́л (Bahnhof) verlangt immer на; da es sich um eine Richtung handelt, steht der Akkusativ: на вокза́л."
+    },
+    {
+      "id": "ru_l11_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Geht man zu Fuß oder fährt man mit dem Bus? Wähle das richtige Verb.",
+      "sentence_ru": "Я ___ в аэропо́рт на авто́бусе.",
+      "sentence_de": "Ich fahre mit dem Bus zum Flughafen.",
+      "options": [
+        "иду́",
+        "идёшь",
+        "е́ду",
+        "е́дут"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Mit einem Verkehrsmittel (на авто́бусе) verwendet man е́хать → я е́ду."
+    },
+    {
+      "id": "ru_l11_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Fügung für «Apotheke» als Ziel.",
+      "sentence_ru": "Днём она́ идёт ___.",
+      "sentence_de": "Tagsüber geht sie in die Apotheke.",
+      "options": [
+        "в апте́ка",
+        "на апте́ку",
+        "в апте́ку",
+        "в апте́ке"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "апте́ка ist ein geschlossenes Gebäude → Präposition в; auf die Frage куда́? folgt Akkusativ (-а → -у): в апте́ку."
+    },
+    {
+      "id": "ru_l11_e05",
+      "type": "word_bank",
+      "prompt_de": "Baue den Satz: „Wir gehen zu Fuß in den Park.“",
+      "target_tokens": [
+        "Мы",
+        "идём",
+        "в",
+        "парк",
+        "пешко́м."
+      ],
+      "distractors": [
+        "е́дем",
+        "на",
+        "па́рке"
+      ],
+      "translation_ru": "Мы идём в парк пешко́м.",
+      "voice": "female",
+      "explanation_de": "Zu Fuß gehen = идти́ (мы идём) + пешко́м; Richtung = в парк (Akkusativ)."
+    },
+    {
+      "id": "ru_l11_e06",
+      "type": "word_bank",
+      "prompt_de": "Baue den Satz: „Ich gehe zur Post und danach in die Bibliothek.“",
+      "target_tokens": [
+        "Я",
+        "иду́",
+        "на",
+        "по́чту,",
+        "а",
+        "пото́м",
+        "в",
+        "библиоте́ку."
+      ],
+      "distractors": [
+        "по́чта",
+        "библиоте́ка",
+        "е́ду"
+      ],
+      "translation_ru": "Я иду́ на по́чту, а пото́м в библиоте́ку.",
+      "voice": "male",
+      "explanation_de": "по́чта ist eine feste на-Ausnahme (на по́чту), während библиоте́ка regelmäßig mit в steht (в библиоте́ку)."
+    },
+    {
+      "id": "ru_l11_e07",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre die Wegbeschreibung und wähle die korrekte Bedeutung.",
+      "audio_text_ru": "Иди́те пря́мо до светофо́ра, пото́м на перекрёстке нале́во.",
+      "voice": "female",
+      "options": [
+        "Gehen Sie geradeaus bis zur Ampel, dann an der Kreuzung nach links.",
+        "Fahren Sie mit dem Bus nach rechts bis zum Bahnhof.",
+        "Gehen Sie hinter die Brücke zur Apotheke.",
+        "Warten Sie an der Haltestelle auf die Straßenbahn."
+      ],
+      "correct_index": 0,
+      "explanation_de": "пря́мо = geradeaus, светофо́р = Ampel, перекрёсток = Kreuzung, нале́во = nach links."
+    },
+    {
+      "id": "ru_l11_e08",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die logischste Antwort.",
+      "audio_text_ru": "Куда́ ты сейча́с идёшь?",
+      "voice": "male",
+      "options": [
+        "Я иду́ на ры́нок за сы́ром.",
+        "Я сижу́ в о́фисе.",
+        "Нет, остано́вка о́чень бли́зко.",
+        "Я плачу́ за биле́т."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Die Frage куда́? (wohin?) verlangt eine Richtungsangabe mit в/на + Akkusativ: «Я иду́ на ры́нок»."
+    },
+    {
+      "id": "ru_l11_e09",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "мост",
+      "voice": "male",
+      "phonetic_focus_de": "Auslaut-Konsonantenverbindung -ст vs. einfacher Auslaut: мост / рост",
+      "options": [
+        {
+          "ru": "мост",
+          "plain": "мост",
+          "german": "Brücke"
+        },
+        {
+          "ru": "рост",
+          "plain": "рост",
+          "german": "Körpergröße, Wachstum"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Achten Sie auf den Anlaut: bilabialer Nasal м [m] in «мост» vs. gerolltes р [r] in «рост»."
+    },
+    {
+      "id": "ru_l11_e10",
+      "type": "minimal_pair",
+      "prompt_de": "Welche Präposition + Kasus hörst du?",
+      "audio_text_ru": "на по́чту",
+      "voice": "female",
+      "phonetic_focus_de": "Richtung (Akkusativ -у) vs. Ort (Präpositiv -е): на по́чту / на по́чте",
+      "options": [
+        {
+          "ru": "на по́чту",
+          "plain": "на почту",
+          "german": "zur Post (Wohin?)"
+        },
+        {
+          "ru": "на по́чте",
+          "plain": "на почте",
+          "german": "auf der Post (Wo?)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Die unbetonte Endung -у in «на по́чту» [pˈotɕtʊ] markiert die Richtung (Akkusativ) und hebt sich klanglich von -е [ə] ab."
+    },
+    {
+      "id": "ru_l11_e11",
+      "type": "matching_pairs",
+      "mode": "nom_case",
+      "prompt_de": "Ordne jedem Ort seine korrekte Richtungsangabe (в / на + Akkusativ) zu.",
+      "pairs": [
+        {
+          "left": "вокза́л",
+          "right": "на вокза́л"
+        },
+        {
+          "left": "аэропо́рт",
+          "right": "в аэропо́рт"
+        },
+        {
+          "left": "по́чта",
+          "right": "на по́чту"
+        },
+        {
+          "left": "апте́ка",
+          "right": "в апте́ку"
+        },
+        {
+          "left": "ры́нок",
+          "right": "на ры́нок"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Die Ausnahmen auf на (вокза́л, по́чта, ры́нок) stehen den regelmäßigen в-Orten (аэропо́рт, апте́ка) gegenüber."
+    },
+    {
+      "id": "ru_l11_e12",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre genau zu und ordne jedes Audio dem richtigen Verkehrsmittel zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "трамва́й",
+          "audio_ru": "трамва́й"
+        },
+        {
+          "left": "Audio 2",
+          "right": "тролле́йбус",
+          "audio_ru": "тролле́йбус"
+        },
+        {
+          "left": "Audio 3",
+          "right": "велосипе́д",
+          "audio_ru": "велосипе́д"
+        },
+        {
+          "left": "Audio 4",
+          "right": "авто́бус",
+          "audio_ru": "авто́бус"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Alle vier Substantive sind maskulin und bilden das Verkehrsmittel mit «на + Präpositiv» (-е)."
+    },
+    {
+      "id": "ru_l11_e13",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den Text und beantworte die Frage.",
+      "passage_ru": "О́льга живёт далеко́ от рабо́ты. У́тром она́ идёт на остано́вку, е́дет на авто́бусе до метро́, а пото́м е́дет на по́езде метро́ в це́нтр. В це́нтре она́ идёт до о́фиса пешко́м всего́ пять мину́т.",
+      "question_de": "Wie legt Olga den letzten Abschnitt vom Zentrum bis ins Büro zurück?",
+      "options": [
+        "Mit dem Taxi",
+        "Mit dem Fahrrad",
+        "Zu Fuß (nur fünf Minuten)",
+        "Mit der Straßenbahn"
+      ],
+      "correct_index": 2,
+      "explanation_de": "Im letzten Satz steht: «В це́нтре она́ идёт до о́фиса пешко́м всего́ пять мину́т.»"
+    },
+    {
+      "id": "ru_l11_e14",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Form von «иска́ть» (1. Person Singular).",
+      "sentence_ru": "Извини́те, я ___ ста́нцию метро́.",
+      "sentence_de": "Entschuldigen Sie, ich suche die Metrostation.",
+      "options": [
+        "иска́ю",
+        "и́щешь",
+        "ищу́",
+        "и́щут"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Bei иска́ть wechselt ск → щ in allen Präsensformen: я ищу́, ты и́щешь, они́ и́щут."
+    },
+    {
+      "id": "ru_l11_e15",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Richtungs- und Verkehrsbegriffe korrekt zu.",
+      "pairs": [
+        {
+          "left": "пря́мо",
+          "right": "geradeaus"
+        },
+        {
+          "left": "нале́во",
+          "right": "nach links"
+        },
+        {
+          "left": "напра́во",
+          "right": "nach rechts"
+        },
+        {
+          "left": "пешко́м",
+          "right": "zu Fuß"
+        },
+        {
+          "left": "светофо́р",
+          "right": "Ampel"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Mit diesen fünf Grundwörtern meistern Sie jede einfache Wegbeschreibung im Stadtverkehr."
+    }
+  ]
+}

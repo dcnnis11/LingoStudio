@@ -1,0 +1,549 @@
+{
+  "id": 7,
+  "slug": "prepositional",
+  "filename": "07_Praepositiv",
+  "title_de": "Der Präpositiv (Предло́жный паде́ж)",
+  "level_range": "A1–B1",
+  "summary_de": "Der Präpositiv ist der einzige russische Kasus, der ausschließlich mit Präpositionen auftritt. Dieses Kapitel behandelt die Deklination im Singular und Plural, die präzise Wahl zwischen в und на, die phonetischen Varianten о/об/обо, den zweiten Präpositiv (Lokativ auf -у́/-ю́), die Kontrastierung von Ort und Richtung sowie wichtige Zeitangaben und Verben mit о.",
+  "sections": [
+    {
+      "heading_de": "1. Funktion, Fragewörter und Endungen im Singular und Plural",
+      "body_md": "Der Präpositiv (предло́жный паде́ж) beantwortet die Fragen **где?** (wo?) sowie **о ком? / о чём?** (über wen? / über was?). Er steht **niemals allein**, sondern immer nach einer der fünf Kernpräpositionen **в** (in), **на** (auf, an, bei), **о/об/обо** (über, von), **при** (bei, unter, zu Zeiten von) oder **по** (nur in der Bedeutung *unmittelbar nach*, z. B. *по прие́зде* – nach der Ankunft, gehobener Stil).\n\nIm Singular lautet die Standardendung für die meisten Maskulina, Neutra und Feminina **-е**. Eine entscheidende orthografische Sonderregel betrifft Substantive auf **-ий**, **-ия** und **-ие** sowie Feminina auf weiches Zeichen (**-ь**): Sie enden im Präpositiv Singular regelmäßig auf **-и**. Die zehn Neutra auf **-мя** (*вре́мя*, *и́мя*) sowie die Feminina *мать* und *дочь* bilden den erweiterten Stamm (*вре́мени*, *ма́тери*). Im Plural ist das Endungsmuster völlig genusunabhängig: harte Stämme sowie Stämme auf Zischlaut (ж, ш, щ, ч) erhalten **-ах**, weiche Stämme sowie Wörter auf **-ий/-ия/-ие** erhalten **-ях**.\n\nPersonalpronomen lauten im Präpositiv: **обо мне**, **о тебе́**, **о нём**, **о ней**, **о нас**, **о вас**, **о них**. Nach **в**, **на**, **при** und **о** erhalten die Pronomen der 3. Person stets ein vorgeschaltetes **н-** (*в нём*, *на ней*, *о них*, *при нём*). Adjektive, Possessiv- und Demonstrativpronomen zeigen im Singular Maskulinum/Neutrum **-ом/-ем** (beachte: *моём*, *э́том*), im Singular Femininum **-ой/-ей** und im Plural **-ых/-их**.",
+      "tables": [
+        {
+          "caption_de": "Endungen der Substantive im Präpositiv Singular und Plural",
+          "headers": [
+            "Genus / Deklinationstyp",
+            "Nominativ Sg.",
+            "Präpositiv Sg.",
+            "Endung Sg.",
+            "Präpositiv Pl.",
+            "Endung Pl."
+          ],
+          "rows": [
+            [
+              "Maskulinum hart",
+              "стол, го́род",
+              "столе́, го́роде",
+              "-е",
+              "стола́х, города́х",
+              "-ах"
+            ],
+            [
+              "Maskulinum weich (-ь, -й)",
+              "слова́рь, музе́й",
+              "словаре́, музе́е",
+              "-е",
+              "словаря́х, музе́ях",
+              "-ях"
+            ],
+            [
+              "Maskulinum auf -ий",
+              "санато́рий",
+              "санато́рии",
+              "-и",
+              "санато́риях",
+              "-ях"
+            ],
+            [
+              "Neutrum hart (-о)",
+              "окно́, письмо́",
+              "окне́, письме́",
+              "-е",
+              "о́кнах, пи́сьмах",
+              "-ах"
+            ],
+            [
+              "Neutrum weich (-е)",
+              "мо́ре, по́ле",
+              "мо́ре, по́ле",
+              "-е",
+              "моря́х, поля́х",
+              "-ях"
+            ],
+            [
+              "Neutrum auf -ие",
+              "зда́ние, упражне́ние",
+              "зда́нии, упражне́нии",
+              "-и",
+              "зда́ниях, упражне́ниях",
+              "-ях"
+            ],
+            [
+              "Neutrum auf -мя",
+              "вре́мя, и́мя",
+              "вре́мени, и́мени",
+              "-ени",
+              "времена́х, имена́х",
+              "-енах"
+            ],
+            [
+              "Femininum hart (-а)",
+              "страна́, Москва́",
+              "стране́, Москве́",
+              "-е",
+              "стра́нах, да́чах",
+              "-ах"
+            ],
+            [
+              "Femininum weich (-я)",
+              "неде́ля, ку́хня",
+              "неде́ле, ку́хне",
+              "-е",
+              "неде́лях, ку́хнях",
+              "-ях"
+            ],
+            [
+              "Femininum auf -ия",
+              "Росси́я, аудито́рия",
+              "Росси́и, аудито́рии",
+              "-и",
+              "аудито́риях",
+              "-ях"
+            ],
+            [
+              "Femininum auf -ь",
+              "пло́щадь, ночь",
+              "пло́щади, но́чи",
+              "-и",
+              "площадя́х, ноча́х",
+              "-ях / -ах (Zischlaut)"
+            ],
+            [
+              "Sonderfälle мать / дочь",
+              "мать, дочь",
+              "ма́тери, до́чери",
+              "-ери",
+              "матеря́х, дочеря́х",
+              "-ерях"
+            ]
+          ]
+        },
+        {
+          "caption_de": "Adjektive, Pronomen und Fragewörter im Präpositiv",
+          "headers": [
+            "Wortart / Form",
+            "Maskulinum / Neutrum Sg.",
+            "Femininum Sg.",
+            "Plural (alle Genera)"
+          ],
+          "rows": [
+            [
+              "Adjektiv hart",
+              "но́вом (до́ме / окне́)",
+              "но́вой (шко́ле)",
+              "но́вых (дома́х / шко́лах)"
+            ],
+            [
+              "Adjektiv weich / nach ж, ш, щ, ч, ц",
+              "си́нем, хоро́шем, большо́м",
+              "си́ней, хоро́шей, большо́й",
+              "си́них, хоро́ших, больши́х"
+            ],
+            [
+              "Possessivpronomen (мой, твой, свой)",
+              "моём, твоём, своём",
+              "мое́й, твое́й, свое́й",
+              "мои́х, твои́х, свои́х"
+            ],
+            [
+              "Possessivpronomen (наш, ваш)",
+              "на́шем, ва́шем",
+              "на́шей, ва́шей",
+              "на́ших, ва́ших"
+            ],
+            [
+              "Demonstrativpronomen (э́тот, тот)",
+              "э́том, том",
+              "э́той, той",
+              "э́тих, тех"
+            ],
+            [
+              "Interrogativ (кто, что, како́й)",
+              "о ком, о чём, како́м",
+              "о ком, о чём, како́й",
+              "о ком, о чём, каки́х"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Die Wahl zwischen в und на: Raum, Veranstaltungen, Inseln und Ausnahmen",
+      "body_md": "Für deutsche Lernende ist die Unterscheidung zwischen **в** und **на** eine der wichtigsten Fehlerquellen im Präpositiv. Das Grundprinzip ist räumlich-konzeptuell: **в** bezeichnet ein **umschlossenes Volumen** oder eine klar abgegrenzte politische/geografische Einheit (Gebäude, Räume, Städte, Länder, Kontinente). **на** bezeichnet eine **offene Fläche**, einen erhöhten oder peripheren Raum, eine **Veranstaltung bzw. Aktivität** oder eine **Insel bzw. Halbinsel**.\n\nDieses Grundprinzip wird jedoch von zahlreichen historisch gewachsenen Ausnahmen durchbrochen, die man als feste Kollokationen lernen muss. So stehen Produktionsstätten und Verkehrsknotenpunkte (*на заво́де*, *на фа́брике*, *на вокза́ле*, *на ста́нции*), bestimmte Räume (*на ку́хне*, *на ры́нке*, *на балко́не*) sowie einige Länder- und Regionsbezeichnungen (*на Ку́бе*, *на Кавка́зе*, *на Ура́ле*) mit **на**. Umgekehrt stehen Gebirge im Plural (*в А́льпах*, *в го́рах*), manche große Inseln/Inselstaaten (*в Япо́нии*, *в Австра́лии*, *в Великобрита́нии*, *в Исла́ндии*) und die Halbinsel Krim (*в Крыму́*) mit **в**.\n\nBei **на Украи́не** vs. **в Украи́не** ist zu beachten: Historisch und in älteren russischen Grammatiken war *на Украи́не* üblich; im heutigen offiziellen Sprachgebrauch der Ukraine sowie zunehmend auch in internationalen deutsch-russischen Lehrwerken und Medien wird *в Украи́не* verwendet.",
+      "tables": [
+        {
+          "caption_de": "Systematische Entscheidungsmatrix: в vs. на (Frage: где?)",
+          "headers": [
+            "Kategorie",
+            "Mit в (+ Präpositiv)",
+            "Mit на (+ Präpositiv)",
+            "Erläuterung / Besonderheit"
+          ],
+          "rows": [
+            [
+              "Kontinente, Länder, Städte",
+              "в Евро́пе, в Росси́и, в Герма́нии, в Москве́, в Берли́не",
+              "на ро́дине, на Ки́пре, на Ку́бе, на Ма́льте, на Ба́ли",
+              "Inselstaaten meist mit на; große Inselstaaten wie в Япо́нии, в Австра́лии, в Ирла́ндии mit в"
+            ],
+            [
+              "Regionen, Gebirge, Halbinseln",
+              "в Сиби́ри, в Крыму́, в го́рах, в А́льпах, в пусты́не",
+              "на Кавка́зе, на Ура́ле, на Алта́е, на Камча́тке, на Да́льнем Восто́ке",
+              "Himmelsrichtungen stets mit на: на се́вере, на ю́ге, на восто́ке, на за́паде"
+            ],
+            [
+              "Öffentliche Räume & Straßen",
+              "в го́роде, в дере́вне, в па́рке, в це́нтре, во дворе́",
+              "на у́лице, на пло́щади, на проспе́кте, на бульва́ре, на перекрёстке",
+              "Straßen und Plätze stehen stets mit на; Stadtviertel/Parks mit в"
+            ],
+            [
+              "Gebäude & Institutionen",
+              "в до́ме, в шко́ле, в университе́те, в музе́е, в теа́тре, в ба́нке, в апте́ке, в о́фисе, в магази́не",
+              "на по́чте, на вокза́ле, на ста́нции, на заво́де, на фа́брике, на стадио́не, на да́че, на скла́де",
+              "Wichtige Ausnahmen: на по́чте (obwohl Gebäude!), на заво́де (Werk), на стадио́не (offen)"
+            ],
+            [
+              "Innenräume & Etagen",
+              "в ко́мнате, в кварти́ре, в спа́льне, в гости́ной, в ва́нной, в коридо́ре, в подва́ле",
+              "на ку́хне, на балко́не, на чердаке́, на пе́рвом этаже́, на кры́ше",
+              "Klassische Ausnahme: в ко́мнате, aber на ку́хне!"
+            ],
+            [
+              "Veranstaltungen & Unterricht",
+              "в о́тпуске, в командиро́вке, в кружке́, в гру́ппе, в кла́ссе",
+              "на уро́ке, на ле́кции, на семина́ре, на экза́мене, на конце́рте, на вы́ставке, на встре́че, на рабо́те, на собра́нии, на уро́ке физкульту́ры",
+              "Ereignisse/Aktivitäten stehen fast ausnahmslos mit на; Ausnahme: в о́тпуске (im Urlaub), в командиро́вке (auf Dienstreise)"
+            ],
+            [
+              "Hochschulstruktur",
+              "в университе́те, в институ́те, в аспиранту́ре, в декана́те",
+              "на факульте́те, на ка́федре, на пе́рвом ку́рсе, на филоло́гии",
+              "Hochschule insgesamt: в; Untergliederung (Fakultät, Lehrstuhl, Jahrgang): на"
+            ],
+            [
+              "Natur, Wasser & Ufer",
+              "в лесу́, в саду́, в по́ле, в степи́, в реке́, в мо́ре, в о́зере, в снегу́",
+              "на реке́ (am Fluss), на мо́ре (am Meer), на бе́регу (на берегу́), на пля́же, на о́строве, на лугу́, на поля́не",
+              "Doppeldeutigkeit: в мо́ре = im Wasser / auf hoher See; на мо́ре = im Urlaub am Meer!"
+            ],
+            [
+              "Verkehrsmittel",
+              "в авто́бусе, в по́езде, в самолёте, в метро́, в маши́не, в такси́, в трамва́е",
+              "на авто́бусе, на по́езде, на самолёте, на метро́, на маши́не, на велосипе́де (Art der Fortbewegung!)",
+              "Als Aufenthaltsort: сиде́ть в авто́бусе (im Bus sitzen). Als Verkehrsmittel mit Bewegungsverben: е́хать на авто́бусе (mit dem Bus fahren)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Die Präposition о / об / обо und der zweite Präpositiv (Lokativ auf -у́/-ю́)",
+      "body_md": "Die Präposition **о** (über, von) hat drei kombinatorische Varianten, deren Wahl streng phonetisch geregelt ist:\n\n1. **о** steht vor allen Konsonanten sowie vor den jotierten Vokalen **е, ё, ю, я** (weil diese phonetisch mit dem Halbvokal [j] beginnen: *о Еле́не* [o jelʲénʲe], *о ю́ге* [o júɡʲe], *о языке́* [o jɪzɨkʲé]).\n2. **об** steht vor den nicht-jotierten Vokalen **а, о, у, э, и** (*об А́нне*, *об уро́ке*, *об исто́рии*, *об э́том*, *об о́тпуске*).\n3. **обо** steht vor bestimmten Konsonantengruppen mit **м, в, л**, vor allem in **обо мне**, **обо всём** und **обо всех**.\n\nDer **zweite Präpositiv (Lokativ)** auf betontes **-у́** (hart) oder **-ю́** (weich) ist eine historisch erhaltene Kasusform, die bei einer geschlossenen Gruppe einsilbiger (und einiger zusammengesetzter) Maskulina ausschließlich nach **в** und **на** in **lokaler** (oder selten temporaler, z. B. *в году́*) Bedeutung auftritt. Nach **о** und nach allen nicht-räumlichen Bedeutungen kehren diese Substantive zur regelmäßigen Endung **-е** zurück: *гуля́ть в лесу́* (im Wald spazieren gehen), aber *говори́ть о ле́се* (über den Wald sprechen). Wird das Substantiv durch ein Adjektiv näher bestimmt, bleibt die Lokativendung **-у́/-ю́** erhalten: *в густо́м лесу́*, *в но́вом аэропорту́*, *в э́том году́*.",
+      "tables": [
+        {
+          "caption_de": "Verteilung von о, об und обо",
+          "headers": [
+            "Variante",
+            "Folgender Laut",
+            "Beispiele (Präpositiv)",
+            "Aussprachehinweis"
+          ],
+          "rows": [
+            [
+              "о",
+              "Konsonanten (б, в, г, д, ж, з, к, л, м, н, п, р, с, т, ф, х, ц, ч, ш, щ)",
+              "о бра́те, о до́ме, о Росси́и, о шко́ле, о дру́ге",
+              "Unbetontes о wird wie kurzes [a] reduziert (Akanje)"
+            ],
+            [
+              "о",
+              "Jotierte Vokale е, ё, ю, я (beginnen mit [j])",
+              "о Еле́не, о ёлочке, о ю́ге, о языке́, о Я́лте",
+              "Nicht *об Еле́не oder *об языке́!"
+            ],
+            [
+              "об",
+              "Reine Vokale а, и, о, у, э",
+              "об А́нне, об исто́рии, об о́сени, об уро́ке, об э́том",
+              "об verhindert den Hiat (Zusammenstoß zweier Vokale)"
+            ],
+            [
+              "обо",
+              "мне, всём, всех (und selten льве, сне)",
+              "обо мне, обо всём, обо всех",
+              "Feste Ausdrücke; обо мне niemals als *о мне bilden"
+            ]
+          ]
+        },
+        {
+          "caption_de": "Die wichtigsten Lokativ-Ausnahmen auf -у́/-ю́ im Kontrast zur Form nach о",
+          "headers": [
+            "Nominativ Sg.",
+            "Bedeutung",
+            "Lokativ (в / на + -у́/-ю́)",
+            "Regulärer Präpositiv (о + -е)",
+            "Typischer Beispielsatz"
+          ],
+          "rows": [
+            [
+              "лес",
+              "Wald",
+              "в лесу́",
+              "о ле́се",
+              "Мы гуля́ли в зи́мнем лесу́."
+            ],
+            [
+              "аэропо́рт",
+              "Flughafen",
+              "в аэропорту́",
+              "об аэропо́рте",
+              "Я жду тебя́ в аэропорту́."
+            ],
+            [
+              "бе́рег",
+              "Ufer, Küste",
+              "на берегу́",
+              "о бе́реге",
+              "Де́ти игра́ют на берегу́ реки́."
+            ],
+            [
+              "год",
+              "Jahr",
+              "в году́",
+              "о го́де",
+              "В э́том году́ зима́ о́чень тёплая."
+            ],
+            [
+              "у́гол",
+              "Ecke, Winkel",
+              "в углу́ (на углу́)",
+              "об угле́",
+              "Ла́мпа стои́т в углу́ ко́мнаты."
+            ],
+            [
+              "пол",
+              "Fußboden",
+              "на полу́",
+              "о по́ле",
+              "Ковёр лежи́т на полу́."
+            ],
+            [
+              "шкаф",
+              "Schrank",
+              "в шкафу́",
+              "о шка́фе",
+              "Кни́ги стоя́т в шкафу́."
+            ],
+            [
+              "сад",
+              "Garten",
+              "в саду́",
+              "о са́де",
+              "Ба́бушка рабо́тает в саду́."
+            ],
+            [
+              "снег",
+              "Schnee",
+              "в снегу́ (на снегу́)",
+              "о сне́ге",
+              "Следы́ ви́дны в глубо́ком снегу́."
+            ],
+            [
+              "мост",
+              "Brücke",
+              "на мосту́",
+              "о мосте́",
+              "Мы встре́тились на мосту́."
+            ],
+            [
+              "порт",
+              "Hafen",
+              "в порту́",
+              "о по́рте",
+              "Кора́бль стои́т в порту́."
+            ],
+            [
+              "край",
+              "Rand, Region",
+              "на краю́",
+              "о кра́е",
+              "Дом стои́т на краю́ го́рода."
+            ],
+            [
+              "Крым",
+              "Krim",
+              "в Крыму́",
+              "о Кры́ме",
+              "Они́ отдыха́ли в Крыму́."
+            ],
+            [
+              "глаз / нос",
+              "Auge / Nase",
+              "в глазу́ / в носу́ (на носу́)",
+              "о гла́зе / о но́се",
+              "Очки́ сидя́т на носу́."
+            ],
+            [
+              "бой / строй",
+              "Kampf / Reihe, Formation",
+              "в бою́ / в строю́",
+              "о бо́е / о стро́е",
+              "Солда́ты стоя́т в строю́."
+            ],
+            [
+              "дым / плен",
+              "Rauch / Gefangenschaft",
+              "в дыму́ / в плену́",
+              "о ды́ме / о пле́не",
+              "Всё бы́ло в густо́м дыму́."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "4. Ort (где?) vs. Richtung (куда́?) vs. Herkunft (отку́да?)",
+      "body_md": "Im Russischen sind Ruhelage (Ort), Ziel (Richtung) und Herkunft (Ausgangspunkt) grammatisch streng getrennt. Während **где?** immer den **Präpositiv** fordert, verlangt **куда́?** nach denselben Präpositionen **в** und **на** den **Akkusativ**. Die Frage **отку́да?** erfordert den **Genitiv** mit den entsprechenden Paarpräpositionen **из** (Gegenstück zu **в**) und **с / со** (Gegenstück zu **на**).\n\nDas Verwechseln von *в + Akk.* und *в + Präp.* gehört zu den häufigsten Fehlern im Deutschen-Russischen Transfer, weil Deutsch oft *in + Akk./Dat.* verwendet, bei Städten und Ländern jedoch beides durch *nach* vs. *in* trennt. Merke die Trias: **в ↔ в ↔ из** und **на ↔ на ↔ с**.\n\nEin weiteres zentrales Einsatzgebiet des Präpositivs sind **Zeitangaben** mit **в** und **на**: Monate (*в январе́*), Jahre (*в 2026 году́*), Jahrhunderte (*в XXI ве́ке*) und Lebensabschnitte (*в де́тстве*) stehen mit **в**; das Wort *неде́ля* (Woche) steht im Präpositiv hingegen stets mit **на** (*на э́той неде́ле* – diese Woche, *на про́шлой неде́ле* – letzte Woche).",
+      "tables": [
+        {
+          "caption_de": "Kontrasttabelle: Ort (Präpositiv) – Richtung (Akkusativ) – Herkunft (Genitiv)",
+          "headers": [
+            "Präpositionspaar",
+            "где? (Ort → Präpositiv)",
+            "куда́? (Richtung → Akkusativ)",
+            "отку́да? (Herkunft → Genitiv)"
+          ],
+          "rows": [
+            [
+              "в / в / из (Stadt)",
+              "в Москве́, в Берли́не",
+              "в Москву́, в Берли́н",
+              "из Москвы́, из Берли́на"
+            ],
+            [
+              "в / в / из (Land)",
+              "в Росси́и, в Герма́нии",
+              "в Росси́ю, в Герма́нию",
+              "из Росси́и, из Герма́нии"
+            ],
+            [
+              "в / в / из (Gebäude)",
+              "в университе́те, в музе́е",
+              "в университе́т, в музе́й",
+              "из университе́та, из музе́я"
+            ],
+            [
+              "в / в / из (Lokativ -у́)",
+              "в лесу́, в аэропорту́, в саду́",
+              "в лес, в аэропо́рт, в сад",
+              "из ле́са (из ле́су), из аэропо́рта, из са́да"
+            ],
+            [
+              "в / в / из (Wohnung)",
+              "в ко́мнате, в шко́ле, в апте́ке",
+              "в ко́мнату, в шко́лу, в апте́ку",
+              "из ко́мнаты, из шко́лы, из апте́ки"
+            ],
+            [
+              "на / на / с (Ereignis)",
+              "на рабо́те, на уро́ке, на конце́рте",
+              "на рабо́ту, на уро́к, на конце́рт",
+              "с рабо́ты, с уро́ка, с конце́рта"
+            ],
+            [
+              "на / на / с (Ort)",
+              "на по́чте, на вокза́ле, на пло́щади",
+              "на по́чту, на вокза́л, на пло́щадь",
+              "с по́чты, с вокза́ла, с пло́щади"
+            ],
+            [
+              "на / на / с (Insel/Himmelsrichtung)",
+              "на Ку́бе, на ю́ге, на берегу́",
+              "на Ку́бу, на юг, на бе́рег",
+              "с Ку́бы, с ю́га, с бе́рега"
+            ],
+            [
+              "у / к / от (Personen!)",
+              "у дру́га, у врача́ (Genitiv!)",
+              "к дру́гу, к врачу́ (Dativ!)",
+              "от дру́га, от врача́ (Genitiv!)"
+            ]
+          ]
+        },
+        {
+          "caption_de": "Zeitangaben im Präpositiv und häufige Verben mit о + Präpositiv",
+          "headers": [
+            "Typ",
+            "Russische Wendung / Rektion",
+            "Deutsche Übersetzung",
+            "Hinweise"
+          ],
+          "rows": [
+            [
+              "Monate (alle 12)",
+              "в январе́, в феврале́, в ма́рте, в апре́ле, в ма́е, в ию́не, в ию́ле, в а́вгусте, в сентябре́, в октябре́, в ноябре́, в декабре́",
+              "im Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember",
+              "Stets в + Präpositiv Sg.; ohne Datum!"
+            ],
+            [
+              "Jahr & Jahrhundert",
+              "в э́том / про́шлом / сле́дующем году́; в 1995 году́; в XXI ве́ке",
+              "in diesem / letzten / nächsten Jahr; im Jahr 1995; im 21. Jahrhundert",
+              "Lokativ году́! Jahreszahl als Ordinalzahl im Präpositiv (ты́сяча девятьсо́т девяно́сто пя́том)"
+            ],
+            [
+              "Woche & Monat (relativ)",
+              "на э́той неде́ле; на про́шлой неде́ле; в про́шлом ме́сяце",
+              "diese Woche; letzte Woche; letzten Monat",
+              "Woche = на, Monat/Jahr = в!"
+            ],
+            [
+              "Lebensabschnitt",
+              "в де́тстве, в мо́лодости, в ста́рости",
+              "in der Kindheit, in der Jugend, im Alter",
+              "Feste temporale Wendungen mit в"
+            ],
+            [
+              "Denk- & Sprechverben",
+              "ду́мать, говори́ть, расска́зывать, писа́ть, чита́ть, спра́шивать, спо́рить о + Präp.",
+              "denken, sprechen, erzählen, schreiben, lesen, fragen, streiten über",
+              "Stets mit о/об/обо; z. B. расска́зывать о пое́здке"
+            ],
+            [
+              "Gefühl & Erinnerung",
+              "мечта́ть, по́мнить, забыва́ть, забо́титься, волнова́ться, жале́ть о + Präp.",
+              "träumen, sich erinnern, vergessen, sich sorgen, sich aufregen, bedauern über",
+              "Beispiel: Она́ мечта́ет о путе́шествии в Ита́лию."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die Drei-Endungen-Regel im Singular (-е vs. -и vs. -у́/-ю́)",
+      "body_md": "Fast jedes Substantiv endet im Präpositiv Singular auf **-е**. Merke dir nur zwei systematische Ausnahmen: Wörter auf **-ий, -ия, -ие** sowie Feminina auf **-ь** erhalten immer **-и** (*в зда́нии*, *в Росси́и*, *в санато́рии*, *на пло́щади*). Eine kleine Gruppe meist einsilbiger Maskulina nutzt nach **в/на** den betonten Lokativ **-у́/-ю́** (*в лесу́*, *на полу́*, *в аэропорту́*), nach **о** jedoch wieder **-е** (*о ле́се*)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Kein об vor е, ё, ю, я!",
+      "body_md": "Vor den Vokalen **а, и, о, у, э** heißt es **об** (*об исто́рии*, *об уро́ке*, *об э́том*). Die Buchstaben **е, ё, ю, я** beginnen phonetisch mit dem Konsonanten [j] – deshalb steht davor immer **о**: *о Еле́не*, *о ю́ге*, *о языке́*, *о Я́лте*. Und vor *мне, всём, всех* heißt es zwingend **обо** (*обо мне*, *обо всём*, *обо всех*)."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Die Raum-Fläche-Paare: в ↔ из und на ↔ с",
+      "body_md": "Lerne jedes neue Ortsnomen sofort als **Dreierpack** (Präp. / Akk. / Gen.):\n- *в университе́те – в университе́т – из университе́та*\n- *на рабо́те – на рабо́ту – с рабо́ты*\nWer das Paar **в ↔ из** und **на ↔ с** automatisiert, wählt automatisch die richtige Herkunftspräposition."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "«на» im Hochschulalltag und bei der Geografie",
+      "body_md": "Wer in Russland studiert, sitzt *в университе́те* (in der Universität als Gebäude/Institution), studiert aber *на филологи́ческом факульте́те* (an der Fakultät), *на тре́тьем ку́рсе* (im 3. Studienjahr) und ist *на ле́кции* (in der Vorlesung). Und wer sagt *Мы е́дем на мо́ре*, meint den Urlaub an der Küste – während *ры́ба живёт в мо́ре* im Wasser bedeutet."
+    }
+  ],
+  "related_lessons": [10, 11, 12, 13, 14]
+}

@@ -1,0 +1,1413 @@
+{
+  "id": 9,
+  "module_id": 2,
+  "language_code": "ru",
+  "title_de": "Konjugation II & Konsonantenwechsel",
+  "title_ru": "Второ́е спряже́ние и чередова́ние согла́сных",
+  "subtitle_de": "Präsensformen auf -ить/-еть/-ать, Konsonantenwechsel in der 1. Person Singular, Hobbys und Medien",
+  "level": "A1",
+  "estimated_minutes": 30,
+  "xp_reward": 145,
+  "summary_de": "In dieser Lektion erschließen Sie die zweite regelmäßige Konjugationsklasse (II. Konjugation) mit dem Kennvokal и. Sie lernen die Zischlaut-Orthografieregel nach ж, ч, ш, щ sowie das hochfrequente Phänomen des Konsonantenwechsels in der 1. Person Singular (z. B. люби́ть → люблю́, сиде́ть → сижу́, ходи́ть → хожу́). Zum Vergleich begegnen Sie auch писа́ть (I. Konjugation mit Wechsel in allen Personen). Thematisch erweitern Sie Ihren Wortschatz rund um Hobbys, Freizeit und Medien.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Die II. Konjugation im Präsens (-ить sowie ausgewählte -еть / -ать)",
+      "body_md": "Zur **II. Konjugation** (auch **и-Konjugation**) gehören fast alle Verben auf **-ить** (außer *брить* und *стели́ть*) sowie eine geschlossene Gruppe wichtiger Verben auf **-еть** (z. B. *смотре́ть, ви́деть, сиде́ть*) und **-ать** (z. B. *слы́шать, стоя́ть, держа́ть*).\n\n| Person | Endung | говори́ть (sprechen) | учи́ть (lernen/lehren) | слы́шать (hören) |\n| :--- | :--- | :--- | :--- | :--- |\n| я | **-ю / -у** | говор**ю́** | уч**у́** | слы́ш**у** |\n| ты | **-ишь** | говор**и́шь** | у́ч**ишь** | слы́ш**ишь** |\n| он / она́ / оно́ | **-ит** | говор**и́т** | у́ч**ит** | слы́ш**ит** |\n| мы | **-им** | говор**и́м** | у́ч**им** | слы́ш**им** |\n| вы | **-ите** | говор**и́те** | у́ч**ите** | слы́ш**ите** |\n| они́ | **-ят / -ат** | говор**я́т** | у́ч**ат** | слы́ш**ат** |\n\n**Orthografieregel nach Zischlauten (ж, ч, ш, щ):** Nach diesen vier Konsonanten schreibt man im Russischen niemals **ю** oder **я**, sondern immer **у** und **а**! Deshalb heißt es **я учу́, они́ у́чат** und **я слы́шу, они́ слы́шат** (und nicht `*учю́`, `*слы́шят`).",
+      "examples": [
+        {
+          "ru": "Мы хорошо́ говори́м по-ру́сски.",
+          "de": "Wir sprechen gut Russisch.",
+          "note_de": "II. Konjugation: Endung -им",
+          "voice": "female"
+        },
+        {
+          "ru": "Ве́чером они́ смо́трят но́вый сериа́л.",
+          "de": "Abends schauen sie eine neue Serie.",
+          "note_de": "смотре́ть gehört trotz -еть zur II. Konjugation",
+          "voice": "male"
+        },
+        {
+          "ru": "Ты слы́шишь э́ту краси́вую му́зыку?",
+          "de": "Hörst du diese schöne Musik?",
+          "note_de": "слы́шать: II. Konjugation (-ишь)",
+          "voice": "female"
+        },
+        {
+          "ru": "Студе́нты ка́ждый день у́чат но́вые слова́.",
+          "de": "Die Studierenden lernen jeden Tag neue Wörter.",
+          "note_de": "Zischlautregel nach ч → -ат",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Der Konsonantenwechsel in der 1. Person Singular",
+      "body_md": "Bei vielen Verben der **II. Konjugation**, deren Stamm auf einen Dental (**д, т, з, с, ст**) oder einen Lippenlaut (**б, в, м, п, ф**) endet, tritt **ausschließlich in der 1. Person Singular (я)** ein regelmäßiger Konsonantenwechsel auf. Alle anderen Personen (`ты, он, мы, вы, они́`) behalten den ursprünglichen Stammkonsonanten!\n\n| Wechsel | Infinitiv | я (1. Sg.) | ты (2. Sg.) | они́ (3. Pl.) |\n| :--- | :--- | :--- | :--- | :--- |\n| **д → ж** | сиде́ть (sitzen) | си**ж**у́ | си**д**и́шь | си**д**я́т |\n| **д → ж** | ви́деть (sehen) | ви́**ж**у | ви́**д**ишь | ви́**д**ят |\n| **д → ж** | ходи́ть (gehen, oft) | хо**ж**у́ | хо́**д**ишь | хо́**д**ят |\n| **т → ч** | плати́ть (bezahlen) | пла**ч**у́ | пла́**т**ишь | пла́**т**ят |\n| **с → ш** | проси́ть (bitten) | про**ш**у́ | про́**с**ишь | про́**с**ят |\n| **б → бл** | люби́ть (lieben, mögen) | лю**бл**ю́ | лю́**б**ишь | лю́**б**ят |\n| **в → вл** | гото́вить (kochen, zubereiten) | гото́**вл**ю | гото́**в**ишь | гото́**в**ят |\n| **п → пл** | спать (schlafen) | с**пл**ю | с**п**ишь | с**п**ят |\n\n**Wichtiger Kontrast — писа́ть (I. Konjugation):** Beim Verb **писа́ть** (schreiben) wechselt **с → ш** in **allen** Personen des Präsens: **я пишу́, ты пи́шешь, он пи́шет, мы пи́шем, вы пи́шете, они́ пи́шут**!",
+      "examples": [
+        {
+          "ru": "Я о́чень люблю́ чита́ть рома́ны.",
+          "de": "Ich lese sehr gern Romane.",
+          "note_de": "Lippenlautwechsel б → бл nur bei я",
+          "voice": "female"
+        },
+        {
+          "ru": "По суббо́там я гото́влю вку́сный обе́д.",
+          "de": "Samstags koche ich ein leckeres Mittagessen.",
+          "note_de": "в → вл in der 1. Sg.; ты гото́вишь",
+          "voice": "male"
+        },
+        {
+          "ru": "Я сижу́ в кафе́ и пишу́ статью́.",
+          "de": "Ich sitze im Café und schreibe einen Artikel.",
+          "note_de": "сижу́ (II. Konj., д→ж nur 1. Sg.) vs. пишу́ (I. Konj., с→ш überall)",
+          "voice": "female"
+        },
+        {
+          "ru": "Я ча́сто хожу́ на вы́ставки и в теа́тр.",
+          "de": "Ich gehe oft zu Ausstellungen und ins Theater.",
+          "note_de": "ходи́ть → я хожу́, ты хо́дишь",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Konjugation I vs. II und Betonung im Überblick",
+      "body_md": "Viele Verben der II. Konjugation zeigen eine **bewegliche Betonung**: In der 1. Person Singular liegt der Akzent auf der Endung (`люблю́, хожу́, звоню́, плачу́, смотрю́, учу́`), ab der 2. Person Singular springt er bei manchen Verben auf den Stamm zurück (`лю́бишь, хо́дишь, пла́тишь, смо́тришь, у́чишь`). Bei anderen bleibt er durchgehend auf der Endung (`говорю́ – говори́шь – говоря́т`, `звоню́ – звони́шь – звоня́т`).\n\n| Typ | Infinitiv | я | ты | они́ |\n| :--- | :--- | :--- | :--- | :--- |\n| Konj. I (ohne Wechsel) | чита́ть | чита́ю | чита́ешь | чита́ют |\n| Konj. I (mit Wechsel) | писа́ть | пишу́ | пи́шешь | пи́шут |\n| Konj. II (Endungsbetonung) | звони́ть | звоню́ | звони́шь | звоня́т |\n| Konj. II (Sprungakzent) | люби́ть | люблю́ | лю́бишь | лю́бят |",
+      "examples": [
+        {
+          "ru": "Ты мне ча́сто звони́шь, спаси́бо!",
+          "de": "Du rufst mich oft an, danke!",
+          "note_de": "Standardsprachliche Betonung: звони́шь (auf dem и!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Я всегда́ плачу́ ка́ртой.",
+          "de": "Ich bezahle immer mit Karte.",
+          "note_de": "плати́ть → я плачу́ (Sprungakzent: ты пла́тишь)",
+          "voice": "male"
+        },
+        {
+          "ru": "Она́ пи́шет коро́ткие но́вости для журна́ла.",
+          "de": "Sie schreibt kurze Nachrichten für die Zeitschrift.",
+          "note_de": "писа́ть (I. Konj.): с → ш in allen Personen",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die Zischlautregel der II. Konjugation",
+      "body_md": "Nach **ж, ч, ш, щ** sind **ю** und **я** tabu! Daher enden Verben wie **учи́ть** und **слы́шать** in der 1. Sg. auf **-у** und in der 3. Pl. auf **-ат**: *я учу́, они́ у́чат; я слы́шу, они́ слы́шат*."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Die häufigste Fehlerquelle: «звони́шь» und «пи́шешь»",
+      "body_md": "1. Im Standardrussischen liegt die Betonung bei **звони́ть** stets auf der Endung: *звоню́, звони́шь, звони́т, звони́м, звони́те, звоня́т*.\n2. **писа́ть** gehört zur **I. Konjugation**, obwohl es in der 1. Sg. *пишу́* lautet: *ты пи́шешь, мы пи́шем, они́ пи́шут*!"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Lippenlaute küssen das «л»",
+      "body_md": "Nach den Lippenlauten **б, в, м, п, ф** schleicht sich in der **я-Form** der II. Konjugation ein **л** ein: *лю**б**и́ть → лю**бл**ю́, гото́**в**ить → гото́**вл**ю, с**п**ать → с**пл**ю*. In allen anderen Personen verschwindet es wieder!"
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Lesen und Kino im russischen Alltag",
+      "body_md": "Russland gilt traditionell als eines der lesefreudigsten Länder Europas. Die Klassiker von Tolstoi, Dostojewski und Tschechow sowie moderne **рома́ны** werden gern in der Metro gelesen. Große Kino- und Serienplattformen sowie traditionelle **теа́тры** prägen die abendliche Freizeitgestaltung."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Die russische Theater- und Kinotradition",
+    "body_md": "Ein Abend im **теа́тр** hat in Russland einen hohen kulturellen Stellenwert. In Städten wie Moskau und Sankt Petersburg gibt es Dutzende berühmter Häuser – vom Bolschoi- und Mariinski-Theater bis zu experimentellen Studiobühnen. Man kleidet sich zu einem Theaterbesuch meist festlicher als in Mitteleuropa. Gleichzeitig sind **кино́** (Kino), **вы́ставки** (Ausstellungen) und **конце́рты** äußerst beliebte Wochenendaktivitäten für Jung und Alt."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l09_v01",
+      "word": "люби́ть",
+      "plain": "любить",
+      "transliteration": "lyubit'",
+      "german": "lieben, mögen, gern tun",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "полюби́ть",
+        "conjugation": "II",
+        "form_1sg": "люблю́",
+        "form_3pl": "лю́бят",
+        "case_government": "кого́? / что? (Akk.) / + Inf."
+      },
+      "example_ru": "Я люблю́ класси́ческую му́зыку и кино́.",
+      "example_de": "Ich mag klassische Musik und Kino.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v02",
+      "word": "говори́ть",
+      "plain": "говорить",
+      "transliteration": "govorit'",
+      "german": "sprechen, sagen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "сказа́ть",
+        "conjugation": "II",
+        "form_1sg": "говорю́",
+        "form_3pl": "говоря́т",
+        "case_government": "о ком? / о чём? (Präp.) / с кем?"
+      },
+      "example_ru": "Мы ка́ждый день говори́м по-ру́сски.",
+      "example_de": "Wir sprechen jeden Tag Russisch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v03",
+      "word": "смотре́ть",
+      "plain": "смотреть",
+      "transliteration": "smotret'",
+      "german": "schauen, ansehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "посмотре́ть",
+        "conjugation": "II",
+        "form_1sg": "смотрю́",
+        "form_3pl": "смо́трят",
+        "case_government": "что? (Akk.) / на кого́? (Akk.)"
+      },
+      "example_ru": "Ве́чером я смотрю́ интере́сный фильм.",
+      "example_de": "Abends schaue ich einen interessanten Film.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v04",
+      "word": "ви́деть",
+      "plain": "видеть",
+      "transliteration": "videt'",
+      "german": "sehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "уви́деть",
+        "conjugation": "II",
+        "form_1sg": "ви́жу",
+        "form_3pl": "ви́дят",
+        "case_government": "кого́? / что? (Akk.)"
+      },
+      "example_ru": "Я ви́жу но́вую вы́ставку в це́нтре.",
+      "example_de": "Ich sehe eine neue Ausstellung im Zentrum.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v05",
+      "word": "сиде́ть",
+      "plain": "сидеть",
+      "transliteration": "sidet'",
+      "german": "sitzen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "посиде́ть",
+        "conjugation": "II",
+        "form_1sg": "сижу́",
+        "form_3pl": "сидя́т",
+        "case_government": "где? (Präp.)"
+      },
+      "example_ru": "Я сижу́ в кафе́ и чита́ю газе́ту.",
+      "example_de": "Ich sitze im Café und lese eine Zeitung.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v06",
+      "word": "ходи́ть",
+      "plain": "ходить",
+      "transliteration": "khodit'",
+      "german": "gehen (regelmäßig / hin und zurück)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "сходи́ть",
+        "conjugation": "II",
+        "form_1sg": "хожу́",
+        "form_3pl": "хо́дят",
+        "case_government": "куда́? (в/на + Akk.)"
+      },
+      "example_ru": "Я ча́сто хожу́ в теа́тр и на конце́рты.",
+      "example_de": "Ich gehe oft ins Theater und zu Konzerten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v07",
+      "word": "гото́вить",
+      "plain": "готовить",
+      "transliteration": "gotovit'",
+      "german": "kochen, vorbereiten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пригото́вить",
+        "conjugation": "II",
+        "form_1sg": "гото́влю",
+        "form_3pl": "гото́вят",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "По выходны́м я гото́влю у́жин для друзе́й.",
+      "example_de": "Am Wochenende koche ich Abendessen für Freunde.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v08",
+      "word": "учи́ть",
+      "plain": "учить",
+      "transliteration": "uchit'",
+      "german": "lernen; lehren",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "вы́учить",
+        "conjugation": "II",
+        "form_1sg": "учу́",
+        "form_3pl": "у́чат",
+        "case_government": "что? (Akk.) / кого́? чему́?"
+      },
+      "example_ru": "Ка́ждый ве́чер я учу́ но́вые глаго́лы.",
+      "example_de": "Jeden Abend lerne ich neue Verben.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v09",
+      "word": "по́мнить",
+      "plain": "помнить",
+      "transliteration": "pomnit'",
+      "german": "sich erinnern, im Gedächtnis behalten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "запо́мнить",
+        "conjugation": "II",
+        "form_1sg": "по́мню",
+        "form_3pl": "по́мнят",
+        "case_government": "кого́? / что? (Akk.) / о чём?"
+      },
+      "example_ru": "Я хорошо́ по́мню э́тот ста́рый фильм.",
+      "example_de": "Ich erinnere mich gut an diesen alten Film.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v10",
+      "word": "звони́ть",
+      "plain": "звонить",
+      "transliteration": "zvonit'",
+      "german": "anrufen, klingeln",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "позвони́ть",
+        "conjugation": "II",
+        "form_1sg": "звоню́",
+        "form_3pl": "звоня́т",
+        "case_government": "кому́? (Dat.)"
+      },
+      "example_ru": "В воскресе́нье я всегда́ звоню́ ма́ме.",
+      "example_de": "Am Sonntag rufe ich immer meine Mutter an.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v11",
+      "word": "плати́ть",
+      "plain": "платить",
+      "transliteration": "platit'",
+      "german": "bezahlen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "заплати́ть",
+        "conjugation": "II",
+        "form_1sg": "плачу́",
+        "form_3pl": "пла́тят",
+        "case_government": "за что? (Akk.) / чем? (Instr.)"
+      },
+      "example_ru": "Я плачу́ за биле́т в кино́ ка́ртой.",
+      "example_de": "Ich bezahle die Kinokarte mit Karte.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v12",
+      "word": "спать",
+      "plain": "спать",
+      "transliteration": "spat'",
+      "german": "schlafen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поспа́ть",
+        "conjugation": "II",
+        "form_1sg": "сплю",
+        "form_3pl": "спят",
+        "case_government": "где? / ско́лько?"
+      },
+      "example_ru": "Обы́чно я сплю во́семь часо́в.",
+      "example_de": "Normalerweise schlafe ich acht Stunden.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v13",
+      "word": "слы́шать",
+      "plain": "слышать",
+      "transliteration": "slyshat'",
+      "german": "hören (akustisch wahrnehmen)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "услы́шать",
+        "conjugation": "II",
+        "form_1sg": "слы́шу",
+        "form_3pl": "слы́шат",
+        "case_government": "кого́? / что? (Akk.)"
+      },
+      "example_ru": "Я слы́шу гита́ру из сосе́дней ко́мнаты.",
+      "example_de": "Ich höre eine Gitarre aus dem Nebenzimmer.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v14",
+      "word": "проси́ть",
+      "plain": "просить",
+      "transliteration": "prosit'",
+      "german": "bitten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "попроси́ть",
+        "conjugation": "II",
+        "form_1sg": "прошу́",
+        "form_3pl": "про́сят",
+        "case_government": "кого́? (Akk.) / о чём? (Präp.)"
+      },
+      "example_ru": "Я прошу́ вас повтори́ть э́ту фра́зу.",
+      "example_de": "Ich bitte Sie, diesen Satz zu wiederholen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v15",
+      "word": "стоя́ть",
+      "plain": "стоять",
+      "transliteration": "stoyat'",
+      "german": "stehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "постоя́ть",
+        "conjugation": "II",
+        "form_1sg": "стою́",
+        "form_3pl": "стоя́т",
+        "case_government": "где? (Präp.)"
+      },
+      "example_ru": "Кни́ги и журна́лы стоя́т на по́лке.",
+      "example_de": "Bücher und Zeitschriften stehen auf dem Regal.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v16",
+      "word": "писа́ть",
+      "plain": "писать",
+      "transliteration": "pisat'",
+      "german": "schreiben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "написа́ть",
+        "conjugation": "I",
+        "form_1sg": "пишу́",
+        "form_3pl": "пи́шут",
+        "case_government": "что? (Akk.) / кому́? (Dat.)"
+      },
+      "example_ru": "Сего́дня я пишу́ статью́ для бло́га.",
+      "example_de": "Heute schreibe ich einen Artikel für den Blog.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v17",
+      "word": "хо́бби",
+      "plain": "хобби",
+      "transliteration": "khobbi",
+      "german": "Hobby",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "хо́бби",
+        "nominative_pl": "хо́бби",
+        "animate": false,
+        "notes": "indeklinabel"
+      },
+      "example_ru": "Моё люби́мое хо́бби — фотогра́фия.",
+      "example_de": "Mein Lieblingshobby ist Fotografie.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v18",
+      "word": "му́зыка",
+      "plain": "музыка",
+      "transliteration": "muzyka",
+      "german": "Musik",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "му́зыки",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Класси́ческая му́зыка помога́ет отдыха́ть.",
+      "example_de": "Klassische Musik hilft beim Entspannen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v19",
+      "word": "кино́",
+      "plain": "кино",
+      "transliteration": "kino",
+      "german": "Kino, Film(kunst)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "кино́",
+        "nominative_pl": "кино́",
+        "animate": false,
+        "notes": "indeklinabel"
+      },
+      "example_ru": "В пя́тницу мы ча́сто хо́дим в кино́.",
+      "example_de": "Freitags gehen wir oft ins Kino.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v20",
+      "word": "фильм",
+      "plain": "фильм",
+      "transliteration": "fil'm",
+      "german": "Film",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "фи́льма",
+        "nominative_pl": "фи́льмы",
+        "animate": false
+      },
+      "example_ru": "Э́тот ру́сский фильм о́чень интере́сный.",
+      "example_de": "Dieser russische Film ist sehr interessant.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v21",
+      "word": "сериа́л",
+      "plain": "сериал",
+      "transliteration": "serial",
+      "german": "Serie (TV/Streaming)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сериа́ла",
+        "nominative_pl": "сериа́лы",
+        "animate": false
+      },
+      "example_ru": "Ве́чером они́ смо́трят люби́мый сериа́л.",
+      "example_de": "Abends schauen sie ihre Lieblingsserie.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v22",
+      "word": "теа́тр",
+      "plain": "театр",
+      "transliteration": "teatr",
+      "german": "Theater",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "теа́тра",
+        "nominative_pl": "теа́тры",
+        "animate": false
+      },
+      "example_ru": "В суббо́ту мы идём в Большо́й теа́тр.",
+      "example_de": "Am Samstag gehen wir ins Bolschoi-Theater.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v23",
+      "word": "конце́рт",
+      "plain": "концерт",
+      "transliteration": "kontsert",
+      "german": "Konzert",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "конце́рта",
+        "nominative_pl": "конце́рты",
+        "animate": false
+      },
+      "example_ru": "На конце́рт всегда́ нужна́ хоро́шая компа́ния.",
+      "example_de": "Für ein Konzert braucht man immer gute Gesellschaft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v24",
+      "word": "вы́ставка",
+      "plain": "выставка",
+      "transliteration": "vystavka",
+      "german": "Ausstellung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "вы́ставки",
+        "nominative_pl": "вы́ставки",
+        "animate": false
+      },
+      "example_ru": "В музе́е откры́лась но́вая вы́ставка.",
+      "example_de": "Im Museum wurde eine neue Ausstellung eröffnet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v25",
+      "word": "газе́та",
+      "plain": "газета",
+      "transliteration": "gazeta",
+      "german": "Zeitung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "газе́ты",
+        "nominative_pl": "газе́ты",
+        "animate": false
+      },
+      "example_ru": "Де́душка ка́ждое у́тро чита́ет газе́ту.",
+      "example_de": "Der Großvater liest jeden Morgen die Zeitung.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v26",
+      "word": "журна́л",
+      "plain": "журнал",
+      "transliteration": "zhurnal",
+      "german": "Zeitschrift, Magazin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "журна́ла",
+        "nominative_pl": "журна́лы",
+        "animate": false
+      },
+      "example_ru": "На столе́ лежи́т журна́л об иску́сстве.",
+      "example_de": "Auf dem Tisch liegt eine Zeitschrift über Kunst.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v27",
+      "word": "рома́н",
+      "plain": "роман",
+      "transliteration": "roman",
+      "german": "Roman",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "рома́на",
+        "nominative_pl": "рома́ны",
+        "animate": false
+      },
+      "example_ru": "Я чита́ю дли́нный, но увлека́тельный рома́н.",
+      "example_de": "Ich lese einen langen, aber fesselnden Roman.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v28",
+      "word": "статья́",
+      "plain": "статья",
+      "transliteration": "stat'ya",
+      "german": "Artikel (Presse/Wissenschaft)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "статьи́",
+        "nominative_pl": "статьи́",
+        "animate": false
+      },
+      "example_ru": "Журнали́ст пи́шет ва́жную статью́.",
+      "example_de": "Der Journalist schreibt einen wichtigen Artikel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v29",
+      "word": "но́вость",
+      "plain": "новость",
+      "transliteration": "novost'",
+      "german": "Nachricht, Neuigkeit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "но́вости",
+        "nominative_pl": "но́вости",
+        "animate": false
+      },
+      "example_ru": "У́тром мы смо́трим но́вости в интерне́те.",
+      "example_de": "Morgens schauen wir die Nachrichten im Internet.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v30",
+      "word": "интерне́т",
+      "plain": "интернет",
+      "transliteration": "internet",
+      "german": "Internet",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "интерне́та",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "В интерне́те мно́го поле́зных видеоуро́ков.",
+      "example_de": "Im Internet gibt es viele nützliche Videokurse.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v31",
+      "word": "фотогра́фия",
+      "plain": "фотография",
+      "transliteration": "fotografiya",
+      "german": "Foto, Fotografie",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "фотогра́фии",
+        "nominative_pl": "фотогра́фии",
+        "animate": false
+      },
+      "example_ru": "Я смотрю́ ста́рые фотогра́фии семьи́.",
+      "example_de": "Ich schaue mir alte Familienfotos an.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v32",
+      "word": "ша́хматы",
+      "plain": "шахматы",
+      "transliteration": "shakhmaty",
+      "german": "Schach",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "ша́хмат",
+        "nominative_pl": "ша́хматы",
+        "animate": false,
+        "notes": "Pluraletantum (nur Plural)"
+      },
+      "example_ru": "Мой брат отли́чно игра́ет в ша́хматы.",
+      "example_de": "Mein Bruder spielt ausgezeichnet Schach.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v33",
+      "word": "гита́ра",
+      "plain": "гитара",
+      "transliteration": "gitara",
+      "german": "Gitarre",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "гита́ры",
+        "nominative_pl": "гита́ры",
+        "animate": false
+      },
+      "example_ru": "Ве́чером Ле́на игра́ет на гита́ре.",
+      "example_de": "Abends spielt Lena Gitarre.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v34",
+      "word": "спорт",
+      "plain": "спорт",
+      "transliteration": "sport",
+      "german": "Sport",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "спо́рта",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Спорт даёт эне́ргию на всю неде́лю.",
+      "example_de": "Sport gibt Energie für die ganze Woche.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v35",
+      "word": "люби́мый",
+      "plain": "любимый",
+      "transliteration": "lyubimyy",
+      "german": "Lieblings-, geliebt",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "m. люби́мый, f. люби́мая, n. люби́мое, pl. люби́мые"
+      },
+      "example_ru": "Э́то мой люби́мый журна́л о кино́.",
+      "example_de": "Das ist meine Lieblingszeitschrift über Kino.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v36",
+      "word": "интере́сный",
+      "plain": "интересный",
+      "transliteration": "interesnyy",
+      "german": "interessant",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "m. интере́сный, f. интере́сная, n. интере́сное, pl. интере́сные"
+      },
+      "example_ru": "Сего́дня в газе́те о́чень интере́сная статья́.",
+      "example_de": "Heute steht in der Zeitung ein sehr interessanter Artikel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v37",
+      "word": "ску́чный",
+      "plain": "скучный",
+      "transliteration": "skuchnyy",
+      "german": "langweilig",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Aussprache: [ˈskuʂnɨj] (чн wird wie шн gesprochen!)"
+      },
+      "example_ru": "Я не люблю́ ску́чные сериа́лы.",
+      "example_de": "Ich mag keine langweiligen Serien.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v38",
+      "word": "вме́сте",
+      "plain": "вместе",
+      "transliteration": "vmeste",
+      "german": "zusammen, gemeinsam",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "unveränderliches Adverb"
+      },
+      "example_ru": "Вме́сте мы смо́трим футбо́л и гото́вим у́жин.",
+      "example_de": "Zusammen schauen wir Fußball und kochen Abendessen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v39",
+      "word": "мно́го",
+      "plain": "много",
+      "transliteration": "mnogo",
+      "german": "viel, viele",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "mit Substantiv im Genitiv"
+      },
+      "example_ru": "Она́ мно́го чита́ет и лю́бит фотогра́фию.",
+      "example_de": "Sie liest viel und liebt Fotografie.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v40",
+      "word": "ма́ло",
+      "plain": "мало",
+      "transliteration": "malo",
+      "german": "wenig",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "Antonym: мно́го"
+      },
+      "example_ru": "У меня́ ма́ло свобо́дного вре́мени в бу́дни.",
+      "example_de": "Ich habe an Werktagen wenig freie Zeit.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v41",
+      "word": "корми́ть",
+      "plain": "кормить",
+      "transliteration": "kormit'",
+      "german": "füttern",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "покорми́ть",
+        "conjugation": "II",
+        "form_1sg": "кормлю́",
+        "form_3pl": "ко́рмят",
+        "case_government": "кого́? (Akk.)"
+      },
+      "example_ru": "Ка́ждое у́тро я кормлю́ ко́шку.",
+      "example_de": "Jeden Morgen füttere ich die Katze.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v42",
+      "word": "чи́стить",
+      "plain": "чистить",
+      "transliteration": "chistit'",
+      "german": "putzen, reinigen, schälen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "почи́стить",
+        "conjugation": "II",
+        "form_1sg": "чи́щу",
+        "form_3pl": "чи́стят",
+        "case_government": "что? (Akk.)",
+        "notes": "Konsonantenwechsel ст → щ in 1. Sg."
+      },
+      "example_ru": "Я чи́щу карто́шку для су́па.",
+      "example_de": "Ich schäle Kartoffeln für die Suppe.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v43",
+      "word": "вари́ть",
+      "plain": "варить",
+      "transliteration": "varit'",
+      "german": "kochen (in Wasser)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "свари́ть",
+        "conjugation": "II",
+        "form_1sg": "варю́",
+        "form_3pl": "ва́рят",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "По воскресе́ньям ба́бушка ва́рит борщ.",
+      "example_de": "Sonntags kocht Oma Borschtsch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v44",
+      "word": "жа́рить",
+      "plain": "жарить",
+      "transliteration": "zharit'",
+      "german": "braten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пожа́рить",
+        "conjugation": "II",
+        "form_1sg": "жа́рю",
+        "form_3pl": "жа́рят",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Па́па лю́бит жа́рить ры́бу и о́вощи.",
+      "example_de": "Papa brät gern Fisch und Gemüse.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v45",
+      "word": "стро́ить",
+      "plain": "строить",
+      "transliteration": "stroit'",
+      "german": "bauen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "постро́ить",
+        "conjugation": "II",
+        "form_1sg": "стро́ю",
+        "form_3pl": "стро́ят",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "О́коло па́рка стро́ят но́вую шко́лу.",
+      "example_de": "In der Nähe des Parks baut man eine neue Schule.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v46",
+      "word": "кра́сить",
+      "plain": "красить",
+      "transliteration": "krasit'",
+      "german": "streichen, färben, anmalen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "покра́сить",
+        "conjugation": "II",
+        "form_1sg": "кра́шу",
+        "form_3pl": "кра́сят",
+        "case_government": "что? (Akk.)",
+        "notes": "Konsonantenwechsel с → ш in 1. Sg."
+      },
+      "example_ru": "В суббо́ту мы кра́сим сте́ну в спа́льне.",
+      "example_de": "Am Samstag streichen wir die Wand im Schlafzimmer.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l09_v47",
+      "word": "петь",
+      "plain": "петь",
+      "transliteration": "pet'",
+      "german": "singen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "спеть",
+        "conjugation": "I",
+        "form_1sg": "пою́",
+        "form_3pl": "пою́т",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Подру́га о́чень краси́во поёт и игра́ет на гита́ре.",
+      "example_de": "Die Freundin singt sehr schön und spielt Gitarre.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l09_v48",
+      "word": "танцева́ть",
+      "plain": "танцевать",
+      "transliteration": "tancevat'",
+      "german": "tanzen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "станцева́ть",
+        "conjugation": "I",
+        "form_1sg": "танцу́ю",
+        "form_3pl": "танцу́ют",
+        "case_government": "что? (Akk.)",
+        "notes": "Suffix -ева- → -у- im Präsens; auch потанцева́ть (ein wenig tanzen)"
+      },
+      "example_ru": "Я люблю́ танцева́ть под живу́ю му́зыку.",
+      "example_de": "Ich tanze gern zu Live-Musik.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l09_d01",
+      "title_de": "Was machst du gern in der Freizeit?",
+      "title_ru": "Что ты лю́бишь де́лать в свобо́дное вре́мя?",
+      "context_de": "Darja und Kirill lernen sich besser kennen und sprechen über ihre Hobbys.",
+      "lines": [
+        {
+          "speaker": "Кири́лл",
+          "voice": "male",
+          "ru": "Да́рья, како́е у тебя́ люби́мое хо́бби?",
+          "de": "Darja, was ist dein Lieblingshobby?",
+          "note_de": "у тебя́ = bei dir / hast du"
+        },
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Я о́чень люблю́ фотогра́фию и ча́сто хожу́ на вы́ставки. А ты?",
+          "de": "Ich liebe Fotografie sehr und gehe oft zu Ausstellungen. Und du?",
+          "note_de": "люблю́ (б→бл), хожу́ (д→ж)"
+        },
+        {
+          "speaker": "Кири́лл",
+          "voice": "male",
+          "ru": "Я игра́ю на гита́ре и мно́го смотрю́ кино́. Каки́е фи́льмы ты лю́бишь?",
+          "de": "Ich spiele Gitarre und schaue viel Kino. Welche Filme magst du?",
+          "note_de": "игра́ть на + Präp. (Musikinstrument)"
+        },
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Я смотрю́ документа́льные фи́льмы, а ску́чные сериа́лы не люблю́.",
+          "de": "Ich schaue Dokumentarfilme, aber langweilige Serien mag ich nicht.",
+          "note_de": "ску́чные: чн wird [ʂn] ausgesprochen"
+        },
+        {
+          "speaker": "Кири́лл",
+          "voice": "male",
+          "ru": "Я то́же! А ты гото́вишь до́ма?",
+          "de": "Ich auch! Und kochst du zu Hause?",
+          "note_de": "гото́вишь ohne л (nur 1. Sg. гото́влю)"
+        },
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Да, в суббо́ту я всегда́ гото́влю что́-нибудь вку́сное и звоню́ друзья́м.",
+          "de": "Ja, am Samstag koche ich immer etwas Leckeres und rufe Freunde an.",
+          "note_de": "гото́влю (в→вл), звоню́ друзья́м (+ Dat.)"
+        },
+        {
+          "speaker": "Кири́лл",
+          "voice": "male",
+          "ru": "Здо́рово! Когда́ я сижу́ до́ма оди́н, я обы́чно чита́ю рома́н и́ли пишу́ статьи́.",
+          "de": "Klasse! Wenn ich allein zu Hause sitze, lese ich gewöhnlich einen Roman oder schreibe Artikel.",
+          "note_de": "сижу́ (д→ж), пишу́ (с→ш)"
+        },
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Отли́чно! Зна́чит, в пя́тницу мы вме́сте идём на конце́рт?",
+          "de": "Ausgezeichnet! Also gehen wir am Freitag zusammen zum Konzert?",
+          "note_de": "зна́чит = also, demnach"
+        }
+      ]
+    },
+    {
+      "id": "ru_l09_d02",
+      "title_de": "Kino oder Theater?",
+      "title_ru": "Кино́ и́ли теа́тр?",
+      "context_de": "Zwei Kollegen telefonieren am Donnerstagnachmittag über den Abend.",
+      "lines": [
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "Алло́, Та́ня! Ты меня́ хорошо́ слы́шишь?",
+          "de": "Hallo, Tanja! Hörst du mich gut?",
+          "note_de": "слы́шать (II. Konj.)"
+        },
+        {
+          "speaker": "Та́ня",
+          "voice": "female",
+          "ru": "Да, И́горь, слы́шу. Извини́, я сейча́с плачу́ за биле́ты.",
+          "de": "Ja, Igor, ich höre dich. Entschuldige, ich bezahle gerade die Tickets.",
+          "note_de": "плати́ть → плачу́ (т→ч)"
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "Куда́ биле́ты — в кино́ и́ли в теа́тр?",
+          "de": "Wohin sind die Tickets – ins Kino oder ins Theater?",
+          "note_de": "в кино́ (indeklinabel)"
+        },
+        {
+          "speaker": "Та́ня",
+          "voice": "female",
+          "ru": "В теа́тр! Я прошу́ тебя́ не опа́здывать: мы начина́ем в семь.",
+          "de": "Ins Theater! Ich bitte dich, nicht zu spät zu kommen: Wir fangen um sieben an.",
+          "note_de": "проси́ть → прошу́ (с→ш)"
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "Коне́чно, я по́мню! Я уже́ ви́жу остано́вку.",
+          "de": "Natürlich, ich erinnere mich! Ich sehe schon die Haltestelle.",
+          "note_de": "по́мню, ви́жу (д→ж)"
+        },
+        {
+          "speaker": "Та́ня",
+          "voice": "female",
+          "ru": "Тогда́ до ве́чера!",
+          "de": "Dann bis heute Abend!",
+          "note_de": "Gängige Abschiedsformel: до ве́чера!"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l09_r01",
+    "title_de": "Ein Abend ohne Telefon",
+    "title_ru": "Ве́чер без телефо́на",
+    "text_ru": "В совреме́нном ми́ре лю́ди мно́го сидя́т в интерне́те и ка́ждый час смо́трят но́вости. Но в сре́ду ве́чером я всегда́ де́лаю пау́зу и не звоню́ никому́.\n\nСнача́ла я гото́влю лёгкий у́жин. Пото́м я сижу́ в кре́сле, слу́шаю гита́ру и́ли класси́ческую му́зыку и чита́ю бума́жную кни́гу. Сейча́с я чита́ю ста́рый рома́н и пишу́ коро́ткие заме́тки в тетра́дь. Я не ви́жу ску́чных сериа́лов и не слы́шу шу́ма больши́х городо́в.\n\nИногда́ я приглаша́ю бра́та, и мы вме́сте игра́ем в ша́хматы. По́сле тако́го ве́чера я сплю о́чень хорошо́ и у́тром чу́вствую себя́ свобо́дно.",
+    "translation_de": "In der modernen Welt sitzen die Menschen viel im Internet und schauen jede Stunde Nachrichten. Aber am Mittwochabend mache ich immer eine Pause und rufe niemanden an.\n\nZuerst koche ich ein leichtes Abendessen. Danach sitze ich im Sessel, höre Gitarre oder klassische Musik und lese ein gedrucktes Buch. Gerade lese ich einen alten Roman und schreibe kurze Notizen ins Heft. Ich sehe keine langweiligen Serien und höre den Lärm großer Städte nicht.\n\nManchmal lade ich meinen Bruder ein, und wir spielen zusammen Schach. Nach einem solchen Abend schlafe ich sehr gut und fühle mich morgens frei.",
+    "notes_de": "Achten Sie auf die typischen Wechsel der 1. Person Singular in diesem Text: гото́влю (гото́вить), сижу́ (сиде́ть), пишу́ (писа́ть, I. Konj.), ви́жу (ви́деть), слы́шу (слы́шать) und сплю (спать). In der 3. Person Plural heißt es dagegen ohne Wechsel: сидя́т, смо́трят."
+  },
+  "exercises": [
+    {
+      "id": "ru_l09_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte 1. Person Singular von «люби́ть».",
+      "sentence_ru": "Я о́чень ___ ру́сскую му́зыку.",
+      "sentence_de": "Ich mag russische Musik sehr.",
+      "options": [
+        "любю́",
+        "люблю́",
+        "лю́бишь",
+        "лю́бят"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Bei Lippenlauten (hier б) wird in der 1. Person Singular ein л eingefügt: люблю́."
+    },
+    {
+      "id": "ru_l09_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte 1. Person Singular von «сиде́ть».",
+      "sentence_ru": "Я ___ в кафе́ и чита́ю журна́л.",
+      "sentence_de": "Ich sitze im Café und lese eine Zeitschrift.",
+      "options": [
+        "сидю́",
+        "си́дит",
+        "сижу́",
+        "сидя́т"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "Bei сиде́ть wechselt д → ж ausschließlich in der 1. Person Singular: я сижу́."
+    },
+    {
+      "id": "ru_l09_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Achtung! Welches ist die richtige Form von «писа́ть»?",
+      "sentence_ru": "Ты о́чень хорошо́ ___ по-ру́сски.",
+      "sentence_de": "Du schreibst sehr gut auf Russisch.",
+      "options": [
+        "писа́ешь",
+        "пи́шишь",
+        "пи́шешь",
+        "пишу́"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "писа́ть gehört zur I. Konjugation (Endung -ешь!) mit dem Konsonantenwechsel с → ш in allen Personen: ты пи́шешь."
+    },
+    {
+      "id": "ru_l09_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Denke an die Zischlautregel nach ч!",
+      "sentence_ru": "Студе́нты ка́ждый день ___ но́вые слова́.",
+      "sentence_de": "Die Studierenden lernen jeden Tag neue Wörter.",
+      "options": [
+        "у́чят",
+        "у́чат",
+        "учу́",
+        "у́чишь"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Nach ч darf niemals я stehen, sondern nur а: они́ у́чат."
+    },
+    {
+      "id": "ru_l09_e05",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Samstags koche ich Abendessen für Freunde.“",
+      "target_tokens": [
+        "В",
+        "суббо́ту",
+        "я",
+        "гото́влю",
+        "у́жин",
+        "для",
+        "друзе́й."
+      ],
+      "distractors": [
+        "гото́влюсь",
+        "гото́вит",
+        "гото́вю"
+      ],
+      "translation_ru": "В суббо́ту я гото́влю у́жин для друзе́й.",
+      "voice": "female",
+      "explanation_de": "Bei гото́вить verlangt die 1. Person Singular den Lippenlautwechsel в → вл: я гото́влю."
+    },
+    {
+      "id": "ru_l09_e06",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Wir schauen abends einen interessanten Film.“",
+      "target_tokens": [
+        "Ве́чером",
+        "мы",
+        "смо́трим",
+        "интере́сный",
+        "фильм."
+      ],
+      "distractors": [
+        "смо́трит",
+        "смотрю́",
+        "в"
+      ],
+      "translation_ru": "Ве́чером мы смо́трим интере́сный фильм.",
+      "voice": "male",
+      "explanation_de": "смотре́ть gehört zur II. Konjugation: мы смо́трим."
+    },
+    {
+      "id": "ru_l09_e07",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die korrekte Übersetzung.",
+      "audio_text_ru": "Я ча́сто хожу́ на вы́ставки и в теа́тр.",
+      "voice": "female",
+      "options": [
+        "Ich gehe oft zu Ausstellungen und ins Theater.",
+        "Ich schreibe oft Artikel über das Theater.",
+        "Ich sitze oft zu Hause und schaue Nachrichten.",
+        "Ich spiele oft Gitarre auf Konzerten."
+      ],
+      "correct_index": 0,
+      "explanation_de": "хожу́ ist die 1. Person Singular von ходи́ть (д → ж); вы́ставка = Ausstellung."
+    },
+    {
+      "id": "ru_l09_e08",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die passende Antwort.",
+      "audio_text_ru": "Ты слы́шишь му́зыку?",
+      "voice": "male",
+      "options": [
+        "Да, кто́-то игра́ет на гита́ре.",
+        "Я плачу́ ка́ртой.",
+        "Э́то моя́ но́вая газе́та.",
+        "Спаси́бо, до ве́чера!"
+      ],
+      "correct_index": 0,
+      "explanation_de": "Auf «Ты слы́шишь му́зыку?» (Hörst du die Musik?) passt «Да, кто́-то игра́ет на гита́ре.»"
+    },
+    {
+      "id": "ru_l09_e09",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Verb hörst du?",
+      "audio_text_ru": "пишу́",
+      "voice": "female",
+      "phonetic_focus_de": "Kontrast der 1. Person Singular: пишу́ (schreiben) vs. прошу́ (bitten)",
+      "options": [
+        {
+          "ru": "пишу́",
+          "plain": "пишу",
+          "german": "ich schreibe"
+        },
+        {
+          "ru": "прошу́",
+          "plain": "прошу",
+          "german": "ich bitte"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "пишу́ beginnt mit einem weichen [pʲi-], während прошу́ eine Konsonantenverbindung [prɐ-] hat."
+    },
+    {
+      "id": "ru_l09_e10",
+      "type": "minimal_pair",
+      "prompt_de": "Welche Betonung hörst du?",
+      "audio_text_ru": "плачу́",
+      "voice": "male",
+      "phonetic_focus_de": "Homograf mit Bedeutungswechsel durch Betonung: пла́чу (weine) / плачу́ (bezahle)",
+      "options": [
+        {
+          "ru": "пла́чу",
+          "plain": "плачу",
+          "german": "ich weine"
+        },
+        {
+          "ru": "плачу́",
+          "plain": "плачу",
+          "german": "ich bezahle"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Betonung auf der Endung (плачу́) bedeutet „ich bezahle“ (von плати́ть); Betonung auf der ersten Silbe (пла́чу) bedeutet „ich weine“ (von пла́кать)."
+    },
+    {
+      "id": "ru_l09_e11",
+      "type": "matching_pairs",
+      "mode": "nom_case",
+      "prompt_de": "Ordne jedem Infinitiv die richtige 1. Person Singular (я) zu.",
+      "pairs": [
+        {
+          "left": "сиде́ть",
+          "right": "сижу́"
+        },
+        {
+          "left": "ви́деть",
+          "right": "ви́жу"
+        },
+        {
+          "left": "ходи́ть",
+          "right": "хожу́"
+        },
+        {
+          "left": "плати́ть",
+          "right": "плачу́"
+        },
+        {
+          "left": "спать",
+          "right": "сплю"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Hier zeigen sich alle drei Haupttypen: д → ж (сижу́, ви́жу, хожу́), т → ч (плачу́) und п → пл (сплю)."
+    },
+    {
+      "id": "ru_l09_e12",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre genau zu und verbinde jedes Audio mit dem richtigen Wort.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "вы́ставка",
+          "audio_ru": "вы́ставка"
+        },
+        {
+          "left": "Audio 2",
+          "right": "журна́л",
+          "audio_ru": "журна́л"
+        },
+        {
+          "left": "Audio 3",
+          "right": "статья́",
+          "audio_ru": "статья́"
+        },
+        {
+          "left": "Audio 4",
+          "right": "рома́н",
+          "audio_ru": "рома́н"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Achten Sie auf die Betonungsstellen: вы́ставка (1. Silbe), журна́л / статья́ / рома́н (Endbetonung)."
+    },
+    {
+      "id": "ru_l09_e13",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den Text und beantworte die Frage.",
+      "passage_ru": "В свобо́дное вре́мя Мари́на лю́бит гото́вить и слу́шать му́зыку. Она́ ре́дко смо́трит телеви́зор, потому́ что не лю́бит ску́чные сериа́лы. В пя́тницу она́ обы́чно хо́дит с друзья́ми в кино́ и́ли на конце́рт.",
+      "question_de": "Warum schaut Marina selten fern?",
+      "options": [
+        "Sie hat keinen Fernseher zu Hause.",
+        "Sie mag keine langweiligen Serien.",
+        "Sie arbeitet freitags immer bis spät in die Nacht.",
+        "Sie schläft immer früh ein."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Im Text steht ausdrücklich: «потому́ что не лю́бит ску́чные сериа́лы»."
+    },
+    {
+      "id": "ru_l09_e14",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die standardsprachliche Form von «звони́ть».",
+      "sentence_ru": "Он ___ мне ка́ждое воскресе́нье.",
+      "sentence_de": "Er ruft mich jeden Sonntag an.",
+      "options": [
+        "зво́нит",
+        "звони́т",
+        "звоню́",
+        "звоня́т"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Die korrekte standardsprachliche Betonung von звони́ть liegt auf der Endung: он звони́т."
+    },
+    {
+      "id": "ru_l09_e15",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Medien- und Freizeitbegriffe korrekt zu.",
+      "pairs": [
+        {
+          "left": "газе́та",
+          "right": "Zeitung"
+        },
+        {
+          "left": "но́вость",
+          "right": "Nachricht"
+        },
+        {
+          "left": "вы́ставка",
+          "right": "Ausstellung"
+        },
+        {
+          "left": "ша́хматы",
+          "right": "Schach"
+        },
+        {
+          "left": "гита́ра",
+          "right": "Gitarre"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Beachten Sie das Pluraletantum ша́хматы (Schach) und das feminine Substantiv но́вость auf -ь."
+    }
+  ]
+}

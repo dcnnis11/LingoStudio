@@ -1,0 +1,186 @@
+{
+  "id": 1,
+  "slug": "cyrillic-phonetics",
+  "filename": "01_Kyrillisch_und_Phonetik",
+  "title_de": "Kyrillisches Alphabet, Phonetik & Leseregeln",
+  "level_range": "A0–B1",
+  "summary_de": "Vollständiges Nachschlagekapitel zum russischen Laut- und Schriftsystem: alle 33 Buchstaben der Kyrilliza samt Druck- und Kursivformen, falsche Freunde gegenüber dem lateinischen Alphabet, harte und weiche Konsonanten, Ь und Ъ, die drei zentralen Rechtschreibregeln, Vokalreduktion (А́канье und И́канье), Auslautverhärtung und Stimmhaftigkeitsassimilation sowie die Grundtypen der Satzintonation.",
+  "sections": [
+    {
+      "heading_de": "1. Das kyrillische Alphabet: Alle 33 Buchstaben",
+      "body_md": "Das moderne russische Alphabet umfasst **33 Buchstaben**: **10 Vokale**, **21 Konsonanten** und **2 lautlose Zeichen** (`ъ` und `ь`). Entscheidend für ein fehlerfreies Leseverständnis ist von Anfang an die Unterscheidung zwischen **Druckschrift** und **Kursivschrift** (die der russischen Schreibschrift ähnelt), da sich mehrere Kleinbuchstaben in kursiver Darstellung deutlich verändern (`г`, `д`, `и`, `й`, `п`, `т`, `ш`, `щ`).\n\nDer russische Wortakzent (**ударе́ние**) ist **frei und beweglich** – er wird im normalen Druck nicht markiert. In Lehrwerken kennzeichnet ein Akut (`◌́`) den betonten Vokal; der Buchstabe **`ё`** trägt hingegen immer den Wortakzent (auch wenn er im Alltag oft als `е` gedruckt wird).",
+      "tables": [
+        {
+          "caption_de": "Gesamtübersicht aller 33 Buchstaben des russischen Alphabets",
+          "headers": ["Druck", "Kursiv-Hinweis", "Name", "Laut (IPA / dt. Orientierung)", "Art", "Beispiel"],
+          "rows": [
+            ["А а", "ähnlich wie Druckschrift", "а", "[a] wie in ‚Vater‘ (unbet. reduziert)", "Vokal (hart)", "арбу́з (Wassermelone)"],
+            ["Б б", "klein *б* mit Bogen nach oben", "бэ", "[b] wie in ‚Baum‘ (Auslaut [p])", "Konsonant (sth.)", "брат (Bruder)"],
+            ["В в", "klein *в* wie lat. Schreibschrift-b", "вэ", "[v] wie in ‚Wasser‘ (Auslaut [f])", "Konsonant (sth.)", "вода́ (Wasser)"],
+            ["Г г", "klein *г* sieht kursiv aus wie *s*-gespiegelt", "гэ", "[g] wie in ‚Garten‘ (Auslaut [k])", "Konsonant (sth.)", "го́род (Stadt)"],
+            ["Д д", "klein *д* kursiv wie lat. *g* oder *∂*", "дэ", "[d] wie in ‚Tag‘ (Auslaut [t])", "Konsonant (sth.)", "дом (Haus)"],
+            ["Е е", "wie lat. *e*", "е", "[je] am Wortanfang/n. Vokal, sonst [ʲe]", "Vokal (weich)", "еда́ (Essen)"],
+            ["Ё ё", "wie lat. *ë* (immer betont!)", "ё", "[jo] / [ʲo] (stets akzentuiert)", "Vokal (weich)", "ёлка (Tanne)"],
+            ["Ж ж", "wie Kreuz mit gebogenen Flügeln", "жэ", "[ʐ] stimmhaftes hartes ‚sch‘ (wie *J*ournal)", "Zischlaut (immer hart)", "жизнь (Leben)"],
+            ["З з", "wie Ziffer *3*", "зэ", "[z] stimmhaftes ‚s‘ wie in ‚Sonne‘", "Konsonant (sth.)", "зима́ (Winter)"],
+            ["И и", "klein *и* kursiv wie lat. *u*", "и", "[i] wie in ‚Lied‘ (nach ж, ш, ц → [ɨ])", "Vokal (weich)", "и́мя (Name)"],
+            ["Й й", "klein *й* kursiv wie lat. *ŭ*", "и кра́ткое", "[j] kurzes unsilbisches ‚j‘ wie in ‚Boy‘", "Halbvokal (immer weich)", "чай (Tee)"],
+            ["К к", "klein *к* etwas niedriger als K", "ка", "[k] unbehaucht wie in frz. ‚carte‘", "Konsonant (stl.)", "кни́га (Buch)"],
+            ["Л л", "spitzes Dach mit Haken links", "эль", "[ɫ] hart (dunkel) / [lʲ] weich (hell)", "Sonorant", "ла́мпа (Lampe)"],
+            ["М м", "wie lat. *m* mit kleinem Anstrich", "эм", "[m] wie in ‚Mutter‘", "Sonorant", "ма́ма (Mama)"],
+            ["Н н", "wie lat. *H* (nicht *n*!)", "эн", "[n] wie in ‚Name‘", "Sonorant", "нос (Nase)"],
+            ["О о", "wie lat. *o*", "о", "[o] betont, unbet. [ɐ]/[ə] (А́канье)", "Vokal (hart)", "окно́ (Fenster)"],
+            ["П п", "klein *п* kursiv wie lat. *n*", "пэ", "[p] unbehaucht wie in frz. ‚père‘", "Konsonant (stl.)", "па́па (Papa)"],
+            ["Р р", "wie lat. *p* (gerolltes Zungen-R!)", "эр", "[r] gerolltes apikales ‚r‘", "Sonorant", "река́ (Fluss)"],
+            ["С с", "wie lat. *c* (immer scharf!)", "эс", "[s] stimmloses ‚s‘ wie in ‚Straße‘", "Konsonant (stl.)", "сло́во (Wort)"],
+            ["Т т", "klein *т* kursiv wie lat. *m*", "тэ", "[t] unbehaucht, Zunge an den Zähnen", "Konsonant (stl.)", "там (dort)"],
+            ["У у", "klein *у* wie lat. *y*", "у", "[u] wie in ‚Schuh‘", "Vokal (hart)", "у́тро (Morgen)"],
+            ["Ф ф", "Ovoid mit langem Strich", "эф", "[f] wie in ‚Fisch‘", "Konsonant (stl.)", "фо́то (Foto)"],
+            ["Х х", "wie lat. *x* (nicht *ks*!)", "ха", "[x] wie dt. ‚ach‘-Laut", "Konsonant (stl.)", "хлеб (Brot)"],
+            ["Ц ц", "rechte untere Ecke mit Haken", "цэ", "[ts] wie dt. ‚z‘ in ‚Zeit‘", "Zischlaut (immer hart)", "центр (Zentrum)"],
+            ["Ч ч", "wie umgedrehte Ziffer *4*", "че", "[tɕ] weiches ‚tsch‘", "Zischlaut (immer weich)", "час (Stunde)"],
+            ["Ш ш", "klein *ш* kursiv wie lat. *w*", "ша", "[ʂ] hartes, dunkles ‚sch‘", "Zischlaut (immer hart)", "шко́ла (Schule)"],
+            ["Щ щ", "klein *щ* kursiv wie *w* mit Schleife", "ща", "[ɕː] langes weiches ‚sch(j)‘", "Zischlaut (immer weich)", "борщ (Borschtsch)"],
+            ["Ъ ъ", "Haken links oben (Твёрдый знак)", "твёрдый знак", "kein eigener Laut; trennt Konsonant u. е/ё/ю/я", "Trennzeichen", "объе́кт (Objekt)"],
+            ["Ы ы", "Zusammensetzung aus ь + і", "ы", "[ɨ] zwischen ‚i‘ und ‚u‘, Zunge zurück", "Vokal (hart)", "сыр (Käse)"],
+            ["Ь ь", "Bogen rechts unten (Мя́гкий знак)", "мя́гкий знак", "kein eigener Laut; erweicht vorherigen Kons.", "Weichheitszeichen", "мать (Mutter)"],
+            ["Э э", "gespiegeltes *c* mit Mittelstrich", "э оборо́тное", "[ɛ] offenes ‚ä/e‘ ohne [j]-Vorschlag", "Vokal (hart)", "э́то (dies/das)"],
+            ["Ю ю", "I-Strich + Querstrich + O", "ю", "[ju] am Wortanfang/n. Vokal, sonst [ʲu]", "Vokal (weich)", "юг (Süden)"],
+            ["Я я", "gespiegeltes lat. *R*", "я", "[ja] am Wortanfang/n. Vokal, sonst [ʲa]", "Vokal (weich)", "я́блоко (Apfel)"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Falsche Freunde, echte Freunde und Kursiv-Fallen",
+      "body_md": "Für Deutschsprachige ist der Einstieg ins Kyrillische besonders dankbar, wenn man die Buchstaben in vier Lerngruppen ordnet:\n\n- **Echte Freunde** (Form und Laut stimmen weitgehend überein): **`А, Е, К, М, О, Т`** (nur `е` lautet am Wortanfang `[je]`, und `к`/`т` sind unbehaucht).\n- **Falsche Freunde** (Form wie Latein, aber anderer Laut!): **`В, Н, Р, С, У, Х`** — sie verursachen in den ersten Wochen 80 % aller Lesefehler.\n- **Neue Zeichen** (griechischer/slawischer Herkunft, ohne Verwechslungsgefahr): **`Б, Г, Д, Ё, Ж, З, И, Й, Л, П, Ф, Ц, Ч, Ш, Щ, Ъ, Ы, Ь, Э, Ю, Я`**.\n- **Kursiv-Fallen**: In kursiven Überschriften, Karten, Menüs oder Büchern verwechselt man leicht **`и` (*u*)**, **`п` (*n*)**, **`т` (*m*)**, **`г` (*s*-ähnlich)**, **`д` (*g*-ähnlich)** und **`ш` (*w*)**.",
+      "tables": [
+        {
+          "caption_de": "Die 6 klassischen falschen Freunde im direkten Vergleich",
+          "headers": ["Kyrillisch", "Sieht aus wie", "Lautet aber", "Russisches Beispiel", "Bedeutung"],
+          "rows": [
+            ["В в", "lat. B", "[v] wie ‚w‘", "вино́, Москва́", "Wein, Moskau"],
+            ["Н н", "lat. H", "[n] wie ‚n‘", "нет, банк", "nein, Bank"],
+            ["Р р", "lat. P", "[r] gerolltes ‚r‘", "рестора́н, парк", "Restaurant, Park"],
+            ["С с", "lat. C", "[s] stimmloses ‚s‘", "спорт, ка́сса", "Sport, Kasse"],
+            ["У у", "lat. Y", "[u] wie ‚u‘", "у́лица, су́мка", "Straße, Tasche"],
+            ["Х х", "lat. X", "[x] wie dt. ‚ch‘ in *Bach*", "хлеб, хоро́ший", "Brot, gut"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Vokalpaare, harte & weiche Konsonanten, Ь und Ъ",
+      "body_md": "Das Herzstück der russischen Aussprache ist die **Palatalisierung** (Erweichung). Fast jeder russische Konsonant existiert in zwei Phonemen: **hart** (Zungenrücken flach/zurück) und **weich** (Zungenrücken hebt sich gegen den harten Gaumen, wie beim Sprechen eines gleichzeitigen schwachen *j*).\n\nDie Vokale zeigen schriftlich an, ob der **vorhergehende Konsonant** hart oder weich gesprochen wird:\n- **Harte Reihe** (`а, э, о, у, ы`) → Konsonant davor bleibt **hart**.\n- **Weiche Reihe** (`я, е, ё, ю, и`) → Konsonant davor wird **weich**. Stehen `я, е, ё, ю` am Wortanfang, nach einem Vokal oder nach `ъ`/`ь`, erhalten sie einen **j-Vorschlag**: `[ja, je, jo, ju]`.\n\n**Sonderfälle (nicht paarig!):**\n- **Immer hart** (egal, welcher Vokal folgt!): **`ж, ш, ц`**\n- **Immer weich** (egal, welcher Vokal folgt!): **`ч, щ, й`**\n\n**Die beiden Zeichen ohne eigenen Laut:**\n1. **`ь` (мя́гкий знак, Weichheitszeichen):** Erweicht den vorausgehenden Konsonanten am Wortende oder vor einem anderen Konsonanten (`брат` *Bruder* vs. `брать` *nehmen*). Vor `е, ё, ю, я, и` wirkt `ь` zusätzlich als **Trennzeichen** mit j-Laut (`семья́` [sʲɪˈmʲja] *Familie*).\n2. **`ъ` (твёрдый знак, Härtezeichen):** Steht ausschließlich zwischen einem **auf Konsonant endenden Präfix** und einem **mit `е, ё, ю, я` beginnenden Stamm**. Der Konsonant bleibt hart, und der Vokal erhält ein deutliches `[j]` (`съесть` [sjesʲtʲ] *aufessen* vs. `сесть` [sʲesʲtʲ] *sich setzen*).",
+      "tables": [
+        {
+          "caption_de": "Die 5 Vokalpaare und ihre Wirkung auf vorausgehende Konsonanten",
+          "headers": ["Hart (Konsonant hart)", "Weich (Konsonant weich)", "Aussprache nach Vokal/Anlaut", "Aussprache nach Konsonant", "Minimalpaar-Kontrast"],
+          "rows": [
+            ["а", "я", "[a] / [ja]", "[a] / [ʲa]", "рад (froh) – ряд (Reihe)"],
+            ["э", "е", "[ɛ] / [je]", "[ɛ] / [ʲe]", "сэр (Sir) – сер (grau)"],
+            ["о", "ё", "[o] / [jo]", "[o] / [ʲo]", "нос (Nase) – нёс (trug)"],
+            ["у", "ю", "[u] / [ju]", "[u] / [ʲu]", "лук (Zwiebel) – люк (Luke)"],
+            ["ы", "и", "[ɨ] / [i]", "[ɨ] / [i]", "был (war) – бил (schlug)"]
+          ]
+        },
+        {
+          "caption_de": "Wichtige Minimalpaare für hart vs. weich und Trennzeichen",
+          "headers": ["Hart / ohne Trennung", "Bedeutung", "Weich / mit Trennung", "Bedeutung", "Phonetischer Fokus"],
+          "rows": [
+            ["мат", "Schachmatt", "мать", "Mutter", "т [t] vs. ть [tʲ]"],
+            ["брат", "Bruder", "брать", "nehmen", "т [t] vs. ть [tʲ]"],
+            ["у́гол", "Ecke", "у́голь", "Kohle", "л [ɫ] vs. ль [lʲ]"],
+            ["по́лка", "Regal", "по́лька", "Polka / Polin", "л [ɫ] vs. ль [lʲ]"],
+            ["сесть", "sich setzen", "съесть", "aufessen", "с [sʲ] vs. съ [sj]"],
+            ["полёт (mit ё)", "Flug", "полет (ohne ё = falsch)", "—", "ё = [ʲo] immer betont"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "4. Die 3 fundamentalen Rechtschreibregeln",
+      "body_md": "Drei einfache orthografische Regeln beherrschen die gesamte russische Deklination und Konjugation. Sie gelten für **Stämme und Endungen** (Ausnahmen sind vor allem wenige Fremdwörter). Wer diese drei Regeln verinnerlicht, vermeidet rund die Hälfte aller Schreibfehler in Kasusendungen!",
+      "tables": [
+        {
+          "caption_de": "Die 7-Buchstaben-, 8-Buchstaben- und 5-Buchstaben-Regel",
+          "headers": ["Regel", "Buchstabengruppe", "Verboten → Ersetzt durch", "Typische Beispiele", "Wichtige Ausnahmen"],
+          "rows": [
+            ["**7-Buchstaben-Regel**", "г, к, х  +  ж, ч, ш, щ", "nie **ы** → immer **и**", "кни́ги (nicht *кни́гы), языки́, ножи́, ма́льчики, карандаши́, хоро́ший, ру́сский", "wenige Fremdwörter (кыш)"],
+            ["**8-Buchstaben-Regel**", "г, к, х  +  ж, ч, ш, щ  +  ц", "nie **ю / я** → immer **у / а**", "я учу́ (nicht *учю́), они́ уча́т, ча́ща, чу́до, жизнь, шу́мный, танцу́ют", "Fremdwörter: жюри́, брошю́ра, парашю́т"],
+            ["**5-Buchstaben-Regel**", "ж, ч, ш, щ  +  ц", "unbetont nie **о** → immer **е** (betont bleibt **о**!)", "хоро́шего (unbet. -е-), большо́го (bet. -о́-), с врачо́м / с му́жем, ту́чей / свечо́й", "manche Fremdwörter: шофёр, шокола́д, шоссе́"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "5. Vokalreduktion: А́канье und И́канье",
+      "body_md": "Im Russischen sind betonte Vokale **länger, lauter und artikulatorisch klar**. Unbetonte Vokale werden hingegen **verkürzt und qualitativ verändert** (reduziert). Genau dadurch klingt Russisch so melodisch und flüssig — wer unbetontes **`о`** wie ein deutsches *o* spricht, verrät sofort einen fremden Akzent.\n\nMan unterscheidet zwei Haupttendenzen:\n1. **А́канье (A-Reduktion):** Unbetontes **`о`** (und **`а`**) wird in der **vortonigen Silbe** (unmittelbar vor der betonten Silbe) sowie am absoluten Wortanfang zu einem kurzen, offenen **`[ɐ]`** (ähnlich wie ein kurzes deutsches *a*). In allen übrigen unbetonten Silben schrumpft es weiter zu einem neutralen Murmellaut **`[ə]`** (wie das *e* in dt. *bitte*).\n2. **И́канье (I-Reduktion):** Unbetontes **`е`** und **`я`** (sowie `а` nach `ч, щ`) klingen vor der betonten Silbe wie ein kurzes, leicht zentralisiertes **`[ɪ]`** (nahe am deutschen kurzen *i* in *mit*).\n\n**Wichtig:** **`у`**, **`ы`** und **`и`** verändern ihre Qualität kaum — sie werden unbetont nur kürzer. **`ё`** ist niemals unbetont.",
+      "tables": [
+        {
+          "caption_de": "Reduktionsstufen von unbetontem о, а, е, я",
+          "headers": ["Buchstabe", "Betont", "1. Silbe vor Betonung / Wortanfang", "Übrige unbetonte Silben", "Beispiel (Schreibung → Aussprache)"],
+          "rows": [
+            ["**о**", "[o]", "[ɐ] (kurzes ‚a‘)", "[ə] (Murmellaut)", "молоко́ → [məɫɐˈko] · хорошо́ → [xərɐˈʂo]"],
+            ["**а**", "[a]", "[ɐ] (kurzes ‚a‘)", "[ə] (Murmellaut)", "спаси́бо → [spɐˈsʲibə] · а́вгуст → [ˈavɡʊst]"],
+            ["**е**", "[e]", "[ɪ] (kurzes ‚i‘)", "[ɪ] / [ə]", "весна́ → [vʲɪˈsna] · метр → [mʲetr] · метро́ → [mʲɪˈtro]"],
+            ["**я**", "[a] / [ja]", "[ɪ] (kurzes ‚i‘)", "[ɪ] / [ə]", "язы́к → [jɪˈzɨk] · я́блоко → [ˈjabɫəkə]"],
+            ["**о** nach **ж/ш/ц**", "[o]", "[ɨ] / [ə]", "[ə]", "жена́ → [ʐɨˈna] · цена́ → [tsɨˈna]"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "6. Auslautverhärtung und Stimmhaftigkeitsassimilation",
+      "body_md": "Wie im Deutschen kennt auch das Russische die **Auslautverhärtung** (*оглуше́ние*): Alle 6 paarigen stimmhaften Konsonanten werden am absoluten Wortende stimmlos gesprochen.\n\nDarüber hinaus greift im Russischen die **regressive Assimilation** (*ассимиля́ция*): Treffen zwei paarige Konsonanten aufeinander (auch über Wortgrenzen hinweg mit Präpositionen!), richtet sich der **erste** Konsonant nach dem **zweiten**.\n\n- **Stimmloser Folgelaut** → erster Konsonant wird **stimmlos** (`вчера́` → `[f]`, `авто́бус` → `[f]`, `ло́дка` → `[t]`).\n- **Stimmhafter Folgelaut** (außer `в`!) → erster Konsonant wird **stimmhaft** (`сде́лать` → `[z]`, `во́кзал` → `[g]`, `футбо́л` → `[d]`).\n\n**Wichtige Besonderheit von `в`:** **`в`** wird selbst vor stimmlosen Lauten stimmlos (`в кино́` → `[f kʲɪˈno]`), macht aber einen **vorausgehenden** stimmlosen Laut **NICHT** stimmhaft (`твой` bleibt `[t]`, `свет` bleibt `[s]`, `с ва́ми` → `[s]`)! Auch die Sonoranten `л, м, н, р, й` beeinflussen die Stimmhaftigkeit nicht.",
+      "tables": [
+        {
+          "caption_de": "Die 6 stimmhaft/stimmlosen Konsonantenpaare mit Auslaut- und Assimilationsbeispielen",
+          "headers": ["Stimmhaft", "Stimmlos", "Auslautverhärtung", "Regressive Assimilation (Verhärtung)", "Regressive Assimilation (Erweichung)"],
+          "rows": [
+            ["**б**", "**п**", "хлеб → [xlʲep] (Brot)", "ю́бка → [ˈjupkə] (Rock)", "–"],
+            ["**в**", "**ф**", "любо́вь → [lʲʊˈbofʲ] (Liebe)", "авто́бус → [ɐˈftobʊs] (Bus)", "в до́ме → [v ˈdomʲɪ] (im Haus)"],
+            ["**г**", "**к**", "друг → [druk] (Freund)", "но́гти → [ˈnoktʲɪ] (Nägel)", "во́кзал → [vɐˈɡzaɫ] (Bahnhof)"],
+            ["**д**", "**т**", "го́род → [ˈɡorət] (Stadt)", "ло́дка → [ˈɫotkə] (Boot)", "футбо́л → [fʊˈdboɫ] (Fußball)"],
+            ["**ж**", "**ш**", "муж → [muʂ] (Ehemann)", "ло́жка → [ˈɫoʂkə] (Löffel)", "–"],
+            ["**з**", "**с**", "раз → [ras] (Mal)", "ска́зка → [ˈskaskə] (Märchen)", "сде́лать → [ˈzdʲeɫətʲ] (machen)"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "7. Grundtypen der Satzintonation (ИК-1 bis ИК-4)",
+      "body_md": "Da Entscheidungsfragen im Russischen oft **ohne jede Wortstellungsumstellung** gebildet werden, trägt die **Intonationskonstruktion (ИК)** die grammatische Bedeutung. Eine unscheinbare Tonhöhenänderung macht aus einer Aussage eine Frage.",
+      "tables": [
+        {
+          "caption_de": "Die vier wichtigsten russischen Intonationsmuster",
+          "headers": ["Typ", "Funktion", "Melodieverlauf", "Beispiel (Intonationszentrum fett)", "Übersetzung"],
+          "rows": [
+            ["**ИК-1**", "Aussagesatz", "Mittlere Höhe → deutlicher Fall auf der betonten Silbe", "Э́то **дом**. / Я живу́ в **Москве́**.", "Das ist ein Haus. / Ich wohne in Moskau."],
+            ["**ИК-2**", "Ergänzungsfrage (W-Frage)", "Leichte Betonung auf Fragewort, dann fallend", "**Кто** э́то? / **Где** ста́нция?", "Wer ist das? / Wo ist die Station?"],
+            ["**ИК-3**", "Entscheidungsfrage (Ja/Nein ohne *ли*)", "Starker, steiler **Tonanstieg** auf dem erfragten Wort, danach Fall", "Э́то **дом**? / Вы **говори́те** по-ру́сски?", "Ist das ein Haus? / Sprechen Sie Russisch?"],
+            ["**ИК-4**", "Gegenfrage / Rückfrage mit *а*", "Fall und anschließender leichter Anstieg am Ende", "Я из Берли́на. А **вы**?", "Ich komme aus Berlin. Und Sie?"]
+          ]
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "achtung",
+      "title_de": "Die 6 falschen Freunde automatisieren — В, Н, Р, С, У, Х",
+      "body_md": "Trainiere von Tag 1 an Wörter, die nur aus falschen Freunden bestehen: **рестора́н** (*restoran*, nicht *pectopah!*), **секре́т** (*sekret*), **у́хо** (*ucho* = Ohr), **сын** (*syn* = Sohn), **нос** (*nos* = Nase), **верху́** (*werchu* = oben). Erst wenn das Gehirn **С** sofort als `[s]` und **Р** als `[r]` liest, gewinnt man Lesegeschwindigkeit."
+    },
+    {
+      "kind": "merksatz",
+      "title_de": "Die drei heiligen Rechtschreibregeln kurz gemerkt",
+      "body_md": "- **7-Regel (`г, к, х, ж, ч, ш, щ`):** niemals `ы`, immer **`и`**!\n- **8-Regel (`г, к, х, ж, ч, ш, щ, ц`):** niemals `ю/я`, immer **`у/а`**!\n- **5-Regel (`ж, ч, ш, щ, ц`):** betont **`о`**, unbetont immer **`е`**!"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Сло́во ‚молоко́‘ — Dein persönliches А́канье-Mantra",
+      "body_md": "Sprich **молоко́** niemals *mo-lo-ko* aus! Merke dir die Stufenleiter **М[ə]Л[ɐ]К[ˈo]**: Das letzte betonte **`о`** bleibt rundes *o*, das **`о`** direkt davor wird zum kurzen *a*, das erste **`о`** weit weg vom Akzent schrumpft zu einem kurzen *e*-Murmellaut. Dasselbe Muster gilt für **хорошо́** `[xərɐˈʂo]`."
+    }
+  ],
+  "related_lessons": [1, 2, 3]
+}

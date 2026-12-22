@@ -1,0 +1,1407 @@
+{
+  "id": 20,
+  "module_id": 5,
+  "language_code": "ru",
+  "title_de": "Dativ Singular & Plural, indirekte Objekte & к/по + Dativ",
+  "title_ru": "Да́тельный паде́ж и предло́ги к, по",
+  "subtitle_de": "Empfänger einer Handlung, Verben mit Dativrektion, Personenrichtung mit к und Kommunikationskanäle mit по",
+  "level": "A2",
+  "estimated_minutes": 35,
+  "xp_reward": 150,
+  "summary_de": "In dieser Lektion erschließen Sie den russischen Dativ (да́тельный паде́ж, Frage: кому́? / чему́?) systematisch: von den klaren Singular- und Pluralendungen für Substantive, Adjektive und Pronomen über zentrale Gebe-, Mitteilungs- und Anrufverben (inklusive der wichtigen Abweichungen vom Deutschen wie звони́ть, меша́ть und зави́довать) bis hin zu den Präpositionen к (Bewegung zu einer Person, zeitliche Annäherung) und по (Kommunikationsmittel, Fortbewegung entlang einer Fläche, Schulfächer und Verteilung).",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Dativ Singular & Plural: Substantive, Adjektive und Pronomen",
+      "body_md": "Der **Dativ** (*да́тельный паде́ж* — „Gebefall“) antwortet auf die Fragen **`кому́?`** (wem? — belebt) und **`чему́?`** (wem/was? — unbelebt). Seine Endungen gehören zu den regelmäßigsten des russischen Kasussystems:\n\n| Kategorie | Nominativ | Dativ | Endung | Merkhilfe |\n|---|---|---|---|---|\n| **m. hart (Sg.)** | но́вый друг / а́дрес | но́вому дру́гу / а́дресу | **-ому + -у** | wie Neutra Sg. |\n| **m. weich (Sg.)** | ста́рший преподава́тель / музе́й | ста́ршему преподава́телю / музе́ю | **-ему + -ю** | nach ж, ш, ч, щ, ц unbet. `-ему` |\n| **n. hart / weich (Sg.)** | э́то письмо́ / сообще́ние | э́тому письму́ / сообще́нию | **-ому/-ему + -у/-ю** | `-мя` → `-мени` (*и́мени*) |\n| **f. hart / weich (Sg.)** | моя́ сестра́ / ста́нция | мое́й сестре́ / ста́нции | **-ой/-ей + -е/-ии** | identisch mit Präpositiv Sg.! |\n| **f. 3. Dekl. (-ь)** | люби́мая мать / дочь / тетра́дь | люби́мой ма́тери / до́чери / тетра́ди | **-ой/-ей + -и** | Gen. = Dat. = Präp. = **`-и`** |\n| **Plural (alle Genera)** | бли́зкие ро́дственники / де́ти / лю́ди | бли́зким ро́дственникам / де́тям / лю́дям | **-ым/-им + -ам/-ям** | nur **`-ам / -ям`**! |\n\n**Personal- und Fragepronomen im Dativ:**\n\n| Nom. | кто? | что? | я | ты | он / оно́ | она́ | мы | вы | они́ |\n|---|---|---|---|---|---|---|---|---|---|\n| **Dativ** | **кому́?** | **чему́?** | **мне** | **тебе́** | **ему́** *(нему́)* | **ей** *(ней)* | **нам** | **вам** | **им** *(ним)* |\n\nNach den Präpositionen **`к`**, **`по`** (selten) und **`благодаря́`** erhalten die Pronomen der 3. Person ein **`н-`**: *к нему́*, *к ней*, *к ним*.",
+      "examples": [
+        {
+          "ru": "Я отправля́ю письмо́ ста́ршему бра́ту и люби́мой сестре́.",
+          "de": "Ich schicke dem älteren Bruder und der lieben Schwester einen Brief.",
+          "note_de": "m. -ому/-у; f. -ой/-е",
+          "voice": "female"
+        },
+        {
+          "ru": "Она́ показа́ла но́вые фотогра́фии бли́зким ро́дственникам и друзья́м.",
+          "de": "Sie zeigte den nahen Verwandten und Freunden die neuen Fotos.",
+          "note_de": "Dat. Pl.: -ам/-ям (друзья́ → друзья́м)",
+          "voice": "male"
+        },
+        {
+          "ru": "Переда́й, пожа́луйста, приве́т ма́тери и до́чери!",
+          "de": "Richte bitte der Mutter und der Tochter Grüße aus!",
+          "note_de": "3. Dekl. mit -ер-Stammerweiterung: мать → ма́тери, дочь → до́чери",
+          "voice": "female"
+        },
+        {
+          "ru": "Кому́ вы звони́те? — Я звоню́ на́шему преподава́телю.",
+          "de": "Wen rufen Sie an? — Ich rufe unseren Dozenten an.",
+          "note_de": "звони́ть кому́? (im Russischen Dativ!)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Indirektes Objekt & Verben mit Dativrektion",
+      "body_md": "In Sätzen mit zwei Objekten steht die **Sache im Akkusativ** (*что?*) und der **Empfänger im Dativ** (*кому́?*): *Я дарю́ **подру́ге** *(Dat.)* **пода́рок** *(Akk.)*.*\n\nBesonders lernintensiv sind Verben, deren Rektion **vom Deutschen abweicht**:\n\n| Russisch (impf. / pf.) | Deutsch | Beispiel | Kontrast zum Deutschen |\n|---|---|---|---|\n| **звони́ть / позвони́ть** | anrufen | Позвони́ **мне** ве́чером! | Dt. *Akk.* (*mich*) ≠ Ru. **Dat.** (*мне*) |\n| **меша́ть / помеша́ть** | stören | Шум меша́ет **сосе́дям**. | Dt. *Akk.* (*die Nachbarn*) ≠ Ru. **Dat.** |\n| **зави́довать / позави́довать** | beneiden | Я не зави́дую **колле́ге**. | Dt. *Akk.* ≠ Ru. **Dat.** |\n| **улыба́ться / улыбну́ться** | zulächeln, anlächeln | Она́ улыбну́лась **ма́льчику**. | Dt. *Akk.* (*anlächeln*) ≠ Ru. **Dat.** |\n| **ра́доваться / обра́доваться** | sich freuen über/auf | Де́ти ра́дуются **пода́ркам**. | Dt. *über/auf + Akk.* ≠ Ru. **Dat.** |\n| **дава́ть / дать** | geben | Дай **ему́** мой но́мер. | beide Dativ |\n| **объясня́ть / объясни́ть** | erklären | Гид объясня́ет **тури́стам** маршру́т. | beide Dativ |\n| **помога́ть / помо́чь** | helfen | Друг помо́г **нам** с перее́здом. | beide Dativ |",
+      "examples": [
+        {
+          "ru": "Мы отпра́вили посы́лку роди́телям ещё в понеде́льник.",
+          "de": "Wir haben das Paket den Eltern schon am Montag geschickt.",
+          "note_de": "отпра́вить что? (Akk.) кому́? (Dat. Pl.)",
+          "voice": "male"
+        },
+        {
+          "ru": "Прости́, я тебе́ не меша́ю? — Нет, совсе́м не меша́ешь!",
+          "de": "Entschuldige, störe ich dich nicht? — Nein, überhaupt nicht!",
+          "note_de": "меша́ть кому́? (Dativ!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Вну́ки о́чень обра́довались весёлым поздравле́ниям и откры́ткам.",
+          "de": "Die Enkel freuten sich sehr über die fröhlichen Glückwünsche und Postkarten.",
+          "note_de": "обра́доваться чему́? (Dat. Pl.)",
+          "voice": "male"
+        },
+        {
+          "ru": "Он пообеща́л мне перезвони́ть че́рез полчаса́.",
+          "de": "Er versprach mir, in einer halben Stunde zurückzurufen.",
+          "note_de": "пообеща́ть кому́? + Infinitiv",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Die Präpositionen к und по (+ Dativ)",
+      "body_md": "Zwei der häufigsten russischen Präpositionen regieren den **Dativ**: **`к` (vor Konsonantengruppen `ко`)** und **`по`**.\n\n| Präposition | Bedeutung / Funktion | Typische Beispiele |\n|---|---|---|\n| **к / ко + Dat.** | **Richtung zu einer Person** (*куда́? к кому́?*) | идти́ **к врачу́**, е́хать **к дру́гу**, зайти́ **к сестре́**, подойти́ **ко мне** |\n| **к + Dat.** | **Annäherung an ein Objekt** | подойти́ **к окну́**, сесть **к столу́**, подъе́хать **к до́му** |\n| **к + Dat.** | **Frist / Zeitpunkt („bis zu, gegen“)** | **к ве́черу**, **к утру́**, **к понеде́льнику**, **к пяти́ часа́м** |\n| **по + Dat.** | **Kommunikationskanal / Medium** | говори́ть **по телефо́ну**, отпра́вить **по по́чте**, смотре́ть **по телеви́зору**, слу́шать **по ра́дио** |\n| **по + Dat.** | **Bewegung über/entlang einer Fläche** | гуля́ть **по па́рку**, идти́ **по у́лице**, е́хать **по доро́ге** |\n| **по + Dat.** | **Fachrichtung / Thema / Regel** | кни́га **по исто́рии**, экза́мен **по матема́тике**, рабо́тать **по расписа́нию**, **по о́череди** |\n| **по + Dat.** | **wiederkehrende Zeit / Verteilung** | **по утра́м**, **по выходны́м**, **по суббо́там**; дать **по я́блоку** *(je einen Apfel)* |\n\nWeitere wichtige Dativ-Präpositionen auf A2/B1-Niveau: **`благодаря́`** (*dank + Dat.*) und **`вопреки́`** (*trotz + Dat.*).",
+      "examples": [
+        {
+          "ru": "По́сле рабо́ты я зае́ду к роди́телям на ча́шку ча́я.",
+          "de": "Nach der Arbeit fahre ich kurz zu den Eltern auf eine Tasse Tee vorbei.",
+          "note_de": "к + Dat. für Personen (nicht в/на!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы обы́чно обща́емся по телефо́ну и́ли перепи́сываемся по электро́нной по́чте.",
+          "de": "Wir unterhalten uns gewöhnlich am Telefon oder schreiben uns per E-Mail.",
+          "note_de": "по телефо́ну, по по́чте (Kanal)",
+          "voice": "male"
+        },
+        {
+          "ru": "К ве́черу докуме́нты бу́дут гото́вы, я перешлю́ их к тебе́ в о́фис.",
+          "de": "Bis zum Abend sind die Dokumente fertig, ich leite sie zu dir ins Büro weiter.",
+          "note_de": "к ве́черу = Frist; к тебе́ = Richtung zur Person",
+          "voice": "female"
+        },
+        {
+          "ru": "Благодаря́ ва́шей по́мощи мы всё успе́ли по расписа́нию.",
+          "de": "Dank Ihrer Hilfe haben wir alles nach Plan geschafft.",
+          "note_de": "благодаря́ + Dat. (positiver Grund)",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Richtung zu einer Person = immer к + Dativ!",
+      "body_md": "Im Russischen geht man **in** Orte (*в поликли́нику*, *в о́фис*), **auf** Veranstaltungen (*на конфе́ренцию*), aber **zu Personen** grundsätzlich mit **`к` + Dativ**:\n- **`к врачу́`** (zum Arzt) — niemals *в врача́*!\n- **`к дру́гу / к подру́ге`** (zum Freund / zur Freundin)\n- **`к бабу́шке`** (zur Oma) — aber **`у бабу́шки`** (Genitiv = *bei* Oma!)\n- **`ко мне`** (zu mir) — beachten Sie das flüchtige **-о-**!"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Falsche Freunde bei der Kasusrektion: звони́ть, меша́ть, зави́довать",
+      "body_md": "Übersetzen Sie deutsche Akkusativobjekte **niemals blind** ins Russische:\n- Ich rufe *dich* an → Я звоню́ **тебе́** (Dativ!)\n- Das stört *uns* → Э́то меша́ет **нам** (Dativ!)\n- Sie beneidet *ihn* → Она́ зави́дует **ему́** (Dativ!)\n- Er lächelt *mich* an → Он улыба́ется **мне** (Dativ!)\n\nAuch im Plural bleibt die Rektion identisch: *Я звоню́ **роди́телям**.*"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Dativendungen im Rhythmus: „U-JU, E-I, AM-JAM“",
+      "body_md": "So bleiben die Kernendungen der Substantive im Dativ sofort hängen:\n- **m./n. Sg.** → **`-у / -ю`** (*бра́ту, мо́рю, зда́нию*)\n- **f. Sg. (-а/-я / -ь)** → **`-е`** (*сестре́, и́дее → иде́е, ста́нции*) bzw. **`-и`** (*тетра́ди, ма́тери*)\n- **Plural (alle Genera!)** → **`-ам / -ям`** (*студе́нтам, окно́ → о́кнам, лю́дям*)\n\nIm Plural gibt es im Dativ **keine einzige Genus-Ausnahme** — selbst *лю́ди → лю́дям* und *де́ти → де́тям* enden auf **`-ям`**!"
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Zu Besuch gehen: «идти́ в го́сти к...» und kleine Aufmerksamkeiten",
+      "body_md": "Wenn man in Russland Freunde oder Verwandte besucht, sagt man idiomatisch **`идти́ в го́сти к дру́гу`** (wörtlich: *zu Gast gehen zu...*). Mit leeren Händen zu erscheinen gilt als unhöflich — man bringt **`к ча́ю`** (zum Tee) fast immer etwas Süßes (Schokolade, Kuchen, Gebäck) oder Blumen in **ungerader Anzahl** mit (gerade Zahlen sind Beerdigungen vorbehalten)."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Kommunikation, Fürsorge und das „Позвони́ мне!“ im russischen Alltag",
+    "body_md": "Im russischen Familien- und Freundeskreis ist die regelmäßige telefonische oder schriftliche Rückmeldung ein zentraler Ausdruck von Verbundenheit. Sätze wie *«Позвони́ мне, когда́ дойдёшь!»* („Ruf mich an, wenn du angekommen bist!“) oder *«Переда́й роди́телям приве́т!»* („Richte den Eltern Grüße aus!“) gehören zum selbstverständlichen Alltagston — nicht aus Kontrolle, sondern aus echter Fürsorge. Im formellen Schriftverkehr sowie bei der Post unterscheidet man sorgfältig zwischen **`отправи́тель`** (Absender) und **`получа́тель`** (Empfänger) und schreibt die Adresse traditionell von groß nach klein (Land → Stadt → Straße → Haus → Wohnung → Name). Zudem bleibt die telefonische Kommunikation (*по телефо́ну*, *по видеосвя́зи*) im beruflichen wie privaten Bereich oft persönlicher als eine knappe E-Mail: Auch nach einer Nachricht über Messenger ruft man bei wichtigen Neuigkeiten oder Geburtstagswünschen (*поздравле́ния*) gerne kurz persönlich an."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l20_v01",
+      "word": "дава́ть",
+      "plain": "давать",
+      "transliteration": "davat'",
+      "german": "geben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "дать",
+        "conjugation": "I",
+        "form_1sg": "даю́",
+        "form_3pl": "даю́т",
+        "case_government": "кому́? (Dat.) что? (Akk.)"
+      },
+      "example_ru": "Преподава́тель всегда́ даёт студе́нтам поле́зные сове́ты.",
+      "example_de": "Der Dozent gibt den Studenten immer nützliche Ratschläge.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v02",
+      "word": "передава́ть",
+      "plain": "передавать",
+      "transliteration": "peredavat'",
+      "german": "übergeben, ausrichten, weitergeben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "переда́ть",
+        "conjugation": "I",
+        "form_1sg": "передаю́",
+        "form_3pl": "передаю́т",
+        "case_government": "кому́? (Dat.) что? (Akk.)"
+      },
+      "example_ru": "Переда́й, пожа́луйста, приве́т ро́дственникам!",
+      "example_de": "Richte bitte den Verwandten Grüße aus!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v03",
+      "word": "дари́ть",
+      "plain": "дарить",
+      "transliteration": "darit'",
+      "german": "schenken",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "подари́ть",
+        "conjugation": "II",
+        "form_1sg": "дарю́",
+        "form_3pl": "да́рят",
+        "case_government": "кому́? (Dat.) что? (Akk.)"
+      },
+      "example_ru": "На пра́здники мы ча́сто да́рим друзья́м кни́ги.",
+      "example_de": "Zu Feiertagen schenken wir Freunden oft Bücher.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v04",
+      "word": "посыла́ть",
+      "plain": "посылать",
+      "transliteration": "posylat'",
+      "german": "senden, schicken",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "посла́ть",
+        "conjugation": "I",
+        "form_1sg": "посыла́ю",
+        "form_3pl": "посыла́ют",
+        "case_government": "кому́? (Dat.) что? (Akk.)"
+      },
+      "example_ru": "Ка́ждый год она́ посыла́ет ба́бушке откры́тку к Но́вому го́ду.",
+      "example_de": "Jedes Jahr schickt sie der Oma eine Karte zum Neujahr.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v05",
+      "word": "отправля́ть",
+      "plain": "отправлять",
+      "transliteration": "otpravlyat'",
+      "german": "abschicken, versenden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "отпра́вить",
+        "conjugation": "I",
+        "form_1sg": "отправля́ю",
+        "form_3pl": "отправля́ют",
+        "case_government": "кому́? (Dat.) что? (Akk.)"
+      },
+      "example_ru": "Я отправля́ю посы́лку бра́ту по по́чте.",
+      "example_de": "Ich schicke meinem Bruder ein Paket per Post.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v06",
+      "word": "получа́ть",
+      "plain": "получать",
+      "transliteration": "poluchat'",
+      "german": "erhalten, bekommen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "получи́ть",
+        "conjugation": "I",
+        "form_1sg": "получа́ю",
+        "form_3pl": "получа́ют",
+        "case_government": "что? (Akk.) от кого́? (Gen.)"
+      },
+      "example_ru": "Он регуля́рно получа́ет пи́сьма от ста́рых друзе́й.",
+      "example_de": "Er bekommt regelmäßig Briefe von alten Freunden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v07",
+      "word": "звони́ть",
+      "plain": "звонить",
+      "transliteration": "zvonit'",
+      "german": "anrufen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "позвони́ть",
+        "conjugation": "II",
+        "form_1sg": "звоню́",
+        "form_3pl": "звоня́т",
+        "case_government": "кому́? (Dat.) по чему́? (Dat.)"
+      },
+      "example_ru": "По вечера́м я обяза́тельно звоню́ роди́телям по телефо́ну.",
+      "example_de": "Abends rufe ich unbedingt meine Eltern telefonisch an.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v08",
+      "word": "перезвони́ть",
+      "plain": "перезвонить",
+      "transliteration": "perezvonit'",
+      "german": "zurückrufen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "перезва́нивать",
+        "conjugation": "II",
+        "form_1sg": "перезвоню́",
+        "form_3pl": "перезвоня́т",
+        "case_government": "кому́? (Dat.)"
+      },
+      "example_ru": "Извини́, я сейча́с на встре́че, перезвоню́ тебе́ по́зже.",
+      "example_de": "Entschuldige, ich bin gerade in einer Besprechung, ich rufe dich später zurück.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v09",
+      "word": "отвеча́ть",
+      "plain": "отвечать",
+      "transliteration": "otvechat'",
+      "german": "antworten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "отве́тить",
+        "conjugation": "I",
+        "form_1sg": "отвеча́ю",
+        "form_3pl": "отвеча́ют",
+        "case_government": "кому́? (Dat.) на что? (Akk.)"
+      },
+      "example_ru": "Колле́га бы́стро отвеча́ет всем клие́нтам на сообще́ния.",
+      "example_de": "Der Kollege antwortet allen Kunden schnell auf Nachrichten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v10",
+      "word": "обеща́ть",
+      "plain": "обещать",
+      "transliteration": "obeshchat'",
+      "german": "versprechen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "biaspectual",
+        "aspect_pair": "пообеща́ть",
+        "conjugation": "I",
+        "form_1sg": "обеща́ю",
+        "form_3pl": "обеща́ют",
+        "case_government": "кому́? (Dat.) + Inf."
+      },
+      "example_ru": "Я обеща́ю тебе́ присла́ть фо́то сра́зу по́сле пое́здки.",
+      "example_de": "Ich verspreche dir, die Fotos sofort nach der Reise zu schicken.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v11",
+      "word": "помога́ть",
+      "plain": "помогать",
+      "transliteration": "pomogat'",
+      "german": "helfen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "помо́чь",
+        "conjugation": "I",
+        "form_1sg": "помога́ю",
+        "form_3pl": "помога́ют",
+        "case_government": "кому́? (Dat.) в чём? (Präp.)"
+      },
+      "example_ru": "Ста́ршая сестра́ всегда́ помога́ет мла́дшему бра́ту с уро́ками.",
+      "example_de": "Die ältere Schwester hilft dem jüngeren Bruder immer bei den Hausaufgaben.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v12",
+      "word": "меша́ть",
+      "plain": "мешать",
+      "transliteration": "meshat'",
+      "german": "stören, hindern",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "помеша́ть",
+        "conjugation": "I",
+        "form_1sg": "меша́ю",
+        "form_3pl": "меша́ют",
+        "case_government": "кому́? (Dat.) + Inf."
+      },
+      "example_ru": "Гро́мкая му́зыка меша́ет сосе́дям спать.",
+      "example_de": "Die laute Musik stört die Nachbarn beim Schlafen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v13",
+      "word": "объясня́ть",
+      "plain": "объяснять",
+      "transliteration": "ob'yasnyat'",
+      "german": "erklären",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "объясни́ть",
+        "conjugation": "I",
+        "form_1sg": "объясня́ю",
+        "form_3pl": "объясня́ют",
+        "case_government": "кому́? (Dat.) что? (Akk.)"
+      },
+      "example_ru": "Учи́тель споко́йно объясня́ет ученика́м тру́дное пра́вило.",
+      "example_de": "Der Lehrer erklärt den Schülern ruhig die schwierige Regel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v14",
+      "word": "пока́зывать",
+      "plain": "показывать",
+      "transliteration": "pokazyvat'",
+      "german": "zeigen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "показа́ть",
+        "conjugation": "I",
+        "form_1sg": "пока́зываю",
+        "form_3pl": "пока́зывают",
+        "case_government": "кому́? (Dat.) что? (Akk.)"
+      },
+      "example_ru": "Мо́жешь показа́ть мне доро́гу к метро́?",
+      "example_de": "Kannst du mir den Weg zur Metro zeigen?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v15",
+      "word": "ве́рить",
+      "plain": "верить",
+      "transliteration": "verit'",
+      "german": "glauben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пове́рить",
+        "conjugation": "II",
+        "form_1sg": "ве́рю",
+        "form_3pl": "ве́рят",
+        "case_government": "кому́? / чему́? (Dat.)"
+      },
+      "example_ru": "Я тебе́ по́лностью ве́рю, не пережива́й.",
+      "example_de": "Ich glaube dir vollkommen, mach dir keine Sorgen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v16",
+      "word": "зави́довать",
+      "plain": "завидовать",
+      "transliteration": "zavidovat'",
+      "german": "beneiden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "позави́довать",
+        "conjugation": "I",
+        "form_1sg": "зави́дую",
+        "form_3pl": "зави́дуют",
+        "case_government": "кому́? / чему́? (Dat.)"
+      },
+      "example_ru": "Че́стно говоря́, я немно́го зави́дую твоему́ споко́йствию.",
+      "example_de": "Ehrlich gesagt beneide ich ein wenig deine Ruhe.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v17",
+      "word": "улыба́ться",
+      "plain": "улыбаться",
+      "transliteration": "ulybat'sya",
+      "german": "lächeln, zulächeln",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "улыбну́ться",
+        "conjugation": "I",
+        "form_1sg": "улыба́юсь",
+        "form_3pl": "улыба́ются",
+        "case_government": "кому́? (Dat.)"
+      },
+      "example_ru": "Прохо́жий тепло́ улыбну́лся ма́ленькому ребёнку.",
+      "example_de": "Der Passant lächelte das kleine Kind warm an.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v18",
+      "word": "ра́доваться",
+      "plain": "радоваться",
+      "transliteration": "radovat'sya",
+      "german": "sich freuen (über/auf)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "обра́доваться",
+        "conjugation": "I",
+        "form_1sg": "ра́дуюсь",
+        "form_3pl": "ра́дуются",
+        "case_government": "кому́? / чему́? (Dat.)"
+      },
+      "example_ru": "Мы и́скренне ра́дуемся ва́шим успе́хам.",
+      "example_de": "Wir freuen uns aufrichtig über Ihre Erfolge.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v19",
+      "word": "принадлежа́ть",
+      "plain": "принадлежать",
+      "transliteration": "prinadlezhat'",
+      "german": "gehören",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "-",
+        "conjugation": "II",
+        "form_1sg": "принадлежу́",
+        "form_3pl": "принадлежа́т",
+        "case_government": "кому́? / чему́? (Dat.)"
+      },
+      "example_ru": "Э́та ста́рая кни́га принадлежи́т на́шей семье́.",
+      "example_de": "Dieses alte Buch gehört unserer Familie.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v20",
+      "word": "письмо́",
+      "plain": "письмо",
+      "transliteration": "pis'mo",
+      "german": "Brief",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "письма́",
+        "nominative_pl": "пи́сьма",
+        "animate": false
+      },
+      "example_ru": "Я уже́ написа́ла дли́нное письмо́ мое́й подру́ге в Каза́нь.",
+      "example_de": "Ich habe meiner Freundin in Kasan schon einen langen Brief geschrieben.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v21",
+      "word": "откры́тка",
+      "plain": "открытка",
+      "transliteration": "otkrytka",
+      "german": "Postkarte, Grußkarte",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "откры́тки",
+        "nominative_pl": "откры́тки",
+        "animate": false
+      },
+      "example_ru": "Мы купи́ли краси́вую откры́тку к дню рожде́ния ма́мы.",
+      "example_de": "Wir haben eine schöne Karte zu Mamas Geburtstag gekauft.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v22",
+      "word": "посы́лка",
+      "plain": "посылка",
+      "transliteration": "posylka",
+      "german": "Paket",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "посы́лки",
+        "nominative_pl": "посы́лки",
+        "animate": false
+      },
+      "example_ru": "Посы́лка придёт к получа́телю че́рез три дня.",
+      "example_de": "Das Paket kommt in drei Tagen beim Empfänger an.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v23",
+      "word": "пода́рок",
+      "plain": "подарок",
+      "transliteration": "podarok",
+      "german": "Geschenk",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пода́рка",
+        "nominative_pl": "пода́рки",
+        "animate": false
+      },
+      "example_ru": "Вы уже́ вы́брали пода́рок на́шему руководи́телю?",
+      "example_de": "Habt ihr schon ein Geschenk für unseren Leiter ausgesucht?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v24",
+      "word": "сообще́ние",
+      "plain": "сообщение",
+      "transliteration": "soobshcheniye",
+      "german": "Nachricht, Mitteilung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "сообще́ния",
+        "nominative_pl": "сообще́ния",
+        "animate": false
+      },
+      "example_ru": "Отпра́вь мне коро́ткое сообще́ние, когда́ прие́дешь.",
+      "example_de": "Schick mir eine kurze Nachricht, wenn du ankommst.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v25",
+      "word": "по́чта",
+      "plain": "почта",
+      "transliteration": "pochta",
+      "german": "Post, E-Mail",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "по́чты",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Я вы́шлю тебе́ все материа́лы по электро́нной по́чте.",
+      "example_de": "Ich schicke dir alle Materialien per E-Mail.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v26",
+      "word": "получа́тель",
+      "plain": "получатель",
+      "transliteration": "poluchatel'",
+      "german": "Empfänger",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "получа́теля",
+        "nominative_pl": "получа́тели",
+        "animate": true
+      },
+      "example_ru": "На конве́рте на́до чётко указа́ть а́дрес получа́теля.",
+      "example_de": "Auf dem Umschlag muss man die Adresse des Empfängers deutlich angeben.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v27",
+      "word": "отправи́тель",
+      "plain": "отправитель",
+      "transliteration": "otpravitel'",
+      "german": "Absender",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "отправи́теля",
+        "nominative_pl": "отправи́тели",
+        "animate": true
+      },
+      "example_ru": "Курье́р позвони́л отправи́телю, что́бы уточни́ть вре́мя.",
+      "example_de": "Der Kurier rief den Absender an, um die Uhrzeit abzuklären.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v28",
+      "word": "ро́дственник",
+      "plain": "родственник",
+      "transliteration": "rodstvennik",
+      "german": "Verwandter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ро́дственника",
+        "nominative_pl": "ро́дственники",
+        "animate": true
+      },
+      "example_ru": "В суббо́ту мы е́дем в го́сти к ро́дственникам за го́род.",
+      "example_de": "Am Samstag fahren wir zu Verwandten aufs Land zu Besuch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v29",
+      "word": "знако́мый",
+      "plain": "знакомый",
+      "transliteration": "znakomyj",
+      "german": "Bekannter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "знако́мого",
+        "nominative_pl": "знако́мые",
+        "animate": true
+      },
+      "example_ru": "Э́ту кварти́ру мы сня́ли по сове́ту одного́ знако́мого.",
+      "example_de": "Diese Wohnung haben wir auf Rat eines Bekannten gemietet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v30",
+      "word": "преподава́тель",
+      "plain": "преподаватель",
+      "transliteration": "prepodavatel'",
+      "german": "Dozent, Lehrkraft (Uni/Erwachsene)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "преподава́теля",
+        "nominative_pl": "преподава́тели",
+        "animate": true
+      },
+      "example_ru": "Студе́нты подошли́ к преподава́телю по́сле ле́кции.",
+      "example_de": "Die Studenten gingen nach der Vorlesung zum Dozenten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v31",
+      "word": "приглаше́ние",
+      "plain": "приглашение",
+      "transliteration": "priglasheniye",
+      "german": "Einladung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "приглаше́ния",
+        "nominative_pl": "приглаше́ния",
+        "animate": false
+      },
+      "example_ru": "Мы посла́ли приглаше́ния всем гостя́м за ме́сяц до сва́дьбы.",
+      "example_de": "Wir haben allen Gästen einen Monat vor der Hochzeit Einladungen geschickt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v32",
+      "word": "поздравле́ние",
+      "plain": "поздравление",
+      "transliteration": "pozdravleniye",
+      "german": "Glückwunsch, Gratulation",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "поздравле́ния",
+        "nominative_pl": "поздравле́ния",
+        "animate": false
+      },
+      "example_ru": "Спаси́бо вам за тёплые поздравле́ния!",
+      "example_de": "Vielen Dank Ihnen für die herzlichen Glückwünsche!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v33",
+      "word": "а́дрес",
+      "plain": "адрес",
+      "transliteration": "adres",
+      "german": "Adresse",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "а́дреса",
+        "nominative_pl": "адреса́",
+        "animate": false
+      },
+      "example_ru": "Скинь мне, пожа́луйста, твой но́вый а́дрес.",
+      "example_de": "Schick mir bitte kurz deine neue Adresse.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v34",
+      "word": "по́мощь",
+      "plain": "помощь",
+      "transliteration": "pomoshch'",
+      "german": "Hilfe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "по́мощи",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Большо́е спаси́бо за бы́струю по́мощь!",
+      "example_de": "Vielen herzlichen Dank für die schnelle Hilfe!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v35",
+      "word": "о́чередь",
+      "plain": "очередь",
+      "transliteration": "ochered'",
+      "german": "Reihe, Warteschlange",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "о́череди",
+        "nominative_pl": "о́череди",
+        "animate": false
+      },
+      "example_ru": "На приём к врачу́ лю́ди заходи́ли по о́череди.",
+      "example_de": "Zur Sprechstunde beim Arzt gingen die Leute der Reihe nach hinein.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v36",
+      "word": "расписа́ние",
+      "plain": "расписание",
+      "transliteration": "raspisaniye",
+      "german": "Stundenplan, Fahrplan, Zeitplan",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "расписа́ния",
+        "nominative_pl": "расписа́ния",
+        "animate": false
+      },
+      "example_ru": "Авто́бус идёт стро́го по расписа́нию.",
+      "example_de": "Der Bus fährt streng nach Fahrplan.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v37",
+      "word": "к",
+      "plain": "к",
+      "transliteration": "k",
+      "german": "zu (Personen, Ziel), gegen / bis zu (Zeit)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "vor Konsonantengruppen wie мне, всему, вторнику oft ко"
+      },
+      "example_ru": "Сего́дня ве́чером я иду́ к дру́гу на у́жин.",
+      "example_de": "Heute Abend gehe ich zum Freund zum Abendessen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v38",
+      "word": "по",
+      "plain": "по",
+      "transliteration": "po",
+      "german": "über/entlang, per/über (Kanal), nach, in (Fach)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "hochfrequente Allzweck-Präposition im Dativ"
+      },
+      "example_ru": "Мы люби́м гуля́ть по ста́рому це́нтру го́рода.",
+      "example_de": "Wir spazieren gern durch die Altstadt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v39",
+      "word": "благодаря́",
+      "plain": "благодаря",
+      "transliteration": "blagodarya",
+      "german": "dank (+ Dat.)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "nur für positive Ursachen; mit 3. Pers. Pronomen: благодаря́ ему́/ей/им"
+      },
+      "example_ru": "Благодаря́ твоему́ сове́ту я бы́стро нашёл ну́жную кни́гу.",
+      "example_de": "Dank deinem Rat habe ich das nötige Buch schnell gefunden.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v40",
+      "word": "вопреки́",
+      "plain": "вопреки",
+      "transliteration": "vopreki",
+      "german": "trotz, entgegen (+ Dat.)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "gehobener Stil; Gegensatz zu Erwartungen"
+      },
+      "example_ru": "Вопреки́ прогно́зу пого́ды, к ве́черу вы́глянуло со́лнце.",
+      "example_de": "Entgegen der Wettervorhersage schaute gegen Abend die Sonne heraus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v41",
+      "word": "доро́жный знак",
+      "plain": "дорожный знак",
+      "transliteration": "dorozhnyy znak",
+      "german": "Verkehrsschild",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "m.; Dat. Sg.: доро́жному зна́ку, Nom. Pl.: доро́жные зна́ки"
+      },
+      "example_ru": "Обрати́ внима́ние на доро́жный знак пе́ред поворо́том.",
+      "example_de": "Achte auf das Verkehrsschild vor der Abzweigung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v42",
+      "word": "указа́тель",
+      "plain": "указатель",
+      "transliteration": "ukazatel'",
+      "german": "Wegweiser, Hinweisschild",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "указа́теля",
+        "nominative_pl": "указа́тели",
+        "animate": false,
+        "notes": "Dat. Sg.: указа́телю; по указа́телям (nach den Schildern)"
+      },
+      "example_ru": "Мы бы́стро дошли́ до вокза́ла по указа́телям.",
+      "example_de": "Wir sind den Wegweisern folgend schnell zum Bahnhof gelangt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v43",
+      "word": "объе́зд",
+      "plain": "объезд",
+      "transliteration": "ob'yezd",
+      "german": "Umleitung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "объе́зда",
+        "nominative_pl": "объе́зды",
+        "animate": false,
+        "notes": "Dat. Sg.: объе́зду; е́хать по объе́зду"
+      },
+      "example_ru": "Из-за ремо́нта доро́ги води́тели е́дут по объе́зду.",
+      "example_de": "Wegen Straßenarbeiten fahren die Fahrer über die Umleitung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v44",
+      "word": "тупи́к",
+      "plain": "тупик",
+      "transliteration": "tupik",
+      "german": "Sackgasse",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "тупика́",
+        "nominative_pl": "тупики́",
+        "animate": false,
+        "notes": "Endbetonung in allen obliquen Kasus; Dat. Sg.: тупику́"
+      },
+      "example_ru": "Э́та у́зкая у́лица ведёт пря́мо к тупику́.",
+      "example_de": "Diese enge Straße führt direkt zu einer Sackgasse.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v45",
+      "word": "разворо́т",
+      "plain": "разворот",
+      "transliteration": "razvorot",
+      "german": "Wendestelle, U-Turn",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "разворо́та",
+        "nominative_pl": "разворо́ты",
+        "animate": false,
+        "notes": "Dat. Sg.: разворо́ту"
+      },
+      "example_ru": "Ближа́йший разворо́т бу́дет че́рез три́ста ме́тров.",
+      "example_de": "Die nächste Wendestelle kommt in dreihundert Metern.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v46",
+      "word": "конве́рт",
+      "plain": "конверт",
+      "transliteration": "konvert",
+      "german": "Briefumschlag",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "конве́рта",
+        "nominative_pl": "конве́рты",
+        "animate": false,
+        "notes": "Dat. Sg.: конве́рту"
+      },
+      "example_ru": "Пожа́луйста, напиши́те а́дрес получа́теля на конве́рте.",
+      "example_de": "Bitte schreiben Sie die Adresse des Empfängers auf den Umschlag.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l20_v47",
+      "word": "ма́рка",
+      "plain": "марка",
+      "transliteration": "marka",
+      "german": "Briefmarke",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ма́рки",
+        "nominative_pl": "ма́рки",
+        "animate": false,
+        "notes": "Gen. Pl.: ма́рок; auch: Marke"
+      },
+      "example_ru": "На откры́тку я накле́ил краси́вую ма́рку.",
+      "example_de": "Auf die Postkarte habe ich eine schöne Briefmarke geklebt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l20_v48",
+      "word": "почтальо́н",
+      "plain": "почтальон",
+      "transliteration": "pochtal'on",
+      "german": "Postbote, Briefträger",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "почтальо́на",
+        "nominative_pl": "почтальо́ны",
+        "animate": true,
+        "notes": "Dat. Sg.: почтальо́ну"
+      },
+      "example_ru": "Я переда́л посы́лку почтальо́ну у подъе́зда.",
+      "example_de": "Ich habe das Paket dem Postboten am Hauseingang übergeben.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l20_d01",
+      "title_de": "Vor dem Besuch bei den Eltern",
+      "title_ru": "Пе́ред пое́здкой к роди́телям",
+      "context_de": "Anna und Denis besprechen telefonisch, was sie den Eltern schicken und mitbringen.",
+      "lines": [
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Алло́, Дени́с! Ты уже́ позвони́л роди́телям?",
+          "de": "Hallo, Denis! Hast du die Eltern schon angerufen?",
+          "note_de": "позвони́ть кому́? (Dat. Pl.)"
+        },
+        {
+          "speaker": "Дени́с",
+          "voice": "male",
+          "ru": "Да, то́лько что говори́л с ма́мой по телефо́ну. Мы е́дем к ним в суббо́ту.",
+          "de": "Ja, ich habe gerade mit Mama telefoniert. Wir fahren am Samstag zu ihnen.",
+          "note_de": "по телефо́ну (Kanal); к ним (н--Erweiterung!)"
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Отли́чно! А посы́лку тёте в Сиби́рь ты уже́ отпра́вил?",
+          "de": "Ausgezeichnet! Und hast du das Paket an die Tante in Sibirien schon abgeschickt?",
+          "note_de": "тёте (f. Dat. Sg.)"
+        },
+        {
+          "speaker": "Дени́с",
+          "voice": "male",
+          "ru": "Да, я был на по́чте у́тром. Сказа́ли, что она́ придёт к получа́телю к сре́де.",
+          "de": "Ja, ich war morgens bei der Post. Sie sagten, es kommt bis Mittwoch beim Empfänger an.",
+          "note_de": "к получа́телю (Person); к сре́де (Frist)"
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Како́й молоде́ц! Я ку́плю пода́рок отцу́ и откры́тку ба́бушке.",
+          "de": "Super gemacht! Ich kaufe dem Vater ein Geschenk und der Oma eine Karte.",
+          "note_de": "отцу́ (flüchtiges е: оте́ц → отцу́); ба́бушке"
+        },
+        {
+          "speaker": "Дени́с",
+          "voice": "male",
+          "ru": "Кста́ти, не забу́дь переда́ть приве́т моему́ бра́ту — он зайдёт к нам ве́чером.",
+          "de": "Übrigens, vergiss nicht, meinem Bruder Grüße auszurichten — er kommt abends zu uns vorbei.",
+          "note_de": "моему́ бра́ту; к нам"
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Обяза́тельно! Я сейча́с напишу́ ему́ сообще́ние и спрошу́, в кото́ром часу́ он бу́дет.",
+          "de": "Unbedingt! Ich schreibe ihm jetzt eine Nachricht und frage, um wie viel Uhr er da ist.",
+          "note_de": "написа́ть ему́"
+        },
+        {
+          "speaker": "Дени́с",
+          "voice": "male",
+          "ru": "Спаси́бо! Я тебе́ перезвоню́ че́рез час, когда́ освобожу́сь.",
+          "de": "Danke! Ich rufe dich in einer Stunde zurück, wenn ich frei bin.",
+          "note_de": "перезвони́ть тебе́"
+        }
+      ]
+    },
+    {
+      "id": "ru_l20_d02",
+      "title_de": "Nach dem Seminar an der Universität",
+      "title_ru": "По́сле семина́ра в университе́те",
+      "context_de": "Zwei Studierende sprechen auf dem Flur über die Hausarbeit und den Dozenten.",
+      "lines": [
+        {
+          "speaker": "Мари́я",
+          "voice": "female",
+          "ru": "Иго́рь, подожди́! Ты уже́ показа́л свой докла́д преподава́телю?",
+          "de": "Igor, warte! Hast du dein Referat schon dem Dozenten gezeigt?",
+          "note_de": "показа́ть кому́? (преподава́тель → преподава́телю)"
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "Нет ещё. Я отпра́вил ему́ файл по электро́нной по́чте вчера́, но он пока́ не отве́тил.",
+          "de": "Noch nicht. Ich habe ihm die Datei gestern per E-Mail geschickt, aber er hat noch nicht geantwortet.",
+          "note_de": "по электро́нной по́чте"
+        },
+        {
+          "speaker": "Мари́я",
+          "voice": "female",
+          "ru": "Хо́чешь, я помогу́ тебе́ с презента́цией? У меня́ есть час до экза́мена по исто́рии.",
+          "de": "Willst du, dass ich dir mit der Präsentation helfe? Ich habe eine Stunde bis zur Geschichtsprüfung.",
+          "note_de": "помо́чь тебе́; экза́мен по исто́рии"
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "О, спаси́бо, ты мне о́чень помо́жешь! Извини́, е́сли я меша́ю твои́м пла́нам.",
+          "de": "Oh danke, du hilfst mir sehr! Entschuldige, wenn ich deine Pläne störe.",
+          "note_de": "меша́ть чему́? (твои́м пла́нам, Dat. Pl.!)"
+        },
+        {
+          "speaker": "Мари́я",
+          "voice": "female",
+          "ru": "Совсе́м не меша́ешь! Пойдём в библиоте́ку, там никто́ не меша́ет студе́нтам рабо́тать.",
+          "de": "Überhaupt nicht! Gehen wir in die Bibliothek, dort stört niemand die Studenten beim Arbeiten.",
+          "note_de": "меша́ть студе́нтам"
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "Хоро́шая иде́я. Благодаря́ тебе́ я то́чно успе́ю к понеде́льнику!",
+          "de": "Gute Idee. Dank dir schaffe ich es bestimmt bis Montag!",
+          "note_de": "благодаря́ тебе́; к понеде́льнику"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l20_r01",
+    "title_de": "Eine alte Postkarte für die Großmutter",
+    "title_ru": "Ста́рая откры́тка для ба́бушки",
+    "text_ru": "Ка́ждое воскресе́нье О́льга обяза́тельно звони́т свое́й ба́бушке в Ни́жний Но́вгород. Ба́бушке уже́ во́семьдесят лет, и она́ пло́хо по́льзуется интерне́том, но о́чень лю́бит обща́ться по телефо́ну и получа́ть настоя́щие пи́сьма. В про́шлом ме́сяце О́льга реши́ла сде́лать ей сюрпри́з. Она́ купи́ла ста́рую откры́тку с ви́дом Санкт-Петербу́рга, написа́ла тёплое поздравле́ние и отпра́вила её по обы́чной по́чте.\n\nПосы́лка и откры́тка шли не́сколько дней. К пя́тнице почтальо́н принёс конве́рт к до́му ба́бушки и переда́л его́ ли́чно в ру́ки. Ба́бушка так обра́довалась э́тому просто́му пода́рку, что сра́зу позвони́ла вну́чке. Она́ рассказа́ла О́льге, что в мо́лодости ча́сто гуля́ла по Не́вскому проспе́кту и посыла́ла откры́тки друзья́м. Благодаря́ одно́й ма́ленькой откры́тке ве́чер преврати́лся в настоя́щий пра́здник для обе́их.",
+    "translation_de": "Jeden Sonntag ruft Olga unbedingt ihre Großmutter in Nischni Nowgorod an. Die Großmutter ist schon achtzig Jahre alt und nutzt das Internet kaum, aber sie telefoniert sehr gern und bekommt gern echte Briefe. Letzten Monat beschloss Olga, ihr eine Überraschung zu machen. Sie kaufte eine alte Postkarte mit einer Ansicht von Sankt Petersburg, schrieb einen herzlichen Glückwunsch und schickte sie mit der normalen Post.\n\nDas Paket und die Postkarte waren mehrere Tage unterwegs. Bis Freitag brachte der Postbote den Umschlag zum Haus der Großmutter und übergab ihn persönlich. Die Großmutter freute sich so sehr über dieses einfache Geschenk, dass sie sofort ihre Enkelin anrief. Sie erzählte Olga, dass sie in ihrer Jugend oft über den Newski-Prospekt spazierte und Freunden Postkarten schickte. Dank einer einzigen kleinen Postkarte verwandelte sich der Abend in ein echtes Fest für beide.",
+    "notes_de": "Beachten Sie die Dichte an Dativstrukturen: *звони́т свое́й ба́бушке*, *ба́бушке во́семьдесят лет*, *обща́ться по телефо́ну*, *сде́лать ей сюрпри́з*, *по обы́чной по́чте*, *к пя́тнице*, *к до́му*, *обра́довалась э́тому просто́му пода́рку*, *позвони́ла вну́чке*, *гуля́ла по Не́вскому проспе́кту*, *посыла́ла друзья́м*, *благодаря́ одно́й ма́ленькой откры́тке*."
+  },
+  "exercises": [
+    {
+      "id": "ru_l20_e01",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Hören Sie den Satz und wählen Sie die richtige deutsche Bedeutung.",
+      "audio_text_ru": "Я позвоню́ на́шему преподава́телю по́сле ле́кции.",
+      "voice": "female",
+      "options": [
+        "Ich rufe unseren Dozenten nach der Vorlesung an.",
+        "Ich treffe unseren Dozenten vor der Vorlesung.",
+        "Ich schreibe unserem Dozenten während der Vorlesung.",
+        "Ich habe unseren Dozenten gestern angerufen."
+      ],
+      "correct_index": 0,
+      "explanation_de": "«позвоню́» ist perfektiv Futur (ich werde anrufen), «на́шему преподава́телю» steht im Dativ Singular, und «по́сле ле́кции» bedeutet „nach der Vorlesung“."
+    },
+    {
+      "id": "ru_l20_e02",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Hören Sie die Frage und wählen Sie die logischste Antwort.",
+      "audio_text_ru": "Куда́ ты идёшь так бы́стро?",
+      "voice": "male",
+      "options": [
+        "К врачу́, у меня́ приём в де́сять.",
+        "По телефо́ну, о́чень гро́мко.",
+        "Благодаря́ моему́ бра́ту.",
+        "Отправля́ю посы́лку вчера́."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Auf die Frage «Куда́ ты идёшь?» antwortet man bei einer Person mit «к + Dativ»: «К врачу́» (zum Arzt)."
+    },
+    {
+      "id": "ru_l20_e03",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Welchen russischen Satz hören Sie?",
+      "audio_text_ru": "Гро́мкий шум меша́ет сосе́дям спать.",
+      "voice": "female",
+      "options": [
+        "Гро́мкий шум меша́ет сосе́дям спать.",
+        "Гро́мкий шум меша́ет сосе́ду спать.",
+        "Гро́мкий шум помога́ет сосе́дям спать.",
+        "Ти́хий шум меша́ет сосе́дям рабо́тать."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Zu hören ist der Dativ Plural «сосе́дям» zusammen mit «меша́ет» (stört) und «гро́мкий шум» (lauter Lärm)."
+    },
+    {
+      "id": "ru_l20_e04",
+      "type": "word_bank",
+      "prompt_de": "Bauen Sie den russischen Satz: „Wir schicken den Verwandten ein Paket per Post.“",
+      "target_tokens": [
+        "Мы",
+        "отправля́ем",
+        "посы́лку",
+        "ро́дственникам",
+        "по",
+        "по́чте."
+      ],
+      "distractors": [
+        "ро́дственников",
+        "по́чту",
+        "в"
+      ],
+      "translation_ru": "Мы отправля́ем посы́лку ро́дственникам по по́чте.",
+      "voice": "male",
+      "explanation_de": "Die Sache steht im Akkusativ («посы́лку»), die Empfänger im Dativ Plural («ро́дственникам») und der Versandweg mit «по + Dativ» («по по́чте»)."
+    },
+    {
+      "id": "ru_l20_e05",
+      "type": "word_bank",
+      "prompt_de": "Bauen Sie den russischen Satz: „Ruf mich bitte bis zum Abend an!“",
+      "target_tokens": [
+        "Позвони́",
+        "мне,",
+        "пожа́луйста,",
+        "к",
+        "ве́черу!"
+      ],
+      "distractors": [
+        "меня́,",
+        "до",
+        "ве́чера!"
+      ],
+      "translation_ru": "Позвони́ мне, пожа́луйста, к ве́черу!",
+      "voice": "female",
+      "explanation_de": "Nach «позвони́ть» steht die Person im Dativ («мне», nicht Akk. «меня́»!). Die Frist „bis zum Abend“ wird hier idiomatisch mit «к ве́черу» (Dativ) ausgedrückt."
+    },
+    {
+      "id": "ru_l20_e06",
+      "type": "word_bank",
+      "prompt_de": "Bauen Sie den russischen Satz: „Er lächelte meine jüngere Schwester an.“",
+      "target_tokens": [
+        "Он",
+        "улыбну́лся",
+        "мое́й",
+        "мла́дшей",
+        "сестре́."
+      ],
+      "distractors": [
+        "мою́",
+        "мла́дшую",
+        "сестру́."
+      ],
+      "translation_ru": "Он улыбну́лся мое́й мла́дшей сестре́.",
+      "voice": "male",
+      "explanation_de": "«улыба́ться / улыбну́ться» verlangt im Russischen den Dativ («кому́?»), also «мое́й мла́дшей сестре́» (nicht den Akkusativ)."
+    },
+    {
+      "id": "ru_l20_e07",
+      "type": "grammar_cloze",
+      "prompt_de": "Wählen Sie die korrekte Dativform des Pronomens nach der Präposition к.",
+      "sentence_ru": "В суббо́ту мы пойдём в го́сти к ___.",
+      "sentence_de": "Am Samstag gehen wir zu ihnen zu Besuch.",
+      "options": [
+        "ним",
+        "им",
+        "них",
+        "их"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Nach der Präposition «к» steht der Dativ mit н--Erweiterung: «они́» → «к ним» (ohne Präposition: «им»)."
+    },
+    {
+      "id": "ru_l20_e08",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänzen Sie die korrekte Dativ-Plural-Form.",
+      "sentence_ru": "Учи́тель объясня́ет но́вую те́му всем ___.",
+      "sentence_de": "Der Lehrer erklärt allen Studenten das neue Thema.",
+      "options": [
+        "студе́нтам",
+        "студе́нтов",
+        "студе́нтах",
+        "студе́нтами"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Das indirekte Objekt steht im Dativ Plural: Endung «-ам» («всем студе́нтам»)."
+    },
+    {
+      "id": "ru_l20_e09",
+      "type": "grammar_cloze",
+      "prompt_de": "Wählen Sie die richtige Präposition.",
+      "sentence_ru": "Мы до́лго гуля́ли ___ ста́рому па́рку и говори́ли о жи́зни.",
+      "sentence_de": "Wir spazierten lange durch den alten Park und sprachen über das Leben.",
+      "options": [
+        "по",
+        "к",
+        "в",
+        "от"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Für die Bewegung auf/durch eine Fläche verwendet man «по + Dativ»: «по ста́рому па́рку»."
+    },
+    {
+      "id": "ru_l20_e10",
+      "type": "reading_comprehension",
+      "prompt_de": "Lesen Sie die kurze Nachricht und beantworten Sie die Frage.",
+      "passage_ru": "Ма́ма, приве́т! Сего́дня я иду́ к врачу́, поэ́тому не смогу́ зайти́ к тебе́ днём. Но к ве́черу я освобожу́сь, отпра́влю тебе́ сообще́ние и сра́зу позвоню́. Переда́й приве́т па́пе!",
+      "question_de": "Was verspricht die schreibende Person der Mutter?",
+      "options": [
+        "Gegen Abend eine Nachricht zu schicken und sofort anzurufen.",
+        "Schon mittags bei ihr vorbeizukommen.",
+        "Zusammen mit dem Vater zum Arzt zu gehen.",
+        "Ein Paket per Post zu senden."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Im Text heißt es: «к ве́черу я освобожу́сь, отпра́влю тебе́ сообще́ние и сра́зу позвоню́»."
+    },
+    {
+      "id": "ru_l20_e11",
+      "type": "reading_comprehension",
+      "prompt_de": "Lesen Sie den Hinweis und beantworten Sie die Frage.",
+      "passage_ru": "Уважа́емые клие́нты! Благодари́м вас за зака́з. Посы́лка передана́ курье́ру и придёт по ука́занному а́дресу к четве́ргу. Про́сим не меша́ть води́телю и отве́тить на его́ звоно́к по телефо́ну.",
+      "question_de": "Bis wann soll das Paket an der angegebenen Adresse eintreffen?",
+      "options": [
+        "Bis Donnerstag.",
+        "Bis Montag.",
+        "Bis Freitagabend.",
+        "Noch heute Nachmittag."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Die Zeitangabe «к четве́ргу» (Dativ) bedeutet „bis Donnerstag“."
+    },
+    {
+      "id": "ru_l20_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hören Sie?",
+      "audio_text_ru": "по́чте",
+      "voice": "female",
+      "phonetic_focus_de": "Dativ vs. Präpositiv/Akkusativ Endung: -те vs. -ту",
+      "options": [
+        {
+          "ru": "по́чте",
+          "plain": "почте",
+          "german": "Post (Dat./Präp. Sg.)"
+        },
+        {
+          "ru": "по́чту",
+          "plain": "почту",
+          "german": "Post (Akk. Sg.)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "«по́чте» endet auf den reduzierten vorderen Vokal /-e/ (wie in «по по́чте»), nicht auf gerundetes /-u/."
+    },
+    {
+      "id": "ru_l20_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hören Sie?",
+      "audio_text_ru": "им",
+      "voice": "male",
+      "phonetic_focus_de": "Ohne vs. mit н--Anlaut nach Präpositionen: им vs. ним",
+      "options": [
+        {
+          "ru": "им",
+          "plain": "им",
+          "german": "ihnen (Dat. ohne Präposition)"
+        },
+        {
+          "ru": "ним",
+          "plain": "ним",
+          "german": "ihnen (Dat. nach Präposition, z. B. к ним)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Zu hören ist «им» ohne anlautendes /n/ — diese Form verwendet man ohne Präposition (z. B. «Я им звоню́»)."
+    },
+    {
+      "id": "ru_l20_e14",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordnen Sie die Dativ-Begriffe und Verben ihrer deutschen Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "зави́довать",
+          "right": "beneiden (+ Dat.)"
+        },
+        {
+          "left": "получа́тель",
+          "right": "Empfänger"
+        },
+        {
+          "left": "благодаря́",
+          "right": "dank (+ Dat.)"
+        },
+        {
+          "left": "поздравле́ние",
+          "right": "Glückwunsch"
+        },
+        {
+          "left": "меша́ть",
+          "right": "stören (+ Dat.)"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Alle fünf Ausdrücke gehören zum Kernwortschatz von Lektion 20; besonders «зави́довать» und «меша́ть» weichen in ihrer Dativrektion vom Deutschen ab."
+    },
+    {
+      "id": "ru_l20_e15",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Hören Sie die Wörter und ordnen Sie sie der richtigen Schreibweise zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "посы́лка",
+          "audio_ru": "посы́лка"
+        },
+        {
+          "left": "Audio 2",
+          "right": "откры́тка",
+          "audio_ru": "откры́тка"
+        },
+        {
+          "left": "Audio 3",
+          "right": "ро́дственник",
+          "audio_ru": "ро́дственник"
+        },
+        {
+          "left": "Audio 4",
+          "right": "приглаше́ние",
+          "audio_ru": "приглаше́ние"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Achten Sie auf die Betonung: «посы́лка», «откры́тка», «ро́дственник» (auf der ersten Silbe!) und «приглаше́ние»."
+    }
+  ]
+}

@@ -1,0 +1,1296 @@
+{
+  "id": 39,
+  "module_id": 9,
+  "language_code": "ru",
+  "title_de": "Konditionalsätze (е́сли / е́сли бы), indirekte Rede & что́бы",
+  "title_ru": "Усло́вные предложе́ния, ко́свенная речь и что́бы",
+  "subtitle_de": "Reale vs. irreale Bedingungen, Tempuserhaltung in der indirekten Rede sowie Infinitiv vs. Präteritum nach что́бы",
+  "level": "B1",
+  "estimated_minutes": 40,
+  "xp_reward": 180,
+  "summary_de": "Diese Lektion bündelt drei unverzichtbare Strukturen gehobener und alltäglicher B1-Kommunikation. Sie unterscheiden zielsicher reale Bedingungen (е́сли + Indikativ) von irrealen Wünschen und Hypothesen (е́сли бы + Präteritum), meistern die russische Tempuserhaltung in der indirekten Rede (kein Konjunktiv, kein Zeitenwechsel!) und beherrschen die zentrale Spaltung bei что́бы: Infinitiv bei gleichem Subjekt, Präteritum bei verschiedenen Subjekten.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Reale (е́сли) vs. irreale Konditionalsätze (е́сли бы)",
+      "body_md": "Das Russische kennt **keinen eigenen Konjunktiv-Verbmodus**. Stattdessen bildet es den Irrealis mit der Partikel **бы** plus dem **Präteritum** — sowohl im *е́сли бы*-Nebensatz als auch im Hauptsatz!\n\n| Typ | Struktur | Beispiel | Zeitbedeutung |\n|---|---|---|---|\n| **Real** | **е́сли** + Präsens/Futur, …, Präsens/Futur/Imperativ | *Е́сли бу́дет вре́мя, я приду́.* | Gegenwart / Zukunft (real möglich) |\n| **Irreal (Gegenwart / Zukunft / Vergangenheit)** | **е́сли бы** + Präteritum, …, **бы** + Präteritum | *Е́сли бы у меня́ бы́ло вре́мя, я бы пришёл.* | kontrafaktisch oder hypothetisch (Zeit ergibt sich aus Kontext/Adverbien!) |\n\nBeachten Sie: **бы** steht niemals isoliert am Satzanfang und wird im Hauptsatz flexibel nach dem betonten Wort oder hinter dem Subjekt platziert (*Я бы с удово́льствием пошёл!*). Im gesprochenen Russisch kann **бы** mit *если* und Adverbien verschmelzen, bleibt schriftlich jedoch getrennt.",
+      "examples": [
+        {
+          "ru": "Е́сли за́втра бу́дет хоро́шая пого́да, мы пое́дем за́ город.",
+          "de": "Wenn morgen schönes Wetter ist, fahren wir ins Grüne.",
+          "note_de": "Reale Bedingung: im Russischen Futur in BEIDEN Teilsätzen!",
+          "voice": "female"
+        },
+        {
+          "ru": "Е́сли бы я знал его́ но́мер, я бы ему́ позвони́л.",
+          "de": "Wenn ich seine Nummer wüsste, würde ich ihn anrufen.",
+          "note_de": "Irrealis: е́сли бы + Prät. … бы + Prät.",
+          "voice": "male"
+        },
+        {
+          "ru": "Е́сли бы мы вы́шли на де́сять мину́т ра́ньше, мы бы не опозда́ли.",
+          "de": "Wenn wir zehn Minuten früher losgegangen wären, hätten wir uns nicht verspätet.",
+          "note_de": "Dieselbe Form gilt für Vergangenheit (Kontext: ра́ньше).",
+          "voice": "female"
+        },
+        {
+          "ru": "Я бы с ра́достью вы́пил ча́шку ко́фе.",
+          "de": "Ich würde gern eine Tasse Kaffee trinken.",
+          "note_de": "Höflicher Wunsch mit бы + Präteritum",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Indirekte Rede: Tempuserhaltung & indirekte Fragen mit ли",
+      "body_md": "Anders als das Deutsche (Konjunktiv I: *er sagte, er komme*) oder das Englische (*Backshift*) **behält das Russische in der indirekten Rede exakt das Tempus der direkten Rede bei**!\n\n| Direkte Rede | Indirekte Rede im Russischen | Regel |\n|---|---|---|\n| *«Я **чита́ю** кни́гу.»* | Он сказа́л, что **чита́ет** кни́гу. | Präsens bleibt **Präsens**! |\n| *«Я **приду́** за́втра.»* | Она́ сказа́ла, что **придёт** за́втра. | Futur bleibt **Futur**! |\n| *«Я **была́** в Москве́.»* | Она́ сказа́ла, что **была́** в Москве́. | Präteritum bleibt **Präteritum**! |\n| *«Ты **пойдёшь**?»* | Он спроси́л, **пойду́ ли** я. | Ja/Nein-Frage → **Verb + ли**! |\n| *«**Приходи́** ко мне!»* | Он попроси́л, **что́бы** я **пришёл**. | Aufforderung → **что́бы + Präteritum**! |\n\nWichtig: Nach *что́бы* in wiedergegebenen Bitten oder Anordnungen wird der **Imperativ** nicht übernommen, sondern immer durch **что́бы + Präteritum** ersetzt.",
+      "examples": [
+        {
+          "ru": "А́нна сказа́ла, что сейча́с си́льно занята́, но ве́чером перезвони́т.",
+          "de": "Anna sagte, sie sei jetzt sehr beschäftigt, werde aber abends zurückrufen.",
+          "note_de": "Präsens (занята́) und Futur (перезвони́т) bleiben erhalten!",
+          "voice": "female"
+        },
+        {
+          "ru": "Преподава́тель спроси́л, поня́ли ли мы но́вое пра́вило.",
+          "de": "Der Lehrer fragte, ob wir die neue Regel verstanden hätten.",
+          "note_de": "Indirekte Ja/Nein-Frage: Verb (поня́ли) + ли — niemals что!",
+          "voice": "male"
+        },
+        {
+          "ru": "Колле́га попроси́л, что́бы я отпра́вил фа́йл до обе́да.",
+          "de": "Der Kollege bat mich, die Datei vor dem Mittagessen abzuschicken.",
+          "note_de": "Wiedergegebene Bitte: что́бы + Präteritum (отпра́вил)",
+          "voice": "female"
+        },
+        {
+          "ru": "Дире́ктор уточни́л, когда́ начина́ется совеща́ние.",
+          "de": "Der Direktor fragte genau nach, wann die Besprechung beginnt.",
+          "note_de": "W-Frage: Fragewort (когда́) ohne ли, Tempus unverändert",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Die entscheidende Regel für что́бы: Infinitiv vs. Präteritum",
+      "body_md": "Nach **что́бы** (*damit / um zu / dass*) richtet sich die Verbform streng nach den **Subjekten** der beiden Teilsätze:\n\n| Subjektkonstellation | Form nach что́бы | Beispiel |\n|---|---|---|\n| **Gleiches Subjekt** | **что́бы + Infinitiv** | **Я** прие́хал, **что́бы уви́деть** друзе́й. (*Ich bin gekommen, um Freunde zu sehen.*) |\n| **Verschiedene Subjekte** | **что́бы + Präteritum** *(auch bei Gegenwarts-/Zukunftsbezug!)* | **Я** хочу́, **что́бы ты прие́хал**. (*Ich will, dass du kommst.*) |\n\nTypische Auslöser für **что́бы + Präteritum**: *хоте́ть*, *проси́ть*, *сове́товать*, *тре́бовать*, *жела́ть*, *наста́ивать*, *ну́жно / на́до / ва́жно*, *боя́ться* (*что́бы не*). Achtung: *наде́яться* und *ду́мать* stehen im Bejahungssatz mit **что** (*наде́юсь, что он придёт*), nicht mit что́бы!",
+      "examples": [
+        {
+          "ru": "Я учу́ ру́сский язы́к, что́бы свобо́дно обща́ться с друзья́ми.",
+          "de": "Ich lerne Russisch, um mich frei mit Freunden zu unterhalten.",
+          "note_de": "Gleiches Subjekt (ich/ich) → что́бы + Infinitiv",
+          "voice": "female"
+        },
+        {
+          "ru": "Роди́тели хотя́т, что́бы я нашла́ хоро́шую рабо́ту.",
+          "de": "Die Eltern wollen, dass ich eine gute Arbeit finde.",
+          "note_de": "Verschiedene Subjekte (Eltern vs. ich) → что́бы + Präteritum (нашла́)!",
+          "voice": "female"
+        },
+        {
+          "ru": "Врач посове́товал мне, что́бы я бо́льше отдыха́л.",
+          "de": "Der Arzt riet mir, dass ich mich mehr ausruhe.",
+          "note_de": "сове́товать + что́бы + Präteritum (oder Infinitiv: сове́товал мне отдыха́ть)",
+          "voice": "male"
+        },
+        {
+          "ru": "Ва́жно, что́бы ка́ждый уча́стник прове́рил свои́ да́нные.",
+          "de": "Es ist wichtig, dass jeder Teilnehmer seine Daten überprüft.",
+          "note_de": "Unpersönlicher Hauptsatz (ва́жно) + eigenes Subjekt → что́бы + Präteritum",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "что́бы + Infinitiv oder Präteritum?",
+      "body_md": "Zählen Sie die Subjekte: **1 Subjekt → Infinitiv** (*Я чита́ю, что́бы зна́ть*). **2 Subjekte → Präteritum** (*Я хочу́, что́бы ты знал*). Das Präteritum nach *что́бы* hat hier **keine Vergangenheitsbedeutung**, sondern drückt einen Wunsch oder eine Forderung aus!"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Kein „если“ für indirekte Ja/Nein-Fragen!",
+      "body_md": "Einer der häufigsten Fehler deutscher Muttersprachler: *«Он спроси́л, е́сли я приду́»* ist **falsch**! Im Russischen steht **е́сли** nur für Bedingungen (*wenn/falls*). Indirekte Entscheidungsfragen (*ob*) werden ausschließlich mit der Partikel **ли** gebildet: *Он спроси́л, **приду́ ли** я.*"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Indirekte Rede = „Zeiten-Einfrierer“",
+      "body_md": "Vergessen Sie in der russischen indirekten Rede den Konjunktiv I und jede Zeitenverschiebung! Fragen Sie sich einfach: *Was genau hat die Person wörtlich gesagt?* Setzen Sie **что** davor, passen Sie die Pronomen an (я → он/она́) — das **Verbtempus bleibt genau gleich**."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Höflichkeits-Irrealis im Alltag",
+      "body_md": "Mit **бы** klingen Bitten und Wünsche deutlich weicher und höflicher: *«Я хоте́л бы спроси́ть…»* (Ich würde gern fragen…), *«Не могли́ бы вы подсказа́ть?»* (Könnten Sie mir vielleicht sagen?), *«Мне бы ча́йку»* (umgangssprachlich: Ich hätte gern einen Tee)."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "е́сли бы да кабы́: Sprichwörtlicher Zweifel an bloßen Konjunktiven",
+    "body_md": "Im russischen Volksmund gibt es das ironische Sprichwort *«Е́сли бы да кабы́, да во рту росли́ грибы́…»* (wörtlich etwa: „Wenn im Mund Pilze wüchsen…“ — sinngemäß: *Hätte, hätte, Fahrradkette*). Es zeigt, wie bewusst die russische Sprachkultur zwischen realen Plänen (**е́сли**) und reinen Luftschlössern (**е́сли бы**) trennt. Gerade in familiären oder freundschaftlichen Gesprächen über Berufswechsel und Zukunftspläne schwingt bei übermäßigem *е́сли бы* manchmal eine leichte Skepsis mit — weshalb man konkrete Vorschläge lieber realistisch mit **е́сли** oder mit dem pragmatischen **дава́й(те)** einleitet."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l39_v01",
+      "word": "е́сли",
+      "plain": "если",
+      "transliteration": "yesli",
+      "german": "wenn, falls (reale Bedingung)",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "niemals für indirektes „ob“ (dafür ли!)"
+      },
+      "example_ru": "Е́сли ты освободи́шься ра́ньше, напиши́ мне.",
+      "example_de": "Wenn du früher frei wirst, schreib mir.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v02",
+      "word": "е́сли бы",
+      "plain": "если бы",
+      "transliteration": "yesli by",
+      "german": "wenn (irreal, + Präteritum)",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "immer mit Präteritum im Neben- und Hauptsatz"
+      },
+      "example_ru": "Е́сли бы я был в Москве́, мы бы встре́тились.",
+      "example_de": "Wenn ich in Moskau wäre, würden wir uns treffen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v03",
+      "word": "что́бы",
+      "plain": "чтобы",
+      "transliteration": "chtoby",
+      "german": "damit; um zu; dass (Wunsch/Aufforderung)",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "gleiches Subjekt → Infinitiv; verschiedene Subjekte → Präteritum"
+      },
+      "example_ru": "Я хочу́, что́бы ты меня́ поня́л.",
+      "example_de": "Ich möchte, dass du mich verstehst.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v04",
+      "word": "усло́вие",
+      "plain": "условие",
+      "transliteration": "usloviye",
+      "german": "Bedingung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "усло́вия",
+        "nominative_pl": "усло́вия",
+        "animate": false
+      },
+      "example_ru": "Мы согла́сны на одно́ усло́вие.",
+      "example_de": "Wir stimmen unter einer Bedingung zu.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v05",
+      "word": "усло́вный",
+      "plain": "условный",
+      "transliteration": "uslovnyy",
+      "german": "bedingt, Konditional-",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "усло́вное предложе́ние = Konditionalsatz"
+      },
+      "example_ru": "Сейча́с мы разбира́ем усло́вные предложе́ния.",
+      "example_de": "Jetzt behandeln wir Konditionalsätze.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v06",
+      "word": "сослага́тельный",
+      "plain": "сослагательный",
+      "transliteration": "soslagatel'nyy",
+      "german": "Konjunktiv- (сослага́тельное наклоне́ние)",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Fachbegriff der Grammatik"
+      },
+      "example_ru": "В ру́сском языке́ сослага́тельное наклоне́ние стро́ится с части́цей «бы».",
+      "example_de": "Im Russischen wird der Konjunktiv mit der Partikel «бы» gebildet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v07",
+      "word": "ко́свенный",
+      "plain": "косвенный",
+      "transliteration": "kosvennyy",
+      "german": "indirekt (ко́свенная речь)",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "auch: ко́свенный паде́ж = obliquer Kasus"
+      },
+      "example_ru": "В ко́свенной ре́чи вре́мя глаго́ла не меня́ется.",
+      "example_de": "In der indirekten Rede ändert sich das Tempus des Verbs nicht.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v08",
+      "word": "прямо́й",
+      "plain": "прямой",
+      "transliteration": "pryamoy",
+      "german": "direkt, gerade (пряма́я речь)",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Gegenteil von ко́свенный"
+      },
+      "example_ru": "Переведи́ пряму́ю речь в ко́свенную.",
+      "example_de": "Überführe die direkte Rede in die indirekte.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v09",
+      "word": "цита́та",
+      "plain": "цитата",
+      "transliteration": "tsitata",
+      "german": "Zitat",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "цита́ты",
+        "nominative_pl": "цита́ты",
+        "animate": false
+      },
+      "example_ru": "Внача́ле статьи́ стои́т то́чная цита́та из фи́льма.",
+      "example_de": "Am Anfang des Artikels steht ein genaues Zitat aus dem Film.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v10",
+      "word": "сомне́ние",
+      "plain": "сомнение",
+      "transliteration": "somneniye",
+      "german": "Zweifel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "сомне́ния",
+        "nominative_pl": "сомне́ния",
+        "animate": false
+      },
+      "example_ru": "У меня́ нет сомне́ний, что всё полу́чится.",
+      "example_de": "Ich habe keine Zweifel, dass alles klappen wird.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v11",
+      "word": "предположе́ние",
+      "plain": "предположение",
+      "transliteration": "predpolozheniye",
+      "german": "Annahme, Vermutung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "предположе́ния",
+        "nominative_pl": "предположе́ния",
+        "animate": false
+      },
+      "example_ru": "Э́то то́лько предположе́ние, да́нные ещё проверя́ют.",
+      "example_de": "Das ist nur eine Vermutung, die Daten werden noch geprüft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v12",
+      "word": "пожела́ние",
+      "plain": "пожелание",
+      "transliteration": "pozhelaniye",
+      "german": "Wunsch (auch Kundenwunsch)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "пожела́ния",
+        "nominative_pl": "пожела́ния",
+        "animate": false
+      },
+      "example_ru": "Мы учли́ все ва́ши пожела́ния по гра́фику.",
+      "example_de": "Wir haben all Ihre Wünsche zum Zeitplan berücksichtigt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v13",
+      "word": "сове́т",
+      "plain": "совет",
+      "transliteration": "sovet",
+      "german": "Rat, Ratschlag",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сове́та",
+        "nominative_pl": "сове́ты",
+        "animate": false
+      },
+      "example_ru": "Спаси́бо за сове́т — он мне о́чень помо́г!",
+      "example_de": "Danke für den Rat — er hat mir sehr geholfen!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v14",
+      "word": "про́сьба",
+      "plain": "просьба",
+      "transliteration": "pros'ba",
+      "german": "Bitte",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "про́сьбы",
+        "nominative_pl": "про́сьбы",
+        "animate": false
+      },
+      "example_ru": "У меня́ к тебе́ небольша́я про́сьба.",
+      "example_de": "Ich habe eine kleine Bitte an dich.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v15",
+      "word": "тре́бование",
+      "plain": "требование",
+      "transliteration": "trebovaniye",
+      "german": "Forderung, Anforderung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "тре́бования",
+        "nominative_pl": "тре́бования",
+        "animate": false
+      },
+      "example_ru": "Э́то гла́вное тре́бование для уча́стия в прое́кте.",
+      "example_de": "Das ist die Hauptanforderung für die Teilnahme am Projekt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v16",
+      "word": "наме́рение",
+      "plain": "намерение",
+      "transliteration": "namereniye",
+      "german": "Absicht",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "наме́рения",
+        "nominative_pl": "наме́рения",
+        "animate": false
+      },
+      "example_ru": "Он сказа́л, что у него́ серьёзные наме́рения.",
+      "example_de": "Er sagte, dass er ernste Absichten habe.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v17",
+      "word": "цель",
+      "plain": "цель",
+      "transliteration": "tsel'",
+      "german": "Ziel, Zweck",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "це́ли",
+        "nominative_pl": "це́ли",
+        "animate": false
+      },
+      "example_ru": "Моя́ цель — свобо́дно говори́ть по-ру́сски к ле́ту.",
+      "example_de": "Mein Ziel ist es, bis zum Sommer fließend Russisch zu sprechen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v18",
+      "word": "слу́чай",
+      "plain": "случай",
+      "transliteration": "sluchay",
+      "german": "Fall, Gelegenheit, Zufall",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "слу́чая",
+        "nominative_pl": "слу́чаи",
+        "animate": false
+      },
+      "example_ru": "На вся́кий слу́чай возьми́ с собо́й зонт.",
+      "example_de": "Nimm für alle Fälle einen Regenschirm mit.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v19",
+      "word": "в слу́чае",
+      "plain": "в случае",
+      "transliteration": "v sluchaye",
+      "german": "im Falle (von + Gen.)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "в слу́чае е́сли = für den Fall, dass"
+      },
+      "example_ru": "В слу́чае измене́ний мы сра́зу предупреди́м вас.",
+      "example_de": "Im Falle von Änderungen informieren wir Sie sofort.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v20",
+      "word": "ина́че",
+      "plain": "иначе",
+      "transliteration": "inache",
+      "german": "sonst, andernfalls",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "drückt die negative Folge einer Nicht-Erfüllung aus"
+      },
+      "example_ru": "Выходи́ сейча́с, ина́че опозда́ешь на по́езд.",
+      "example_de": "Geh jetzt los, sonst verpasst du den Zug.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v21",
+      "word": "всё равно́",
+      "plain": "всё равно",
+      "transliteration": "vsyo ravno",
+      "german": "sowieso, egal, trotzdem",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "мне всё равно́ = es ist mir egal"
+      },
+      "example_ru": "Да́же е́сли бу́дет дождь, мы всё равно́ пойдём гуля́ть.",
+      "example_de": "Selbst wenn es regnet, gehen wir trotzdem spazieren.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v22",
+      "word": "вдруг",
+      "plain": "вдруг",
+      "transliteration": "vdrug",
+      "german": "plötzlich; was, wenn etwa",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "oft als Sorge: а вдруг…? = was, wenn…?"
+      },
+      "example_ru": "Возьми́ тёплую ку́ртку, а вдруг похолода́ет!",
+      "example_de": "Nimm eine warme Jacke mit — was, wenn es plötzlich kalt wird!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v23",
+      "word": "жела́тельно",
+      "plain": "желательно",
+      "transliteration": "zhelatel'no",
+      "german": "wünschenswert, am besten",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "oft mit что́бы + Präteritum oder Infinitiv"
+      },
+      "example_ru": "Жела́тельно, что́бы вы подтверди́ли встре́чу до пяти́.",
+      "example_de": "Es wäre wünschenswert, dass Sie den Termin bis fünf bestätigen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v24",
+      "word": "сове́товать",
+      "plain": "советовать",
+      "transliteration": "sovetovat'",
+      "german": "raten, empfehlen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "посове́товать",
+        "conjugation": "I",
+        "form_1sg": "сове́тую",
+        "form_3pl": "сове́туют",
+        "case_government": "кому́? (Dat.) + Inf. / что́бы + Prät."
+      },
+      "example_ru": "Я сове́тую тебе́ перезвони́ть ему́ за́втра у́тром.",
+      "example_de": "Ich rate dir, ihn morgen früh zurückzurufen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v25",
+      "word": "проси́ть",
+      "plain": "просить",
+      "transliteration": "prosit'",
+      "german": "bitten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "попроси́ть",
+        "conjugation": "II",
+        "form_1sg": "прошу́",
+        "form_3pl": "про́сят",
+        "case_government": "кого́? (Akk.) + Inf. / что́бы + Prät."
+      },
+      "example_ru": "Он проси́л, что́бы мы не шуме́ли по́сле де́сяти.",
+      "example_de": "Er bat darum, dass wir nach zehn nicht lärmen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v26",
+      "word": "тре́бовать",
+      "plain": "требовать",
+      "transliteration": "trebovat'",
+      "german": "fordern, verlangen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "потре́бовать",
+        "conjugation": "I",
+        "form_1sg": "тре́бую",
+        "form_3pl": "тре́буют",
+        "case_government": "чего́? (Gen.) / что́бы + Prät."
+      },
+      "example_ru": "Зако́н тре́бует, что́бы у пассажи́ра был биле́т.",
+      "example_de": "Das Gesetz verlangt, dass der Fahrgast eine Fahrkarte hat.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v27",
+      "word": "передава́ть",
+      "plain": "передавать",
+      "transliteration": "peredavat'",
+      "german": "weitergeben, übermitteln",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "переда́ть",
+        "conjugation": "I",
+        "form_1sg": "передаю́",
+        "form_3pl": "передаю́т",
+        "case_government": "что? (Akk.) кому́? (Dat.)"
+      },
+      "example_ru": "Переда́й ему́, что я бу́ду че́рез пятна́дцать мину́т.",
+      "example_de": "Richte ihm aus, dass ich in fünfzehn Minuten da bin.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v28",
+      "word": "переспра́шивать",
+      "plain": "переспрашивать",
+      "transliteration": "peresprashivat'",
+      "german": "noch einmal nachfragen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "переспроси́ть",
+        "conjugation": "I",
+        "form_1sg": "переспра́шиваю",
+        "form_3pl": "переспра́шивают",
+        "case_government": "кого́? (Akk.) / о чём? (Präp.)"
+      },
+      "example_ru": "Извини́, мо́жно переспроси́ть, пра́вильно ли я тебя́ поня́л?",
+      "example_de": "Entschuldigung, darf ich noch einmal nachfragen, ob ich dich richtig verstanden habe?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v29",
+      "word": "сомнева́ться",
+      "plain": "сомневаться",
+      "transliteration": "somnevat'sya",
+      "german": "zweifeln (an + Präp.)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "усомни́ться",
+        "conjugation": "I",
+        "form_1sg": "сомнева́юсь",
+        "form_3pl": "сомнева́ются",
+        "case_government": "в ком?/в чём? (Präp.)"
+      },
+      "example_ru": "Я не сомнева́юсь, что он сдержи́т обеща́ние.",
+      "example_de": "Ich zweifle nicht daran, dass er sein Versprechen hält.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v30",
+      "word": "предполага́ть",
+      "plain": "предполагать",
+      "transliteration": "predpolagat'",
+      "german": "annehmen, vermuten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "предположи́ть",
+        "conjugation": "I",
+        "form_1sg": "предполага́ю",
+        "form_3pl": "предполага́ют",
+        "case_government": "что? (Akk.) / что…"
+      },
+      "example_ru": "Я предполага́ю, что биле́ты уже́ раскупи́ли.",
+      "example_de": "Ich nehme an, dass die Karten schon ausverkauft sind.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v31",
+      "word": "мечта́ть",
+      "plain": "мечтать",
+      "transliteration": "mechtat'",
+      "german": "träumen (von)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "помечта́ть",
+        "conjugation": "I",
+        "form_1sg": "мечта́ю",
+        "form_3pl": "мечта́ют",
+        "case_government": "о ком?/о чём? (Präp.) + Inf."
+      },
+      "example_ru": "Он мечта́ет, что́бы его́ пе́сню услы́шали по ра́дио.",
+      "example_de": "Er träumt davon, dass sein Lied im Radio gehört wird.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v32",
+      "word": "предлага́ть",
+      "plain": "предлагать",
+      "transliteration": "predlagat'",
+      "german": "vorschlagen, anbieten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "предложи́ть",
+        "conjugation": "I",
+        "form_1sg": "предлага́ю",
+        "form_3pl": "предлага́ют",
+        "case_government": "что? (Akk.) кому́? (Dat.) / что́бы + Prät."
+      },
+      "example_ru": "И́горь предложи́л, что́бы мы встре́тились в су́бботу.",
+      "example_de": "Igor schlug vor, dass wir uns am Samstag treffen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v33",
+      "word": "наста́ивать",
+      "plain": "настаивать",
+      "transliteration": "nastaivat'",
+      "german": "bestehen auf",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "настоя́ть",
+        "conjugation": "I",
+        "form_1sg": "наста́иваю",
+        "form_3pl": "наста́ивают",
+        "case_government": "на чём? (Präp.) / что́бы + Prät."
+      },
+      "example_ru": "Юри́ст наста́ивает, что́бы мы перечита́ли догово́р.",
+      "example_de": "Der Jurist besteht darauf, dass wir den Vertrag noch einmal lesen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v34",
+      "word": "запреща́ть",
+      "plain": "запрещать",
+      "transliteration": "zapreshchat'",
+      "german": "verbieten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "запрети́ть",
+        "conjugation": "I",
+        "form_1sg": "запреща́ю",
+        "form_3pl": "запреща́ют",
+        "case_government": "кому́? (Dat.) что? (Akk.) / + Inf."
+      },
+      "example_ru": "В му́зее запреща́ют фотографи́ровать со вспы́шкой.",
+      "example_de": "Im Museum ist es verboten, mit Blitz zu fotografieren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v35",
+      "word": "разреша́ть",
+      "plain": "разрешать",
+      "transliteration": "razreshat'",
+      "german": "erlauben, gestatten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "разреши́ть",
+        "conjugation": "I",
+        "form_1sg": "разреша́ю",
+        "form_3pl": "разреша́ют",
+        "case_government": "кому́? (Dat.) что? (Akk.) / + Inf."
+      },
+      "example_ru": "Врач разреши́л ему́ ненадо́лго выходи́ть на у́лицу.",
+      "example_de": "Der Arzt erlaubte ihm, kurz nach draußen zu gehen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v36",
+      "word": "предупрежда́ть",
+      "plain": "предупреждать",
+      "transliteration": "preduprezhdat'",
+      "german": "warnen, vorab Bescheid geben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "предупреди́ть",
+        "conjugation": "I",
+        "form_1sg": "предупрежда́ю",
+        "form_3pl": "предупрежда́ют",
+        "case_government": "кого́? (Akk.) о чём? (Präp.) / что…"
+      },
+      "example_ru": "Зара́нее предупреди́, е́сли не смо́жешь прийти́.",
+      "example_de": "Sag vorher Bescheid, falls du nicht kommen kannst.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v37",
+      "word": "обеща́ть",
+      "plain": "обещать",
+      "transliteration": "obeshchat'",
+      "german": "versprechen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "biaspectual",
+        "aspect_pair": "пообеща́ть",
+        "conjugation": "I",
+        "form_1sg": "обеща́ю",
+        "form_3pl": "обеща́ют",
+        "case_government": "кому́? (Dat.) что? (Akk.) / + Inf."
+      },
+      "example_ru": "Она́ обеща́ла, что пришлёт фотогра́фии ве́чером.",
+      "example_de": "Sie versprach, dass sie die Fotos am Abend schickt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v38",
+      "word": "убежда́ть",
+      "plain": "убеждать",
+      "transliteration": "ubezhdat'",
+      "german": "überzeugen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "убеди́ть",
+        "conjugation": "I",
+        "form_1sg": "убежда́ю",
+        "form_3pl": "убежда́ют",
+        "case_government": "кого́? (Akk.) в чём? (Präp.) / + Inf."
+      },
+      "example_ru": "Он убеди́л нас, что э́тот маршрут быстре́е.",
+      "example_de": "Er überzeugte uns, dass diese Route schneller ist.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v39",
+      "word": "хоте́лось бы",
+      "plain": "хотелось бы",
+      "transliteration": "khotelos' by",
+      "german": "ich hätte gern / es wäre schön",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "unpersönlich mit Dativ: мне хоте́лось бы + Inf."
+      },
+      "example_ru": "Мне хоте́лось бы попро́бовать э́то блю́до.",
+      "example_de": "Ich würde dieses Gericht gern probieren.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v40",
+      "word": "при усло́вии",
+      "plain": "при условии",
+      "transliteration": "pri uslovii",
+      "german": "unter der Bedingung (dass)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "при усло́вии, что…"
+      },
+      "example_ru": "Мы перенесём встре́чу при усло́вии, что все согла́сны.",
+      "example_de": "Wir verschieben das Treffen unter der Bedingung, dass alle einverstanden sind.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v41",
+      "word": "заявле́ние",
+      "plain": "заявление",
+      "transliteration": "zayavleniye",
+      "german": "Antrag, Erklärung, Stellungnahme",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "заявле́ния",
+        "nominative_pl": "заявле́ния",
+        "animate": false
+      },
+      "example_ru": "Ну́жно написа́ть заявле́ние на о́тпуск за две неде́ли.",
+      "example_de": "Man muss den Urlaubsantrag zwei Wochen vorher schreiben.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v42",
+      "word": "жа́ловаться",
+      "plain": "жаловаться",
+      "transliteration": "zhalovat'sya",
+      "german": "sich beschweren, klagen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пожа́ловаться",
+        "conjugation": "I",
+        "form_1sg": "жа́луюсь",
+        "form_3pl": "жа́луются",
+        "case_government": "кому́? (Dat.) на кого́?/что? (Akk.)"
+      },
+      "example_ru": "Сосе́ди жа́луются, что ве́чером в до́ме сли́шком шу́мно.",
+      "example_de": "Die Nachbarn beschweren sich, dass es abends im Haus zu laut ist.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v43",
+      "word": "наруше́ние",
+      "plain": "нарушение",
+      "transliteration": "narusheniye",
+      "german": "Verstoß, Übertretung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "наруше́ния",
+        "nominative_pl": "наруше́ния",
+        "animate": false
+      },
+      "example_ru": "За наруше́ние пра́вил движе́ния придётся заплати́ть штраф.",
+      "example_de": "Für einen Verstoß gegen die Verkehrsregeln muss man ein Bußgeld zahlen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v44",
+      "word": "нало́г",
+      "plain": "налог",
+      "transliteration": "nalog",
+      "german": "Steuer (Abgabe)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "нало́га",
+        "nominative_pl": "нало́ги",
+        "animate": false
+      },
+      "example_ru": "Е́сли рабо́таешь на себя́, нало́ги опла́чиваешь сам.",
+      "example_de": "Wenn man selbstständig arbeitet, zahlt man die Steuern selbst.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v45",
+      "word": "услу́га",
+      "plain": "услуга",
+      "transliteration": "usluga",
+      "german": "Dienstleistung, Service, Gefallen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "услу́ги",
+        "nominative_pl": "услу́ги",
+        "animate": false
+      },
+      "example_ru": "По́сле перее́зда я заказа́л услу́ги ма́стера че́рез приложе́ние.",
+      "example_de": "Nach dem Umzug habe ich die Dienstleistungen eines Handwerkers über eine App bestellt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v46",
+      "word": "суд",
+      "plain": "суд",
+      "transliteration": "sud",
+      "german": "Gericht, Gerichtsverfahren",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "суда́",
+        "nominative_pl": "суды́",
+        "animate": false
+      },
+      "example_ru": "Е́сли компа́ния не вернёт де́ньги, клие́нт пойдёт в суд.",
+      "example_de": "Wenn die Firma das Geld nicht zurückgibt, geht der Kunde vor Gericht.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l39_v47",
+      "word": "уважа́ть",
+      "plain": "уважать",
+      "transliteration": "uvazhat'",
+      "german": "respektieren, achten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "conjugation": "I",
+        "form_1sg": "уважа́ю",
+        "form_3pl": "уважа́ют",
+        "case_government": "кого́?/что? (Akk.) за что? (Akk.)"
+      },
+      "example_ru": "Ва́жно, что́бы колле́ги уважа́ли мне́ние друг дру́га.",
+      "example_de": "Es ist wichtig, dass Kollegen die Meinung des anderen respektieren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l39_v48",
+      "word": "отка́з",
+      "plain": "отказ",
+      "transliteration": "otkaz",
+      "german": "Ablehnung, Absage",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "отка́за",
+        "nominative_pl": "отка́зы",
+        "animate": false
+      },
+      "example_ru": "Е́сли полу́чим отка́з, попро́буем пода́ть докуме́нты сно́ва.",
+      "example_de": "Wenn wir eine Ablehnung bekommen, versuchen wir, die Unterlagen erneut einzureichen.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l39_d01",
+      "title_de": "Wenn wir mehr Zeit hätten…",
+      "title_ru": "Е́сли бы у нас бы́ло бо́льше вре́мени…",
+      "context_de": "Zwei Freunde planen den Kurzurlaub nach Kasan und geben wieder, was eine Kollegin empfohlen hat.",
+      "lines": [
+        {
+          "speaker": "Ири́на",
+          "voice": "female",
+          "ru": "Ка́тя сказа́ла, что ле́том е́здила в Каза́нь и ей безу́мно понра́вилось.",
+          "de": "Katja sagte, sie sei im Sommer nach Kasan gefahren und es habe ihr wahnsinnig gut gefallen.",
+          "note_de": "Tempuserhaltung: езди́ла / понра́вилось bleiben im Präteritum"
+        },
+        {
+          "speaker": "Дени́с",
+          "voice": "male",
+          "ru": "Пра́вда? А ты спроси́ла, на ско́лько дней лу́чше е́хать?",
+          "de": "Echt? Und hast du gefragt, für wie viele Tage man am besten hinfährt?",
+          "note_de": "indirekte W-Frage mit на ско́лько (ohne ли)"
+        },
+        {
+          "speaker": "Ири́на",
+          "voice": "female",
+          "ru": "Да, она́ сове́товала, что́бы мы взя́ли хотя́ бы четы́ре дня. Ина́че всё не успе́ть.",
+          "de": "Ja, sie riet, dass wir uns mindestens vier Tage nehmen. Sonst schafft man nicht alles.",
+          "note_de": "сове́товала, что́бы + Präteritum (взя́ли)"
+        },
+        {
+          "speaker": "Дени́с",
+          "voice": "male",
+          "ru": "Е́сли бы у меня́ оста́лись дни о́тпуска, я бы хоть за́втра купи́л биле́ты!",
+          "de": "Wenn ich noch Urlaubstage übrig hätte, würde ich am liebsten schon morgen Tickets kaufen!",
+          "note_de": "Irrealis: е́сли бы + оста́лись … я бы купи́л"
+        },
+        {
+          "speaker": "Ири́на",
+          "voice": "female",
+          "ru": "А дава́й уточни́м у нача́льника, отпу́стит ли он тебя́ на пятни́цу?",
+          "de": "Wollen wir beim Chef nachfragen, ob er dich für Freitag freistellt?",
+          "note_de": "indirekte Ja/Nein-Frage: отпу́стит ли он"
+        },
+        {
+          "speaker": "Дени́с",
+          "voice": "male",
+          "ru": "Е́сли отпу́стит — отли́чно, а нет — пое́дем на ма́йские пра́здники.",
+          "de": "Wenn er mich gehen lässt — super, und wenn nicht — fahren wir an den Maifeiertagen.",
+          "note_de": "reale Bedingung: е́сли + vollendetes Futur (отпу́стит)"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l39_r01",
+    "title_de": "Ein kleiner Umzug mit Bedingungen",
+    "title_ru": "Ма́ленький перее́зд с усло́виями",
+    "text_ru": "Неда́вно мой друг Анто́н спроси́л, помогу́ ли я ему́ в суббо́ту с перее́здом. Он предупреди́л, что коро́бок бу́дет о́чень мно́го, и попроси́л, что́бы я пришёл уже́ к девяти́ утра́. Че́стно говоря́, е́сли бы не на́ша ста́рая дру́жба, я бы лу́чше провёл выхо́дной до́ма. Но я всё равно́ согласи́лся при усло́вии, что по́сле рабо́ты мы пойдём в хоро́шее грузи́нское кафе́. Анто́н посмея́лся и обеща́л, что не то́лько угости́т меня́ хинка́ли, но и сам заберёт меня́ на маши́не. В суббо́ту у́тром я просну́лся ра́но, что́бы успе́ть свари́ть ко́фе и собра́ться. В слу́чае дождя́ мы бы до́лго носи́ли ве́щи, одна́ко пого́да оказа́лась со́лнечной — и весь перее́зд за́нял всего́ три часа́.",
+    "translation_de": "Vor Kurzem fragte mich mein Freund Anton, ob ich ihm am Samstag beim Umzug helfe. Er warnte vorab, dass es sehr viele Kisten sein würden, und bat darum, dass ich schon um neun Uhr morgens komme. Ehrlich gesagt, wenn unsere alte Freundschaft nicht wäre, hätte ich das Wochenende lieber zu Hause verbracht. Aber ich sagte trotzdem zu, unter der Bedingung, dass wir nach der Arbeit in ein gutes georgisches Café gehen. Anton lachte und versprach, dass er mich nicht nur auf Chinkali einlädt, sondern mich auch selbst mit dem Auto abholt. Am Samstagmorgen wachte ich früh auf, um noch Kaffee zu kochen und mich fertigzumachen. Im Falle von Regen hätten wir die Sachen lange getragen, doch das Wetter erwies sich als sonnig — und der ganze Umzug dauerte nur drei Stunden.",
+    "notes_de": "Vergleichen Sie die beiden **что́бы**-Formen im Text: **что́бы я пришёл** (verschiedene Subjekte → Präteritum!) gegenüber **что́бы успе́ть** (gleiches Subjekt → Infinitiv!). Außerdem sehen Sie **помогу́ ли** (indirekte Frage), **е́сли бы не… я бы провёл** (Irrealis) und die Tempuserhaltung bei **предупреди́л, что бу́дет** und **обеща́л, что угости́т**."
+  },
+  "exercises": [
+    {
+      "id": "ru_l39_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Verbform nach что́бы (verschiedene Subjekte!).",
+      "sentence_ru": "Я хочу́, что́бы ты ___ э́ту кни́гу.",
+      "sentence_de": "Ich möchte, dass du dieses Buch liest.",
+      "options": [
+        "прочита́л",
+        "прочита́ешь",
+        "чита́ешь",
+        "чита́ть"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Verschiedene Subjekte (я vs. ты) verlangen nach что́бы immer das Präteritum: прочита́л (ohne Vergangenheitsbedeutung)."
+    },
+    {
+      "id": "ru_l39_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze die richtige Form (gleiches Subjekt!).",
+      "sentence_ru": "Она́ прие́хала в Москву́, что́бы ___ в университе́те.",
+      "sentence_de": "Sie kam nach Moskau, um an der Universität zu studieren.",
+      "options": [
+        "учи́ться",
+        "учи́лась",
+        "учи́тся",
+        "бу́дет учи́ться"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Gleiches Subjekt (она́/она́) verlangt nach что́бы den Infinitiv: учи́ться."
+    },
+    {
+      "id": "ru_l39_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Bilde die korrekte indirekte Ja/Nein-Frage.",
+      "sentence_ru": "Он спроси́л меня́, ___ я за́втра на встре́чу.",
+      "sentence_de": "Er fragte mich, ob ich morgen zum Treffen komme.",
+      "options": [
+        "что приду́",
+        "приду́ ли",
+        "е́сли приду́",
+        "приду́ бы"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Indirekte Entscheidungsfragen („ob“) werden im Russischen mit Verb + ли gebildet — niemals mit е́сли!"
+    },
+    {
+      "id": "ru_l39_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Form für den irrealen Konditionalsatz.",
+      "sentence_ru": "Е́сли бы у нас ___ маши́на, мы бы пое́хали на о́зеро.",
+      "sentence_de": "Wenn wir ein Auto hätten, würden wir an den See fahren.",
+      "options": [
+        "бы́ло бы",
+        "была́",
+        "есть",
+        "бу́дет"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Nach е́сли бы steht das Präteritum kongruent zum Subjekt маши́на (f. Sg.) → была́."
+    },
+    {
+      "id": "ru_l39_e05",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre die Aussage und wähle die korrekte Übersetzung.",
+      "audio_text_ru": "Мари́на сказа́ла, что за́втра не смо́жет прийти́, потому́ что работа́ет.",
+      "voice": "female",
+      "options": [
+        "Marina wünschte sich, dass wir morgen arbeiten gehen.",
+        "Marina sagte, sie könne morgen nicht kommen, weil sie arbeitet.",
+        "Marina sagte, dass sie gestern nicht kommen konnte, weil sie arbeitete.",
+        "Marina fragte, ob sie morgen zur Arbeit kommen müsse."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Tempuserhaltung: не смо́жет (Futur) und работа́ет (Präsens) bleiben in der russischen indirekten Rede genau wie in der wörtlichen Aussage erhalten."
+    },
+    {
+      "id": "ru_l39_e06",
+      "type": "word_bank",
+      "prompt_de": "Baue den irrealen Satz: „Wenn ich Zeit hätte, würde ich dich besuchen.“",
+      "target_tokens": [
+        "Е́сли",
+        "бы",
+        "у",
+        "меня́",
+        "бы́ло",
+        "вре́мя,",
+        "я",
+        "бы",
+        "пришёл."
+      ],
+      "distractors": [
+        "бу́дет",
+        "есть",
+        "е́сли"
+      ],
+      "translation_ru": "Е́сли бы у меня́ бы́ло вре́мя, я бы пришёл.",
+      "voice": "male",
+      "explanation_de": "Im Irrealis erscheint бы in beiden Satzteilen zusammen mit dem Präteritum (бы́ло / пришёл)."
+    },
+    {
+      "id": "ru_l39_e07",
+      "type": "word_bank",
+      "prompt_de": "Baue den Satz: „Ich rate dir, ihm noch einmal zu schreiben.“",
+      "target_tokens": [
+        "Я",
+        "сове́тую,",
+        "что́бы",
+        "ты",
+        "ещё",
+        "раз",
+        "ему́",
+        "написа́л."
+      ],
+      "distractors": [
+        "пи́шешь",
+        "напи́шешь",
+        "что"
+      ],
+      "translation_ru": "Я сове́тую, что́бы ты ещё раз ему́ написа́л.",
+      "voice": "female",
+      "explanation_de": "Bei zwei verschiedenen Subjekten (я / ты) steht nach что́бы immer das Präteritum (написа́л)."
+    },
+    {
+      "id": "ru_l39_e08",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den Dialogausschnitt und beantworte die Frage.",
+      "passage_ru": "Нача́льник спроси́л, гото́в ли отчёт. А́нна отве́тила, что отпра́вит его́ че́рез час, при усло́вии что дизайне́р пришлёт после́дние гра́фики.",
+      "question_de": "Wann schickt Anna den Bericht?",
+      "options": [
+        "Morgen früh ohne jede Bedingung.",
+        "Sie hat ihn schon vor einer Stunde geschickt.",
+        "In einer Stunde, sofern der Designer die letzten Grafiken schickt.",
+        "Gar nicht, weil der Bericht verloren ging."
+      ],
+      "correct_index": 2,
+      "explanation_de": "«отпра́вит его́ че́рез час, при усло́вии что дизайне́р пришлёт после́дние графи́ки»."
+    },
+    {
+      "id": "ru_l39_e09",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Satzanfänge ihren Funktionen zu.",
+      "pairs": [
+        {
+          "left": "е́сли + Futur",
+          "right": "reale Bedingung (Zukunft)"
+        },
+        {
+          "left": "е́сли бы + Prät.",
+          "right": "irreale Bedingung"
+        },
+        {
+          "left": "что́бы + Infinitiv",
+          "right": "Zweck (gleiches Subjekt)"
+        },
+        {
+          "left": "что́бы + Prät.",
+          "right": "Wunsch (verschiedene Subjekte)"
+        },
+        {
+          "left": "глаго́л + ли",
+          "right": "indirekte Ja/Nein-Frage"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Diese fünf Grundmuster decken den Kern der russischen Bedingungs-, Final- und Redewiedergabesätze ab."
+    },
+    {
+      "id": "ru_l39_e10",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre den Satz und wähle die passendste Antwort.",
+      "audio_text_ru": "Выходи́ сейча́с, ина́че опозда́ешь на по́езд!",
+      "voice": "male",
+      "options": [
+        "Извини́, но ко́фе сли́шком горя́чий.",
+        "Да, я вчера́ уже́ верну́лся из отпу́ска.",
+        "Хорошо́, я уже́ обува́юсь и выхожу́!",
+        "О́бычно я смотрю́ сериа́лы."
+      ],
+      "correct_index": 2,
+      "explanation_de": "ина́че bedeutet „sonst / andernfalls“ — die Warnung fordert sofortiges Aufbrechen."
+    },
+    {
+      "id": "ru_l39_e11",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "про́сьба",
+      "voice": "female",
+      "phonetic_focus_de": "Betonung & Weichheit: про́сьба vs. про́ба",
+      "options": [
+        {
+          "ru": "про́сьба",
+          "plain": "просьба",
+          "german": "Bitte"
+        },
+        {
+          "ru": "про́ба",
+          "plain": "проба",
+          "german": "Probe, Versuch"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "In про́сьба wird das с durch ь weich (und vor б stimmhaft als [з']!) ausgesprochen."
+    },
+    {
+      "id": "ru_l39_e12",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre zu und ordne die Verben der Redewiedergabe richtig zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "обеща́ть",
+          "audio_ru": "обеща́ть"
+        },
+        {
+          "left": "Audio 2",
+          "right": "сомнева́ться",
+          "audio_ru": "сомнева́ться"
+        },
+        {
+          "left": "Audio 3",
+          "right": "наста́ивать",
+          "audio_ru": "наста́ивать"
+        },
+        {
+          "left": "Audio 4",
+          "right": "предупрежда́ть",
+          "audio_ru": "предупрежда́ть"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Diese Verben steuern im B1-Alltag indirekte Aussagen (что), Fragen (ли) und Aufforderungen (что́бы)."
+    },
+    {
+      "id": "ru_l39_e13",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das passende Wort für eine Sorge („was, wenn…“).",
+      "sentence_ru": "Возьми́ заря́дку, а ___ телефо́н ся́дет в доро́ге!",
+      "sentence_de": "Nimm das Ladegerät mit — was, wenn der Akku unterwegs leer wird!",
+      "options": [
+        "поэ́тому",
+        "что́бы",
+        "вдруг",
+        "хотя́"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "а вдруг + Futur drückt im Russischen lebhaft die Sorge aus: „was, wenn plötzlich…“."
+    },
+    {
+      "id": "ru_l39_e14",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den Satz und prüfe die Aussage.",
+      "passage_ru": "Я не ду́маю, что́бы он отказа́лся, но на вся́кий слу́чай перепрове́рю усло́вия.",
+      "question_de": "Was plant die sprechende Person?",
+      "options": [
+        "Sie glaubt nicht, dass er absagt, prüft die Bedingungen aber vorsichtshalber noch einmal.",
+        "Sie hofft, dass niemand zum Treffen erscheint.",
+        "Sie ist sich sicher, dass er absagen wird, und bricht das Projekt ab.",
+        "Sie verbietet ihm, die Bedingungen zu lesen."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Nach verneintem не ду́маю steht manchmal что́бы (Zweifel); на вся́кий слу́чай heißt „für alle Fälle / vorsichtshalber“."
+    },
+    {
+      "id": "ru_l39_e15",
+      "type": "word_bank",
+      "prompt_de": "Baue den Satz: „Falls es regnet, bleiben wir zu Hause.“",
+      "target_tokens": [
+        "Е́сли",
+        "пойдёт",
+        "дождь,",
+        "мы",
+        "оста́немся",
+        "до́ма."
+      ],
+      "distractors": [
+        "бы",
+        "пошёл",
+        "оста́лись"
+      ],
+      "translation_ru": "Е́сли пойдёт дождь, мы оста́немся до́ма.",
+      "voice": "female",
+      "explanation_de": "Reale Bedingung in der Zukunft: im Russischen steht in beiden Teilsätzen das Futur (пойдёт / оста́немся)."
+    }
+  ]
+}

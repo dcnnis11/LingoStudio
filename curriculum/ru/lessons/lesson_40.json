@@ -1,0 +1,1177 @@
+{
+  "id": 40,
+  "module_id": 9,
+  "language_code": "ru",
+  "title_de": "Diskurspartikeln (же, ведь, ли, ну, дава́й) & Umgangssprache",
+  "title_ru": "Части́цы и разгово́рная речь",
+  "subtitle_de": "Expressive Partikeln, pragmatische Nuancen, Füllwörter und gängige Kontraktionen des russischen Alltags",
+  "level": "B1",
+  "estimated_minutes": 35,
+  "xp_reward": 175,
+  "summary_de": "Zwischen korrektem Lehrbuchrussisch und lebendiger Alltagssprache liegen vor allem die unbetonten Partikeln (же, ведь, ли, ну, дава́й) sowie typische Diskursmarker und Verkürzungen (коро́че, кста́ти, ла́дно, ти́па, щас, чё). In dieser Lektion entschlüsseln Sie deren feine pragmatische Bedeutung — etwa Erstaunen, sanfte Erinnerung, Ungeduld oder Zustimmung — und lernen sicher zwischen neutraler Umgangssprache und stark informellem Slang zu unterscheiden.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Die fünf mächtigsten Diskurspartikeln: же, ведь, ли, ну, дава́й",
+      "body_md": "Russische Partikeln tragen selten eine eigene Wörterbuchbedeutung, steuern aber die **Emotion und Logik** des Satzes — ähnlich wie die deutschen Modalpartikeln (*doch, ja, halt, eben, mal*):\n\n| Partikel | Position | Pragmatische Nuance | Deutsches Äquivalent |\n|---|---|---|---|\n| **же** | nach dem betonten Wort *(unbetont!)* | Betonung, Widerspruch, Erinnerung an Bekanntes | *doch, ja, eben, genau* |\n| **ведь** | flexibel vor/nach dem Bezugswort | Begründung, Appell an gemeinsames Wissen | *schließlich, doch, ja* |\n| **ли** | nach dem ersten/fraglichen Wort | echte Zweifelsfrage oder indirektes *ob* | *ob, wohl, etwa* |\n| **ну** | am Satzanfang | Einlenken, Ungeduld, Überlegen, Anfeuern | *na, nun, also, ach komm* |\n| **дава́й(те)** | vor Inf. (impf.) / 1. Pl. (pf.) | Vorschlag, gemeinsames Handeln | *lass uns, lasst uns, komm* |\n\nWichtig bei **дава́й**: Nach *дава́й* steht der **vollendete Aspekt in der 1. Person Plural** (*дава́й пойдём*, *дава́й купи́м* — „lass uns losgehen / kaufen“) oder der **unvollendete Infinitiv** (*дава́й рабо́тать*, *дава́й не спо́рить* — „lass uns arbeiten / nicht streiten“).",
+      "examples": [
+        {
+          "ru": "Ты же обеща́л позвони́ть вчера́ ве́чером!",
+          "de": "Du hast doch versprochen, gestern Abend anzurufen!",
+          "note_de": "же drückt sanften Vorwurf / Erinnerung an Bekanntes aus",
+          "voice": "female"
+        },
+        {
+          "ru": "Пойдём быстре́е, ведь по́езд отправля́ется че́рез де́сять мину́т.",
+          "de": "Gehen wir schneller, der Zug fährt schließlich in zehn Minuten ab.",
+          "note_de": "ведь nennt den offensichtlichen Grund („schließlich / ja“)",
+          "voice": "male"
+        },
+        {
+          "ru": "Ну, ла́дно, дава́й тогда́ встре́тимся по́сле обе́да.",
+          "de": "Na gut, dann lass uns nach dem Mittagessen treffen.",
+          "note_de": "ну + ла́дно = Einlenken; дава́й + pf. 1. Pl. (встре́тимся)",
+          "voice": "female"
+        },
+        {
+          "ru": "Ра́зве ты не зна́ешь? Э́то же на́ша но́вая колле́га!",
+          "de": "Weißt du das etwa nicht? Das ist doch unsere neue Kollegin!",
+          "note_de": "ра́зве = ungläubiges Erstaunen; же = „doch!“",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Diskursmarker für Struktur und Themenwechsel",
+      "body_md": "Muttersprachler gliedern spontane Erzählungen mit festen Gesprächsmarkern. Im Deutschen gibt es direkte Parallelen:\n\n| Ausdruck | Register | Funktion im Gespräch | Beispiel |\n|---|---|---|---|\n| **кста́ти** | neutral–umg. | Themenwechsel / beiläufiger Zusatz (*übrigens*) | *Кста́ти, я ви́дел твоего́ бра́та.* |\n| **коро́че (говоря́)** | umg. | Zusammenfassung (*kurz gesagt*) | *Коро́че, мы всё успе́ли.* |\n| **вообще́ / вообще́-то** | neutral–umg. | Einschränkung, Verallgemeinerung (*eigentlich / überhaupt*) | *Вообще́-то я не пью ко́фе.* |\n| **вро́де (бы)** | umg. | Unsicherheit, Abschwächung (*scheinbar / glaube ich*) | *Он вро́де уже́ прие́хал.* |\n| **слу́шай / слу́шайте** | umg. | Aufmerksamkeit holen (*hör mal / sag mal*) | *Слу́шай, есть мину́тка?* |\n| **ла́дно** | umg. | Zustimmung, Abbruch einer Diskussion (*okay, schon gut*) | *Ла́дно, за́втра реши́м.* |",
+      "examples": [
+        {
+          "ru": "Кста́ти, ты уже́ ви́дел но́вый сериа́л, о кото́ром все говоря́т?",
+          "de": "Übrigens, hast du schon die neue Serie gesehen, über die alle reden?",
+          "note_de": "кста́ти leitet elegant einen neuen Gedanken ein",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы до́лго иска́ли кафе́, потом пошёл дождь — коро́че, пое́хали домо́й.",
+          "de": "Wir suchten lange ein Café, dann fing es an zu regnen — kurz gesagt, wir fuhren nach Hause.",
+          "note_de": "коро́че fasst eine längere Geschichte zusammen",
+          "voice": "male"
+        },
+        {
+          "ru": "Вообще́-то я плани́ровал оста́ться до́ма, но за компа́нию пойду́.",
+          "de": "Eigentlich hatte ich vor, zu Hause zu bleiben, aber der Gesellschaft zuliebe komme ich mit.",
+          "note_de": "вообще́-то = „eigentlich“ (leichte Korrektur einer Erwartung)",
+          "voice": "female"
+        },
+        {
+          "ru": "Она́ вро́де сказа́ла, что зайдёт по́сле шести́.",
+          "de": "Sie hat glaube ich gesagt, dass sie nach sechs vorbeikommt.",
+          "note_de": "вро́де markiert fehlende hundertprozentige Sicherheit",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Gesprochene Verkürzungen & Slang: Verstehen vs. aktiv nutzen",
+      "body_md": "In Chats, Podcasts und unter Freunden fallen unbetonte Silben weg und Füllwörter tauchen häufig auf. Auf B1-Niveau sollten Sie diese Formen **mühelos verstehen**, aber bewusst nach dem **Register** entscheiden, wann Sie sie selbst einsetzen:\n\n| Umgangssprache / Slang | Standardsprache | Bedeutung & Register-Hinweis |\n|---|---|---|\n| **щас** *(gespr. [щас])* | сейча́с | *gleich, sofort* — nur sehr locker / in Chats |\n| **чё** | что | *was* — stark umgangssprachlich, niemals in Bewerbungen/E-Mails |\n| **ти́па** | как бы, наподо́бие | *sozusagen, so in der Art* — jugendsprachliches Füllwort |\n| **прики́нь!** | предста́вь себе́! | *stell dir vor!* — lebhaft unter Freunden |\n| **блин** | *(mildes Ausruf-Wort)* | *Mist / oh Mann* — verbreitet, aber unpassend im Büro |\n| **ага́ / угу́** | да | *aha / mhm* — informelles Nicken am Telefon |",
+      "examples": [
+        {
+          "ru": "Щас вы́йду, подожди́ буква́льно мину́ту!",
+          "de": "Ich komme gleich raus, warte buchstäblich eine Minute!",
+          "note_de": "щас = informelle Verkürzung von сейча́с",
+          "voice": "male"
+        },
+        {
+          "ru": "Прики́нь, мы случа́йно встре́тились в аэ́ропорту!",
+          "de": "Stell dir vor, wir haben uns zufällig am Flughafen getroffen!",
+          "note_de": "прики́нь = freundschaftlicher Ausruf des Erstaunens",
+          "voice": "female"
+        },
+        {
+          "ru": "Чё смо́тришь ве́чером? Пойдём в кино́?",
+          "de": "Was schaust du heute Abend? Gehen wir ins Kino?",
+          "note_de": "чё = sehr lockere Form für что (nur unter engen Freunden)",
+          "voice": "male"
+        },
+        {
+          "ru": "Блин, я ка́жется забы́л ключи́ в маши́не!",
+          "de": "Mist, ich glaube, ich habe die Schlüssel im Auto vergessen!",
+          "note_de": "блин = mildes Alltagswort des Ärgers",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "же & ведь sind niemals allein!",
+      "body_md": "Beide Partikeln beziehen sich eng auf Nachbarwörter: **же** folgt immer *direkt* dem Wort, das betont wird (*когда́ же?*, *э́то же просто!*). **ведь** steht vor allem am Satz- oder Nebensatzanfang und erinnert an einen Grund (*ведь мы уже́ договори́лись*)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Register-Falle: чё, щас und блин",
+      "body_md": "Im Podcast oder in Sprachnachrichten von Freunden klingen **чё**, **щас**, **ти́па** und **блин** völlig normal. Im Gespräch mit Professoren, Ärzten, Vermietern oder im Vorstellungsgespräch bleiben Sie aber unbedingt bei **что**, **сейча́с**, **как бы / наприме́р** und **извини́те / вот беда́**."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "ра́зве vs. неуже́ли",
+      "body_md": "Beide drücken Überraschung aus: **ра́зве** = *etwa?* (leicht verwunderte Nachfrage: *Ра́зве ты не был там?*). **неуже́ли** = *wirklich?! / nicht möglich!* (deutlich stärkeres Erstaunen oder Unglauben: *Неуже́ли он ушёл?*)."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Die Allzweckwaffe «ла́дно»",
+      "body_md": "Kein einzelnes deutsches Wort deckt alle Töne von **ла́дно** ab: Mit steigender Intonation heißt es *„na gut, okay“*, ruhig ausgesprochen *„schon gut, vergiss es“*, und bestimmt am Satzende *„machen wir Schluss damit!“*. Ein echtes Schlüsselwort der russischen Alltagspragmatik."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Warum Partikeln den Unterschied zwischen „richtig“ und „menschlich“ machen",
+    "body_md": "Deutsche Lernende empfinden kurze russische Antworten ohne Partikeln manchmal als übermäßig knapp oder sogar streng — etwa *«Я сказа́л.»* statt *«Я же сказа́л!»* oder *«Иди́.»* statt *«Ну, пойдём.»* Tatsächlich steuert das Russische Höflichkeit, Nähe und Ironie weit stärker über **Intonation und Partikeln** als über lange Umschreibungen. Wenn Sie bereits drei Partikeln (*же*, *ведь*, *ну*) und zwei Diskursmarker (*кста́ти*, *ла́дно*) natürlich hören und dosiert einsetzen, klingt Ihr Russisch sofort um ein Vielfaches authentischer."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l40_v01",
+      "word": "же",
+      "plain": "же",
+      "transliteration": "zhe",
+      "german": "doch, ja, eben, genau (Verstärkung)",
+      "pos": "particle",
+      "grammar": {
+        "notes": "unbetont; steht direkt nach dem betonten Wort"
+      },
+      "example_ru": "Мы же договори́лись встре́титься в шесть!",
+      "example_de": "Wir haben doch abgemacht, uns um sechs zu treffen!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v02",
+      "word": "ведь",
+      "plain": "ведь",
+      "transliteration": "ved'",
+      "german": "schließlich, doch, ja (Begründung)",
+      "pos": "particle",
+      "grammar": {
+        "notes": "appelliert an bekanntes Wissen"
+      },
+      "example_ru": "Оде́нься тепле́е, ведь за́втра обе́щали мо́роз.",
+      "example_de": "Zieh dich wärmer an, schließlich haben sie für morgen Frost angekündigt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v03",
+      "word": "ли",
+      "plain": "ли",
+      "transliteration": "li",
+      "german": "ob; wohl, etwa (Fragepartikel)",
+      "pos": "particle",
+      "grammar": {
+        "notes": "immer nach dem fraglichen/ersten Wort"
+      },
+      "example_ru": "Не зна́ю, успе́ем ли мы на после́дний авто́бус.",
+      "example_de": "Ich weiß nicht, ob wir den letzten Bus noch schaffen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v04",
+      "word": "ну",
+      "plain": "ну",
+      "transliteration": "nu",
+      "german": "na, nun, also, ach komm",
+      "pos": "particle",
+      "grammar": {
+        "notes": "sehr vielseitig je nach Intonation"
+      },
+      "example_ru": "Ну, расска́зывай, как прошла́ пое́здка!",
+      "example_de": "Na los, erzähl, wie die Reise gelaufen ist!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v05",
+      "word": "дава́й",
+      "plain": "давай",
+      "transliteration": "davay",
+      "german": "lass uns; komm, los (informell)",
+      "pos": "particle",
+      "grammar": {
+        "notes": "+ 1. Pl. pf. (дава́й пойдём) oder Inf. impf. (дава́й чита́ть)"
+      },
+      "example_ru": "Дава́й зака́жем пи́ццу и посмо́трим фильм.",
+      "example_de": "Lass uns Pizza bestellen und einen Film schauen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v06",
+      "word": "дава́йте",
+      "plain": "давайте",
+      "transliteration": "davayte",
+      "german": "lassen Sie uns / lasst uns",
+      "pos": "particle",
+      "grammar": {
+        "notes": "Höflichkeits- und Pluralform von дава́й"
+      },
+      "example_ru": "Дава́йте перейдём к сле́дующему вопро́су.",
+      "example_de": "Gehen wir zur nächsten Frage über.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v07",
+      "word": "вот",
+      "plain": "вот",
+      "transliteration": "vot",
+      "german": "hier ist, da, genau das",
+      "pos": "particle",
+      "grammar": {
+        "notes": "Zeigepartikel für Nahes; auch Gesprächspartikel (вот так)"
+      },
+      "example_ru": "Вот и прие́хали! Наш дом пря́мо за угло́м.",
+      "example_de": "Da sind wir angekommen! Unser Haus ist gleich um die Ecke.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v08",
+      "word": "вон",
+      "plain": "вон",
+      "transliteration": "von",
+      "german": "dort drüben, da vorne",
+      "pos": "particle",
+      "grammar": {
+        "notes": "Zeigepartikel für Entferntes (вон там, вон тот)"
+      },
+      "example_ru": "Вон там, у фонта́на, нас ждёт А́нна.",
+      "example_de": "Dort drüben, am Brunnen, wartet Anna auf uns.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v09",
+      "word": "да́же",
+      "plain": "даже",
+      "transliteration": "dazhe",
+      "german": "sogar",
+      "pos": "particle",
+      "grammar": {
+        "notes": "steht vor dem hervorgehobenen Element"
+      },
+      "example_ru": "Да́же в выходно́й день в метро́ мно́го люде́й.",
+      "example_de": "Sogar am Wochenende sind viele Leute in der Metro.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v10",
+      "word": "то́лько",
+      "plain": "только",
+      "transliteration": "tol'ko",
+      "german": "nur, erst, gerade eben",
+      "pos": "particle",
+      "grammar": {
+        "notes": "то́лько что = gerade eben"
+      },
+      "example_ru": "Я то́лько что верну́лся с трениро́вки.",
+      "example_de": "Ich bin gerade eben vom Training zurückgekommen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v11",
+      "word": "и́менно",
+      "plain": "именно",
+      "transliteration": "imenno",
+      "german": "genau, gerade, eben",
+      "pos": "particle",
+      "grammar": {
+        "notes": "hebt präzise ein Satzglied hervor"
+      },
+      "example_ru": "И́менно э́то я и хоте́л сказа́ть!",
+      "example_de": "Genau das wollte ich sagen!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v12",
+      "word": "вро́де",
+      "plain": "вроде",
+      "transliteration": "vrode",
+      "german": "scheinbar, glaube ich, sozusagen",
+      "pos": "particle",
+      "grammar": {
+        "notes": "umgangssprachlich oft mit бы: вро́де бы"
+      },
+      "example_ru": "Он вро́де не против, но лу́чше переспроси́ть.",
+      "example_de": "Er ist scheinbar nicht dagegen, aber besser fragt man noch einmal nach.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v13",
+      "word": "бу́дто",
+      "plain": "будто",
+      "transliteration": "budto",
+      "german": "als ob, angeblich",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "oft auch: как бу́дто"
+      },
+      "example_ru": "Он говори́т так, бу́дто всё уже́ реши́лось.",
+      "example_de": "Er spricht so, als ob schon alles entschieden wäre.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v14",
+      "word": "коро́че",
+      "plain": "короче",
+      "transliteration": "koroche",
+      "german": "kurz gesagt, kurzum (umg.)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "auch Komparativ von коро́ткий (kürzer)"
+      },
+      "example_ru": "Коро́че, мы опозда́ли на авто́бус и пошли́ пешко́м.",
+      "example_de": "Kurz gesagt, wir haben den Bus verpasst und sind zu Fuß gegangen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v15",
+      "word": "кста́ти",
+      "plain": "кстати",
+      "transliteration": "kstati",
+      "german": "übrigens, apropos",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Komma nach кста́ти als Einschubwort"
+      },
+      "example_ru": "Кста́ти, я нашёл твою́ тетра́дь под столо́м.",
+      "example_de": "Übrigens, ich habe dein Heft unter dem Tisch gefunden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v16",
+      "word": "ла́дно",
+      "plain": "ладно",
+      "transliteration": "ladno",
+      "german": "na gut, okay, schon gut",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Alltagspartikel der Zustimmung/Beschwichtigung"
+      },
+      "example_ru": "Ла́дно, не волну́йся, всё бу́дет хорошо́.",
+      "example_de": "Schon gut, mach dir keine Sorgen, alles wird gut.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v17",
+      "word": "слу́шай",
+      "plain": "слушай",
+      "transliteration": "slushay",
+      "german": "hör mal, sag mal (umg.)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Imperativ von слу́шать als Gesprächsstarter (Pl./Sie: слу́шайте)"
+      },
+      "example_ru": "Слу́шай, у тебя́ есть мину́тка? На́до посове́товаться.",
+      "example_de": "Hör mal, hast du kurz Zeit? Ich brauche einen Rat.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v18",
+      "word": "прики́нь",
+      "plain": "прикинь",
+      "transliteration": "prikin'",
+      "german": "stell dir vor! (umg.)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "sehr informell; entspricht предста́вь себе́"
+      },
+      "example_ru": "Прики́нь, биле́ты на конце́рт раскупи́ли за пять мину́т!",
+      "example_de": "Stell dir vor, die Konzerttickets waren in fünf Minuten ausverkauft!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v19",
+      "word": "щас",
+      "plain": "щас",
+      "transliteration": "shchas",
+      "german": "gleich, sofort (umg. für сейча́с)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "nur informell / Chat-Sprache"
+      },
+      "example_ru": "Щас прове́рю расписа́ние и скажу́ тебе́.",
+      "example_de": "Ich schaue gleich in den Fahrplan und sage es dir.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v20",
+      "word": "чё",
+      "plain": "чё",
+      "transliteration": "chyo",
+      "german": "was (sehr umg. für что)",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "nur sehr informell; kein Akzent auf ё"
+      },
+      "example_ru": "Чё де́лаешь в суббо́ту ве́чером?",
+      "example_de": "Was machst du am Samstagabend?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v21",
+      "word": "ти́па",
+      "plain": "типа",
+      "transliteration": "tipa",
+      "german": "sozusagen, so in der Art (umg.)",
+      "pos": "particle",
+      "grammar": {
+        "notes": "häufiges Füllwort der Jugendsprache"
+      },
+      "example_ru": "Там откры́ли но́вое ме́сто, ти́па кни́жного кафе́.",
+      "example_de": "Dort hat ein neuer Laden eröffnet, so eine Art Buchcafé.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v22",
+      "word": "блин",
+      "plain": "блин",
+      "transliteration": "blin",
+      "german": "Mist, oh Mann (mildes Füllwort, umg.)",
+      "pos": "particle",
+      "grammar": {
+        "notes": "wörtlich: Pfannkuchen; mildes Ärgernis-Wort"
+      },
+      "example_ru": "Блин, опять батаре́я сади́тся в са́мый неподходя́щий моме́нт!",
+      "example_de": "Mist, schon wieder geht der Akku im unpassendsten Moment leer!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v23",
+      "word": "вообще́",
+      "plain": "вообще",
+      "transliteration": "voobshche",
+      "german": "überhaupt, im Allgemeinen, eigentlich",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "вообще́-то = eigentlich"
+      },
+      "example_ru": "Я вообще́ не люблю́ встава́ть в шесть утра́.",
+      "example_de": "Ich stehe überhaupt nicht gern um sechs Uhr morgens auf.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v24",
+      "word": "наве́рное",
+      "plain": "наверное",
+      "transliteration": "navernoye",
+      "german": "wahrscheinlich, vermutlich",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Schaltwort, durch Kommas abgetrennt"
+      },
+      "example_ru": "Он, наве́рное, застря́л в про́бке на Садо́вом кольце́.",
+      "example_de": "Er steckt wahrscheinlich im Stau auf dem Gartenring fest.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v25",
+      "word": "похо́же",
+      "plain": "похоже",
+      "transliteration": "pokhozhe",
+      "german": "sieht so aus, scheinbar",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "oft: похо́же, что…"
+      },
+      "example_ru": "Похо́же, дождь бу́дет идти́ до са́мого ве́чера.",
+      "example_de": "Sieht so aus, als würde es bis zum Abend regnen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v26",
+      "word": "не́ за что",
+      "plain": "не за что",
+      "transliteration": "ne za chto",
+      "german": "nichts zu danken, gern geschehen",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Betonung auf не́!"
+      },
+      "example_ru": "Спаси́бо за по́мощь! — Да не́ за что, обраща́йся!",
+      "example_de": "Danke für die Hilfe! — Nichts zu danken, sag einfach Bescheid!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v27",
+      "word": "без пробле́м",
+      "plain": "без проблем",
+      "transliteration": "bez problem",
+      "german": "kein Problem, klar",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Genitiv Plural von пробле́ма"
+      },
+      "example_ru": "Мо́жно прие́хать попо́зже? — Да, без пробле́м!",
+      "example_de": "Kann man etwas später kommen? — Ja, kein Problem!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v28",
+      "word": "да ну",
+      "plain": "да ну",
+      "transliteration": "da nu",
+      "german": "ach komm! / echt jetzt?",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "drückt Unglauben oder Abwinken aus"
+      },
+      "example_ru": "Да ну, не мо́жет быть, что он уво́лился!",
+      "example_de": "Ach komm, das kann nicht sein, dass er gekündigt hat!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v29",
+      "word": "всё-таки",
+      "plain": "всё-таки",
+      "transliteration": "vsyo-taki",
+      "german": "doch, trotzdem, immerhin",
+      "pos": "particle",
+      "grammar": {
+        "notes": "Bindestrich; kein Akzent auf ё"
+      },
+      "example_ru": "Мы всё-таки реши́ли пойти́ на конце́рт.",
+      "example_de": "Wir haben uns dann doch entschlossen, zum Konzert zu gehen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v30",
+      "word": "ра́зве",
+      "plain": "разве",
+      "transliteration": "razve",
+      "german": "etwa, wirklich? (Verwunderung)",
+      "pos": "particle",
+      "grammar": {
+        "notes": "meist am Anfang von Entscheidungsfragen"
+      },
+      "example_ru": "Ра́зве магази́н не рабо́тает в воскресе́нье?",
+      "example_de": "Hat der Laden sonntags etwa nicht geöffnet?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v31",
+      "word": "неуже́ли",
+      "plain": "неужели",
+      "transliteration": "neuzheli",
+      "german": "tatsächlich?, nicht möglich!",
+      "pos": "particle",
+      "grammar": {
+        "notes": "stärkeres Erstaunen als ра́зве"
+      },
+      "example_ru": "Неуже́ли ты сам всё э́то пригото́вил?",
+      "example_de": "Hast du das tatsächlich alles selbst gekocht?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v32",
+      "word": "почти́",
+      "plain": "почти",
+      "transliteration": "pochti",
+      "german": "fast, beinahe",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "oft vor Zahlen und Adjektiven"
+      },
+      "example_ru": "Я уже́ почти́ зако́нчил презента́цию.",
+      "example_de": "Ich bin mit der Präsentation schon fast fertig.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v33",
+      "word": "лишь",
+      "plain": "лишь",
+      "transliteration": "lish'",
+      "german": "lediglich, nur (gehoben)",
+      "pos": "particle",
+      "grammar": {
+        "notes": "stilistisch gewählter als то́лько"
+      },
+      "example_ru": "Оста́лось лишь подписа́ть после́днюю страни́цу.",
+      "example_de": "Es bleibt lediglich noch, die letzte Seite zu unterschreiben.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v34",
+      "word": "ага́",
+      "plain": "ага",
+      "transliteration": "aga",
+      "german": "aha, jep (umg. Zustimmung)",
+      "pos": "particle",
+      "grammar": {
+        "notes": "nur informell gesprochen"
+      },
+      "example_ru": "Ты всё поня́л? — Ага́, без пробле́м.",
+      "example_de": "Hast du alles verstanden? — Jep, kein Problem.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v35",
+      "word": "угу́",
+      "plain": "угу",
+      "transliteration": "ugu",
+      "german": "mhm (umg. für ja)",
+      "pos": "particle",
+      "grammar": {
+        "notes": "Backchanneling-Signal im Gespräch"
+      },
+      "example_ru": "Запи́шешь на суббо́ту? — Угу́, уже́ записа́ла.",
+      "example_de": "Notierst du es für Samstag? — Mhm, schon notiert.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v36",
+      "word": "норма́льно",
+      "plain": "нормально",
+      "transliteration": "normal'no",
+      "german": "okay, passt schon, ganz gut",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "im Russischen deutlich positiver als dt. „normal“"
+      },
+      "example_ru": "Как прошёл экза́мен? — Да норма́льно, сдала́!",
+      "example_de": "Wie lief die Prüfung? — Ganz gut, bestanden!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v37",
+      "word": "поня́тно",
+      "plain": "понятно",
+      "transliteration": "ponyatno",
+      "german": "klar, verstanden",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "sehr häufige Gesprächsbestätigung"
+      },
+      "example_ru": "Ну, всё поня́тно, тогда́ созвони́мся за́втра.",
+      "example_de": "Na, alles klar, dann telefonieren wir morgen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v38",
+      "word": "фи́шка",
+      "plain": "фишка",
+      "transliteration": "fishka",
+      "german": "Kniff, Besonderheit, Gag (umg.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "фи́шки",
+        "nominative_pl": "фи́шки",
+        "animate": false
+      },
+      "example_ru": "В э́том и вся фи́шка ру́сских части́ц!",
+      "example_de": "Genau darin liegt der ganze Clou der russischen Partikeln!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v39",
+      "word": "сленг",
+      "plain": "сленг",
+      "transliteration": "sleng",
+      "german": "Slang, Umgangssprache",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сле́нга",
+        "nominative_pl": "сле́нги",
+        "animate": false
+      },
+      "example_ru": "Молодёжный сленг меня́ется почти́ ка́ждый год.",
+      "example_de": "Jugendslang verändert sich fast jedes Jahr.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v40",
+      "word": "отте́нок",
+      "plain": "оттенок",
+      "transliteration": "ottenok",
+      "german": "Nuance, Unterton, Schattierung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "отте́нка",
+        "nominative_pl": "отте́нки",
+        "animate": false
+      },
+      "example_ru": "Одна́ коро́ткая части́ца меня́ет отте́нок всей фра́зы.",
+      "example_de": "Eine einzige kurze Partikel verändert den Unterton des ganzen Satzes.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v41",
+      "word": "кто́-то",
+      "plain": "кто-то",
+      "transliteration": "kto-to",
+      "german": "jemand (bestimmt, aber unbekannt)",
+      "pos": "pronoun",
+      "grammar": {
+        "cases": [
+          "Gen. кого́-то",
+          "Dat. кому́-то",
+          "Akk. кого́-то",
+          "Instr. ке́м-то",
+          "Präp. о ко́м-то"
+        ],
+        "notes": "Indefinitpronomen; кто wird dekliniert, -то bleibt unverändert"
+      },
+      "example_ru": "Слы́шишь? Кто́-то стучи́т в дверь.",
+      "example_de": "Hörst du? Jemand klopft an die Tür.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v42",
+      "word": "что́-нибудь",
+      "plain": "что-нибудь",
+      "transliteration": "chto-nibud'",
+      "german": "irgendetwas (beliebig)",
+      "pos": "pronoun",
+      "grammar": {
+        "cases": [
+          "Gen. чего́-нибудь",
+          "Dat. чему́-нибудь",
+          "Akk. что́-нибудь",
+          "Instr. че́м-нибудь",
+          "Präp. о чём-нибудь"
+        ],
+        "notes": "Indefinitpronomen für Fragen, Bitten und Zukunft; -нибудь = egal was"
+      },
+      "example_ru": "Дава́й зака́жем что́-нибудь вку́сное на у́жин.",
+      "example_de": "Lass uns etwas Leckeres zum Abendessen bestellen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v43",
+      "word": "почему́-то",
+      "plain": "почему-то",
+      "transliteration": "pochemu-to",
+      "german": "aus irgendeinem Grund, irgendwie",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "sehr häufiges umgangssprachliches Indefinitadverb"
+      },
+      "example_ru": "Сего́дня телефо́н почему́-то о́чень бы́стро разряжа́ется.",
+      "example_de": "Heute entlädt sich das Handy aus irgendeinem Grund sehr schnell.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v44",
+      "word": "приме́рно",
+      "plain": "примерно",
+      "transliteration": "primerno",
+      "german": "ungefähr, etwa",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Alltagsangabe vor Zahlen, Zeitspannen oder Preisen"
+      },
+      "example_ru": "Доро́га до вокза́ла займёт приме́рно два́дцать мину́т.",
+      "example_de": "Der Weg zum Bahnhof dauert ungefähr zwanzig Minuten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v45",
+      "word": "как раз",
+      "plain": "как раз",
+      "transliteration": "kak raz",
+      "german": "genau (richtig), gerade rechtzeitig",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "umgangssprachliche Partikel zur Hervorhebung genauer Übereinstimmung"
+      },
+      "example_ru": "Ты как раз во́время, мы то́лько начина́ем!",
+      "example_de": "Du kommst genau rechtzeitig, wir fangen gerade erst an!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v46",
+      "word": "ме́жду про́чим",
+      "plain": "между прочим",
+      "transliteration": "mezhdu prochim",
+      "german": "übrigens, nebenbei bemerkt",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Schaltwort (Parenthese), wird meist durch Kommas abgetrennt"
+      },
+      "example_ru": "Он, ме́жду про́чим, о́чень хорошо́ говори́т по-неме́цки.",
+      "example_de": "Er spricht übrigens sehr gut Deutsch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l40_v47",
+      "word": "ничего́ себе́!",
+      "plain": "ничего себе!",
+      "transliteration": "nichego sebe!",
+      "german": "wow!, nicht schlecht!, na sowas!",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Ausruf des Erstaunens; Aussprache: [ничево́ себе́]"
+      },
+      "example_ru": "Ничего́ себе́, ты сам пригото́вил тако́й торт?",
+      "example_de": "Nicht schlecht, hast du so eine Torte selbst gemacht?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l40_v48",
+      "word": "ма́ло ли",
+      "plain": "мало ли",
+      "transliteration": "malo li",
+      "german": "man weiß ja nie; kann ja sein",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "sehr idiomatisch in der Umgangssprache"
+      },
+      "example_ru": "Возьми́ зонт с собо́й, ма́ло ли что случи́тся!",
+      "example_de": "Nimm einen Regenschirm mit, man weiß ja nie, was passiert!",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l40_d01",
+      "title_de": "Kurzes Treffen spontan umgeplant",
+      "title_ru": "Неожи́данная сме́на пла́нов",
+      "context_de": "Zwei Freunde chatten per Sprachnachricht bzw. telefonieren kurz vor dem Abendessen.",
+      "lines": [
+        {
+          "speaker": "Са́ша",
+          "voice": "male",
+          "ru": "Слу́шай, ты щас где? Я вро́де уже́ подхожу́ к метро́.",
+          "de": "Hör mal, wo bist du gerade? Ich laufe glaube ich schon auf die Metro zu.",
+          "note_de": "щас = сейча́с; вро́де = „glaube ich / ungefähr“"
+        },
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "Блин, я же писа́ла, что задержу́сь! Коро́че, авто́бус встал в про́бке.",
+          "de": "Mist, ich habe doch geschrieben, dass ich später komme! Kurz gesagt, der Bus steckt im Stau.",
+          "note_de": "я же писа́ла = sanfter Verweis; коро́че = Zusammenfassung"
+        },
+        {
+          "speaker": "Са́ша",
+          "voice": "male",
+          "ru": "Да ну, се́рьёзно? А ра́зве нельзя́ пешко́м?",
+          "de": "Echt jetzt, im Ernst? Kann man denn nicht zu Fuß gehen?",
+          "note_de": "да ну = ungläubiges Erstaunen; ра́зве = „etwa?“"
+        },
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "Да тут идти́ мину́т два́дцать, а ведь на у́лице ли́вень!",
+          "de": "Na ja, zu Fuß sind es zwanzig Minuten, und draußen gießt es schließlich in Strömen!",
+          "note_de": "ведь nennt den offensichtlichen Grund"
+        },
+        {
+          "speaker": "Са́ша",
+          "voice": "male",
+          "ru": "Ага́, поня́тно. Ла́дно, тогда́ я зайду́ в кофе́йню — кста́ти, там но́вый раф!",
+          "de": "Aha, klar. Na gut, dann gehe ich schon mal ins Café — übrigens gibt es da einen neuen Raf-Kaffee!",
+          "note_de": "ла́дно = Einlenken; кста́ти = beiläufiger Zusatz"
+        },
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "О, прики́нь, я как раз его́ хоте́ла попро́бовать! Дава́й возьми́ и мне стака́нчик.",
+          "de": "Oh, stell dir vor, genau den wollte ich probieren! Hol mir doch auch einen Becher.",
+          "note_de": "прики́нь = „stell dir vor!“; дава́й + Imperativ (umg.)"
+        },
+        {
+          "speaker": "Са́ша",
+          "voice": "male",
+          "ru": "Без пробле́м! Вообще́-то я всё-таки рад, что ты опа́здываешь — хоть согре́юсь.",
+          "de": "Kein Problem! Eigentlich bin ich doch ganz froh, dass du spät dran bist — so wärme ich mich wenigstens auf.",
+          "note_de": "вообще́-то = „eigentlich“; всё-таки = „dann doch“"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l40_r01",
+    "title_de": "Wie wir wirklich sprechen",
+    "title_ru": "Как мы говори́м на са́мом де́ле",
+    "text_ru": "Иногда́ студе́нты приезжа́ют в Росси́ю и удивля́ются: «Ра́зве э́то тот же ру́сский, кото́рый мы учи́ли? Почему́ все говоря́т *щас*, *коро́че* и *ла́дно*?» На са́мом де́ле фи́шка проста́я: уче́бник даёт стро́гий фунда́мент, а жива́я речь добавля́ет коро́ткие части́цы и отте́нки. Ведь когда́ вы слы́шите «Ты же сам э́то предложи́л!», кро́ме сухо́го фа́кта в фра́зе звучи́т ещё и лёгкая эмо́ция — удивле́ние или шу́тка. А сло́во «кста́ти» помога́ет мя́гко смени́ть те́му, не обрыва́я разгово́р. Коне́чно, не ну́жно вставля́ть сленг в ка́ждое предложе́ние, осо́бенно на рабо́те. Но понима́ть его́ — зна́чит чу́вствовать ритм совреме́нного язы́ка.",
+    "translation_de": "Manchmal kommen Studierende nach Russland und wundern sich: „Ist das etwa dasselbe Russisch, das wir gelernt haben? Warum sagen alle *щас*, *коро́че* und *ла́дно*?“ Eigentlich ist der Kniff ganz einfach: Das Lehrbuch liefert ein solides Fundament, und die lebendige Sprache fügt kurze Partikeln und Nuancen hinzu. Denn wenn Sie «Ты же сам э́то предложи́л!» hören, schwingt außer der trockenen Tatsache noch eine leichte Emotion mit — Überraschung oder ein Scherz. Und das Wort «кста́ти» hilft, das Thema sanft zu wechseln, ohne das Gespräch abzubrechen. Natürlich muss man Slang nicht in jeden Satz einbauen, besonders nicht bei der Arbeit. Ihn jedoch zu verstehen bedeutet, den Rhythmus der modernen Sprache zu spüren.",
+    "notes_de": "Achten Sie auf das stilistische Zusammenspiel: **ра́зве** (Erstaunen), **же** (Betonung/Erinnerung), **ведь** (Begründung) sowie die beiden Registerbeispiele **фи́шка** (umg. „Clou“) vs. **отте́нок** (neutral „Nuance“)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l40_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die passende Partikel für eine sanfte Erinnerung an Bekanntes.",
+      "sentence_ru": "Ты ___ знал, что встре́ча начина́ется в де́вять!",
+      "sentence_de": "Du wusstest doch, dass das Treffen um neun beginnt!",
+      "options": [
+        "же",
+        "ли",
+        "вон",
+        "лишь"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "же steht direkt nach dem betonten Wort (ты) und drückt „doch / ja“ als Erinnerung an Bekanntes aus."
+    },
+    {
+      "id": "ru_l40_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze das Wort für ungläubiges Erstaunen („etwa?“).",
+      "sentence_ru": "___ ты ни ра́зу не был в Эрмита́же?",
+      "sentence_de": "Warst du etwa noch kein einziges Mal in der Eremitage?",
+      "options": [
+        "Ла́дно",
+        "Коро́че",
+        "Ра́зве",
+        "Ведь"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "ра́зве steht am Anfang einer Frage und drückt verwundertes Erstaunen aus („etwa?“)."
+    },
+    {
+      "id": "ru_l40_e03",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den lockeren Satz und wähle die korrekte Bedeutung.",
+      "audio_text_ru": "Коро́че, я щас забегу́ в магази́н и пото́м к тебе́.",
+      "voice": "male",
+      "options": [
+        "Kurz gesagt, ich husche gleich in den Laden und komme danach zu dir.",
+        "Entschuldigung, ich war gestern lange im Laden.",
+        "Übrigens, der Laden ist heute den ganzen Tag geschlossen.",
+        "Ich weiß nicht, ob ich später noch einkaufen gehe."
+      ],
+      "correct_index": 0,
+      "explanation_de": "коро́че = „kurz gesagt“, щас = informelle Form für сейча́с („gleich“), забежа́ть = kurz vorbeihuschen."
+    },
+    {
+      "id": "ru_l40_e04",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die umgangssprachlichen Ausdrücke ihren Bedeutungen zu.",
+      "pairs": [
+        {
+          "left": "кста́ти",
+          "right": "übrigens"
+        },
+        {
+          "left": "вро́де",
+          "right": "scheinbar / glaube ich"
+        },
+        {
+          "left": "прики́нь",
+          "right": "stell dir vor!"
+        },
+        {
+          "left": "ла́дно",
+          "right": "na gut / schon gut"
+        },
+        {
+          "left": "всё-таки",
+          "right": "doch / trotzdem"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Diese fünf Diskursmarker gehören zum täglichen Grundwortschatz lebendiger russischer Gespräche."
+    },
+    {
+      "id": "ru_l40_e05",
+      "type": "word_bank",
+      "prompt_de": "Baue den Satz: „Lass uns morgen ins Kino gehen!“",
+      "target_tokens": [
+        "Дава́й",
+        "за́втра",
+        "пойдём",
+        "в",
+        "кино́!"
+      ],
+      "distractors": [
+        "идти́",
+        "ли",
+        "ведь"
+      ],
+      "translation_ru": "Дава́й за́втра пойдём в кино́!",
+      "voice": "male",
+      "explanation_de": "Nach дава́й steht bei konkreter einmaliger Aktion die 1. Pl. vollendetes Futur: пойдём."
+    },
+    {
+      "id": "ru_l40_e06",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle den passenden Diskursmarker für einen beiläufigen Themenwechsel.",
+      "sentence_ru": "___, не забу́дь взять с собо́й па́спорт!",
+      "sentence_de": "Übrigens, vergiss nicht, den Pass mitzunehmen!",
+      "options": [
+        "Кста́ти",
+        "Чё",
+        "Щас",
+        "Ага́"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "кста́ти leitet einen beiläufigen Hinweis oder ein Nebenthema ein („übrigens“)."
+    },
+    {
+      "id": "ru_l40_e07",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die Chat-Nachricht und beantworte die Frage.",
+      "passage_ru": "Прики́нь, я уже́ почти́ вы́шел, как вдруг нача́льник написа́л: «Щас сро́чный созво́н!» Коро́че, бу́ду на два́дцать мину́т по́зже, ла́дно?",
+      "question_de": "Warum kommt die Person zwanzig Minuten später?",
+      "options": [
+        "Weil sie ihren Pass verloren hat.",
+        "Weil sie heute doch nicht kommen möchte.",
+        "Weil der Bus im Stau steht.",
+        "Weil der Chef kurz vor dem Losgehen eine dringende Videokonferenz angesetzt hat."
+      ],
+      "correct_index": 3,
+      "explanation_de": "«нача́льник написа́л: «Щас сро́чный созво́н!»» — deshalb kommt die Person zwanzig Minuten später."
+    },
+    {
+      "id": "ru_l40_e08",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "вон",
+      "voice": "male",
+      "phonetic_focus_de": "Zeigepartikeln: вот (nah) vs. вон (fern)",
+      "options": [
+        {
+          "ru": "вот",
+          "plain": "вот",
+          "german": "hier ist (nah)"
+        },
+        {
+          "ru": "вон",
+          "plain": "вон",
+          "german": "dort drüben (fern)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "вон zeigt auf etwas Entferntes („dort drüben“), вот auf etwas Nahes („hier“)."
+    },
+    {
+      "id": "ru_l40_e09",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre den Ausruf und wähle die natürliche Reaktion.",
+      "audio_text_ru": "Спаси́бо огро́мное, что помо́г с перее́здом!",
+      "voice": "female",
+      "options": [
+        "Да не́ за что, обраща́йся!",
+        "Коро́че, я живу́ на се́вере.",
+        "Щас идёт си́льный снег.",
+        "Ра́зве я не приду́?"
+      ],
+      "correct_index": 0,
+      "explanation_de": "Auf einen Dank antwortet man im Alltag herzlich mit «Да не́ за что, обраща́йся!» („Nichts zu danken, melde dich jederzeit!“)."
+    },
+    {
+      "id": "ru_l40_e10",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das passende Wort für „überhaupt / eigentlich“.",
+      "sentence_ru": "___ я не плани́ровал идти́, но друзья́ уговори́ли.",
+      "sentence_de": "Eigentlich hatte ich nicht vor zu gehen, aber Freunde haben mich überredet.",
+      "options": [
+        "Угу́",
+        "Чё",
+        "Неуже́ли",
+        "Вообще́-то"
+      ],
+      "correct_index": 3,
+      "voice": "male",
+      "explanation_de": "вообще́-то („eigentlich“) stellt eine ursprüngliche Erwartung oder Absicht richtig."
+    },
+    {
+      "id": "ru_l40_e11",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre zu und ordne die Partikeln und Marker dem richtigen Wort zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "неуже́ли",
+          "audio_ru": "неуже́ли"
+        },
+        {
+          "left": "Audio 2",
+          "right": "наве́рное",
+          "audio_ru": "наве́рное"
+        },
+        {
+          "left": "Audio 3",
+          "right": "и́менно",
+          "audio_ru": "и́менно"
+        },
+        {
+          "left": "Audio 4",
+          "right": "да́же",
+          "audio_ru": "да́же"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Achte besonders auf die Wortbetonung: неуже́ли, наве́рное, и́менно, да́же."
+    },
+    {
+      "id": "ru_l40_e12",
+      "type": "word_bank",
+      "prompt_de": "Baue den Satz: „Du weißt doch, dass es kalt ist!“",
+      "target_tokens": [
+        "Ты",
+        "же",
+        "зна́ешь,",
+        "что",
+        "там",
+        "хо́лодно!"
+      ],
+      "distractors": [
+        "ли",
+        "вон",
+        "чё"
+      ],
+      "translation_ru": "Ты же зна́ешь, что там хо́лодно!",
+      "voice": "female",
+      "explanation_de": "же betont die offensichtliche Tatsache, auf die man den Gesprächspartner erinnert."
+    },
+    {
+      "id": "ru_l40_e13",
+      "type": "reading_comprehension",
+      "prompt_de": "Prüfe das Sprachregister im Kontext.",
+      "passage_ru": "На собесе́довании кандида́т сказа́л HR-ме́неджеру: «Чё, когда́ щас бу́дет отве́т?»",
+      "question_de": "Warum ist dieser Satz in einem Vorstellungsgespräch unpassend?",
+      "options": [
+        "Weil HR-Manager nur auf Englisch sprechen.",
+        "Weil man niemals nach dem Zeitpunkt einer Antwort fragen darf.",
+        "Weil чё und щас sehr starker Slang sind und im formellen Kontext unhöflich wirken.",
+        "Weil die Grammatik im Präteritum stehen müsste."
+      ],
+      "correct_index": 2,
+      "explanation_de": "Im formellen Register sollte man stattdessen sagen: «Подскажите, пожалуйста, когда можно ожидать ответ?»"
+    },
+    {
+      "id": "ru_l40_e14",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze die begründende Partikel („schließlich“).",
+      "sentence_ru": "Не спеши́, у нас ___ ещё це́лый час до вы́лета.",
+      "sentence_de": "Beeil dich nicht, wir haben schließlich noch eine ganze Stunde bis zum Abflug.",
+      "options": [
+        "ли",
+        "ведь",
+        "блин",
+        "щас"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "ведь liefert den bekannten Grund zur Beruhigung: „schließlich / doch“."
+    },
+    {
+      "id": "ru_l40_e15",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den Satz und wähle die genaue russische Verschriftlichung.",
+      "audio_text_ru": "Неуже́ли ты всё-таки купи́л биле́ты на за́втра?",
+      "voice": "female",
+      "options": [
+        "Наве́рное, ты всё-таки забы́л биле́ты до́ма?",
+        "Неуже́ли вы всё равно́ прода́ли биле́ты на за́втра?",
+        "Неуже́ли ты всё-таки купи́л биле́ты на за́втра?",
+        "Ра́зве ты то́лько купи́л биле́ты на вчера́?"
+      ],
+      "correct_index": 2,
+      "explanation_de": "Achte auf неуже́ли (Erstaunen), всё-таки („dann doch“) und купи́л биле́ты на за́втра."
+    }
+  ]
+}

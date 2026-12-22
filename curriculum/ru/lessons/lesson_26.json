@@ -1,0 +1,1445 @@
+{
+  "id": 26,
+  "module_id": 6,
+  "language_code": "ru",
+  "title_de": "Reflexive Verben (-ся/-сь), Alltagshandlungen & Gegenseitigkeit",
+  "title_ru": "Возвра́тные глаго́лы на -ся/-сь",
+  "subtitle_de": "Bildung (-ся nach Konsonant vs. -сь nach Vokal), Aussprache von -тся/-ться, Morgenroutinen und Reziprozität",
+  "level": "A2",
+  "estimated_minutes": 35,
+  "xp_reward": 150,
+  "summary_de": "Im Russischen wird Reflexivität nicht wie im Deutschen mit einem eigenen Pronomen („mich, dich, sich“) ausgedrückt, sondern durch das Suffix -ся/-сь direkt am Verbende. In dieser Lektion meistern Sie die eindeutige phonetische Regel (-ся nach Konsonant, -сь nach Vokal) sowie die Aussprache von -тся/-ться als [ца], lernen die wichtigsten Alltagshandlungen der Morgenroutine, reziproke Verben der Gegenseitigkeit (mit с + Instrumental), mediale/passivische Strukturen und typische Verben, die ohne -ся gar nicht existieren.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Die eiserne Bildungsregel: -ся nach Konsonant, -сь nach Vokal",
+      "body_md": "An die ganz normale Verbform wird das reflexive Suffix **-ся** oder **-сь** angehängt — es ist für alle Personen gleich (kein *mich / dich / sich* wie im Deutschen!). Die Wahl hängt ausschließlich vom **letzten Buchstaben** der flektierten Verbform ab:\n\n- **Nach Konsonant (inkl. -ь und -й):** immer **`-ся`**\n- **Nach Vokal (а, е, и, о, у, ы, я):** immer **`-сь`**\n\n**Beispielkonjugation von одева́ться (sich anziehen, Konjugation I):**\n\n| Form | Stammform | Letzter Laut | Reflexive Form | Aussprachehinweis |\n|---|---|---|---|---|\n| **Infinitiv** | одева́**ть** | Konsonant (*-ть*) | одева́ть**ся** | `-ться` → **`[ца]`**! |\n| **я** | одева́**ю** | Vokal (*-ю*) | одева́ю**сь** | `[ад’ивайус’]` |\n| **ты** | одева́е**шь** | Konsonant (*-шь*) | одева́ешь**ся** | `-шься` → `[шса]` |\n| **он / она́ / оно́** | одева́е**т** | Konsonant (*-т*) | одева́ет**ся** | `-тся` → **`[ца]`**! |\n| **мы** | одева́е**м** | Konsonant (*-м*) | одева́ем**ся** | `[ад’ивайимс’а]` |\n| **вы** | одева́е**те** | Vokal (*-е*) | одева́ете**сь** | `[ад’ивайит’ис’]` |\n| **они́** | одева́ю**т** | Konsonant (*-т*) | одева́ют**ся** | `-тся` → **`[ца]`**! |\n| **Prät. m.** | одева́**л** | Konsonant (*-л*) | одева́л**ся** | `[ад’ивалс’а]` |\n| **Prät. f.** | одева́л**а** | Vokal (*-а*) | одева́ла**сь** | `[ад’ивалас’]` |\n| **Prät. n. / Pl.** | одева́л**о** / одева́л**и** | Vokal (*-о/-и*) | одева́ло**сь** / одева́ли**сь** | `-сь` nach Vokal! |\n| **Imperativ Sg./Pl.** | одева́**й** / одева́й**те** | Konsonant / Vokal | одева́й**ся** / одева́йте**сь** | Sg. `-ся` (nach й), Pl. `-сь` (nach е)! |",
+      "examples": [
+        {
+          "ru": "Я просыпа́юсь в семь, умыва́юсь и бы́стро одева́юсь.",
+          "de": "Ich wache um sieben Uhr auf, wasche mich und ziehe mich schnell an.",
+          "note_de": "Nach Vokal -ю → immer -сь!",
+          "voice": "female"
+        },
+        {
+          "ru": "Он всегда́ одева́ется тепло́, а она́ одева́лась сли́шком легко́.",
+          "de": "Er zieht sich immer warm an, und sie zog sich zu leicht an.",
+          "note_de": "Präs. -т + -ся = [ца]; Prät. f. -а + -сь!",
+          "voice": "male"
+        },
+        {
+          "ru": "Учи́тесь, де́ти, и не бо́йтесь ошиба́ться!",
+          "de": "Lernt, Kinder, und habt keine Angst, Fehler zu machen!",
+          "note_de": "Imp. Pl. auf -е → -сь; Inf. auf -ть → -ся ([ца])",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы встреча́емся ка́ждую пя́тницу в кафе́.",
+          "de": "Wir treffen uns jeden Freitag im Café.",
+          "note_de": "мы: -ем + -ся",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Die vier Hauptbedeutungen von -ся/-сь",
+      "body_md": "Reflexive Verben erfüllen im Russischen vier sehr unterschiedliche, leicht zu merkende Funktionen:\n\n| Gruppe | Beschreibung | Typische Verben | Beispiel |\n|---|---|---|---|\n| **1. Echt reflexiv** | Handlung richtet sich auf die eigene Person (Morgenroutine!) | умыва́ться, одева́ться, бри́ться, причёсываться, купа́ться | Я **умыва́юсь** холо́дной водо́й. |\n| **2. Reziprok (Gegenseitigkeit)** | Zwei/mehrere Personen tun etwas miteinander (**с + Instr.**!) | встреча́ться, ви́деться, знако́миться, ссо́риться, обнима́ться, целова́ться, догова́риваться | Мы **встреча́емся с дру́гом**. |\n| **3. Medial / intransitiv / passivisch** | Kein direktes Objekt nötig; etwas beginnt/endet/öffnet sich „von selbst“ oder wird gemacht | начина́ться, зака́нчиваться, открыва́ться, закрыва́ться, продава́ться, учи́ться | Уро́к **начина́ется** в де́вять. |\n| **4. *Reflexiva tantum*** | Existieren **nur** mit `-ся/-сь` (ohne `-ся` unmöglich!) | смея́ться, улыба́ться, боя́ться, наде́яться, стара́ться, занима́ться, нра́виться | Она́ ча́сто **улыба́ется**. |",
+      "examples": [
+        {
+          "ru": "Вчера́ я познако́мился с но́вым сосе́дом, и мы до́лго обща́лись.",
+          "de": "Gestern lernte ich den neuen Nachbarn kennen, und wir unterhielten uns lange.",
+          "note_de": "reziprok mit с + Instrumental; обща́лись (-и + -сь)",
+          "voice": "male"
+        },
+        {
+          "ru": "Магази́н открыва́ется в во́семь утра́ и закрыва́ется в де́сять ве́чера.",
+          "de": "Das Geschäft öffnet um acht Uhr morgens und schließt um zehn Uhr abends.",
+          "note_de": "medial/intransitiv: das Geschäft ist Subjekt!",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы стара́емся не ссо́риться и ча́ще смея́ться.",
+          "de": "Wir bemühen uns, nicht zu streiten und öfter zu lachen.",
+          "note_de": "стара́ться und смея́ться existieren nur reflexiv!",
+          "voice": "male"
+        },
+        {
+          "ru": "Де́ти не боя́тся темноты́, они́ наде́ются уви́деть звёзды.",
+          "de": "Die Kinder haben keine Angst vor der Dunkelheit, sie hoffen, Sterne zu sehen.",
+          "note_de": "боя́ться + Gen. (темноты́) — Achtung Rektion!",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Aktiv vs. Reflexiv: Wann darf man -ся NICHT weglassen?",
+      "body_md": "Ein Verb **ohne -ся** ist meist **transitiv** (braucht ein Akkusativ-Objekt!), während das Gegenstück **mit -ся** **intransitiv** ist (kein Akkusativ-Objekt!).\n\n| Aktiv (`+ Akkusativ-Objekt`) | Reflexiv (`KEIN Akkusativ!`) |\n|---|---|\n| Ма́ма **одева́ет ребёнка**. *(Die Mutter zieht das Kind an.)* | Ма́ма **одева́ется**. *(Die Mutter zieht sich an.)* |\n| Учи́тель **начина́ет уро́к**. *(Der Lehrer beginnt die Stunde.)* | Уро́к **начина́ется**. *(Die Stunde beginnt.)* |\n| Продавщи́ца **открыва́ет магази́н**. *(Sie öffnet das Geschäft.)* | Магази́н **открыва́ется**. *(Das Geschäft öffnet.)* |\n| Она́ **у́чит ру́сский язы́к**. *(Sie lernt Russisch.)* | Она́ **у́чится в университе́те**. *(Sie studiert an der Uni.)* |",
+      "examples": [
+        {
+          "ru": "Я учу́ но́вые слова́, а мой брат у́чится в шко́ле.",
+          "de": "Ich lerne neue Wörter, und mein Bruder geht zur Schule.",
+          "note_de": "учи́ть + Akk. vs. учи́ться + где? (в шко́ле)",
+          "voice": "female"
+        },
+        {
+          "ru": "Когда́ ты гото́вишь у́жин? — Сейча́с, я то́лько умо́юсь и оде́нусь.",
+          "de": "Wann kochst du das Abendessen? — Gleich, ich wasche mich nur kurz und ziehe mich an.",
+          "note_de": "pf.: умы́ться → умо́юсь, оде́ться → оде́нусь",
+          "voice": "male"
+        },
+        {
+          "ru": "Осторо́жно, две́ри закрыва́ются! Сле́дующая ста́нция — «Арба́тская».",
+          "de": "Vorsicht, die Türen schließen! Nächste Station — „Arbatskaja“.",
+          "note_de": "berühmte Metro-Ansage (-ются → [ца])",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Einfachste Regel der Welt: -ся vs. -сь",
+      "body_md": "Schau immer auf den **allerletzten Buchstaben** vor der reflexiven Endung:\n- Steht dort ein **Konsonant** (oder *ь, й*) → **`-ся`**: *одева́ть**ся**, одева́ешь**ся**, одева́ет**ся**, одева́л**ся**, одева́й**ся***.\n- Steht dort ein **Vokal** (*а, е, и, о, у, ю, я*) → **`-сь`**: *одева́ю**сь**, одева́ете**сь**, одева́ла**сь**, одева́ли**сь**, одева́йте**сь***."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Aussprache: -тся und -ться klingen identisch wie [ца]!",
+      "body_md": "Im gesprochenen Russisch werden sowohl der Infinitiv **-ться** (*нра́виться, учи́ться*) als auch die 3. Person Singular/Plural **-тся** (*нра́вится, у́чится, у́чатся*) als kurzes hartes **`[ца]`** ausgesprochen! Für die **Rechtschreibung** gilt die Frage-Probe: Wenn du „was tun?“ (*что де́лать?*) fragen kannst → mit **ь** (*-ться*); wenn „was tut er/sie/es?“ (*что де́лает?*) → ohne **ь** (*-тся*)."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Учи́ть vs. учи́ться vs. изуча́ть",
+      "body_md": "Alle drei heißen auf Deutsch „lernen“, aber:\n- **учи́ть + Akk.**: Vokabeln, Gedichte auswendig lernen (*учи́ть слова́*).\n- **изуча́ть + Akk.**: ein Fach/eine Sprache systematisch studieren (*изуча́ть ру́сский язы́к*).\n- **учи́ться + Präp. (wo?)**: Schüler/Student sein (*учи́ться в университе́те*)."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "«Осторо́жно, две́ри закрыва́ются!» & «Уви́димся!»",
+      "body_md": "Kaum ein Satz begleitet Metro-Fahrgäste in Moskau und St. Petersburg öfter als **«Осторо́жно, две́ри закрыва́ются!»** (Vorsicht, die Türen schließen!). Und unter Freunden verabschiedet man sich gerne mit kurzen reflexiven Futurformen: **«Уви́димся!»** (Wir sehen uns!), **«Созвони́мся!»** (Wir telefonieren!) oder **«Спи́шемся!»** (Wir schreiben uns!)."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Reflexive Verabschiedungen und Alltagssprache",
+    "body_md": "Reflexive Verben prägen den Rhythmus des russischen Tages von früh bis spät: Morgens **просыпа́ться**, **умыва́ться**, **одева́ться**, untertags **встреча́ться с колле́гами**, **сове́товаться**, **соглаша́ться**, und am Abend **возвраща́ться домо́й**, **ложи́ться спать**. Besonders lebendig sind die reziproken Abschiedsfloskeln: Wenn Russen **«Созвони́мся!»** oder **«Уви́димся на выходны́х!»** sagen, klingt das deutlich wärmer und verbindlicher als ein trockenes *«До свида́ния»*. Beachten Sie auch die Verb-Präpositions-Paare bei Konflikten und Versöhnung: **ссо́риться с + Instr.** (sich streiten mit) und **мири́ться с + Instr.** (sich versöhnen mit)."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l26_v01",
+      "word": "просыпа́ться",
+      "plain": "просыпаться",
+      "transliteration": "prosypat'sya",
+      "german": "aufwachen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "просну́ться",
+        "conjugation": "I",
+        "form_1sg": "просыпа́юсь",
+        "form_3pl": "просыпа́ются",
+        "case_government": "когда́? во ско́лько?"
+      },
+      "example_ru": "В бу́дни я просыпа́юсь в семь утра́.",
+      "example_de": "Werktags wache ich um sieben Uhr morgens auf.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v02",
+      "word": "встава́ть",
+      "plain": "вставать",
+      "transliteration": "vstavat'",
+      "german": "aufstehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "встать",
+        "conjugation": "I",
+        "form_1sg": "встаю́",
+        "form_3pl": "встаю́т",
+        "case_government": "когда́? во ско́лько?"
+      },
+      "example_ru": "Он не лю́бит ра́но встава́ть в выходны́е.",
+      "example_de": "Er steht am Wochenende nicht gerne früh auf.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v03",
+      "word": "умыва́ться",
+      "plain": "умываться",
+      "transliteration": "umyvat'sya",
+      "german": "sich (das Gesicht) waschen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "умы́ться",
+        "conjugation": "I",
+        "form_1sg": "умыва́юсь",
+        "form_3pl": "умыва́ются",
+        "case_government": "чем? (Instr.)"
+      },
+      "example_ru": "По утра́м я умыва́юсь холо́дной водо́й.",
+      "example_de": "Morgens wasche ich mir das Gesicht mit kaltem Wasser.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v04",
+      "word": "одева́ться",
+      "plain": "одеваться",
+      "transliteration": "odevat'sya",
+      "german": "sich anziehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "оде́ться",
+        "conjugation": "I",
+        "form_1sg": "одева́юсь",
+        "form_3pl": "одева́ются",
+        "case_government": "как? во что? (Akk.)"
+      },
+      "example_ru": "Зимо́й ну́жно одева́ться о́чень тепло́.",
+      "example_de": "Im Winter muss man sich sehr warm anziehen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v05",
+      "word": "раздева́ться",
+      "plain": "раздеваться",
+      "transliteration": "razdevat'sya",
+      "german": "sich ausziehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "разде́ться",
+        "conjugation": "I",
+        "form_1sg": "раздева́юсь",
+        "form_3pl": "раздева́ются",
+        "case_government": "-"
+      },
+      "example_ru": "Проходи́те, раздева́йтесь в прихо́жей!",
+      "example_de": "Kommen Sie herein, legen Sie im Flur ab!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v06",
+      "word": "причёсываться",
+      "plain": "причёсываться",
+      "transliteration": "prichyosyvat'sya",
+      "german": "sich kämmen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "причеса́ться",
+        "conjugation": "I",
+        "form_1sg": "причёсываюсь",
+        "form_3pl": "причёсываются",
+        "case_government": "чем? (Instr.)"
+      },
+      "example_ru": "Она́ причёсывается пе́ред зе́ркалом.",
+      "example_de": "Sie kämmt sich vor dem Spiegel.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v07",
+      "word": "бри́ться",
+      "plain": "бриться",
+      "transliteration": "brit'sya",
+      "german": "sich rasieren",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "побри́ться",
+        "conjugation": "I",
+        "form_1sg": "бре́юсь",
+        "form_3pl": "бре́ются",
+        "case_government": "чем? (Instr.)"
+      },
+      "example_ru": "Мой брат бре́ется ка́ждое у́тро.",
+      "example_de": "Mein Bruder rasiert sich jeden Morgen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v08",
+      "word": "мы́ться",
+      "plain": "мыться",
+      "transliteration": "myt'sya",
+      "german": "sich waschen, duschen, baden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "помы́ться",
+        "conjugation": "I",
+        "form_1sg": "мо́юсь",
+        "form_3pl": "мо́ются",
+        "case_government": "чем? (Instr.)"
+      },
+      "example_ru": "По́сле трениро́вки мы всегда́ мо́емся под ду́шем.",
+      "example_de": "Nach dem Training duschen wir immer.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v09",
+      "word": "вытира́ться",
+      "plain": "вытираться",
+      "transliteration": "vytirat'sya",
+      "german": "sich abtrocknen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "вы́тереться",
+        "conjugation": "I",
+        "form_1sg": "вытира́юсь",
+        "form_3pl": "вытира́ются",
+        "case_government": "чем? (Instr.)"
+      },
+      "example_ru": "Я вытира́юсь больши́м полоте́нцем.",
+      "example_de": "Ich trockne mich mit einem großen Handtuch ab.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v10",
+      "word": "краси́ться",
+      "plain": "краситься",
+      "transliteration": "krasit'sya",
+      "german": "sich schminken; sich die Haare färben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "накраси́ться",
+        "conjugation": "II",
+        "form_1sg": "кра́шусь",
+        "form_3pl": "кра́сятся",
+        "case_government": "-"
+      },
+      "example_ru": "Ле́том она́ почти́ не кра́сится.",
+      "example_de": "Im Sommer schminkt sie sich fast gar nicht.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v11",
+      "word": "ложи́ться",
+      "plain": "ложиться",
+      "transliteration": "lozhit'sya",
+      "german": "sich hinlegen, schlafen gehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "лечь",
+        "conjugation": "II",
+        "form_1sg": "ложу́сь",
+        "form_3pl": "ложа́тся",
+        "case_government": "спать / на что? (Akk.)"
+      },
+      "example_ru": "Сего́дня я ложу́сь спать по́зже обы́чного.",
+      "example_de": "Heute gehe ich später als gewöhnlich schlafen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v12",
+      "word": "купа́ться",
+      "plain": "купаться",
+      "transliteration": "kupat'sya",
+      "german": "schwimmen gehen, baden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "искупа́ться",
+        "conjugation": "I",
+        "form_1sg": "купа́юсь",
+        "form_3pl": "купа́ются",
+        "case_government": "где? (в + Präp.)"
+      },
+      "example_ru": "В ию́ле мы ка́ждый день купа́лись в о́зере.",
+      "example_de": "Im Juli badeten wir jeden Tag im See.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v13",
+      "word": "возвраща́ться",
+      "plain": "возвращаться",
+      "transliteration": "vozvrashchat'sya",
+      "german": "zurückkehren",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "верну́ться",
+        "conjugation": "I",
+        "form_1sg": "возвраща́юсь",
+        "form_3pl": "возвраща́ются",
+        "case_government": "отку́да? (из/с + Gen.) куда́? (Akk.)"
+      },
+      "example_ru": "Он обы́чно возвраща́ется с рабо́ты к семи́.",
+      "example_de": "Er kehrt gewöhnlich gegen sieben von der Arbeit zurück.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v14",
+      "word": "собира́ться",
+      "plain": "собираться",
+      "transliteration": "sobirat'sya",
+      "german": "sich versammeln; sich fertig machen; vorhaben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "собра́ться",
+        "conjugation": "I",
+        "form_1sg": "собира́юсь",
+        "form_3pl": "собира́ются",
+        "case_government": "+ Inf. / куда́?"
+      },
+      "example_ru": "Мы собира́емся пое́хать на да́чу в суббо́ту.",
+      "example_de": "Wir haben vor, am Samstag zur Datscha zu fahren.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v15",
+      "word": "встреча́ться",
+      "plain": "встречаться",
+      "transliteration": "vstrechat'sya",
+      "german": "sich treffen (mit)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "встре́титься",
+        "conjugation": "I",
+        "form_1sg": "встреча́юсь",
+        "form_3pl": "встреча́ются",
+        "case_government": "с кем? (Instr.)"
+      },
+      "example_ru": "Ка́ждую суббо́ту мы встреча́емся с друзья́ми.",
+      "example_de": "Jeden Samstag treffen wir uns mit Freunden.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v16",
+      "word": "ви́деться",
+      "plain": "видеться",
+      "transliteration": "videt'sya",
+      "german": "sich sehen (mit)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "уви́деться",
+        "conjugation": "II",
+        "form_1sg": "ви́жусь",
+        "form_3pl": "ви́дятся",
+        "case_government": "с кем? (Instr.)"
+      },
+      "example_ru": "Мы ре́дко ви́димся с двою́родным бра́том.",
+      "example_de": "Wir sehen meinen Cousin selten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v17",
+      "word": "знако́миться",
+      "plain": "знакомиться",
+      "transliteration": "znakomit'sya",
+      "german": "sich bekannt machen, kennenlernen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "познако́миться",
+        "conjugation": "II",
+        "form_1sg": "знако́млюсь",
+        "form_3pl": "знако́мятся",
+        "case_government": "с кем? с чем? (Instr.)"
+      },
+      "example_ru": "Она́ легко́ знако́мится с но́выми людьми́.",
+      "example_de": "Sie lernt leicht neue Menschen kennen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v18",
+      "word": "ссо́риться",
+      "plain": "ссориться",
+      "transliteration": "ssorit'sya",
+      "german": "sich streiten (mit)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поссо́риться",
+        "conjugation": "II",
+        "form_1sg": "ссо́рюсь",
+        "form_3pl": "ссо́рятся",
+        "case_government": "с кем? (Instr.) из-за чего́? (Gen.)"
+      },
+      "example_ru": "Не ссо́рьтесь из-за мелоче́й!",
+      "example_de": "Streitet euch nicht wegen Kleinigkeiten!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v19",
+      "word": "мири́ться",
+      "plain": "мириться",
+      "transliteration": "mirit'sya",
+      "german": "sich versöhnen (mit)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "помири́ться",
+        "conjugation": "II",
+        "form_1sg": "мирю́сь",
+        "form_3pl": "миря́тся",
+        "case_government": "с кем? (Instr.)"
+      },
+      "example_ru": "Друзья́ бы́стро поссо́рились, но пото́м помири́лись.",
+      "example_de": "Die Freunde stritten sich kurz, versöhnten sich aber dann.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v20",
+      "word": "обнима́ться",
+      "plain": "обниматься",
+      "transliteration": "obnimat'sya",
+      "german": "sich umarmen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "обня́ться",
+        "conjugation": "I",
+        "form_1sg": "обнима́юсь",
+        "form_3pl": "обнима́ются",
+        "case_government": "с кем? (Instr.)"
+      },
+      "example_ru": "При встре́че сёстры кре́пко обнима́ются.",
+      "example_de": "Beim Wiedersehen umarmen sich die Schwestern fest.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v21",
+      "word": "догова́риваться",
+      "plain": "договариваться",
+      "transliteration": "dogovarivat'sya",
+      "german": "sich verabreden, vereinbaren",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "договори́ться",
+        "conjugation": "I",
+        "form_1sg": "догова́риваюсь",
+        "form_3pl": "догова́риваются",
+        "case_government": "с кем? (Instr.) о чём? (Präp.)"
+      },
+      "example_ru": "Мы договори́лись встре́титься у метро́ в пять.",
+      "example_de": "Wir haben vereinbart, uns um fünf an der Metro zu treffen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v22",
+      "word": "проща́ться",
+      "plain": "прощаться",
+      "transliteration": "proshchat'sya",
+      "german": "sich verabschieden (von)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "попроща́ться",
+        "conjugation": "I",
+        "form_1sg": "проща́юсь",
+        "form_3pl": "проща́ются",
+        "case_government": "с кем? (Instr.)"
+      },
+      "example_ru": "Не уходи́, не попроща́вшись с гостя́ми!",
+      "example_de": "Geh nicht weg, ohne dich von den Gästen zu verabschieden!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v23",
+      "word": "перепи́сываться",
+      "plain": "переписываться",
+      "transliteration": "perepisyvat'sya",
+      "german": "miteinander schreiben, korrespondieren",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "-",
+        "conjugation": "I",
+        "form_1sg": "перепи́сываюсь",
+        "form_3pl": "перепи́сываются",
+        "case_government": "с кем? (Instr.)"
+      },
+      "example_ru": "Мы перепи́сываемся с подру́гой ка́ждый день.",
+      "example_de": "Meine Freundin und ich schreiben uns jeden Tag.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v24",
+      "word": "обща́ться",
+      "plain": "общаться",
+      "transliteration": "obshchat'sya",
+      "german": "sich unterhalten, kommunizieren",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пообща́ться",
+        "conjugation": "I",
+        "form_1sg": "обща́юсь",
+        "form_3pl": "обща́ются",
+        "case_government": "с кем? (Instr.)"
+      },
+      "example_ru": "Мне прия́тно обща́ться с у́мными людьми́.",
+      "example_de": "Es ist mir angenehm, mich mit klugen Menschen zu unterhalten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v25",
+      "word": "соглаша́ться",
+      "plain": "соглашаться",
+      "transliteration": "soglashat'sya",
+      "german": "zustimmen, einverstanden sein",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "согласи́ться",
+        "conjugation": "I",
+        "form_1sg": "соглаша́юсь",
+        "form_3pl": "соглаша́ются",
+        "case_government": "с кем? с чем? (Instr.)"
+      },
+      "example_ru": "Я по́лностью соглаша́юсь с ва́шим мне́нием.",
+      "example_de": "Ich stimme Ihrer Meinung vollkommen zu.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v26",
+      "word": "открыва́ться",
+      "plain": "открываться",
+      "transliteration": "otkryvat'sya",
+      "german": "sich öffnen, eröffnen (intrans.)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "откры́ться",
+        "conjugation": "I",
+        "form_1sg": "открыва́юсь",
+        "form_3pl": "открыва́ются",
+        "case_government": "когда́? во ско́лько?"
+      },
+      "example_ru": "Пека́рня открыва́ется в семь утра́.",
+      "example_de": "Die Bäckerei öffnet um sieben Uhr morgens.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v27",
+      "word": "закрыва́ться",
+      "plain": "закрываться",
+      "transliteration": "zakryvat'sya",
+      "german": "sich schließen, schließen (intrans.)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "закры́ться",
+        "conjugation": "I",
+        "form_1sg": "закрыва́юсь",
+        "form_3pl": "закрыва́ются",
+        "case_government": "когда́? во ско́лько?"
+      },
+      "example_ru": "Осторо́жно, две́ри закрыва́ются!",
+      "example_de": "Vorsicht, die Türen schließen!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v28",
+      "word": "начина́ться",
+      "plain": "начинаться",
+      "transliteration": "nachinat'sya",
+      "german": "beginnen, anfangen (intrans.)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "нача́ться",
+        "conjugation": "I",
+        "form_1sg": "начина́юсь",
+        "form_3pl": "начина́ются",
+        "case_government": "когда́? с чего́? (Gen.)"
+      },
+      "example_ru": "Конце́рт начина́ется ро́вно в во́семь.",
+      "example_de": "Das Konzert beginnt pünktlich um acht.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v29",
+      "word": "зака́нчиваться",
+      "plain": "заканчиваться",
+      "transliteration": "zakanchivat'sya",
+      "german": "enden, aufhören (intrans.)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "зако́нчиться",
+        "conjugation": "I",
+        "form_1sg": "зака́нчиваюсь",
+        "form_3pl": "зака́нчиваются",
+        "case_government": "когда́? чем? (Instr.)"
+      },
+      "example_ru": "Фильм зака́нчивается в де́сять часо́в.",
+      "example_de": "Der Film endet um zehn Uhr.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v30",
+      "word": "продава́ться",
+      "plain": "продаваться",
+      "transliteration": "prodavat'sya",
+      "german": "verkauft werden, erhältlich sein",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "прода́ться",
+        "conjugation": "I",
+        "form_1sg": "-",
+        "form_3pl": "продаю́тся",
+        "case_government": "где? (в/на + Präp.)"
+      },
+      "example_ru": "Э́ти кни́ги продаю́тся в любо́м кио́ске.",
+      "example_de": "Diese Bücher werden an jedem Kiosk verkauft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v31",
+      "word": "учи́ться",
+      "plain": "учиться",
+      "transliteration": "uchit'sya",
+      "german": "lernen, studieren (an einer Bildungseinrichtung)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "научи́ться",
+        "conjugation": "II",
+        "form_1sg": "учу́сь",
+        "form_3pl": "у́чатся",
+        "case_government": "где? (в/на + Präp.) чему́? (Dat.)"
+      },
+      "example_ru": "Мой сын у́чится на второ́м ку́рсе.",
+      "example_de": "Mein Sohn studiert im zweiten Studienjahr.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v32",
+      "word": "смея́ться",
+      "plain": "смеяться",
+      "transliteration": "smeyat'sya",
+      "german": "lachen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "засмея́ться",
+        "conjugation": "I",
+        "form_1sg": "смею́сь",
+        "form_3pl": "смею́тся",
+        "case_government": "над кем? над чем? (Instr.)"
+      },
+      "example_ru": "Го́сти гро́мко смея́лись над смешно́й исто́рией.",
+      "example_de": "Die Gäste lachten laut über die lustige Geschichte.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v33",
+      "word": "улыба́ться",
+      "plain": "улыбаться",
+      "transliteration": "ulybat'sya",
+      "german": "lächeln",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "улыбну́ться",
+        "conjugation": "I",
+        "form_1sg": "улыба́юсь",
+        "form_3pl": "улыба́ются",
+        "case_government": "кому́? (Dat.)"
+      },
+      "example_ru": "Она́ до́бро улыба́ется всем сотру́дникам.",
+      "example_de": "Sie lächelt alle Mitarbeitenden freundlich an.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v34",
+      "word": "боя́ться",
+      "plain": "бояться",
+      "transliteration": "boyat'sya",
+      "german": "Angst haben vor, fürchten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "-",
+        "conjugation": "II",
+        "form_1sg": "бою́сь",
+        "form_3pl": "боя́тся",
+        "case_government": "кого́? чего́? (Gen.)"
+      },
+      "example_ru": "Не бо́йтесь де́лать оши́бки, когда́ говори́те!",
+      "example_de": "Habt keine Angst, Fehler zu machen, wenn ihr sprecht!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v35",
+      "word": "наде́яться",
+      "plain": "надеяться",
+      "transliteration": "nadeyat'sya",
+      "german": "hoffen (auf)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "-",
+        "conjugation": "I",
+        "form_1sg": "наде́юсь",
+        "form_3pl": "наде́ются",
+        "case_government": "на кого́? на что? (Akk.) / + Inf."
+      },
+      "example_ru": "Я наде́юсь на хоро́шую пого́ду за́втра.",
+      "example_de": "Ich hoffe auf gutes Wetter morgen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v36",
+      "word": "стара́ться",
+      "plain": "стараться",
+      "transliteration": "starat'sya",
+      "german": "sich bemühen, sich anstrengen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "постара́ться",
+        "conjugation": "I",
+        "form_1sg": "стара́юсь",
+        "form_3pl": "стара́ются",
+        "case_government": "+ Inf."
+      },
+      "example_ru": "Мы стара́емся говори́ть то́лько по-ру́сски.",
+      "example_de": "Wir bemühen uns, nur auf Russisch zu sprechen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v37",
+      "word": "торопи́ться",
+      "plain": "торопиться",
+      "transliteration": "toropit'sya",
+      "german": "es eilig haben, sich beeilen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поторопи́ться",
+        "conjugation": "II",
+        "form_1sg": "тороплю́сь",
+        "form_3pl": "торо́пятся",
+        "case_government": "куда́? (Akk.) / + Inf."
+      },
+      "example_ru": "Извини́, я о́чень тороплю́сь на рабо́ту!",
+      "example_de": "Entschuldige, ich habe es sehr eilig zur Arbeit!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v38",
+      "word": "буди́льник",
+      "plain": "будильник",
+      "transliteration": "budil'nik",
+      "german": "Wecker",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "буди́льника",
+        "nominative_pl": "буди́льники",
+        "animate": false
+      },
+      "example_ru": "Буди́льник зазвони́л, но он не просну́лся.",
+      "example_de": "Der Wecker klingelte, aber er wachte nicht auf.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v39",
+      "word": "зе́ркало",
+      "plain": "зеркало",
+      "transliteration": "zerkalo",
+      "german": "Spiegel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "зе́ркала",
+        "nominative_pl": "зеркала́",
+        "animate": false
+      },
+      "example_ru": "Над ра́ковиной виси́т кру́глое зе́ркало.",
+      "example_de": "Über dem Waschbecken hängt ein runder Spiegel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v40",
+      "word": "уви́димся!",
+      "plain": "увидимся!",
+      "transliteration": "uvidimsya!",
+      "german": "wir sehen uns! (Abschiedsformel)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "1. Pl. Futur von уви́деться (reziprok)"
+      },
+      "example_ru": "Пока́, уви́димся в понеде́льник!",
+      "example_de": "Tschüss, wir sehen uns am Montag!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v41",
+      "word": "гото́виться",
+      "plain": "готовиться",
+      "transliteration": "gotovit'sya",
+      "german": "sich vorbereiten (auf)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "подгото́виться",
+        "conjugation": "II",
+        "form_1sg": "гото́влюсь",
+        "form_3pl": "гото́вятся",
+        "case_government": "к чему́? (Dat.) / + Inf."
+      },
+      "example_ru": "Студе́нты уже́ не́сколько неде́ль гото́вятся к экза́мену.",
+      "example_de": "Die Studierenden bereiten sich schon seit einigen Wochen auf die Prüfung vor.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v42",
+      "word": "извиня́ться",
+      "plain": "извиняться",
+      "transliteration": "izvinyat'sya",
+      "german": "sich entschuldigen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "извини́ться",
+        "conjugation": "I",
+        "form_1sg": "извиня́юсь",
+        "form_3pl": "извиня́ются",
+        "case_government": "пе́ред кем? (Instr.) за что? (Akk.)"
+      },
+      "example_ru": "Он сра́зу извиня́ется, е́сли опа́здывает на встре́чу.",
+      "example_de": "Er entschuldigt sich sofort, wenn er zu einem Treffen zu spät kommt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v43",
+      "word": "здоро́ваться",
+      "plain": "здороваться",
+      "transliteration": "zdorovat'sya",
+      "german": "begrüßen, einander grüßen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поздоро́ваться",
+        "conjugation": "I",
+        "form_1sg": "здоро́ваюсь",
+        "form_3pl": "здоро́ваются",
+        "case_government": "с кем? (Instr.)"
+      },
+      "example_ru": "У́тром сосе́ди всегда́ ве́жливо здоро́ваются в подъе́зде.",
+      "example_de": "Morgens grüßen sich die Nachbarn im Hausflur immer höflich.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v44",
+      "word": "переодева́ться",
+      "plain": "переодеваться",
+      "transliteration": "pereodevat'sya",
+      "german": "sich umziehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "переоде́ться",
+        "conjugation": "I",
+        "form_1sg": "переодева́юсь",
+        "form_3pl": "переодева́ются",
+        "case_government": "во что? (Akk.)"
+      },
+      "example_ru": "По́сле рабо́ты я бы́стро переодева́юсь в дома́шнюю оде́жду.",
+      "example_de": "Nach der Arbeit ziehe ich mich schnell in bequeme Hauskleidung um.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v45",
+      "word": "обува́ться",
+      "plain": "обуваться",
+      "transliteration": "obuvat'sya",
+      "german": "sich die Schuhe anziehen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "обу́ться",
+        "conjugation": "I",
+        "form_1sg": "обува́юсь",
+        "form_3pl": "обува́ются",
+        "case_government": "во что? (Akk.)"
+      },
+      "example_ru": "Ребёнок уже́ сам обува́ется пе́ред прогу́лкой.",
+      "example_de": "Das Kind zieht sich vor dem Spaziergang schon selbst die Schuhe an.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v46",
+      "word": "обижа́ться",
+      "plain": "обижаться",
+      "transliteration": "obizhat'sya",
+      "german": "beleidigt sein, übelnehmen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "оби́деться",
+        "conjugation": "I",
+        "form_1sg": "обижа́юсь",
+        "form_3pl": "обижа́ются",
+        "case_government": "на кого́? / на что? (Akk.)"
+      },
+      "example_ru": "Не обижа́йся на него́: он про́сто о́чень уста́л.",
+      "example_de": "Sei ihm nicht böse: er ist einfach sehr müde.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l26_v47",
+      "word": "обме́ниваться",
+      "plain": "обмениваться",
+      "transliteration": "obmenivat'sya",
+      "german": "austauschen (gegenseitig)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "обменя́ться",
+        "conjugation": "I",
+        "form_1sg": "обме́ниваюсь",
+        "form_3pl": "обме́ниваются",
+        "case_government": "чем? (Instr.) с кем? (Instr.)"
+      },
+      "example_ru": "По́сле семина́ра мы обме́ниваемся конта́ктами и фотогра́фиями.",
+      "example_de": "Nach dem Seminar tauschen wir Kontakte und Fotos aus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l26_v48",
+      "word": "ошиба́ться",
+      "plain": "ошибаться",
+      "transliteration": "oshibat'sya",
+      "german": "sich irren, einen Fehler machen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "ошиби́ться",
+        "conjugation": "I",
+        "form_1sg": "ошиба́юсь",
+        "form_3pl": "ошиба́ются",
+        "case_government": "в чём? (Präp.)"
+      },
+      "example_ru": "Да́же о́пытные специали́сты иногда́ ошиба́ются.",
+      "example_de": "Sogar erfahrene Fachleute irren sich manchmal.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l26_d01",
+      "title_de": "Hektischer Morgen",
+      "title_ru": "Спе́шное у́тро",
+      "context_de": "Zwei Mitbewohner machen sich morgens für die Uni und die Arbeit fertig.",
+      "lines": [
+        {
+          "speaker": "Та́ня",
+          "voice": "female",
+          "ru": "Артём, ты уже́ просну́лся? Во́семь часо́в!",
+          "de": "Artjom, bist du schon aufgewacht? Es ist acht Uhr!",
+          "note_de": "просну́лся (-л + -ся)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Ой, я не слы́шал буди́льник! Уже́ встаю́ и бегу́ умыва́ться!",
+          "de": "Oh, ich habe den Wecker nicht gehört! Ich stehe schon auf und renne los, um mich zu waschen!",
+          "note_de": "умыва́ться (-ть + -ся, Aussprache [ца])"
+        },
+        {
+          "speaker": "Та́ня",
+          "voice": "female",
+          "ru": "Не торопи́сь, я бы́стро причешу́сь и вы́йду из ва́нной.",
+          "de": "Beeil dich nicht, ich kämme mich schnell und komme aus dem Bad raus.",
+          "note_de": "Imperativ торопи́сь (-и + -сь); причешу́сь (-у + -сь)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Спаси́бо! А во ско́лько у тебя́ начина́ются ле́кции?",
+          "de": "Danke! Und um wie viel Uhr beginnen deine Vorlesungen?",
+          "note_de": "начина́ются (Pl. medial: -ют + -ся)"
+        },
+        {
+          "speaker": "Та́ня",
+          "voice": "female",
+          "ru": "В де́вять, поэ́тому я одева́юсь быстре́е обы́чного. Ты побре́ешься сего́дня?",
+          "de": "Um neun, deshalb ziehe ich mich schneller als gewöhnlich an. Rasierst du dich heute?",
+          "note_de": "одева́юсь (-ю + -сь); побре́ешься (-шь + -ся)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Да, но я успе́ю. Мы с тобо́й за́втракаем и́ли встре́тимся ве́чером?",
+          "de": "Ja, aber ich schaffe es. Frühstücken wir zusammen oder treffen wir uns abends?",
+          "note_de": "встре́тимся (-им + -ся)"
+        },
+        {
+          "speaker": "Та́ня",
+          "voice": "female",
+          "ru": "Лу́чше ве́чером! Не забудь тепло́ оде́ться, на у́лице ве́тер. Уви́димся!",
+          "de": "Lieber abends! Vergiss nicht, dich warm anzuziehen, draußen weht Wind. Wir sehen uns!",
+          "note_de": "оде́ться (pf.); Уви́димся!"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Договори́лись! Хоро́шего дня — спи́шемся днём!",
+          "de": "Abgemacht! Schönen Tag — wir schreiben uns tagsüber!",
+          "note_de": "Договори́лись! (-и + -сь); спи́шемся (-ем + -ся)"
+        }
+      ]
+    },
+    {
+      "id": "ru_l26_d02",
+      "title_de": "Streit und Versöhnung unter Freunden",
+      "title_ru": "Ссо́ра и примире́ние",
+      "context_de": "Elena erzählt ihrem Freund Viktor von einem kleinen Streit mit einer Kollegin.",
+      "lines": [
+        {
+          "speaker": "Ви́ктор",
+          "voice": "male",
+          "ru": "Ле́на, почему́ ты не улыба́ешься? Что случи́лось?",
+          "de": "Lena, warum lächelst du nicht? Was ist passiert?",
+          "note_de": "улыба́ться und случи́ться — beide reflexiv"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Я вчера́ поссо́рилась с Мари́ной из-за презента́ции. О́чень пережива́ю.",
+          "de": "Ich habe mich gestern mit Marina wegen der Präsentation gestritten. Ich mache mir große Sorgen.",
+          "note_de": "поссо́риться с + Instr."
+        },
+        {
+          "speaker": "Ви́ктор",
+          "voice": "male",
+          "ru": "Не бо́йся, она́ не зли́тся на тебя́. Вы же хоро́шие подру́ги!",
+          "de": "Hab keine Angst, sie ist nicht böse auf dich. Ihr seid doch gute Freundinnen!",
+          "note_de": "не бо́йся (-й + -ся!)"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Я наде́юсь! Я постара́юсь поговори́ть с ней споко́йно и помири́ться.",
+          "de": "Ich hoffe es! Ich werde mich bemühen, ruhig mit ihr zu reden und mich zu versöhnen.",
+          "note_de": "наде́юсь (-ю + -сь); постара́юсь; помири́ться"
+        },
+        {
+          "speaker": "Ви́ктор",
+          "voice": "male",
+          "ru": "Отли́чно! Когда́ вы пообща́етесь, вы сра́зу посмеётесь над э́той исто́рией.",
+          "de": "Super! Wenn ihr miteinander geredet habt, werdet ihr sofort über diese Geschichte lachen.",
+          "note_de": "смея́ться над + Instr."
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Ты прав, соглаша́юсь с тобо́й. Спаси́бо за подде́ржку!",
+          "de": "Du hast recht, ich stimme dir zu. Danke für die Unterstützung!",
+          "note_de": "соглаша́ться с + Instr."
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l26_r01",
+    "title_de": "Mein ganz normaler Dienstag",
+    "title_ru": "Мой обы́чный вто́рник",
+    "text_ru": "Вто́рник начина́ется для меня́ ра́но. Я просыпа́юсь в шесть три́дцать, но не сра́зу встаю́. Пото́м я умыва́юсь холо́дной водо́й, чи́щу зу́бы и причёсываюсь пе́ред зе́ркалом. Бы́стро одева́юсь и выхожу́ из до́ма. В метро́ я почти́ не тороплю́сь, хотя́ ди́ктор всегда́ объявля́ет: «Осторо́жно, две́ри закрыва́ются!». Моя́ рабо́та начина́ется в де́вять, а зака́нчивается в шесть ве́чера. Днём я ча́сто встреча́юсь с клие́нтами и обща́юсь с колле́гами. Мы стара́емся не ссо́риться, а договори́ться по всем вопро́сам. Ве́чером я возвраща́юсь домо́й, перепи́сываюсь с друзья́ми и ложу́сь спать, наде́ясь на споко́йный за́втрашний день.",
+    "translation_de": "Der Dienstag beginnt für mich früh. Ich wache um halb sieben auf, stehe aber nicht sofort auf. Dann wasche ich mir das Gesicht mit kaltem Wasser, putze mir die Zähne und kämme mich vor dem Spiegel. Ich ziehe mich schnell an und verlasse das Haus. In der Metro habe ich es fast nicht eilig, obwohl der Sprecher immer ansagt: „Vorsicht, die Türen schließen!“ Meine Arbeit beginnt um neun und endet um sechs Uhr abends. Tagsüber treffe ich mich oft mit Kunden und unterhalte mich mit Kollegen. Wir bemühen uns, nicht zu streiten, sondern uns in allen Fragen zu einigen. Abends kehre ich nach Hause zurück, schreibe mit Freunden und gehe schlafen, in der Hoffnung auf einen ruhigen morgigen Tag.",
+    "notes_de": "Achten Sie beim Lesen auf die Verteilung von **`-ся`** und **`-сь`**: Alle Ich-Formen im Präsens enden auf einen Vokal (`-ю / -у`) und erhalten deshalb **`-сь`** (*просыпа́юсь, умыва́юсь, причёсываюсь, одева́юсь, тороплю́сь, встреча́юсь, обща́юсь, возвраща́юсь, перепи́сываюсь, ложу́сь*). Alle Formen der 3. Person auf `-т` erhalten **`-ся`** (*начина́ется, закрыва́ются, зака́нчивается*) — und `-тся` klingt jedes Mal wie `[ца]`!"
+  },
+  "exercises": [
+    {
+      "id": "ru_l26_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige reflexive Endung (-ся oder -сь).",
+      "sentence_ru": "Я всегда́ умыва́___ холо́дной водо́й.",
+      "sentence_de": "Ich wasche mich immer mit kaltem Wasser.",
+      "options": [
+        "юся",
+        "юсь",
+        "еться",
+        "емся"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Nach dem Vokal **-ю** (1. Person Singular) steht zwingend **`-сь`**: **умыва́юсь**."
+    },
+    {
+      "id": "ru_l26_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Schreibweise: -тся oder -ться?",
+      "sentence_ru": "Уро́к ___ ро́вно в де́вять утра́.",
+      "sentence_de": "Der Unterricht beginnt pünktlich um neun Uhr morgens.",
+      "options": [
+        "начина́ться",
+        "начина́ется",
+        "начина́еться",
+        "начина́юсь"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Hier liegt die 3. Person Singular vor (Frageprobe: *что де́лает?* → ohne **ь**!): **начина́ется**."
+    },
+    {
+      "id": "ru_l26_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Imperativ-Form Plural.",
+      "sentence_ru": "Не ___ де́лать оши́бки!",
+      "sentence_de": "Habt keine Angst, Fehler zu machen!",
+      "options": [
+        "бо́йся",
+        "бо́йтесь",
+        "боя́ться",
+        "бо́йтеся"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Der Imperativ Plural endet auf den Vokal **-е** → danach steht zwingend **`-сь`**: **бо́йтесь** (Singular: *бо́йся*, nach Konsonant *й*!)."
+    },
+    {
+      "id": "ru_l26_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Unterscheide zwischen aktiv (ohne -ся) und reflexiv (mit -ся).",
+      "sentence_ru": "Мой мла́дший брат ___ в пе́рвом кла́ссе.",
+      "sentence_de": "Mein jüngerer Bruder geht in die erste Klasse.",
+      "options": [
+        "у́чит",
+        "у́читься",
+        "у́чится",
+        "учу́сь"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "Ohne Akkusativ-Objekt („in der ersten Klasse lernen/Schüler sein“) verwendet man das reflexive Verb **учи́ться** → 3. Sg. **у́чится** (ohne ь!)."
+    },
+    {
+      "id": "ru_l26_e05",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Präteritumsform (Femininum!).",
+      "sentence_ru": "У́тром А́нна о́чень бы́стро ___.",
+      "sentence_de": "Morgens zog sich Anna sehr schnell an.",
+      "options": [
+        "одева́лся",
+        "одева́лась",
+        "одева́лася",
+        "одева́лись"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Im Präteritum Femininum endet die Grundform auf den Vokal **-а** (*одева́ла*) → deshalb folgt **`-сь`**: **одева́лась**."
+    },
+    {
+      "id": "ru_l26_e06",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Wir treffen uns am Samstag mit Freunden.“",
+      "target_tokens": [
+        "Мы",
+        "встреча́емся",
+        "в",
+        "суббо́ту",
+        "с",
+        "друзья́ми."
+      ],
+      "distractors": [
+        "встреча́ем",
+        "встреча́юсь",
+        "друзе́й"
+      ],
+      "translation_ru": "Мы встреча́емся в суббо́ту с друзья́ми.",
+      "voice": "male",
+      "explanation_de": "Reziproke Handlung: **встреча́ться с + Instrumental** (**с друзья́ми**). Nach `-ем` steht **`-ся`**."
+    },
+    {
+      "id": "ru_l26_e07",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Vorsicht, die Türen schließen!“",
+      "target_tokens": [
+        "Осторо́жно,",
+        "две́ри",
+        "закрыва́ются!"
+      ],
+      "distractors": [
+        "закрыва́ют",
+        "закрыва́ться",
+        "закрыва́ется"
+      ],
+      "translation_ru": "Осторо́жно, две́ри закрыва́ются!",
+      "voice": "female",
+      "explanation_de": "Plural (*две́ри*) → 3. Pl. **закрыва́ются** (ohne ь, Aussprache `[ца]`)."
+    },
+    {
+      "id": "ru_l26_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Ich versuche, nicht zu spät aufzuwachen.“",
+      "target_tokens": [
+        "Я",
+        "стара́юсь",
+        "не",
+        "просыпа́ться",
+        "по́здно."
+      ],
+      "distractors": [
+        "стара́ется",
+        "просыпа́ется",
+        "просыпа́юсь"
+      ],
+      "translation_ru": "Я стара́юсь не просыпа́ться по́здно.",
+      "voice": "male",
+      "explanation_de": "Nach dem konjugierten Verb **стара́юсь** (-ю + -сь) folgt der Infinitiv **просыпа́ться** (-ть + -ся)."
+    },
+    {
+      "id": "ru_l26_e09",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die richtige Bedeutung.",
+      "audio_text_ru": "Мы договори́лись встре́титься пе́ред теа́тром в семь.",
+      "voice": "female",
+      "options": [
+        "Wir haben uns vor dem Theater gestritten.",
+        "Wir haben vereinbart, uns um sieben vor dem Theater zu treffen.",
+        "Wir trafen uns gestern um sieben hinter dem Theater.",
+        "Wir telefonieren heute Abend um sieben."
+      ],
+      "correct_index": 1,
+      "explanation_de": "**договори́лись + Inf.** = „wir haben vereinbart/verabredet, etwas zu tun“."
+    },
+    {
+      "id": "ru_l26_e10",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre den Abschiedsgruß und wähle die passendste Antwort.",
+      "audio_text_ru": "Пока́! Уви́димся в понеде́льник!",
+      "voice": "male",
+      "options": [
+        "Осторо́жно, две́ри закрыва́ются!",
+        "Договори́лись, хоро́ших выходны́х!",
+        "Я умыва́юсь холо́дной водо́й.",
+        "Он не бо́ится темноты́."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Auf *«Уви́димся в понеде́льник!»* („Wir sehen uns am Montag!“) passt die freundliche Bestätigung *«Договори́лись, хоро́ших выходны́х!»* („Abgemacht, schönes Wochenende!“)."
+    },
+    {
+      "id": "ru_l26_e11",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die kurze Nachricht und beantworte die Frage.",
+      "passage_ru": "Приве́т! Вчера́ мы с Ка́тей поссо́рились, но у́тром уже́ помири́лись. Ве́чером мы собира́емся встре́титься в кафе́. Кста́ти, оно́ открыва́ется в де́вять и закрыва́ется в оди́ннадцать ве́чера. Наде́юсь, ты то́же придёшь!",
+      "question_de": "Was ist zwischen dem Erzähler und Katja passiert?",
+      "options": [
+        "Sie haben sich kennengelernt und wollen sich nie wieder sehen.",
+        "Sie haben sich gestern gestritten, aber heute Morgen schon wieder versöhnt.",
+        "Sie haben im Café gefrühstückt.",
+        "Sie haben die ganze Nacht miteinander gestritten."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Im Text steht: *«Вчера́ мы с Ка́тей поссо́рились, но у́тром уже́ помири́лись.»*"
+    },
+    {
+      "id": "ru_l26_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf den Unterschied aktiv vs. reflexiv.",
+      "audio_text_ru": "одева́ет",
+      "voice": "female",
+      "phonetic_focus_de": "Ohne -ся (transitiv: jemanden anziehen) vs. mit -ся (reflexiv: sich anziehen)",
+      "options": [
+        {
+          "ru": "одева́ет",
+          "plain": "одевает",
+          "german": "zieht (jemanden) an"
+        },
+        {
+          "ru": "одева́ется",
+          "plain": "одевается",
+          "german": "zieht sich an"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Am Ende ist ein einfaches **-т** zu hören (kein `[ца]`!) — also die aktive Form **одева́ет**."
+    },
+    {
+      "id": "ru_l26_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf -ся (Konsonant) vs. -сь (Vokal).",
+      "audio_text_ru": "встреча́юсь",
+      "voice": "male",
+      "phonetic_focus_de": "1. Sg. auf -юсь (weiches -сь) vs. 3. Sg. auf -ется ([ца])",
+      "options": [
+        {
+          "ru": "встреча́юсь",
+          "plain": "встречаюсь",
+          "german": "ich treffe mich"
+        },
+        {
+          "ru": "встреча́ется",
+          "plain": "встречается",
+          "german": "er/sie trifft sich"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Man hört deutlich das weiche Zischen **-сь** nach **-ю**: **встреча́юсь**."
+    },
+    {
+      "id": "ru_l26_e14",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die reflexiven Verben ihrer Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "просыпа́ться",
+          "right": "aufwachen"
+        },
+        {
+          "left": "причёсываться",
+          "right": "sich kämmen"
+        },
+        {
+          "left": "ссо́риться",
+          "right": "sich streiten"
+        },
+        {
+          "left": "смея́ться",
+          "right": "lachen"
+        },
+        {
+          "left": "боя́ться",
+          "right": "Angst haben vor"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Hier siehst du reflexive Verben der Morgenroutine, der Gegenseitigkeit und solche, die nur mit *-ся* existieren."
+    },
+    {
+      "id": "ru_l26_e15",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre genau zu und ordne die Audios den richtigen reflexiven Formen zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "умыва́юсь",
+          "audio_ru": "умыва́юсь"
+        },
+        {
+          "left": "Audio 2",
+          "right": "закрыва́ются",
+          "audio_ru": "закрыва́ются"
+        },
+        {
+          "left": "Audio 3",
+          "right": "договори́лись",
+          "audio_ru": "договори́лись"
+        },
+        {
+          "left": "Audio 4",
+          "right": "тороплю́сь",
+          "audio_ru": "тороплю́сь"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Beachte beim Hören das weiche *-сь* nach Vokalen (*умыва́юсь, договори́лись, тороплю́сь*) und das `[ца]` in *закрыва́ются*."
+    }
+  ]
+}

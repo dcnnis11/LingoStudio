@@ -1,0 +1,302 @@
+{
+  "id": 9,
+  "slug": "verbs-of-motion",
+  "filename": "09_Verben_der_Fortbewegung",
+  "title_de": "Verben der Fortbewegung (Глаго́лы движе́ния)",
+  "level_range": "A1–B1",
+  "summary_de": "Unpräfigierte russische Bewegungsverben unterscheiden systematisch zwischen zielgerichteter (unidirektionaler) und nicht-zielgerichteter bzw. wiederholter (multidirektionaler) Bewegung. Dieses Kapitel bietet das komplette Begriffssystem, vollständige Konjugationstabellen (Präsens, Präteritum, Imperativ) für alle acht Kernpaare sowie das Aspektverhalten präfigierter Bewegungsverben.",
+  "sections": [
+    {
+      "heading_de": "1. Unidirektional vs. multidirektional: Das Grundprinzip",
+      "body_md": "Eine Besonderheit der slawischen Sprachen ist die Aufspaltung unpräfigierter Fortbewegungsverben (beide sind **НСВ!**) in zwei Untergruppen:\n\n- **Unidirektionale Verben (однонапра́вленные):** Bezeichnen eine **einzige, in diesem Moment laufende oder klar geplante Bewegung in eine Richtung** (Pfeil von A nach B: *Я сейча́с иду́ в библиоте́ку*). Sie stehen auch bei **einmaliger Fortsetzung in der Vergangenheit** als Hintergrundhandlung (*Когда́ я шёл домо́й, пошёл дождь* – Als ich nach Hause ging, begann es zu regnen).\n- **Multidirektionale Verben (разнонапра́вленные):** Bezeichnen (1) **wiederholte/regelmäßige Bewegungen** (*Я ка́ждый день хожу́ в бассе́йн*), (2) **Bewegung ohne festes Ziel** oder in verschiedene Richtungen (*Де́ти бе́гают по двору́*), (3) die **allgemeine Fähigkeit oder Vorliebe** (*Пти́цы лета́ют*, *Ры́ба пла́вает*) sowie (4) in der Vergangenheit eine **abgeschlossene Hin-und-Rückfahrt** (*Вчера́ я ходи́л в кино́* = ich war im Kino und bin wieder zurück; vgl. das Ergebnis von *быть в кино́*).\n\nFür die acht Kernpaare gilt außerdem die Trennung nach **Bewegungsart**: *идти́/ходи́ть* (zu Fuß), *е́хать/е́здить* (mit einem Fahrzeug zu Lande), *лете́ть/лета́ть* (durch die Luft), *бежа́ть/бе́гать* (laufen/rennen), *плыть/пла́вать* (schwimmen/zu Wasser fahren), *нести́/носи́ть* (zu Fuß tragen), *везти́/вози́ть* (mit Fahrzeug transportieren) und *вести́/води́ть* (führen/leiten/lenken).",
+      "tables": [
+        {
+          "caption_de": "Übersicht über die 8 zentralen Paare (beide unpräfigierten Glieder sind НСВ)",
+          "headers": [
+            "Unidirektional (→)",
+            "Multidirektional (⇄ / ↺)",
+            "Deutsche Bedeutung",
+            "Fortbewegungsart / Transitivität"
+          ],
+          "rows": [
+            ["идти́", "ходи́ть", "gehen (zu Fuß)", "intransitiv, Bodenkontakt zu Fuß"],
+            ["е́хать", "е́здить", "fahren (mit Fahrzeug)", "intransitiv, Auto/Bus/Zug/Rad/Pferd"],
+            ["лете́ть", "лета́ть", "fliegen", "intransitiv, Flugzeug/Vogel"],
+            ["бежа́ть", "бе́гать", "laufen, rennen", "intransitiv, schnelles Gehen zu Fuß"],
+            ["плыть", "пла́вать", "schwimmen, (Schiff) fahren", "intransitiv, im/auf dem Wasser"],
+            ["нести́", "носи́ть", "tragen (in der Hand / zu Fuß)", "transitiv (+ Akk.), z. B. су́мку"],
+            ["везти́", "вози́ть", "fahren, befördern, transportieren", "transitiv (+ Akk.), im Fahrzeug"],
+            ["вести́", "води́ть", "führen, leiten, Auto fahren", "transitiv (+ Akk.), z. B. ребёнка / маши́ну"]
+          ]
+        },
+        {
+          "caption_de": "Typische Verwendungssituationen: unidirektional vs. multidirektional",
+          "headers": [
+            "Situation",
+            "Typ",
+            "Beispielsatz",
+            "Bedeutung"
+          ],
+          "rows": [
+            [
+              "Jetzt gerade auf dem Weg nach B",
+              "Unidirektional",
+              "Я **иду́** на рабо́ту.",
+              "Ich gehe gerade zur Arbeit."
+            ],
+            [
+              "Gewohnheit / Routine",
+              "Multidirektional",
+              "Я **хожу́** на рабо́ту пешко́м.",
+              "Ich gehe immer zu Fuß zur Arbeit."
+            ],
+            [
+              "Zielloses Umhergehen / Spielen",
+              "Multidirektional",
+              "Мы **гуля́ем** / Де́ти **бе́гают** в па́рке.",
+              "Die Kinder rennen im Park umher."
+            ],
+            [
+              "Allgemeine Fähigkeit",
+              "Multidirektional",
+              "Наш сын уже́ **пла́вает** и **хо́дит**.",
+              "Unser Sohn schwimmt und läuft bereits."
+            ],
+            [
+              "Abgeschlossene Hin- und Rückbewegung (Prät.)",
+              "Multidirektional",
+              "В суббо́ту мы **е́здили** в Су́здаль.",
+              "Am Samstag sind wir nach Susdal gefahren (und zurückgekommen)."
+            ],
+            [
+              "Hintergrundhandlung (Prät.)",
+              "Unidirektional",
+              "Когда́ мы **е́хали** в Су́здаль, шёл снег.",
+              "Als wir nach Susdal fuhren, schneite es."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Vollständige Konjugationstabellen (Präsens, Präteritum, Imperativ)",
+      "body_md": "Viele Bewegungsverben sind morphologisch unregelmäßig und weisen Suppletivformen oder besondere Konsonantenwechsel in der 1. Person Singular auf (**д→ж**, **т→ч**, **с→ш**, **з→ж**, **зд→зж**). Besonders zu beachten sind:\n\n- Das Präteritum von **идти́** lautet **шёл, шла, шло, шли**.\n- Die Präteritumformen von **нести́, везти́, вести́** sind endungslos im Maskulinum (**нёс**, **вёз**, **вёл**) und weisen im Femininum Endungsbetonung auf (**несла́**, **везла́**, **вела́**).\n- Der Imperativ von **е́хать** wird suppletiv gebildet: **поезжа́й / поезжа́йте** (die Form *едь* gilt in der Standardsprache als falsch).\n- Das Verb **бежа́ть** folgt einer **Mischkonjugation**: 1. Sg. *бегу́* und 3. Pl. *бегу́т* nach Konjugation I, die übrigen vier Formen nach Konjugation II (*бежи́шь, бежи́т, бежи́м, бежи́те*).",
+      "tables": [
+        {
+          "caption_de": "Konjugation der 8 unidirektionalen Bewegungsverben (Präsens, Präteritum, Imperativ)",
+          "headers": [
+            "Infinitiv",
+            "я / ты / он",
+            "мы / вы / они́",
+            "Präteritum (м / ж / с / мн)",
+            "Imperativ (Sg. / Pl.)"
+          ],
+          "rows": [
+            [
+              "идти́",
+              "иду́, идёшь, идёт",
+              "идём, идёте, иду́т",
+              "шёл, шла, шло, шли",
+              "иди́ / иди́те"
+            ],
+            [
+              "е́хать",
+              "е́ду, е́дешь, е́дет",
+              "е́дем, е́дете, е́дут",
+              "е́хал, е́хала, е́хало, е́хали",
+              "поезжа́й / поезжа́йте"
+            ],
+            [
+              "лете́ть",
+              "лечу́, лети́шь, лети́т",
+              "лети́м, лети́те, летя́т",
+              "лете́л, лете́ла, лете́ло, лете́ли",
+              "лети́ / лети́те"
+            ],
+            [
+              "бежа́ть",
+              "бегу́, бежи́шь, бежи́т",
+              "бежи́м, бежи́те, бегу́т",
+              "бежа́л, бежа́ла, бежа́ло, бежа́ли",
+              "беги́ / беги́те"
+            ],
+            [
+              "плыть",
+              "плыву́, плывёшь, плывёт",
+              "плывём, плывёте, плыву́т",
+              "плыл, плыла́, плы́ло, плы́ли",
+              "плыви́ / плыви́те"
+            ],
+            [
+              "нести́",
+              "несу́, несёшь, несёт",
+              "несём, несёте, несу́т",
+              "нёс, несла́, несло́, несли́",
+              "неси́ / неси́те"
+            ],
+            [
+              "везти́",
+              "везу́, везёшь, везёт",
+              "везём, везёте, везу́т",
+              "вёз, везла́, везло́, везли́",
+              "вези́ / вези́те"
+            ],
+            [
+              "вести́",
+              "веду́, ведёшь, ведёт",
+              "ведём, ведёте, веду́т",
+              "вёл, вела́, вело́, вели́",
+              "веди́ / веди́те"
+            ]
+          ]
+        },
+        {
+          "caption_de": "Konjugation der 8 multidirektionalen Bewegungsverben (Präsens, Präteritum, Imperativ)",
+          "headers": [
+            "Infinitiv",
+            "я / ты / он",
+            "мы / вы / они́",
+            "Präteritum (м / ж / с / мн)",
+            "Imperativ (Sg. / Pl.)"
+          ],
+          "rows": [
+            [
+              "ходи́ть",
+              "хожу́, хо́дишь, хо́дит",
+              "хо́дим, хо́дите, хо́дят",
+              "ходи́л, ходи́ла, ходи́ло, ходи́ли",
+              "ходи́ / ходи́те"
+            ],
+            [
+              "е́здить",
+              "е́зжу, е́здишь, е́здит",
+              "е́здим, е́здите, е́здят",
+              "е́здил, е́здила, е́здило, е́здили",
+              "е́зди / е́здите"
+            ],
+            [
+              "лета́ть",
+              "лета́ю, лета́ешь, лета́ет",
+              "лета́ем, лета́ете, лета́ют",
+              "лета́л, лета́ла, лета́ло, лета́ли",
+              "лета́й / лета́йте"
+            ],
+            [
+              "бе́гать",
+              "бе́гаю, бе́гаешь, бе́гает",
+              "бе́гаем, бе́гаете, бе́гают",
+              "бе́гал, бе́гала, бе́гало, бе́гали",
+              "бе́гай / бе́гайте"
+            ],
+            [
+              "пла́вать",
+              "пла́ваю, пла́ваешь, пла́вает",
+              "пла́ваем, пла́ваете, пла́вают",
+              "пла́вал, пла́вала, пла́вало, пла́вали",
+              "пла́вай / пла́вайте"
+            ],
+            [
+              "носи́ть",
+              "ношу́, но́сишь, но́сит",
+              "но́сим, но́сите, но́сят",
+              "носи́л, носи́ла, носи́ло, носи́ли",
+              "носи́ / носи́те"
+            ],
+            [
+              "вози́ть",
+              "вожу́, во́зишь, во́зит",
+              "во́зим, во́зите, во́зят",
+              "вози́л, вози́ла, вози́ло, вози́ли",
+              "вози́ / вози́те"
+            ],
+            [
+              "води́ть",
+              "вожу́, во́дишь, во́дит",
+              "во́дим, во́дите, во́дят",
+              "води́л, води́ла, води́ло, води́ли",
+              "води́ / води́те"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Präfigierte Verben der Fortbewegung und ihr Aspektverhalten",
+      "body_md": "Tritt ein **räumliches Präfix** (**при-**, **у-**, **в-/во-**, **вы-**, **под-/подо-**, **от-/ото-**, **пере-**, **про-**, **до-**, **за-**, **об-/обо-**, **с-/со-**) an ein Bewegungsverbenpaar, **verliert sich der Gegensatz unidirektional vs. multidirektional** – stattdessen bildet das Paar ein klassisches **Aspektpaar (СВ / НСВ)**!\n\n- **Räumliches Präfix + unidirektionales Verb → СВ (vollendet):** *прийти́* (ankommen), *уе́хать* (abfahren), *принести́* (herbringen), *вы́йти* (hinausgehen).\n- **Räumliches Präfix + multidirektionales Verb → НСВ (unvollendet):** *приходи́ть* (gerade ankommen / regelmäßig kommen), *уезжа́ть* (abfahren), *приноси́ть* (mitbringen), *выходи́ть* (hinausgehen).\n\nBeachte dabei vier wichtige Stammveränderungen bei der Präfigierung: (1) **идти́** wird zu **-йти́** (Futur: *приду́, придёшь*; nach Konsonant mit Fugenvokal *во-*, *подо-*, *ото-*, *обо-*, *со-*, z. B. *войти́*). (2) **е́здить** wird durch **-езжа́ть** ersetzt (*приезжа́ть*, *уезжа́ть*, *переезжа́ть*). (3) **пла́вать** wird zu **-плыва́ть** (*приплыва́ть*). (4) **бе́гать** verschiebt die Betonung auf **-бега́ть** (*прибега́ть*, *убега́ть*).\n\nZwei Präfixe bilden eine besondere **zeitliche** Ausnahme ohne echtes НСВ-Paar:\n- **по-** mit unidirektionalem Verb (*пойти́*, *пое́хать*, *полете́ть*) ist **СВ** und bezeichnet das **Losgehen / Aufbrechen** (*За́втра я пойду́ в теа́тр*). Mit multidirektionalem Verb (*походи́ть*, *пое́здить*, *попла́вать*) ist es ebenfalls **СВ** und bedeutet *eine Weile umhergehen/fahren/schwimmen*.\n- **с-** mit multidirektionalem Verb (*сходи́ть*, *съе́здить*, *слета́ть*, *сбе́гать*) ist **СВ** und bedeutet *kurz irgendwohin gehen/fahren und zurückkommen* (*Я сбе́гаю за хле́бом* – ich renne kurz Brot holen).",
+      "tables": [
+        {
+          "caption_de": "Räumliche Präfixe am Beispiel идти́/ходи́ть und е́хать/е́здить",
+          "headers": [
+            "Präfix",
+            "Raumbedeutung",
+            "СВ / НСВ (zu Fuß)",
+            "СВ / НСВ (fahren)",
+            "Typische Präposition"
+          ],
+          "rows": [
+            ["при-", "herbei, Ankunft", "прийти́ / приходи́ть", "прие́хать / приезжа́ть", "в/на + Akk., к + Dat."],
+            ["у-", "weg, Abreise", "уйти́ / уходи́ть", "уе́хать / уезжа́ть", "из/с + Gen., от + Gen."],
+            ["в- (во-, въ-)", "hinein", "войти́ / входи́ть", "въе́хать / въезжа́ть", "в + Akk."],
+            ["вы-", "hinaus", "вы́йти / выходи́ть", "вы́ехать / выезжа́ть", "из + Gen."],
+            ["под- (подо-)", "heran (an Ziel)", "подойти́ / подходи́ть", "подъе́хать / подъезжа́ть", "к + Dat."],
+            ["от- (ото-)", "weg (ein Stück)", "отойти́ / отходи́ть", "отъе́хать / отъезжа́ть", "от + Gen."],
+            ["пере-", "hinüber, umziehen", "перейти́ / переходи́ть", "перее́хать / переезжа́ть", "Akk. / че́рез + Akk."],
+            ["про-", "vorbei, durch", "пройти́ / проходи́ть", "прое́хать / проезжа́ть", "ми́мо + Gen. / Akk."],
+            ["до-", "bis zu", "дойти́ / доходи́ть", "дое́хать / доезжа́ть", "до + Gen."],
+            ["за-", "kurz vorbeikommen, hinein", "зайти́ / заходи́ть", "зае́хать / заезжа́ть", "к + Dat., за + Instr., в + Akk."],
+            ["об- (обо-)", "herum, umgehen", "обойти́ / обходи́ть", "объе́хать / объезжа́ть", "вокру́г + Gen. / Akk."],
+            ["с- (со-, съ-)", "herunter / weg", "сойти́ / сходи́ть", "съе́хать / съезжа́ть", "с + Gen."]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "4. Übertragene Bedeutungen und idiomatischer Gebrauch",
+      "body_md": "Bewegungsverben treten im Russischen äußerst häufig in übertragenen und feststehenden Wendungen auf. Besonders das Paar **идти́ / ходи́ть** übernimmt in vielen Kontexten Bedeutungen wie *stattfinden, passen, laufen, fallen* oder *vergehen*. Ein sicheres Beherrschen dieser Kollokationen hebt das Sprachniveau spürbar von A2 auf B1.",
+      "tables": [
+        {
+          "caption_de": "Häufige übertragene Bedeutungen und Idiome",
+          "headers": [
+            "Russische Wendung",
+            "Verb / Paar",
+            "Deutsche Übersetzung",
+            "Anmerkung"
+          ],
+          "rows": [
+            ["Идёт дождь / снег / град.", "идти́", "Es regnet / schneit / hagelt.", "In der Vergangenheit: Шёл дождь (es regnete) vs. Пошёл дождь (es begann zu regnen)."],
+            ["Вре́мя идёт / лети́т.", "идти́ / лете́ть", "Die Zeit vergeht / fliegt.", "Unidirektional (Verlauf)."],
+            ["В кино́ идёт но́вый фильм.", "идти́", "Im Kino läuft ein neuer Film.", "Auch für Theaterstücke, Unterricht, Sitzungen (*идёт уро́к*)."],
+            ["Э́то пла́тье тебе́ идёт!", "идти́ (кому́?)", "Dieses Kleid steht dir!", "Mit Dativ der Person."],
+            ["Он хо́дит в очка́х / в пальто́.", "ходи́ть", "Er trägt eine Brille / einen Mantel.", "Auch *носи́ть очки́* (Kleidung regelmäßig tragen)."],
+            ["Он во́дит маши́ну.", "води́ть", "Er fährt Auto (hat Fahrerlaubnis / lenkt).", "Aktiv als Fahrer; als Fahrgast heißt es *е́хать/е́здить на маши́не*."],
+            ["Они́ ча́сто хо́дят в го́сти.", "ходи́ть", "Sie gehen oft zu Besuch.", "Richtung: *идти́/ходи́ть в го́сти*; Ort: *быть в гостя́х*."],
+            ["проводи́ть вре́мя / о́тпуск", "провести́ / проводи́ть", "Zeit / Urlaub verbringen", "Aus *вести́/води́ть* + Präfix *про-*."]
+          ]
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Ohne Präfix = Richtungstyp; mit Präfix = Aspektpaar!",
+      "body_md": "Solange ein Bewegungsverb **kein** Präfix trägt, sind *beide* Glieder (**идти́** und **ходи́ть**) **НСВ** – sie unterscheiden nur die Richtung (einmalig gerichtet vs. wiederholt/ziellos). Sobald du ein räumliches Präfix davorsetzt, wird die unidirektionale Form zu **СВ** (*прийти́*) und die multidirektionale zu **НСВ** (*приходи́ть*)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "По- + идти́ ist der Normalfall für konkrete Zukunft",
+      "body_md": "Wer sagen will *Morgen gehe ich ins Theater*, sagt im Russischen nicht `За́втра я бу́ду идти́`, sondern **За́втра я пойду́ в теа́тр**! Und wer fragt *Gehen wir?*, sagt **Пойдём!** (oder *Пошли́!* umgangssprachlich). Die Imperativform von *е́хать* ist immer **поезжа́й(те)**!"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Drei Formen der Vergangenheits-Erzählung: шёл – ходи́л – сходи́л",
+      "body_md": "1. **шёл в музе́й**: Ich war gerade *auf dem Weg* ins Museum (einseitig, nicht vollendet).\n2. **ходи́л в музе́й**: Ich war im Museum (hin und zurück, allgemeiner Fakt, НСВ).\n3. **сходи́л в музе́й**: Ich habe dem Museum kurz einen Besuch abgestattet und bin zurück (einmalige vollendete Hin-und-Rück-Runde, СВ)."
+    },
+    {
+      "kind": "merksatz",
+      "title_de": "Sonderfall *нести́ / везти́ / вести́*",
+      "body_md": "Alle drei transitiven Verben verlangen ein direktes Objekt im **Akkusativ**:\n- **нести́/носи́ть**: tragen zu Fuß (*несу́ чемода́н*)\n- **везти́/вози́ть**: im Fahrzeug transportieren (*везу́ ме́бель в грузовике́*)\n- **вести́/води́ть**: jemanden an der Hand/zu Fuß führen oder ein Fahrzeug lenken (*веду́ ребёнка в сад*, *вожу́ маши́ну*)."
+    }
+  ],
+  "related_lessons": [18, 19, 20, 26, 27]
+}

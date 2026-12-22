@@ -1,0 +1,1315 @@
+{
+  "id": 31,
+  "module_id": 7,
+  "language_code": "ru",
+  "title_de": "Futur: zusammengesetzt (бу́ду + НСВ) vs. einfach (СВ)",
+  "title_ru": "Бу́дущее вре́мя: пла́ны и обеща́ния",
+  "subtitle_de": "Zusammengesetztes vs. einfaches Futur, Pläne, Versprechen, Verbot vs. Unmöglichkeit und die feine Semantik der Negation (не + НСВ vs. не + СВ)",
+  "level": "B1",
+  "estimated_minutes": 40,
+  "xp_reward": 180,
+  "summary_de": "Im Futur zeigt der russische Verbalaspekt seine ganze Eleganz: Statt einer einzigen Zukunftsform besitzt das Russische zwei völlig verschiedene Bildungsweisen — das zusammengesetzte Futur mit бу́ду + Infinitiv НСВ für Prozesse, Gewohnheiten und langfristige Pläne sowie das einfache Futur (konjugierter СВ-Stamm) für konkrete Ergebnisse, Versprechen und einmalige Vorhaben. Darüber hinaus lernen Sie eine der feinsten Bedeutungsunterscheidungen des Russischen: die Negation mit НСВ vs. СВ (не буду / не стал vs. не смог / не успел / ещё не).",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Zwei Zukunftsformen: бу́ду + НСВ vs. einfaches Futur (СВ)",
+      "body_md": "Im Russischen bestimmt der gewählte Aspekt automatisch die **Bildung** des Futurs:\n\n| Person | Zusammengesetztes Futur (**НСВ**) | Einfaches Futur (**СВ** von написа́ть / сде́лать / позвони́ть) |\n|---|---|---|\n| **я** | **бу́ду** чита́ть / писа́ть / звони́ть | **напишу́ / сде́лаю / позвоню́** |\n| **ты** | **бу́дешь** чита́ть / писа́ть / звони́ть | **напи́шешь / сде́лаешь / позвони́шь** |\n| **он / она́ / оно́** | **бу́дет** чита́ть / писа́ть / звони́ть | **напи́шет / сде́лает / позвони́т** |\n| **мы** | **бу́дем** чита́ть / писа́ть / звони́ть | **напи́шем / сде́лаем / позвони́м** |\n| **вы** | **бу́дете** чита́ть / писа́ть / звони́ть | **напи́шете / сде́лаете / позвони́те** |\n| **они́** | **бу́дут** чита́ть / писа́ть / звони́ть | **напи́шут / сде́лают / позвоня́т** |\n\n**Wann welche Form?**\n- **бу́ду + Infinitiv НСВ** = zukünftiger **Prozess**, **Dauer**, **regelmäßige Tätigkeit** oder allgemeine Absicht (*Ле́том я бу́ду ка́ждый день пла́вать.* / *Ве́чером я бу́ду гото́виться к зачёту.*)\n- **einfaches Futur СВ** = konkretes **Resultat**, **Versprechen**, **spontane Entscheidung** oder **Handlungskette** (*Я обяза́тельно позвоню́ тебе́ за́втра!* / *Я за́втра куплю́ биле́ты и отпра́влю тебе́.*)\n- **ABSOLUTES VERBOT:** *бу́ду* darf **NIEMALS** mit einem СВ-Infinitiv kombiniert werden! ~~Я бу́ду прочита́ть~~ oder ~~Мы бу́дем сде́лать~~ sind schwere Grammatikfehler.",
+      "examples": [
+        {
+          "ru": "На сле́дующей неде́ле я бу́ду мно́го чита́ть и тренирова́ться в за́ле.",
+          "de": "Nächste Woche werde ich viel lesen und im Fitnessstudio trainieren.",
+          "note_de": "Prozesse / Vorhaben ohne festes Einzelresultat → бу́ду + НСВ",
+          "voice": "male"
+        },
+        {
+          "ru": "Обеща́ю: за́втра у́тром я обяза́тельно подпишу́ догово́р и пришлю́ скан.",
+          "de": "Ich verspreche: Morgen früh werde ich den Vertrag unbedingt unterschreiben und den Scan schicken.",
+          "note_de": "Versprechen & Abfolge konkreter Resultate → einfaches Futur СВ!",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы бу́дем жить в э́той гости́нице пять дней, а в суббо́ту уе́дем в го́ры.",
+          "de": "Wir werden fünf Tage in diesem Hotel wohnen und am Samstag in die Berge fahren.",
+          "note_de": "пять дней (Dauer) → бу́дем жить; в суббо́ту (Punkt) → уе́дем (СВ)",
+          "voice": "male"
+        },
+        {
+          "ru": "Не пережива́й, я всё решу́ и сра́зу напишу́ тебе́!",
+          "de": "Keine Sorge, ich werde alles lösen und dir sofort schreiben!",
+          "note_de": "Spontane Zusage / Resultat → СВ (решу́, напишу́)",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Negation mit beiden Aspekten (не + НСВ vs. не + СВ)",
+      "body_md": "Sobald **не** vor ein Verb tritt, verändert der Aspekt den Tonfall und die Logik der Aussage dramatisch — in **Vergangenheit**, **Zukunft** und beim **Imperativ**:\n\n| Zeit / Modus | **не + НСВ** | **не + СВ** |\n|---|---|---|\n| **Präteritum** | **Keine Handlung überhaupt / fehlende Absicht / nicht nötig:** *Я не покупа́л э́тот биле́т.* (Ich habe ihn gar nicht gekauft / hatte es nicht vor.) | **Handlung erwartet, aber gescheitert / noch nicht geschafft:** *Я не купи́л биле́т.* (Ich wollte ihn kaufen, habe es aber nicht geschafft / vergessen.) |\n| **Futur** | **Ablehnung / Prinzip / Vorsatz:** *Я не бу́ду спо́рить с ним.* (Ich werde nicht mit ihm streiten — ich weigere mich!) | **Unmöglichkeit / Befürchtung, es nicht zu schaffen:** *Я не успе́ю на по́езд.* / *Он не ска́жет пра́вду.* (Er wird es wohl nicht schaffen / sagen.) |\n| **Imperativ** | **Aufforderung / Rat / Verbot (neutral):** *Не открыва́й окно́!* (Mach das Fenster nicht auf!) | **Warnung vor Versehen / Missgeschick:** *Не забу́дь ключи́!* / *Не урони́ ча́шку!* (Vergiss ja nicht … / Lass sie nicht fallen!) |\n\nDieser Kontrast bei **не + СВ** im Imperativ (*не забу́дь, не опозда́й, не потеря́й, не упади́, не скажи́ ли́шнего*) gehört zum lebendigsten Alltagsrussisch auf Niveau B1!",
+      "examples": [
+        {
+          "ru": "Я не бу́ду отвеча́ть на э́то гру́бое сообще́ние!",
+          "de": "Ich werde auf diese unhöfliche Nachricht nicht antworten! (bewusste Weigerung)",
+          "note_de": "не бу́ду + НСВ = Entschluss / Ablehnung",
+          "voice": "female"
+        },
+        {
+          "ru": "Бою́сь, что без по́мощи я не отве́чу на все вопро́сы до конца́ уро́ка.",
+          "de": "Ich fürchte, ohne Hilfe werde ich nicht alle Fragen bis zum Stundenende beantworten können.",
+          "note_de": "не + СВ (не отве́чу) = Zweifel am Gelingen / Unmöglichkeit",
+          "voice": "male"
+        },
+        {
+          "ru": "Не опа́здывай на ле́кции! — Хорошо́, за́втра то́чно не опозда́ю!",
+          "de": "Komm nicht immer zu spät zu den Vorlesungen! — Gut, morgen komme ich bestimmt nicht zu spät!",
+          "note_de": "не опа́здывай (НСВ: allgemeine Regel) vs. не опозда́ю (СВ: konkretes Versprechen)",
+          "voice": "female"
+        },
+        {
+          "ru": "Осторо́жно, пол мо́крый — не поскользни́сь!",
+          "de": "Vorsicht, der Boden ist nass — rutsch nicht aus!",
+          "note_de": "Warnung vor einem Versehen → immer не + СВ!",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Zukunfts-Nebensätze mit е́сли, когда́, как то́лько, пока́ не",
+      "body_md": "Anders als im Deutschen (wo oft das Präsens steht: *„Wenn ich ankomme, rufe ich an“*) verlangt das Russische in Nebensätzen mit **Zukunftsbezug zwingend das Futur** — fast immer das **einfache Futur СВ** bei aufeinanderfolgenden Handlungen:\n\n| Konjunktion | Russisches Muster (Zukunft!) | Beispiel |\n|---|---|---|\n| **когда́** (wenn, sobald) | **когда́ + СВ (Futur), … СВ (Futur)** | *Когда́ я **прие́ду**, я тебе́ **позвоню́**.* |\n| **е́сли** (wenn, falls) | **е́сли + СВ (Futur), … СВ/НСВ** | *Е́сли **бу́дет** дождь, мы **оста́немся** до́ма.* |\n| **как то́лько** (sobald) | **как то́лько + СВ (Futur), … СВ** | *Как то́лько **зако́нчу** рабо́ту, **выйду**.* |\n| **пока́ не** (bis) | **пока́ не + СВ (Futur)** | *Подожди́, пока́ я **приду́**!* (Warte, bis ich komme!) |\n\nBeachte besonders **пока́ не + СВ**: Im Deutschen steht **kein** „nicht“ (*„bis ich ankomme“*), im Russischen steht jedoch **immer не** (*пока́ не прие́ду*, *пока́ не прове́рю*)!",
+      "examples": [
+        {
+          "ru": "Как то́лько я получу́ дипло́м, я пое́ду в о́тпуск на Байка́л.",
+          "de": "Sobald ich das Diplom bekomme, fahre ich in den Urlaub an den Baikalsee.",
+          "note_de": "как то́лько + Futur СВ (получу́ → пое́ду)!",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы не начнём презента́цию, пока́ не приду́т все партнёры.",
+          "de": "Wir beginnen die Präsentation nicht, bis alle Partner gekommen sind.",
+          "note_de": "пока́ не + Futur СВ = „bis …“!",
+          "voice": "male"
+        },
+        {
+          "ru": "Е́сли ты возьмёшь тёплую ку́ртку, тебе́ не бу́дет хо́лодно.",
+          "de": "Wenn du eine warme Jacke mitnimmst, wird dir nicht kalt sein.",
+          "note_de": "е́сли + Futur СВ (возьмёшь) → не бу́дет",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Goldenes Gesetz: Никако́го «бу́ду + СВ»!",
+      "body_md": "Merke dir diese Gleichung für immer: **бу́ду/бу́дешь/бу́дет + Inf. НСВ** (*бу́ду чита́ть*), **oder** direkt die konjugierte Form des **СВ** (*прочита́ю*). Die Mischung ~~бу́ду прочита́ть~~ gibt es im Russischen nicht — das СВ-Verb trägt seine Zukunft schon in sich!"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "„Wenn ich ankomme“ ist im Russischen Futur!",
+      "body_md": "Übersetze deutsche Zukunfts-Nebensätze niemals wörtlich ins russische Präsens! ~~Когда́ я приезжа́ю, я позвоню́~~ ist falsch (das bedeutet „immer wenn ich ankomme“). Richtig für einen konkreten Zukunftstermin ist: **Когда́ я прие́ду, я позвоню́!**"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Warnungs-Imperativ: не + СВ",
+      "body_md": "Wenn du jemanden vor einem **Versehen** warnst („pass auf, dass nicht…“), nimm **СВ**: *Не забу́дь!* (Vergiss nicht!), *Не опозда́й!* (Komm nicht zu spät!), *Не потеря́й!* (Verlier nicht!), *Не заболей!* (Werd nicht krank!). Für allgemeine Verbote/Gewohnheiten nimm **НСВ**: *Не кричи́!* (Schrei nicht!)."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Wie man im Russischen höflich nach Zukunftsplänen fragt",
+      "body_md": "Ein feiner pragmatischer Unterschied: Die Frage *Вы **бу́дете** выходи́ть?* (НСВ) klingt im Bus oder in der Metro sehr höflich und neutral („Werden Sie aussteigen?“), weil sie nur nach der Absicht fragt. Im Büro wirkt *Вы **смо́жете** прийти́?* (СВ) ebenfalls verbindlicher und weicher als das direkte *Вы придёте?*"
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Aberglaube, Pläne und das russische „Обеща́ю!“",
+    "body_md": "Über künftige Pläne sprechen Russen oft mit einer Prise Vorsicht — besonders vor großen Prüfungen, Reisen oder Verträgen. Während man bei konkreten Zusagen klar das einfache Futur СВ verwendet (*Я обяза́тельно приду́!*, *Мы всё успе́ем!*), fügt man bei offenen Wünschen gern Einschränkungen wie *е́сли всё бу́дет хорошо́* (wenn alles gut geht), *даст бог* (so Gott will) oder *наде́юсь* (ich hoffe) hinzu. Im Geschäftsleben gilt das kurze, klare *Договори́лись!* (Abgemacht! — wörtlich: „wir haben uns geeinigt“, СВ im Präteritum als Zeichen absoluter Endgültigkeit!) als stärkstes Zeichen einer getroffenen Zukunftsvereinbarung."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l31_v01",
+      "word": "бу́дущее вре́мя",
+      "plain": "будущее время",
+      "transliteration": "budushcheye vremya",
+      "german": "Zukunft, Futur",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "n. Sg.; сло́жное / просто́е бу́дущее"
+      },
+      "example_ru": "В бу́дущем вре́мени мы вы́бираем ме́жду «бу́ду + НСВ» и СВ.",
+      "example_de": "Im Futur wählen wir zwischen „бу́ду + НСВ“ und dem СВ.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v02",
+      "word": "план",
+      "plain": "план",
+      "transliteration": "plan",
+      "german": "Plan, Vorhaben",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пла́на",
+        "nominative_pl": "пла́ны",
+        "animate": false
+      },
+      "example_ru": "Каки́е у тебя́ пла́ны на сле́дующие выходны́е?",
+      "example_de": "Welche Pläne hast du für das nächste Wochenende?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v03",
+      "word": "обеща́ние",
+      "plain": "обещание",
+      "transliteration": "obeshchaniye",
+      "german": "Versprechen, Zusage",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "обеща́ния",
+        "nominative_pl": "обеща́ния",
+        "animate": false
+      },
+      "example_ru": "Он всегда́ де́ржит своё обеща́ние.",
+      "example_de": "Er hält immer sein Versprechen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v04",
+      "word": "наме́рение",
+      "plain": "намерение",
+      "transliteration": "namereniye",
+      "german": "Absicht, Vorsatz",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "наме́рения",
+        "nominative_pl": "наме́рения",
+        "animate": false
+      },
+      "example_ru": "У неё твёрдое наме́рение вы́учить ру́сский язы́к до о́сени.",
+      "example_de": "Sie hat die feste Absicht, bis zum Herbst Russisch zu lernen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v05",
+      "word": "реше́ние",
+      "plain": "решение",
+      "transliteration": "resheniye",
+      "german": "Entscheidung; Lösung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "реше́ния",
+        "nominative_pl": "реше́ния",
+        "animate": false
+      },
+      "example_ru": "Мы при́няли э́то реше́ние по́сле серьёзного разгово́ра.",
+      "example_de": "Wir trafen diese Entscheidung nach einem ernsten Gespräch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v06",
+      "word": "прогно́з",
+      "plain": "прогноз",
+      "transliteration": "prognoz",
+      "german": "Prognose, Vorhersage",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "прогно́за",
+        "nominative_pl": "прогно́зы",
+        "animate": false
+      },
+      "example_ru": "По прогно́зу пого́ды за́втра бу́дет си́льный ве́тер.",
+      "example_de": "Laut Wettervorhersage wird morgen starker Wind wehen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v07",
+      "word": "договорённость",
+      "plain": "договорённость",
+      "transliteration": "dogovoryonnost'",
+      "german": "Vereinbarung, Abmachung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "договорённости",
+        "nominative_pl": "договорённости",
+        "animate": false
+      },
+      "example_ru": "На́ша договорённость остаётся в си́ле.",
+      "example_de": "Unsere Vereinbarung bleibt in Kraft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v08",
+      "word": "срок",
+      "plain": "срок",
+      "transliteration": "srok",
+      "german": "Frist, Termin, Zeitraum",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сро́ка",
+        "nominative_pl": "сро́ки",
+        "animate": false
+      },
+      "example_ru": "Мы успе́ем сдать отчёт то́чно в срок.",
+      "example_de": "Wir schaffen es, den Bericht genau fristgerecht abzugeben.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v09",
+      "word": "отрица́ние",
+      "plain": "отрицание",
+      "transliteration": "otritsaniye",
+      "german": "Verneinung, Negation",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "отрица́ния",
+        "nominative_pl": "отрица́ния",
+        "animate": false
+      },
+      "example_ru": "При отрица́нии «не + НСВ» ча́сто выража́ет отка́з.",
+      "example_de": "Bei der Verneinung drückt „не + НСВ“ oft eine Ablehnung aus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v10",
+      "word": "предупрежде́ние",
+      "plain": "предупреждение",
+      "transliteration": "preduprezhdeniye",
+      "german": "Warnung, Hinweis",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "предупрежде́ния",
+        "nominative_pl": "предупрежде́ния",
+        "animate": false
+      },
+      "example_ru": "Спаси́бо за предупрежде́ние: я обяза́тельно возьму́ зонт!",
+      "example_de": "Danke für die Warnung: Ich nehme unbedingt einen Schirm mit!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v11",
+      "word": "обяза́тельно",
+      "plain": "обязательно",
+      "transliteration": "obyazatel'no",
+      "german": "unbedingt, auf jeden Fall",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "häufig mit einfachem Futur СВ bei Versprechen"
+      },
+      "example_ru": "Я обяза́тельно позвоню́ тебе́, как то́лько прие́ду.",
+      "example_de": "Ich rufe dich unbedingt an, sobald ich ankomme.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v12",
+      "word": "непреме́нно",
+      "plain": "непременно",
+      "transliteration": "nepremenno",
+      "german": "ganz bestimmt, zweifellos",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "gehobenes Synonym zu обяза́тельно"
+      },
+      "example_ru": "Мы непреме́нно ещё раз уви́димся в Петербу́рге.",
+      "example_de": "Wir werden uns ganz bestimmt noch einmal in Petersburg sehen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v13",
+      "word": "наве́рное",
+      "plain": "наверное",
+      "transliteration": "navernoye",
+      "german": "wahrscheinlich, vermutlich",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Schaltwort, durch Komma abgetrennt"
+      },
+      "example_ru": "Наве́рное, ле́том мы пое́дем на о́зеро.",
+      "example_de": "Wahrscheinlich fahren wir im Sommer an den See.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v14",
+      "word": "вряд ли",
+      "plain": "вряд ли",
+      "transliteration": "vryad li",
+      "german": "kaum, wohl kaum",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "häufig mit einfachem Futur СВ (Zweifel)"
+      },
+      "example_ru": "Вряд ли я успе́ю перевести́ текст до ве́чера.",
+      "example_de": "Ich werde es wohl kaum schaffen, den Text bis zum Abend zu übersetzen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v15",
+      "word": "то́чно",
+      "plain": "точно",
+      "transliteration": "tochno",
+      "german": "genau, bestimmt, sicher",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "verstärkt Zusage oder Terminangabe"
+      },
+      "example_ru": "За́втра я то́чно не опозда́ю на встре́чу.",
+      "example_de": "Morgen verspäte ich mich bestimmt nicht zum Treffen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v16",
+      "word": "ско́ро",
+      "plain": "скоро",
+      "transliteration": "skoro",
+      "german": "bald",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "typisches Futur-Signalwort"
+      },
+      "example_ru": "Ско́ро начнётся но́вый уче́бный год.",
+      "example_de": "Bald beginnt das neue Studienjahr.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v17",
+      "word": "обеща́ть",
+      "plain": "обещать",
+      "transliteration": "obeshchat'",
+      "german": "versprechen (doppelaspektig)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "biaspectual",
+        "aspect_pair": "пообеща́ть",
+        "conjugation": "I",
+        "form_1sg": "обеща́ю",
+        "form_3pl": "обеща́ют",
+        "case_government": "что? (Akk.); кому́? (Dat.); + Inf."
+      },
+      "example_ru": "Я обеща́ю, что не забу́ду о твоём дне рожде́ния!",
+      "example_de": "Ich verspreche, dass ich deinen Geburtstag nicht vergesse!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v18",
+      "word": "плани́ровать",
+      "plain": "планировать",
+      "transliteration": "planirovat'",
+      "german": "planen, vorhaben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "заплани́ровать",
+        "conjugation": "I",
+        "form_1sg": "плани́рую",
+        "form_3pl": "плани́руют",
+        "case_government": "что? (Akk.) / + Inf."
+      },
+      "example_ru": "В ию́ле мы плани́руем путеше́ствовать по Каре́лии.",
+      "example_de": "Im Juli planen wir, durch Karelien zu reisen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v19",
+      "word": "собира́ться",
+      "plain": "собираться",
+      "transliteration": "sobirat'sya",
+      "german": "vorhaben, beabsichtigen; sich versammeln",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "собра́ться",
+        "conjugation": "I",
+        "form_1sg": "собира́юсь",
+        "form_3pl": "собира́ются",
+        "case_government": "+ Infinitiv"
+      },
+      "example_ru": "Куда́ вы собира́етесь пое́хать на кани́кулах?",
+      "example_de": "Wohin habt ihr vor, in den Ferien zu fahren?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v20",
+      "word": "наде́яться",
+      "plain": "надеяться",
+      "transliteration": "nadeyat'sya",
+      "german": "hoffen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "понаде́яться",
+        "conjugation": "I",
+        "form_1sg": "наде́юсь",
+        "form_3pl": "наде́ются",
+        "case_government": "на кого́?/что? (Akk.) / + Inf."
+      },
+      "example_ru": "Я наде́юсь, что пого́да за́втра улу́чшится.",
+      "example_de": "Ich hoffe, dass sich das Wetter morgen bessert.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v21",
+      "word": "боя́ться",
+      "plain": "бояться",
+      "transliteration": "boyat'sya",
+      "german": "Angst haben, befürchten",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "побоя́ться",
+        "conjugation": "II",
+        "form_1sg": "бою́сь",
+        "form_3pl": "боя́тся",
+        "case_government": "кого́?/чего́? (Gen.) / что + Futur"
+      },
+      "example_ru": "Бою́сь, что мы не успе́ем на пе́рвый по́езд.",
+      "example_de": "Ich fürchte, wir schaffen es nicht zum ersten Zug.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v22",
+      "word": "договори́ться",
+      "plain": "договориться",
+      "transliteration": "dogovorit'sya",
+      "german": "sich einigen, verabreden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "догова́риваться",
+        "conjugation": "II",
+        "form_1sg": "договорю́сь",
+        "form_3pl": "договоря́тся",
+        "case_government": "с кем? (Instr.) о чём? (Präp.)"
+      },
+      "example_ru": "Дава́й договори́мся о встре́че на сле́дующий вто́рник!",
+      "example_de": "Lass uns ein Treffen für nächsten Dienstag verabreden!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v23",
+      "word": "присла́ть",
+      "plain": "прислать",
+      "transliteration": "prislat'",
+      "german": "schicken, zusenden (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "присыла́ть",
+        "conjugation": "I",
+        "form_1sg": "пришлю́",
+        "form_3pl": "пришлю́т",
+        "case_government": "что? (Akk.); кому́? (Dat.)"
+      },
+      "example_ru": "Ве́чером я пришлю́ тебе́ гото́вую презента́цию.",
+      "example_de": "Abends schicke ich dir die fertige Präsentation.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v24",
+      "word": "отпра́вить",
+      "plain": "отправить",
+      "transliteration": "otpravit'",
+      "german": "absenden, verschicken (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "отправля́ть",
+        "conjugation": "II",
+        "form_1sg": "отпра́влю",
+        "form_3pl": "отпра́вят",
+        "case_government": "что? (Akk.); кому́? (Dat.)"
+      },
+      "example_ru": "Как то́лько получу́ а́дрес, сра́зу отпра́влю посы́лку.",
+      "example_de": "Sobald ich die Adresse bekomme, sende ich sofort das Paket ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v25",
+      "word": "прове́рить",
+      "plain": "проверить",
+      "transliteration": "proverit'",
+      "german": "prüfen, kontrollieren (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "проверя́ть",
+        "conjugation": "II",
+        "form_1sg": "прове́рю",
+        "form_3pl": "прове́рят",
+        "case_government": "что?/кого́? (Akk.)"
+      },
+      "example_ru": "За́втра у́тром я прове́рю все расчёты ещё раз.",
+      "example_de": "Morgen früh überprüfe ich alle Berechnungen noch einmal.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v26",
+      "word": "сдать",
+      "plain": "сдать",
+      "transliteration": "sdat'",
+      "german": "abgeben; bestehen (Prüfung)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "сдава́ть",
+        "conjugation": "irreg",
+        "form_1sg": "сдам",
+        "form_3pl": "сдаду́т",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Я уве́рен, что ты сдашь экза́мен на отли́чно!",
+      "example_de": "Ich bin sicher, dass du die Prüfung mit Eins bestehen wirst!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v27",
+      "word": "потеря́ть",
+      "plain": "потерять",
+      "transliteration": "poteryat'",
+      "german": "verlieren (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "теря́ть",
+        "conjugation": "I",
+        "form_1sg": "потеря́ю",
+        "form_3pl": "потеря́ют",
+        "case_government": "что?/кого́? (Akk.)"
+      },
+      "example_ru": "Положи́ биле́т в кошелёк — не потеря́й его́!",
+      "example_de": "Leg das Ticket in die Geldbörse — verlier es ja nicht!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v28",
+      "word": "урони́ть",
+      "plain": "уронить",
+      "transliteration": "uronit'",
+      "german": "fallen lassen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "роня́ть",
+        "conjugation": "II",
+        "form_1sg": "уроню́",
+        "form_3pl": "уро́нят",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Держи́ ва́зу кре́пко, не урони́!",
+      "example_de": "Halt die Vase fest, lass sie nicht fallen!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v29",
+      "word": "спо́рить",
+      "plain": "спорить",
+      "transliteration": "sporit'",
+      "german": "streiten, diskutieren (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "поспо́рить",
+        "conjugation": "II",
+        "form_1sg": "спо́рю",
+        "form_3pl": "спо́рят",
+        "case_government": "с кем? (Instr.) о чём? (Präp.)"
+      },
+      "example_ru": "Я не бу́ду спо́рить об э́том — у меня́ нет вре́мени.",
+      "example_de": "Ich werde nicht darüber streiten — ich habe keine Zeit.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v30",
+      "word": "подожда́ть",
+      "plain": "подождать",
+      "transliteration": "podozhdat'",
+      "german": "warten (ein wenig, СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "ждать",
+        "conjugation": "I",
+        "form_1sg": "подожду́",
+        "form_3pl": "подожду́т",
+        "case_government": "кого́?/чего́? (Akk./Gen.)"
+      },
+      "example_ru": "Подожди́ мину́тку, пока́ я оде́нусь!",
+      "example_de": "Warte ein Minütchen, bis ich mich angezogen habe!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v31",
+      "word": "поскользну́ться",
+      "plain": "поскользнуться",
+      "transliteration": "poskol'znut'sya",
+      "german": "ausrutschen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "поска́льзываться",
+        "conjugation": "I",
+        "form_1sg": "поскользну́сь",
+        "form_3pl": "поскользну́тся",
+        "case_government": "на чём? (Präp.)"
+      },
+      "example_ru": "На ступе́ньках лёд — осторо́жно, не поскользни́сь!",
+      "example_de": "Auf den Stufen ist Eis — vorsichtig, rutsch nicht aus!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v32",
+      "word": "отве́тить",
+      "plain": "ответить",
+      "transliteration": "otvetit'",
+      "german": "antworten (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "отвеча́ть",
+        "conjugation": "II",
+        "form_1sg": "отве́чу",
+        "form_3pl": "отве́тят",
+        "case_government": "кому́? (Dat.) на что? (Akk.)"
+      },
+      "example_ru": "Сего́дня ве́чером я отве́чу на все твои́ пи́сьма.",
+      "example_de": "Heute Abend beantworte ich alle deine Briefe.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v33",
+      "word": "оста́ться",
+      "plain": "остаться",
+      "transliteration": "ostat'sya",
+      "german": "bleiben (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "остава́ться",
+        "conjugation": "I",
+        "form_1sg": "оста́нусь",
+        "form_3pl": "оста́нутся",
+        "case_government": "где? (в/на + Präp.)"
+      },
+      "example_ru": "Е́сли бу́дет гроза́, мы оста́немся до́ма.",
+      "example_de": "Wenn es ein Gewitter gibt, bleiben wir zu Hause.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v34",
+      "word": "прие́хать",
+      "plain": "приехать",
+      "transliteration": "priyekhat'",
+      "german": "ankommen (mit Fahrzeug, СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "приезжа́ть",
+        "conjugation": "I",
+        "form_1sg": "прие́ду",
+        "form_3pl": "прие́дут",
+        "case_government": "куда́? (в/на + Akk.); отку́да? (Gen.)"
+      },
+      "example_ru": "Когда́ ты прие́дешь, мы пойдём у́жинать вме́сте.",
+      "example_de": "Wenn du ankommst, gehen wir zusammen zu Abend essen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v35",
+      "word": "отказа́ться",
+      "plain": "отказаться",
+      "transliteration": "otkazat'sya",
+      "german": "ablehnen, verzichten (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "отка́зываться",
+        "conjugation": "I",
+        "form_1sg": "откажу́сь",
+        "form_3pl": "отка́жутся",
+        "case_government": "от чего́? (Gen.) / + Inf."
+      },
+      "example_ru": "Он не отка́жется от тако́го интере́сного предложе́ния.",
+      "example_de": "Er wird ein so interessantes Angebot nicht ablehnen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v36",
+      "word": "как то́лько",
+      "plain": "как только",
+      "transliteration": "kak tol'ko",
+      "german": "sobald",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "mit Futur СВ bei Zukunftsbezug"
+      },
+      "example_ru": "Как то́лько узна́ю но́вость, я сра́зу позвоню́!",
+      "example_de": "Sobald ich die Neuigkeit erfahre, rufe ich sofort an!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v37",
+      "word": "пока́ не",
+      "plain": "пока не",
+      "transliteration": "poka ne",
+      "german": "bis (wörtl. solange nicht)",
+      "pos": "conjunction",
+      "grammar": {
+        "notes": "mit Futur СВ (не ist obligatorisch!)"
+      },
+      "example_ru": "Не уходи́, пока́ не допьёшь чай.",
+      "example_de": "Geh nicht weg, bis du den Tee ausgetrunken hast.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v38",
+      "word": "сле́дующий",
+      "plain": "следующий",
+      "transliteration": "sleduyushchiy",
+      "german": "nächster, folgender",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "на сле́дующей неде́ле; в сле́дующем году́"
+      },
+      "example_ru": "В сле́дующем ме́сяце у на́шей кома́нды но́вый старт.",
+      "example_de": "Nächsten Monat hat unser Team einen neuen Start.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v39",
+      "word": "тренирова́ться",
+      "plain": "тренироваться",
+      "transliteration": "trenirovat'sya",
+      "german": "trainieren, üben (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "потренирова́ться",
+        "conjugation": "I",
+        "form_1sg": "трениру́юсь",
+        "form_3pl": "трениру́ются",
+        "case_government": "где? (в/на + Präp.)"
+      },
+      "example_ru": "С о́сени я бу́ду тренирова́ться три ра́за в неде́лю.",
+      "example_de": "Ab Herbst werde ich dreimal pro Woche trainieren.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v40",
+      "word": "договори́лись",
+      "plain": "договорились",
+      "transliteration": "dogovorilis'",
+      "german": "abgemacht! einverstanden!",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Prät. Pl. СВ von договори́ться — feste Zusageformel"
+      },
+      "example_ru": "Встреча́емся в пять у фонта́на! — Договори́лись!",
+      "example_de": "Wir treffen uns um fünf am Brunnen! — Abgemacht!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v41",
+      "word": "за́втра",
+      "plain": "завтра",
+      "transliteration": "zavtra",
+      "german": "morgen",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Zeitadverb für Pläne im Futur (НСВ/СВ)"
+      },
+      "example_ru": "За́втра я бу́ду гото́вить презента́цию до обе́да.",
+      "example_de": "Morgen werde ich bis zum Mittagessen die Präsentation vorbereiten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v42",
+      "word": "послеза́втра",
+      "plain": "послезавтра",
+      "transliteration": "poslezavtra",
+      "german": "übermorgen",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Zeitadverb für die nahe Zukunft"
+      },
+      "example_ru": "Послеза́втра мы улета́ем в о́тпуск на неде́лю.",
+      "example_de": "Übermorgen fliegen wir für eine Woche in den Urlaub.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v43",
+      "word": "намерева́ться",
+      "plain": "намереваться",
+      "transliteration": "namerevat'sya",
+      "german": "beabsichtigen, vorhaben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "-",
+        "conjugation": "I",
+        "form_1sg": "намерева́юсь",
+        "form_3pl": "намерева́ются",
+        "case_government": "+ Inf."
+      },
+      "example_ru": "Компа́ния намерева́ется откры́ть но́вый филиа́л в Каза́ни.",
+      "example_de": "Das Unternehmen beabsichtigt, eine neue Filiale in Kasan zu eröffnen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v44",
+      "word": "заплани́ровать",
+      "plain": "запланировать",
+      "transliteration": "zaplanirovat'",
+      "german": "fest einplanen, planen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "плани́ровать",
+        "conjugation": "I",
+        "form_1sg": "заплани́рую",
+        "form_3pl": "заплани́руют",
+        "case_government": "что? (Akk.) / + Inf."
+      },
+      "example_ru": "Мы уже́ заплани́ровали встре́чу с партнёрами на сре́ду.",
+      "example_de": "Wir haben das Treffen mit den Partnern schon fest für Mittwoch eingeplant.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v45",
+      "word": "подгото́виться",
+      "plain": "подготовиться",
+      "transliteration": "podgotovit'sya",
+      "german": "sich vorbereiten (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "гото́виться",
+        "conjugation": "II",
+        "form_1sg": "подгото́влюсь",
+        "form_3pl": "подгото́вятся",
+        "case_government": "к чему́? (Dat.)"
+      },
+      "example_ru": "К сле́дующей неде́ле я обяза́тельно подгото́влюсь лу́чше.",
+      "example_de": "Auf nächste Woche werde ich mich auf jeden Fall besser vorbereiten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v46",
+      "word": "отложи́ть",
+      "plain": "отложить",
+      "transliteration": "otlozhit'",
+      "german": "verschieben, aufschieben (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "откла́дывать",
+        "conjugation": "II",
+        "form_1sg": "отложу́",
+        "form_3pl": "отло́жат",
+        "case_government": "что? (Akk.) на + Akk."
+      },
+      "example_ru": "Из-за дождя́ мы отло́жим пое́здку на суббо́ту.",
+      "example_de": "Wegen des Regens verschieben wir die Fahrt auf Samstag.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l31_v47",
+      "word": "переду́мать",
+      "plain": "передумать",
+      "transliteration": "peredumat'",
+      "german": "es sich anders überlegen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "переду́мывать",
+        "conjugation": "I",
+        "form_1sg": "переду́маю",
+        "form_3pl": "переду́мают",
+        "case_government": "+ Inf."
+      },
+      "example_ru": "Наде́юсь, ты не переду́маешь и придёшь на конце́рт.",
+      "example_de": "Ich hoffe, du überlegst es dir nicht anders und kommst zum Konzert.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l31_v48",
+      "word": "предстоя́щий",
+      "plain": "предстоящий",
+      "transliteration": "predstoyashchiy",
+      "german": "bevorstehend, kommend",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Partizipialadjektiv; häufig mit Terminen und Plänen"
+      },
+      "example_ru": "На предстоя́щих выходны́х мы пое́дем в дере́вню.",
+      "example_de": "Am bevorstehenden Wochenende fahren wir aufs Land.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l31_d01",
+      "title_de": "Pläne für das Wochenende und Versprechen",
+      "title_ru": "Пла́ны на выходны́е и обеща́ния",
+      "context_de": "Katja und Dima besprechen ihre Wochenendpläne und klären organisatorische Kleinigkeiten.",
+      "lines": [
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "Ди́ма, что ты бу́дешь де́лать в суббо́ту?",
+          "de": "Dima, was wirst du am Samstag machen?",
+          "note_de": "Offene Frage nach Aktivität → бу́дешь + НСВ"
+        },
+        {
+          "speaker": "Ди́ма",
+          "voice": "male",
+          "ru": "У́тром я бу́ду споко́йно спать, а пото́м пое́ду к роди́телям на да́чу.",
+          "de": "Morgens werde ich ruhig schlafen, und danach fahre ich zu den Eltern auf die Datscha.",
+          "note_de": "спать (Prozess → бу́ду спать) vs. пое́ду (konkreter Aufbruch → СВ)"
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "Как то́лько прие́дешь, пришлёшь мне фотогра́фии са́да?",
+          "de": "Sobald du ankommst, schickst du mir Fotos vom Garten?",
+          "note_de": "как то́лько + Futur СВ (прие́дешь → пришлёшь)"
+        },
+        {
+          "speaker": "Ди́ма",
+          "voice": "male",
+          "ru": "Обеща́ю! Не забу́ду. То́лько бою́сь, что в воскресе́нье бу́дет дождь.",
+          "de": "Ich verspreche es! Ich werde es nicht vergessen. Nur fürchte ich, dass es am Sonntag regnen wird.",
+          "note_de": "не забу́ду (СВ = Warnung/Versprechen, es nicht zu versäumen)"
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "Не пережива́й! Е́сли бу́дет дождь, я оста́нусь до́ма и бу́ду гото́виться к докла́ду.",
+          "de": "Keine Sorge! Wenn es regnet, bleibe ich zu Hause und bereite mich auf den Vortrag vor.",
+          "note_de": "оста́нусь (СВ) vs. бу́ду гото́виться (Prozess → НСВ)"
+        },
+        {
+          "speaker": "Ди́ма",
+          "voice": "male",
+          "ru": "А ты не бу́дешь спо́рить со мной, е́сли я верну́сь по́зже?",
+          "de": "Und du wirst nicht mit mir streiten, wenn ich später zurückkomme?",
+          "note_de": "не бу́дешь спо́рить (Absicht/Ablehnung → НСВ)"
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "Нет, коне́чно! Гла́вное — не потеря́й ключи́ и не опозда́й на после́днюю электри́чку.",
+          "de": "Nein, natürlich nicht! Hauptsache, verlier die Schlüssel nicht und verpass nicht die letzte S-Bahn.",
+          "note_de": "Warnungs-Imperativ: не + СВ (не потеря́й, не опозда́й)!"
+        },
+        {
+          "speaker": "Ди́ма",
+          "voice": "male",
+          "ru": "Договори́лись! В понеде́льник у́тром всё обсу́дим.",
+          "de": "Abgemacht! Am Montagmorgen besprechen wir alles.",
+          "note_de": "Договори́лись! (feste Zusageformel)"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l31_r01",
+    "title_de": "Pläne für das nächste Jahr",
+    "title_ru": "Пла́ны на сле́дующий год",
+    "text_ru": "В сле́дующем году́ на́шу компа́нию ждёт большо́й прое́кт. С янва́ря мы бу́дем акти́вно иска́ть партнёров и регуля́рно проводи́ть онла́йн-встре́чи. Я уве́рен, что к ма́ю мы подпи́шем пе́рвые контра́кты и запу́стим но́вый сайт. Пока́ колле́ги не прове́рят все дета́ли, мы не отпра́вим фина́льное предложе́ние клие́нтам. Ли́чно я бу́ду мно́го тренирова́ться в перегово́рах на ру́сском языке́. Обеща́ю: я не бу́ду отка́зываться от сло́жных зада́ч и то́чно не опозда́ю к сро́ку. Е́сли мы вы́полним план во́время, ле́том вся кома́нда пое́дет отдыха́ть на Байка́л.",
+    "translation_de": "Im nächsten Jahr erwartet unser Unternehmen ein großes Projekt. Ab Januar werden wir aktiv Partner suchen und regelmäßig Online-Meetings durchführen. Ich bin sicher, dass wir bis Mai die ersten Verträge unterschreiben und die neue Website starten werden. Solange die Kollegen nicht alle Details geprüft haben, werden wir das finale Angebot nicht an die Kunden senden. Ich persönlich werde mich viel in Verhandlungen auf Russisch üben. Ich verspreche: Ich werde schwierige Aufgaben nicht ablehnen und bestimmt nicht zu spät zur Frist kommen. Wenn wir den Plan rechtzeitig erfüllen, fährt im Sommer das ganze Team an den Baikalsee in den Urlaub.",
+    "notes_de": "Hervorragendes Muster für beide Futurformen: бу́дем иска́ть, бу́дем проводи́ть, бу́ду тренирова́ться, не бу́ду отка́зываться (НСВ = Dauer, Regelmäßigkeit, Vorsatz) gegenüber подпи́шем, запу́стим, не прове́рят, не отпра́вим, не опозда́ю, вы́полним, пое́дет (СВ = konkrete Resultate, Bedingungen und Zusagen)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l31_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die einzig grammatisch korrekte Futurform (Achtung: niemals бу́ду + СВ!).",
+      "sentence_ru": "За́втра ве́чером я обяза́тельно ___ твоё письмо́.",
+      "sentence_de": "Morgen Abend werde ich deinen Brief unbedingt zu Ende lesen.",
+      "options": [
+        "бу́ду прочита́ю",
+        "чита́ю",
+        "бу́ду прочита́ть",
+        "прочита́ю"
+      ],
+      "correct_index": 3,
+      "voice": "female",
+      "explanation_de": "прочита́ть ist vollendet (СВ) → das Futur wird einfach gebildet: я прочита́ю. бу́ду darf niemals mit СВ kombiniert werden!"
+    },
+    {
+      "id": "ru_l31_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Form nach „как то́лько“ (sobald) mit Zukunftsbezug.",
+      "sentence_ru": "Как то́лько я ___ в Москву́, я сра́зу тебе́ позвоню́.",
+      "sentence_de": "Sobald ich in Moskau ankomme, rufe ich dich sofort an.",
+      "options": [
+        "прие́ду",
+        "бу́ду приезжа́ть",
+        "прие́хал",
+        "приезжа́ю"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Nach как то́лько steht bei konkretem Zukunftsbezug zwingend das einfache Futur СВ: прие́ду."
+    },
+    {
+      "id": "ru_l31_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Negation im Imperativ für eine Warnung vor einem Versehen.",
+      "sentence_ru": "Осторо́жно, не ___ свой па́спорт на столе́!",
+      "sentence_de": "Vorsicht, vergiss deinen Pass nicht auf dem Tisch!",
+      "options": [
+        "забыва́й",
+        "забу́дь",
+        "забу́дешь",
+        "не забу́ду"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Bei einer Warnung vor einem einmaligen Versehen nutzt das Russische nicht НСВ, sondern не + Imperativ СВ: не забу́дь!"
+    },
+    {
+      "id": "ru_l31_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die passende Form für „bis alle Gäste kommen“ (пока́ не + ?).",
+      "sentence_ru": "Подожди́, пока́ не ___ все го́сти.",
+      "sentence_de": "Warte, bis alle Gäste gekommen sind.",
+      "options": [
+        "пришли́",
+        "прихо́дят",
+        "приду́т",
+        "бу́дут приходи́ть"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "Die Konjunktion пока́ не („bis“) verlangt bei Zukunftsbezug das einfache Futur СВ: пока́ не приду́т."
+    },
+    {
+      "id": "ru_l31_e05",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Form für eine zukünftige Gewohnheit / regelmäßige Tätigkeit.",
+      "sentence_ru": "С понеде́льника я ___ ка́ждое у́тро бе́гать в па́рке.",
+      "sentence_de": "Ab Montag werde ich jeden Morgen im Park joggen gehen.",
+      "options": [
+        "бу́дем",
+        "забегу́",
+        "побегу́",
+        "бу́ду"
+      ],
+      "correct_index": 3,
+      "voice": "female",
+      "explanation_de": "ка́ждое у́тро (Wiederholung) + Infinitiv НСВ (бе́гать) fordert das zusammengesetzte Futur: я бу́ду бе́гать."
+    },
+    {
+      "id": "ru_l31_e06",
+      "type": "grammar_cloze",
+      "prompt_de": "Unterscheide bewusste Ablehnung (НСВ) von Befürchtung (СВ).",
+      "sentence_ru": "Извини́, но я не ___ с тобо́й спо́рить — у меня́ нет сил.",
+      "sentence_de": "Entschuldige, aber ich werde nicht mit dir streiten — ich habe keine Kraft.",
+      "options": [
+        "бу́ду",
+        "смог",
+        "спо́рю",
+        "поспо́рю"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Die bewusste Weigerung / Absicht, etwas künftig zu unterlassen, drückt man mit не бу́ду + Infinitiv НСВ aus: не бу́ду спо́рить."
+    },
+    {
+      "id": "ru_l31_e07",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die nuanciert richtige Übersetzung.",
+      "audio_text_ru": "Вряд ли я успе́ю отпра́вить отчёт до шести́ часо́в.",
+      "voice": "male",
+      "options": [
+        "Ich werde den Bericht absichtlich erst nach sechs Uhr absenden.",
+        "Ich werde es wohl kaum schaffen, den Bericht vor sechs Uhr abzusenden.",
+        "Ich sende den Bericht jeden Tag um sechs Uhr ab.",
+        "Ich habe den Bericht schon vor sechs Uhr abgesendet."
+      ],
+      "correct_index": 1,
+      "explanation_de": "вряд ли („wohl kaum“) + успе́ю (СВ Futur) drückt Zweifel aus, ob ein Ergebnis rechtzeitig gelingt."
+    },
+    {
+      "id": "ru_l31_e08",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage im Bus und wähle die natürliche russische Antwort.",
+      "audio_text_ru": "Прости́те, вы бу́дете выходи́ть на сле́дующей остано́вке?",
+      "voice": "female",
+      "options": [
+        "Да, я бу́ду чита́ть кни́гу.",
+        "Нет, я не вы́шел вчера́.",
+        "Да, я выхожу́.",
+        "Нет, спаси́бо, я уже́ вы́шел."
+      ],
+      "correct_index": 2,
+      "explanation_de": "Die höfliche Verkehrsfrage «Вы бу́дете выходи́ть?» wird im Alltag knapp mit «Да, выхожу́» (oder «Нет, проходи́те») beantwortet."
+    },
+    {
+      "id": "ru_l31_e09",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Wir werden nicht zu spät zum Treffen kommen!“",
+      "target_tokens": [
+        "Мы",
+        "не",
+        "опозда́ем",
+        "на",
+        "встре́чу!"
+      ],
+      "distractors": [
+        "опа́здываем",
+        "бу́дем",
+        "в"
+      ],
+      "translation_ru": "Мы не опозда́ем на встре́чу!",
+      "voice": "male",
+      "explanation_de": "Konkretes Versprechen für ein einmaliges Treffen → einfaches Futur СВ (не опозда́ем) + на + Akk. (на встре́чу)."
+    },
+    {
+      "id": "ru_l31_e10",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Ab Januar werde ich jeden Tag trainieren.“",
+      "target_tokens": [
+        "С",
+        "января́",
+        "я",
+        "бу́ду",
+        "тренирова́ться",
+        "ка́ждый",
+        "день."
+      ],
+      "distractors": [
+        "потрениру́юсь",
+        "январе́",
+        "бу́дешь"
+      ],
+      "translation_ru": "С января́ я бу́ду тренирова́ться ка́ждый день.",
+      "voice": "female",
+      "explanation_de": "с + Gen. (с января́ = ab Januar). Regelmäßigkeit (ка́ждый день) erfordert das zusammengesetzte Futur бу́ду тренирова́ться (НСВ)."
+    },
+    {
+      "id": "ru_l31_e11",
+      "type": "minimal_pair",
+      "prompt_de": "Höre genau hin: Ist das eine allgemeine Regel (НСВ) oder eine konkrete Warnung (СВ)?",
+      "audio_text_ru": "Не забыва́й!",
+      "voice": "female",
+      "phonetic_focus_de": "Imperativ mit Negation: Не забыва́й (НСВ) vs. Не забу́дь (СВ)",
+      "options": [
+        {
+          "ru": "Не забыва́й!",
+          "plain": "Не забывай!",
+          "german": "Vergiss (grundsätzlich) nicht! (НСВ)"
+        },
+        {
+          "ru": "Не забу́дь!",
+          "plain": "Не забудь!",
+          "german": "Vergiss ja nicht (dieses eine Mal)! (СВ)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Не забыва́й! stammt vom НСВ-Verb забыва́ть (allgemeiner Rat/Wiederholung). Не забу́дь! wäre die punktuelle Warnung (СВ)."
+    },
+    {
+      "id": "ru_l31_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Höre genau hin: Spricht er vom Präsens/Gewohnheit oder von einem künftigen Ergebnis?",
+      "audio_text_ru": "отпра́вит",
+      "voice": "male",
+      "phonetic_focus_de": "Präsens НСВ (отправля́ет) vs. Futur СВ (отпра́вит)",
+      "options": [
+        {
+          "ru": "отправля́ет",
+          "plain": "отправляет",
+          "german": "sendet gerade / regelmäßig (НСВ)"
+        },
+        {
+          "ru": "отпра́вит",
+          "plain": "отправит",
+          "german": "wird absenden (СВ Futur)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "отпра́вит ist das einfache Futur des vollendeten Verbs отпра́вить („er/sie wird absenden“)."
+    },
+    {
+      "id": "ru_l31_e13",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Zukunfts- und Zusageformen ihren deutschen Entsprechungen zu.",
+      "pairs": [
+        {
+          "left": "как то́лько прие́ду",
+          "right": "sobald ich ankomme"
+        },
+        {
+          "left": "пока́ не прове́рю",
+          "right": "bis ich es prüfe"
+        },
+        {
+          "left": "вряд ли успе́ю",
+          "right": "ich schaffe es wohl kaum"
+        },
+        {
+          "left": "не бу́ду спо́рить",
+          "right": "ich weigere mich zu streiten"
+        },
+        {
+          "left": "договори́лись!",
+          "right": "abgemacht!"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Diese fünf Ausdrücke decken zentrale B1-Strukturen der russischen Zukunftsplanung und Negation ab."
+    },
+    {
+      "id": "ru_l31_e14",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre die vier Verbformen und ordne sie der richtigen Schreibweise zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "сдам",
+          "audio_ru": "сдам"
+        },
+        {
+          "left": "Audio 2",
+          "right": "пришлю́",
+          "audio_ru": "пришлю́"
+        },
+        {
+          "left": "Audio 3",
+          "right": "оста́нусь",
+          "audio_ru": "оста́нусь"
+        },
+        {
+          "left": "Audio 4",
+          "right": "не поскользни́сь",
+          "audio_ru": "не поскользни́сь"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Alle vier Audios zeigen häufige, teils unregelmäßige СВ-Futur- und Warnungsformen (сдать → сдам, присла́ть → пришлю́)."
+    },
+    {
+      "id": "ru_l31_e15",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die kurze Nachricht und beantworte die Frage.",
+      "passage_ru": "Ле́на, я бою́сь, что не успе́ю прове́рить твои́ сла́йды сего́дня: весь ве́чер я бу́ду гото́виться к совеща́нию. Но как то́лько я освобожу́сь за́втра у́тром, я сра́зу тебе́ пришлю́ коммента́рии. Обеща́ю!",
+      "question_de": "Wann verspricht der Absender, die Kommentare zu den Folien zu schicken?",
+      "options": [
+        "Gar nicht, weil er sich weigert, die Folien zu lesen.",
+        "Erst nächste Woche nach der Prüfung.",
+        "Noch heute Abend vor dem Meeting.",
+        "Sobald er morgen früh frei hat."
+      ],
+      "correct_index": 3,
+      "explanation_de": "Im Text steht ausdrücklich: «как то́лько я освобожу́сь за́втра у́тром, я сра́зу тебе́ пришлю́ коммента́рии»."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": 4,
+  "language_code": "ru",
+  "slug": "orte-zustaende-praepositiv",
+  "title_de": "Orte, Zustände & Präpositiv",
+  "title_ru": "Места́, состоя́ния и предло́жный паде́ж",
+  "level": "A1–A2",
+  "summary_de": "In Modul 4 erschließen Sie den russischen Präpositiv (предло́жный паде́ж) systematisch: von der Ortsangabe mit в und на im Kontrast zur Richtung (Akkusativ) über die berüchtigten Lokativ-Ausnahmen auf -у́/-ю́ (в лесу́, в аэропорту́, на берегу́) und den Präpositiv Plural bis hin zu Adjektiven, Pronomen und Gesprächen über Arbeit, Studium, Sprachen und Nachrichten mit о/об/обо. Zugleich tauchen Sie kulturell in die russische Wohnwelt zwischen sowjetischer Chruschtschowka, Petersburger пара́дная und sommerlicher Datscha ein.",
+  "learning_goals": [
+    "Den Präpositiv Singular von Substantiven sicher bilden (einschließlich der Sonderendungen -ии und -и) und präzise zwischen Ort (где? + Präpositiv) und Richtung (куда́? + Akkusativ) unterscheiden.",
+    "Die wichtigsten einsilbigen und mehrsilbigen Lokativ-Ausnahmen auf -у́/-ю́ nach в/на korrekt von regulären Präpositivformen nach о/об abgrenzen (в лесу́ vs. о ле́се) und den Präpositiv Plural (-ах/-ях) sicher anwenden.",
+    "Wohnungen, Räume, Etagen, Treppenhäuser und russische Bautypen (хрущёвка, ста́линка, новостро́йка, да́ча) mithilfe deklinierten Adjektiven und Possessivpronomen anschaulich beschreiben.",
+    "Die Präpositionsvarianten о, об und обо phonetisch korrekt wählen und mit zentralen Denk-, Sprach- und Kommunikationsverben sowie Personalpronomen (обо мне, о нём, о них) sicher über Arbeit, Studium, Medien und Sprachen sprechen.",
+    "Kulturhistorische Zusammenhänge rund um sowjetisches Wohnen, die Unterscheidung zwischen подъе́зд und пара́дная, die russische Etagenzählung und die Bedeutung der Datscha verstehen und einordnen."
+  ],
+  "lesson_ids": [
+    16,
+    17,
+    18,
+    19
+  ],
+  "reading_essay": {
+    "id": "ru_m04_essay",
+    "title_de": "Zwischen Chruschtschowka und Datscha: Wie Russland wohnt und den Sommer verbringt",
+    "title_ru": "Ме́жду хрущёвкой и да́чей: как в Росси́и живу́т и прово́дят ле́то",
+    "theme": "Zwischen Chruschtschowka und Datscha: Wie Russland wohnt und den Sommer verbringt",
+    "text_ru": "В Росси́и го́родская архитекту́ра расска́зывает об исто́рии XX ве́ка лу́чше любо́го уче́бника. В це́нтре Москвы́ и Санкт-Петербу́рга стоя́т высо́кие «ста́линки» с просто́рными ко́мнатами и высо́кими потолка́ми. В спа́льных райо́нах до сих пор живу́т ты́сячи семе́й в пятиэта́жных «хрущёвках». Э́ти пане́льные и кирпи́чные дома́ стро́или в 1950–1960-х года́х, что́бы ка́ждая семья́ получи́ла отде́льную кварти́ру вме́сто коммуна́лки. Ко́мнаты там небольши́е, а на те́сной ку́хне едва́ помеща́ется стол, но для своего́ вре́мени э́то был настоя́щий проры́в. Сего́дня ря́дом с ни́ми расту́т совреме́нные новостро́йки, в кото́рых есть бы́стрые ли́фты, домофо́ны и застеклённые ло́джии.\n\nДа́же в обы́чных слова́х о до́ме видна́ геогра́фия страны́. В Москве́ ле́стничную кле́тку называ́ют «подъе́здом», а в Петербу́рге — то́лько «пара́дной». При э́том пе́рвый эта́ж в Росси́и всегда́ нахо́дится на у́ровне земли́, а второ́й соотве́тствует неме́цкому пе́рвому. В подъе́зде жильцы́ ча́сто оставля́ют велосипе́ды и де́тские коля́ски, а у две́ри встреча́ются сосе́ди и говоря́т о пого́де, о ремо́нте и о но́вых счётчиках.\n\nНо настоя́щая любо́вь мно́гих росси́ян свя́зана с да́чей. С ма́я по сентя́брь, осо́бенно в тёплом ию́ле, миллио́ны люде́й уезжа́ют из го́рода на да́чу. Да́ча — э́то не про́сто до́мик с огоро́дом, а це́лый мир тишины́ и свобо́ды. Там рабо́тают в саду́, отдыха́ют на берегу́ ре́чки, гуля́ют в лесу́ и гото́вят шашлы́к на све́жем во́здухе. Ве́чером вся семья́ собира́ется на вера́нде за ча́ем и вспомина́ет о ле́тних приключе́ниях. В холо́дном январе́, си́дя в го́родской кварти́ре, лю́ди уже́ мечта́ют о пе́рвой пое́здке за го́род в но́вом году́.",
+    "translation_de": "In Russland erzählt die Stadtarchitektur besser als jedes Lehrbuch von der Geschichte des 20. Jahrhunderts. Im Zentrum Moskaus und Sankt Petersburgs stehen hohe „Stalinkas“ mit geräumigen Zimmern und hohen Decken. In den Wohnvierteln leben bis heute Tausende Familien in fünfstöckigen „Chruschtschowkas“. Diese Platten- und Ziegelbauten wurden in den 1950er- und 1960er-Jahren errichtet, damit jede Familie eine eigene Wohnung statt einer Kommunalka erhielt. Die Zimmer dort sind klein, und in der engen Küche findet kaum ein Tisch Platz, doch für ihre Zeit war das ein echter Durchbruch. Heute wachsen neben ihnen moderne Neubauten empor, in denen es schnelle Aufzüge, Gegensprechanlagen und verglaste Loggien gibt.\n\nSelbst in gewöhnlichen Wörtern rund ums Haus zeigt sich die Geografie des Landes. In Moskau nennt man das Treppenhaus „подъе́зд“, in Petersburg dagegen nur „пара́дная“. Dabei liegt die erste Etage in Russland immer auf Bodenhöhe, und die zweite entspricht dem deutschen ersten Obergeschoss. Im Treppenhaus lassen die Bewohner oft Fahrräder und Kinderwagen stehen, und an der Tür treffen sich die Nachbarn und sprechen über das Wetter, über Renovierungen und über die neuen Zähler.\n\nDoch die wahre Liebe vieler Russen gilt der Datscha. Von Mai bis September, besonders im warmen Juli, fahren Millionen Menschen aus der Stadt auf die Datscha. Eine Datscha ist nicht einfach ein Häuschen mit Gemüsegarten, sondern eine ganze Welt der Stille und Freiheit. Dort arbeitet man im Garten, erholt sich am Ufer eines kleinen Flusses, spaziert im Wald und grillt Schaschlik an der frischen Luft. Abends versammelt sich die ganze Familie auf der Veranda beim Tee und erinnert sich an die Sommerabenteuer. Im kalten Januar, wenn man in der Stadtwohnung sitzt, träumen die Menschen schon von der ersten Fahrt aufs Land im neuen Jahr.",
+    "cultural_context_de": "Die Geschichte des russischen Wohnens im 20. Jahrhundert spiegelt politische Umbrüche direkt in Grundrissen und Begriffen wider. Nach der Revolution von 1917 entstanden in den Städten die коммуна́лки (Gemeinschaftswohnungen), in denen mehrere Familien Küche und Bad teilten. Unter Stalin wurden ab den 1930er-Jahren repräsentative, dickwandige ста́линки mit hohen Decken errichtet, die noch heute als prestigeträchtiger Altbau gelten. Chruschtschows Wohnungsbauprogramm der späten 1950er-Jahre schuf mit den fünfstöckigen хрущёвки (meist ohne Aufzug!) erstmals Massenwohnraum mit eigenem Bad und eigener Küche — eine enorme soziale Erleichterung trotz sehr knapper Quadratmeterzahl.\n\nEin zweiter kultureller Schlüssel ist die Datscha (да́ча). In der Sowjetunion erhielten viele Haushalte kleine Parzellen von oft sechs Sotki (600 m²), auf denen Obst, Gemüse und Beeren für den Winter angebaut wurden. Obwohl die reine Selbstversorgung heute seltener überlebensnotwendig ist, bleibt die Datscha (immer mit на: на да́че, на да́чу!) der zentrale Ort für Erholung, Naturverbundenheit, Familienzusammenhalt, Banja und sommerliche Wochenenden. Sprachlich spiegelt sie zudem klassische russische Lokativformen wider: в саду́, в лесу́, на берегу́, в но́вом году́.",
+    "glossary": [
+      {
+        "word": "хрущёвка",
+        "plain": "хрущёвка",
+        "german": "Chruschtschowka (fünfstöckiger sowjetischer Zweckbau)",
+        "note": "f., Gen. хрущёвки, Pl. хрущёвки; meist ohne Aufzug"
+      },
+      {
+        "word": "ста́линка",
+        "plain": "сталинка",
+        "german": "Stalinka (großzügiger Altbau der Stalinzeit)",
+        "note": "f., Gen. ста́линки, Pl. ста́линки"
+      },
+      {
+        "word": "коммуна́лка",
+        "plain": "коммуналка",
+        "german": "Gemeinschaftswohnung mit geteilter Küche/Bad",
+        "note": "f., Gen. коммуна́лки, umgangssprachlich für коммуна́льная кварти́ра"
+      },
+      {
+        "word": "новостро́йка",
+        "plain": "новостройка",
+        "german": "Neubau, modernes Wohnhaus",
+        "note": "f., Gen. новостро́йки, Pl. новостро́йки"
+      },
+      {
+        "word": "подъе́зд",
+        "plain": "подъезд",
+        "german": "Treppenhaus, Hauseingang (Moskau & landesweit)",
+        "note": "m., Gen. подъе́зда; Pl. подъе́зды"
+      },
+      {
+        "word": "пара́дная",
+        "plain": "парадная",
+        "german": "Treppenhaus, Hauseingang (St. Petersburg)",
+        "note": "f. (adjektivische Deklination), Gen. пара́дной"
+      },
+      {
+        "word": "эта́ж",
+        "plain": "этаж",
+        "german": "Etage, Stockwerk (1. Etage = Erdgeschoss)",
+        "note": "m., Gen. этажа́, Präp. на этаже́"
+      },
+      {
+        "word": "домофо́н",
+        "plain": "домофон",
+        "german": "Gegensprechanlage, Türöffner",
+        "note": "m., Gen. домофо́на"
+      },
+      {
+        "word": "счётчик",
+        "plain": "счётчик",
+        "german": "Zähler (Strom-, Wasser-, Gaszähler)",
+        "note": "m., Gen. счётчика"
+      },
+      {
+        "word": "да́ча",
+        "plain": "дача",
+        "german": "Datscha (Sommer-/Wochenendhaus mit Garten)",
+        "note": "f., Gen. да́чи; immer mit на: на да́че / на да́чу"
+      },
+      {
+        "word": "огоро́д",
+        "plain": "огород",
+        "german": "Gemüsegarten, Nutzgarten",
+        "note": "m., Gen. огоро́да"
+      },
+      {
+        "word": "шашлы́к",
+        "plain": "шашлык",
+        "german": "Schaschlik (Fleischspieße vom Grill)",
+        "note": "m., Gen. шашлыка́, Pl. шашлыки́"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question_de": "Warum waren die fünfstöckigen Chruschtschowkas in den 1950er- und 1960er-Jahren trotz ihrer kleinen Zimmer ein großer Fortschritt?",
+        "options": [
+          "Weil jede Familie eine eigene Wohnung statt einer Gemeinschaftswohnung (коммуна́лка) bekam.",
+          "Weil sie besonders hohe Decken und riesige Küchen besaßen.",
+          "Weil sie ausschließlich im historischen Zentrum von St. Petersburg gebaut wurden.",
+          "Weil jede Wohnung über eine eigene Sauna und eine große Veranda verfügte."
+        ],
+        "correct_index": 0,
+        "explanation_de": "Im Text steht ausdrücklich, dass diese Häuser gebaut wurden, «что́бы ка́ждая семья́ получи́ла отде́льную кварти́ру вме́сто коммуна́лки» — darin lag der soziale Durchbruch."
+      },
+      {
+        "question_de": "Welcher regionale Sprachunterschied wird im zweiten Absatz des Textes genannt?",
+        "options": [
+          "Die Küche heißt in Moskau anders als in St. Petersburg.",
+          "Das Treppenhaus heißt in Moskau «подъе́зд», in St. Petersburg dagegen «пара́дная».",
+          "Die Datscha liegt in Moskau im Zentrum und in St. Petersburg am Fluss.",
+          "In St. Petersburg zählt man das Erdgeschoss als nullte Etage."
+        ],
+        "correct_index": 1,
+        "explanation_de": "Der Essay hebt hervor: «В Москве́ ле́стничную кле́тку называ́ют подъе́здом, а в Петербу́рге — то́лько пара́дной.»"
+      },
+      {
+        "question_de": "Welchem deutschen Stockwerk entspricht im Russischen «второ́й эта́ж»?",
+        "options": [
+          "Dem Erdgeschoss.",
+          "Dem zweiten Obergeschoss.",
+          "Dem ersten Obergeschoss.",
+          "Dem Keller."
+        ],
+        "correct_index": 2,
+        "explanation_de": "Da «пе́рвый эта́ж» in Russland auf Bodenhöhe (Erdgeschoss) liegt, entspricht «второ́й эта́ж» dem deutschen ersten Obergeschoss."
+      },
+      {
+        "question_de": "Welche Lokativformen auf -у́/-ю́ erscheinen im dritten Absatz des Essays?",
+        "options": [
+          "в саду́, на берегу́, в лесу́, в (но́вом) году́",
+          "в подъе́зде, на ку́хне, в кварти́ре, в це́нтре",
+          "в ма́е, в сентябре́, в ию́ле, в январе́",
+          "на да́че, на вера́нде, в го́роде, о пого́де"
+        ],
+        "correct_index": 0,
+        "explanation_de": "Im dritten Absatz stehen die klassischen -у́-Lokative: «в саду́», «на берегу́», «в лесу́» und «в но́вом году́». Die übrigen Beispiele haben die reguläre Endung -е."
+      }
+    ]
+  }
+}

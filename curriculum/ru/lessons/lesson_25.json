@@ -1,0 +1,1388 @@
+{
+  "id": 25,
+  "module_id": 6,
+  "language_code": "ru",
+  "title_de": "Berufe & Zustände (быть/рабо́тать/стать) & Raumpräpositionen",
+  "title_ru": "Профе́ссии и предло́ги над, под, пе́ред, за, ме́жду",
+  "subtitle_de": "Berufe und Rollen im Instrumental, Verben der Interessen und Neigungen sowie Ortspräpositionen mit Instrumental",
+  "level": "A2",
+  "estimated_minutes": 35,
+  "xp_reward": 150,
+  "summary_de": "In dieser Lektion erschließen Sie zwei weitere Schlüsselbereiche des Instrumentals: zum einen Berufe, Rollen und Entwicklungszustände nach быть, рабо́тать, стать, явля́ться und каза́ться sowie wichtige Verben mit fester Instrumental-Rektion (занима́ться, интересова́ться, увлека́ться, горди́ться, по́льзоваться), zum anderen die sechs wichtigsten Raumpräpositionen mit Instrumental (над, под, пе́ред, за, ме́жду, ря́дом с) in klarer Abgrenzung zu Richtungsangaben im Akkusativ.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Berufe, Rollen & Zustände: кем? чем?",
+      "body_md": "Im Präsens fehlt im Russischen das Verb „sein“, daher steht der Beruf im **Nominativ**: *Мой брат — инжене́р.* Sobald jedoch ein **Verb des Seins, Werdens, Arbeitens oder Erscheinens** im Präteritum, Futur oder Infinitiv steht, verlangt es den **Instrumental**!\n\n| Verb | Bedeutung | Beispiel im Instrumental |\n|---|---|---|\n| **быть** *(Prät./Fut./Inf.)* | sein | Он **был врачо́м**. Она́ **бу́дет учи́тельницей**. |\n| **рабо́тать** | arbeiten als | Он **рабо́тает программи́стом** в IT-компа́нии. |\n| **стать / станови́ться** | werden zu | Моя́ сестра́ хо́чет **стать архитекто́ром**. |\n| **явля́ться** *(schriftspr.)* | darstellen, sein | Москва́ **явля́ется столи́цей** Росси́и. |\n| **каза́ться / показа́ться** | scheinen, wirken als | Э́тот прое́кт **ка́жется сло́жным**. |\n| **оказа́ться / ока́зываться** | sich erweisen als | Он **оказа́лся отли́чным перево́дчиком**. |\n| **называ́ться / звать** | heißen | Э́та кни́га **называ́ется «Ма́стер и Маргари́та»** *(oft Nom. bei Titeln)*. |\n\n**Wichtig beim Adjektiv:** Adjektive im Instrumental nehmen im Maskulinum/Neutrum **-ым / -им**, im Femininum **-ой / -ей**, im Plural **-ыми / -ими**: *о́пытным врачо́м*, *тала́нтливой журнали́сткой*, *хоро́шими специали́стами*.",
+      "examples": [
+        {
+          "ru": "Мой де́душка был инжене́ром, а ма́ма рабо́тает бухга́лтером.",
+          "de": "Mein Großvater war Ingenieur, und meine Mutter arbeitet als Buchhalterin.",
+          "note_de": "был + Instr. (Prät.); рабо́тает + Instr.",
+          "voice": "female"
+        },
+        {
+          "ru": "С де́тства он мечта́л стать хиру́ргом и́ли пило́том.",
+          "de": "Seit seiner Kindheit träumte er davon, Chirurg oder Pilot zu werden.",
+          "note_de": "стать + Instr. (Berufsziel)",
+          "voice": "male"
+        },
+        {
+          "ru": "Но́вый колле́га оказа́лся о́чень о́пытным перево́дчиком.",
+          "de": "Der neue Kollege erwies sich als sehr erfahrener Übersetzer.",
+          "note_de": "оказа́ться + Adj. + Subst. im Instr.",
+          "voice": "female"
+        },
+        {
+          "ru": "Кем ты хо́чешь рабо́тать по́сле университе́та? — Юри́стом.",
+          "de": "Als was möchtest du nach der Universität arbeiten? — Als Jurist.",
+          "note_de": "Fragewort кем? verlangt die Antwort im Instr.",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Wichtige Verben mit Instrumental-Rektion",
+      "body_md": "Eine zentrale Gruppe von Verben für Hobbys, Beruf, Gefühle und Leitung regiert im Russischen fest den **Instrumental** (ohne Präposition!):\n\n| Verb (impf. / pf.) | Deutsche Bedeutung | Rektion & Beispiel |\n|---|---|---|\n| **занима́ться / заня́ться** | sich beschäftigen mit, betreiben | **чем?** — занима́ться **спо́ртом**, **му́зыкой** |\n| **интересова́ться / заинтересова́ться** | sich interessieren für | **кем? чем?** — интересова́ться **исто́рией**, **иску́сством** |\n| **увлека́ться / увле́чься** | sich begeistern für, ein Hobby pflegen | **чем?** — увлека́ться **фотогра́фией** |\n| **горди́ться / возгорди́ться** | stolz sein auf | **кем? чем?** — горди́ться **сы́ном**, **страно́й** |\n| **восхища́ться / восхити́ться** | bewundern, begeistert sein von | **кем? чем?** — восхища́ться **тала́нтом** |\n| **по́льзоваться / воспо́льзоваться** | benutzen, verwenden | **чем?** — по́льзоваться **словарём**, **интерне́том** |\n| **владе́ть** *(impf.)* | beherrschen (Sprache), besitzen | **чем?** — владе́ть **ру́сским языко́м** |\n| **руководи́ть** *(impf.)* | leiten, führen | **кем? чем?** — руководи́ть **отде́лом**, **компа́нией** |",
+      "examples": [
+        {
+          "ru": "Она́ серьёзно занима́ется му́зыкой и интересу́ется класси́ческой литерату́рой.",
+          "de": "Sie beschäftigt sich ernsthaft mit Musik und interessiert sich für klassische Literatur.",
+          "note_de": "занима́ться чем? интересова́ться чем? (beide ohne Präposition!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы о́чень горди́мся на́шими роди́телями и их успе́хами.",
+          "de": "Wir sind sehr stolz auf unsere Eltern und ihre Erfolge.",
+          "note_de": "горди́ться кем? чем? (nicht *на кого!)",
+          "voice": "male"
+        },
+        {
+          "ru": "Э́тот архите́ктор свобо́дно владе́ет англи́йским и неме́цким языка́ми.",
+          "de": "Dieser Architekt beherrscht Englisch und Deutsch fließend.",
+          "note_de": "владе́ть + Instr. Pl. (языка́ми)",
+          "voice": "female"
+        },
+        {
+          "ru": "Его́ тётя руководи́т небольши́м отде́лом в изда́тельстве.",
+          "de": "Seine Tante leitet eine kleine Abteilung in einem Verlag.",
+          "note_de": "руководи́ть + Instr. (небольши́м отде́лом)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Raumpräpositionen mit Instrumental (und Akkusativ-Kontrast)",
+      "body_md": "Sechs häufige Ortspräpositionen verlangen den Instrumental, wenn eine **statische Position (где?)** beschrieben wird:\n\n| Präposition | Bedeutung | Beispiel (Ort: `где?` + Instr.) | Achtung: Richtung (`куда́?` + Akk.)? |\n|---|---|---|---|\n| **над** *(надо)* | über (schwebend) | ла́мпа **над столо́м** | *(nur Ort + Instr.)* |\n| **под** *(по́до)* | unter | ко́шка **под крова́тью** | бро́сить **под крова́ть** *(Akk.!)* |\n| **пе́ред** *(пе́редо)* | vor (räumlich & zeitlich) | **пе́ред до́мом**, **пе́ред уро́ком** | *(nur Instr.)* |\n| **за** | hinter; an (bei Tisch) | **за стено́й**, **за столо́м** | сесть **за стол** *(Akk.!)* |\n| **ме́жду** | zwischen | **ме́жду о́фисом и кафе́** | *(nur Instr.)* |\n| **ря́дом с** | neben, gleich bei | **ря́дом со шко́лой** | *(nur Instr.)* |\n\n*Hinweis:* Auch zeitlich sind **пе́ред** („kurz vor“) und **за** („während / bei“) extrem nützlich: *пе́ред экза́меном* (vor der Prüfung), *за за́втраком* (beim Frühstück), *за рабо́той* (bei der Arbeit).",
+      "examples": [
+        {
+          "ru": "Над пи́сьменным столо́м виси́т краси́вая ла́мпа, а под столо́м спит соба́ка.",
+          "de": "Über dem Schreibtisch hängt eine schöne Lampe, und unter dem Tisch schläft der Hund.",
+          "note_de": "над und под + Instrumental (Ruhelage: где?)",
+          "voice": "female"
+        },
+        {
+          "ru": "Пе́ред на́шим о́фисом есть небольшо́й сквер ме́жду теа́тром и апте́кой.",
+          "de": "Vor unserem Büro gibt es einen kleinen Park zwischen dem Theater und der Apotheke.",
+          "note_de": "пе́ред und ме́жду ... и ... + Instr.",
+          "voice": "male"
+        },
+        {
+          "ru": "Сади́сь за стол! — Мы уже́ сиди́м за столо́м.",
+          "de": "Setz dich an den Tisch! — Wir sitzen schon am Tisch.",
+          "note_de": "Kontrast: Bewegung за стол (Akk.) vs. Ruhelage за столо́м (Instr.)!",
+          "voice": "female"
+        },
+        {
+          "ru": "Апте́ка нахо́дится ря́дом со ста́нцией метро́.",
+          "de": "Die Apotheke befindet sich neben der Metrostation.",
+          "note_de": "ря́дом со (со vor Konsonantengruppe ст-)",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Präsens = Nominativ, Vergangenheit/Zukunft = Instrumental!",
+      "body_md": "Vergleiche:\n- **Präsens:** *Она́ — **врач**.* (kein Verb! Nominativ)\n- **Präteritum:** *Она́ была́ **врачо́м**.*\n- **Futur:** *Она́ бу́дет **врачо́м**.*\n- **Mit Vollverb:** *Она́ рабо́тает **врачо́м**. / Она́ ста́ла **врачо́м**.*"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Не *интересоваться за / *гордиться на!",
+      "body_md": "Deutsche Präpositionen („sich interessieren *für*“, „stolz sein *auf*“) werden im Russischen **NICHT** übersetzt! Es heißt immer direkt mit Instrumental: **интересова́ться иску́сством**, **горди́ться до́черью**, **занима́ться спо́ртом**, **по́льзоваться словарём**."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Die 5+1 Raumpräpositionen mit Instrumental",
+      "body_md": "Merke dir die Gruppe um einen Tisch: **над столо́м** (darüber), **под столо́м** (darunter), **пе́ред столо́м** (davor), **за столо́м** (dahinter / daran), **ме́жду стола́ми** (dazwischen) und **ря́дом со столо́м** (daneben)."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "«По профе́ссии» und «кем вы рабо́таете?»",
+      "body_md": "In Russland fragt man höflich nach dem Beruf mit **«Кем вы рабо́таете?»** (Als was arbeiten Sie?) oder **«Кто вы по профе́ссии?»** (Was sind Sie von Beruf? — hier Dativ nach *по*!). Beim Vorstellen auf einer Konferenz hört man häufig *«По образова́нию я юри́ст, а рабо́таю журнали́стом»* (Von der Ausbildung her bin ich Jurist, arbeite aber als Journalist)."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Berufsprestige, Arbeitskultur und Anrede im modernen Russland",
+    "body_md": "In russischen Unternehmen und Behörden spielt die Berufsbezeichnung eine wichtige Rolle für Respekt und Einordnung. Während man in Start-ups und IT-Firmen (wo viele junge Menschen als **программи́ст**, **диза́йнер** oder **мене́джер** arbeiten) oft per *ты* und Vornamen kommuniziert, bleibt in Schulen, Krankenhäusern, Universitäten und Ministerien die Anrede mit **Vor- und Vatersnamen (и́мя и о́тчество)** gegenüber Lehrkräften, Ärztinnen und Vorgesetzten der Standard. Viele hochqualifizierte Berufe — etwa **инжене́р**, **врач**, **юри́ст**, **архите́ктор** — besitzen im Standardrussischen traditionell nur die maskuline Grundform, auch wenn sie von Frauen ausgeübt werden (*Она́ рабо́тает хоро́шим врачо́м / инжене́ром*)."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l25_v01",
+      "word": "профе́ссия",
+      "plain": "профессия",
+      "transliteration": "professiya",
+      "german": "Beruf",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "профе́ссии",
+        "nominative_pl": "профе́ссии",
+        "animate": false
+      },
+      "example_ru": "Кто ваш оте́ц по профе́ссии?",
+      "example_de": "Was ist Ihr Vater von Beruf?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v02",
+      "word": "инжене́р",
+      "plain": "инженер",
+      "transliteration": "inzhener",
+      "german": "Ingenieur / Ingenieurin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "инжене́ра",
+        "nominative_pl": "инжене́ры",
+        "animate": true
+      },
+      "example_ru": "Она́ уже́ пять лет рабо́тает инжене́ром на заво́де.",
+      "example_de": "Sie arbeitet schon seit fünf Jahren als Ingenieurin in einer Fabrik.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v03",
+      "word": "врач",
+      "plain": "врач",
+      "transliteration": "vrach",
+      "german": "Arzt / Ärztin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "врача́",
+        "nominative_pl": "врачи́",
+        "animate": true
+      },
+      "example_ru": "Моя́ сестра́ хо́чет стать де́тским врачо́м.",
+      "example_de": "Meine Schwester möchte Kinderärztin werden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v04",
+      "word": "хиру́рг",
+      "plain": "хирург",
+      "transliteration": "khirurg",
+      "german": "Chirurg / Chirurgin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "хиру́рга",
+        "nominative_pl": "хиру́рги",
+        "animate": true
+      },
+      "example_ru": "Наш сосе́д рабо́тает изве́стным хиру́ргом.",
+      "example_de": "Unser Nachbar arbeitet als bekannter Chirurg.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v05",
+      "word": "юри́ст",
+      "plain": "юрист",
+      "transliteration": "yurist",
+      "german": "Jurist / Juristin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "юри́ста",
+        "nominative_pl": "юри́сты",
+        "animate": true
+      },
+      "example_ru": "По образова́нию я юри́ст.",
+      "example_de": "Von der Ausbildung her bin ich Jurist.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v06",
+      "word": "бухга́лтер",
+      "plain": "бухгалтер",
+      "transliteration": "bukhgalter",
+      "german": "Buchhalter / Buchhalterin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "бухга́лтера",
+        "nominative_pl": "бухга́лтеры",
+        "animate": true
+      },
+      "example_ru": "Ма́ма рабо́тает гла́вным бухга́лтером.",
+      "example_de": "Meine Mutter arbeitet als Hauptbuchhalterin.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v07",
+      "word": "архите́ктор",
+      "plain": "архитектор",
+      "transliteration": "arkhitektor",
+      "german": "Architekt / Architektin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "архите́ктора",
+        "nominative_pl": "архите́кторы",
+        "animate": true
+      },
+      "example_ru": "Он ста́нет архитекто́ром и бу́дет стро́ить музе́и.",
+      "example_de": "Er wird Architekt werden und Museen bauen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v08",
+      "word": "перево́дчик",
+      "plain": "переводчик",
+      "transliteration": "perevodchik",
+      "german": "Übersetzer, Dolmetscher",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "перево́дчика",
+        "nominative_pl": "перево́дчики",
+        "animate": true
+      },
+      "example_ru": "Э́та де́вушка рабо́тает перево́дчиком в посо́льстве.",
+      "example_de": "Diese junge Frau arbeitet als Dolmetscherin in der Botschaft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v09",
+      "word": "журнали́ст",
+      "plain": "журналист",
+      "transliteration": "zhurnalist",
+      "german": "Journalist / Journalistin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "журнали́ста",
+        "nominative_pl": "журнали́сты",
+        "animate": true
+      },
+      "example_ru": "Он был журнали́стом в кру́пной газе́те.",
+      "example_de": "Er war Journalist bei einer großen Zeitung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v10",
+      "word": "диза́йнер",
+      "plain": "дизайнер",
+      "transliteration": "dizayner",
+      "german": "Designer / Designerin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "диза́йнера",
+        "nominative_pl": "диза́йнеры",
+        "animate": true
+      },
+      "example_ru": "На́шей рекла́мой занима́ется молодо́й диза́йнер.",
+      "example_de": "Um unsere Werbung kümmert sich ein junger Designer.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v11",
+      "word": "пило́т",
+      "plain": "пилот",
+      "transliteration": "pilot",
+      "german": "Pilot / Pilotin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пило́та",
+        "nominative_pl": "пило́ты",
+        "animate": true
+      },
+      "example_ru": "Мой дя́дя мно́го лет был пило́том.",
+      "example_de": "Mein Onkel war viele Jahre lang Pilot.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v12",
+      "word": "учи́тельница",
+      "plain": "учительница",
+      "transliteration": "uchitel'nitsa",
+      "german": "Lehrerin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "учи́тельницы",
+        "nominative_pl": "учи́тельницы",
+        "animate": true
+      },
+      "example_ru": "Ба́бушка рабо́тала учи́тельницей исто́рии.",
+      "example_de": "Die Großmutter arbeitete als Geschichtslehrerin.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v13",
+      "word": "по́вар",
+      "plain": "повар",
+      "transliteration": "povar",
+      "german": "Koch / Köchin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "по́вара",
+        "nominative_pl": "повара́",
+        "animate": true
+      },
+      "example_ru": "Он оказа́лся тала́нтливым по́варом.",
+      "example_de": "Er erwies sich als talentierter Koch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v14",
+      "word": "води́тель",
+      "plain": "водитель",
+      "transliteration": "voditel'",
+      "german": "Fahrer / Fahrerin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "води́теля",
+        "nominative_pl": "води́тели",
+        "animate": true
+      },
+      "example_ru": "Оте́ц рабо́тает води́телем авто́буса.",
+      "example_de": "Der Vater arbeitet als Busfahrer.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v15",
+      "word": "худо́жник",
+      "plain": "художник",
+      "transliteration": "khudozhnik",
+      "german": "Maler, Künstler",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "худо́жника",
+        "nominative_pl": "худо́жники",
+        "animate": true
+      },
+      "example_ru": "Пе́ред вы́ставкой мы говори́ли с изве́стным худо́жником.",
+      "example_de": "Vor der Ausstellung sprachen wir mit einem bekannten Künstler.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v16",
+      "word": "психо́лог",
+      "plain": "психолог",
+      "transliteration": "psikholog",
+      "german": "Psychologe / Psychologin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "психо́лога",
+        "nominative_pl": "психо́логи",
+        "animate": true
+      },
+      "example_ru": "Она́ учи́тся, что́бы стать психо́логом.",
+      "example_de": "Sie studiert, um Psychologin zu werden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v17",
+      "word": "отде́л",
+      "plain": "отдел",
+      "transliteration": "otdel",
+      "german": "Abteilung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "отде́ла",
+        "nominative_pl": "отде́лы",
+        "animate": false
+      },
+      "example_ru": "Светла́на руководи́т отде́лом прода́ж.",
+      "example_de": "Swetlana leitet die Verkaufsabteilung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v18",
+      "word": "изда́тельство",
+      "plain": "издательство",
+      "transliteration": "izdatel'stvo",
+      "german": "Verlag",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "изда́тельства",
+        "nominative_pl": "изда́тельства",
+        "animate": false
+      },
+      "example_ru": "Ме́жду изда́тельством и па́рком откры́ли кафе́.",
+      "example_de": "Zwischen dem Verlag und dem Park hat ein Café eröffnet.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v19",
+      "word": "иску́сство",
+      "plain": "искусство",
+      "transliteration": "iskusstvo",
+      "german": "Kunst",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "иску́сства",
+        "nominative_pl": "иску́сства",
+        "animate": false
+      },
+      "example_ru": "Он с ю́ности интересу́ется совреме́нным иску́сством.",
+      "example_de": "Er interessiert sich seit seiner Jugend für zeitgenössische Kunst.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v20",
+      "word": "фотогра́фия",
+      "plain": "фотография",
+      "transliteration": "fotografiya",
+      "german": "Fotografie; Foto",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "фотогра́фии",
+        "nominative_pl": "фотогра́фии",
+        "animate": false
+      },
+      "example_ru": "Мой брат увлека́ется чёрно-бе́лой фотогра́фией.",
+      "example_de": "Mein Bruder begeistert sich für Schwarz-Weiß-Fotografie.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v21",
+      "word": "тала́нт",
+      "plain": "талант",
+      "transliteration": "talant",
+      "german": "Talent, Begabung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "тала́нта",
+        "nominative_pl": "тала́нты",
+        "animate": false
+      },
+      "example_ru": "Все восхища́ются её музыка́льным тала́нтом.",
+      "example_de": "Alle bewundern ihr musikalisches Talent.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v22",
+      "word": "образова́ние",
+      "plain": "образование",
+      "transliteration": "obrazovaniye",
+      "german": "Ausbildung, Bildung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "образова́ния",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "У неё вы́сшее техни́ческое образова́ние.",
+      "example_de": "Sie hat eine höhere technische Ausbildung.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v23",
+      "word": "о́пыт",
+      "plain": "опыт",
+      "transliteration": "opyt",
+      "german": "Erfahrung; Experiment",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "о́пыта",
+        "nominative_pl": "о́пыты",
+        "animate": false
+      },
+      "example_ru": "Компа́ния и́щет специали́ста с больши́м о́пытом.",
+      "example_de": "Das Unternehmen sucht einen Spezialisten mit großer Erfahrung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v24",
+      "word": "занима́ться",
+      "plain": "заниматься",
+      "transliteration": "zanimat'sya",
+      "german": "sich beschäftigen mit; (Sport) treiben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "заня́ться",
+        "conjugation": "I",
+        "form_1sg": "занима́юсь",
+        "form_3pl": "занима́ются",
+        "case_government": "чем? (Instr.)"
+      },
+      "example_ru": "По вечера́м я занима́юсь бе́гом и пла́ванием.",
+      "example_de": "Abends betreibe ich Laufen und Schwimmen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v25",
+      "word": "интересова́ться",
+      "plain": "интересоваться",
+      "transliteration": "interesovat'sya",
+      "german": "sich interessieren für",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "заинтересова́ться",
+        "conjugation": "I",
+        "form_1sg": "интересу́юсь",
+        "form_3pl": "интересу́ются",
+        "case_government": "кем? чем? (Instr.)"
+      },
+      "example_ru": "Студе́нты интересова́лись исто́рией Сиби́ри.",
+      "example_de": "Die Studenten interessierten sich für die Geschichte Sibiriens.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v26",
+      "word": "увлека́ться",
+      "plain": "увлекаться",
+      "transliteration": "uvlekat'sya",
+      "german": "sich begeistern für (Hobby)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "увле́чься",
+        "conjugation": "I",
+        "form_1sg": "увлека́юсь",
+        "form_3pl": "увлека́ются",
+        "case_government": "чем? (Instr.)"
+      },
+      "example_ru": "Она́ увлека́ется астроно́мией и ша́хматами.",
+      "example_de": "Sie begeistert sich für Astronomie und Schach.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v27",
+      "word": "горди́ться",
+      "plain": "гордиться",
+      "transliteration": "gordit'sya",
+      "german": "stolz sein auf",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "возгорди́ться",
+        "conjugation": "II",
+        "form_1sg": "горжу́сь",
+        "form_3pl": "гордя́тся",
+        "case_government": "кем? чем? (Instr.)"
+      },
+      "example_ru": "Роди́тели гордя́тся свои́ми детьми́.",
+      "example_de": "Die Eltern sind stolz auf ihre Kinder.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v28",
+      "word": "восхища́ться",
+      "plain": "восхищаться",
+      "transliteration": "voskhishchat'sya",
+      "german": "bewundern, begeistert sein von",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "восхити́ться",
+        "conjugation": "I",
+        "form_1sg": "восхища́юсь",
+        "form_3pl": "восхища́ются",
+        "case_government": "кем? чем? (Instr.)"
+      },
+      "example_ru": "Тури́сты восхища́ются архитекту́рой Петербу́рга.",
+      "example_de": "Die Touristen bewundern die Architektur Petersburgs.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v29",
+      "word": "по́льзоваться",
+      "plain": "пользоваться",
+      "transliteration": "pol'zovat'sya",
+      "german": "benutzen, Gebrauch machen von",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "воспо́льзоваться",
+        "conjugation": "I",
+        "form_1sg": "по́льзуюсь",
+        "form_3pl": "по́льзуются",
+        "case_government": "чем? (Instr.)"
+      },
+      "example_ru": "На экза́мене нельзя́ по́льзоваться словарём.",
+      "example_de": "In der Prüfung darf man kein Wörterbuch benutzen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v30",
+      "word": "владе́ть",
+      "plain": "владеть",
+      "transliteration": "vladet'",
+      "german": "beherrschen (Sprache); besitzen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "овладе́ть",
+        "conjugation": "I",
+        "form_1sg": "владе́ю",
+        "form_3pl": "владе́ют",
+        "case_government": "чем? (Instr.)"
+      },
+      "example_ru": "Перево́дчик владе́ет тремя́ языка́ми.",
+      "example_de": "Der Übersetzer beherrscht drei Sprachen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v31",
+      "word": "руководи́ть",
+      "plain": "руководить",
+      "transliteration": "rukovodit'",
+      "german": "leiten, führen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "-",
+        "conjugation": "II",
+        "form_1sg": "руковожу́",
+        "form_3pl": "руководя́т",
+        "case_government": "кем? чем? (Instr.)"
+      },
+      "example_ru": "Он руководи́т междунаро́дным прое́ктом.",
+      "example_de": "Er leitet ein internationales Projekt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v32",
+      "word": "стать",
+      "plain": "стать",
+      "transliteration": "stat'",
+      "german": "werden (zu)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "станови́ться",
+        "conjugation": "I",
+        "form_1sg": "ста́ну",
+        "form_3pl": "ста́нут",
+        "case_government": "кем? чем? (Instr.)"
+      },
+      "example_ru": "Че́рез год она́ ста́нет дипломи́рованным врачо́м.",
+      "example_de": "In einem Jahr wird sie approbierte Ärztin werden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v33",
+      "word": "явля́ться",
+      "plain": "являться",
+      "transliteration": "yavlyat'sya",
+      "german": "sein, darstellen (schriftsprachlich)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "яви́ться",
+        "conjugation": "I",
+        "form_1sg": "явля́юсь",
+        "form_3pl": "явля́ются",
+        "case_government": "кем? чем? (Instr.)"
+      },
+      "example_ru": "Э́тот музе́й явля́ется гла́вной достопримеча́тельностью.",
+      "example_de": "Dieses Museum ist die Hauptsehenswürdigkeit.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v34",
+      "word": "оказа́ться",
+      "plain": "оказаться",
+      "transliteration": "okazat'sya",
+      "german": "sich erweisen als",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "ока́зываться",
+        "conjugation": "I",
+        "form_1sg": "окажу́сь",
+        "form_3pl": "ока́жутся",
+        "case_government": "кем? чем? каки́м? (Instr.)"
+      },
+      "example_ru": "Зада́ча оказа́лась гора́здо про́ще.",
+      "example_de": "Die Aufgabe erwies sich als viel einfacher.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v35",
+      "word": "над",
+      "plain": "над",
+      "transliteration": "nad",
+      "german": "über (ohne Berührung)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Instr."
+        ],
+        "notes": "надо vor мной, всем/все́ми"
+      },
+      "example_ru": "Над дива́ном виси́т ста́рая карти́на.",
+      "example_de": "Über dem Sofa hängt ein altes Gemälde.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v36",
+      "word": "под",
+      "plain": "под",
+      "transliteration": "pod",
+      "german": "unter",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Instr.",
+          "Akk."
+        ],
+        "notes": "Instr. für Ort (где?), Akk. für Richtung (куда́?)"
+      },
+      "example_ru": "Кот спит под тёплым пле́дом.",
+      "example_de": "Die Katze schläft unter einer warmen Decke.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v37",
+      "word": "пе́ред",
+      "plain": "перед",
+      "transliteration": "pered",
+      "german": "vor (räumlich & zeitlich)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Instr."
+        ],
+        "notes": "пе́редо vor мной"
+      },
+      "example_ru": "Мы встре́тились пе́ред теа́тром за час до спекта́кля.",
+      "example_de": "Wir trafen uns eine Stunde vor der Vorstellung vor dem Theater.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v38",
+      "word": "за",
+      "plain": "за",
+      "transliteration": "za",
+      "german": "hinter; an (beim Tisch)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Instr.",
+          "Akk."
+        ],
+        "notes": "Instr. für Ort (где?) / Tätigkeit; Akk. für Richtung (куда́?) / Toast"
+      },
+      "example_ru": "За столо́м сидя́т роди́тели и обща́ются.",
+      "example_de": "Am Tisch sitzen die Eltern und unterhalten sich.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v39",
+      "word": "ме́жду",
+      "plain": "между",
+      "transliteration": "mezhdu",
+      "german": "zwischen",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Instr."
+        ],
+        "notes": "meist ме́жду X и Y im Instr."
+      },
+      "example_ru": "Библиоте́ка стои́т ме́жду университе́том и музе́ем.",
+      "example_de": "Die Bibliothek steht zwischen der Universität und dem Museum.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v40",
+      "word": "ря́дом с",
+      "plain": "рядом с",
+      "transliteration": "ryadom s",
+      "german": "neben, direkt bei",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Instr."
+        ],
+        "notes": "ря́дом со vor Konsonantengruppen"
+      },
+      "example_ru": "Апте́ка откры́лась ря́дом с на́шим до́мом.",
+      "example_de": "Eine Apotheke hat direkt neben unserem Haus eröffnet.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v41",
+      "word": "эле́ктрик",
+      "plain": "электрик",
+      "transliteration": "elektrik",
+      "german": "Elektriker, Elektrikerin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "эле́ктрика",
+        "nominative_pl": "эле́ктрики",
+        "animate": true
+      },
+      "example_ru": "Вы́зовите, пожа́луйста, эле́ктрика: в ко́мнате не рабо́тает розе́тка.",
+      "example_de": "Rufen Sie bitte einen Elektriker: im Zimmer funktioniert die Steckdose nicht.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v42",
+      "word": "санте́хник",
+      "plain": "сантехник",
+      "transliteration": "santekhnik",
+      "german": "Klempner, Installateur",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "санте́хника",
+        "nominative_pl": "санте́хники",
+        "animate": true
+      },
+      "example_ru": "Вчера́ к нам приходи́л санте́хник и почини́л кран на ку́хне.",
+      "example_de": "Gestern kam ein Klempner zu uns und hat den Wasserhahn in der Küche repariert.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v43",
+      "word": "пло́тник",
+      "plain": "плотник",
+      "transliteration": "plotnik",
+      "german": "Zimmermann, Tischler",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пло́тника",
+        "nominative_pl": "пло́тники",
+        "animate": true
+      },
+      "example_ru": "Мой де́душка был о́пытным пло́тником и сам постро́ил дом.",
+      "example_de": "Mein Großvater war ein erfahrener Zimmermann und hat das Haus selbst gebaut.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v44",
+      "word": "парикма́хер",
+      "plain": "парикмахер",
+      "transliteration": "parikmakher",
+      "german": "Friseur, Friseurin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "парикма́хера",
+        "nominative_pl": "парикма́херы",
+        "animate": true
+      },
+      "example_ru": "Я записа́лась к своему́ парикма́херу на пя́тницу.",
+      "example_de": "Ich habe für Freitag einen Termin bei meinem Friseur gemacht.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v45",
+      "word": "программи́ст",
+      "plain": "программист",
+      "transliteration": "programmist",
+      "german": "Programmierer, Softwareentwickler",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "программи́ста",
+        "nominative_pl": "программи́сты",
+        "animate": true
+      },
+      "example_ru": "Он рабо́тает программи́стом в кру́пной компа́нии.",
+      "example_de": "Er arbeitet als Programmierer in einem großen Unternehmen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v46",
+      "word": "экономи́ст",
+      "plain": "экономист",
+      "transliteration": "ekonomist",
+      "german": "Ökonom, Wirtschaftswissenschaftler",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "экономи́ста",
+        "nominative_pl": "экономи́сты",
+        "animate": true
+      },
+      "example_ru": "По образова́нию она́ экономи́ст, и сего́дня она́ рабо́тает в ба́нке.",
+      "example_de": "Sie ist ausgebildete Ökonomin und arbeitet heute in einer Bank.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l25_v47",
+      "word": "фармаце́вт",
+      "plain": "фармацевт",
+      "transliteration": "farmatsevt",
+      "german": "Apotheker, Pharmazeut",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "фармаце́вта",
+        "nominative_pl": "фармаце́вты",
+        "animate": true
+      },
+      "example_ru": "Фармаце́вт посове́товал мне э́то лека́рство от ка́шля.",
+      "example_de": "Der Apotheker hat mir dieses Medikament gegen Husten empfohlen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l25_v48",
+      "word": "ветерина́р",
+      "plain": "ветеринар",
+      "transliteration": "veterinar",
+      "german": "Tierarzt, Tierärztin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ветерина́ра",
+        "nominative_pl": "ветерина́ры",
+        "animate": true
+      },
+      "example_ru": "Мы отвезли́ на́шу соба́ку к ветерина́ру на осмо́тр.",
+      "example_de": "Wir haben unseren Hund zur Untersuchung zum Tierarzt gebracht.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l25_d01",
+      "title_de": "Wer willst du werden? Gespräche über Beruf und Hobbys",
+      "title_ru": "Кем ты хо́чешь стать?",
+      "context_de": "Zwei Bekannte unterhalten sich nach einem Sprachkurs über ihre Berufe und Pläne.",
+      "lines": [
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "Ната́ша, расскажи́, кем ты рабо́таешь?",
+          "de": "Natascha, erzähl mal, als was arbeitest du?",
+          "note_de": "кем? = Fragewort Instrumental für Personen"
+        },
+        {
+          "speaker": "Ната́ша",
+          "voice": "female",
+          "ru": "По образова́нию я юри́ст, но сейча́с рабо́таю перево́дчиком в изда́тельстве.",
+          "de": "Von der Ausbildung her bin ich Juristin, aber jetzt arbeite ich als Übersetzerin in einem Verlag.",
+          "note_de": "по образова́нию + Nom.; рабо́тать + Instr."
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "Здо́рово! Зна́чит, ты свобо́дно владе́ешь не́сколькими языка́ми?",
+          "de": "Klasse! Das heißt, du beherrschst mehrere Sprachen fließend?",
+          "note_de": "владе́ть + Instr. Pl."
+        },
+        {
+          "speaker": "Ната́ша",
+          "voice": "female",
+          "ru": "Да, неме́цким и англи́йским. А ещё я увлека́юсь фотогра́фией в свобо́дное вре́мя.",
+          "de": "Ja, Deutsch und Englisch. Und in meiner Freizeit begeistere ich mich noch für Fotografie.",
+          "note_de": "увлека́ться + Instr."
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "А я был журнали́стом, но год наза́д стал диза́йнером. И о́чень горжу́сь э́тим реше́нием!",
+          "de": "Und ich war Journalist, aber vor einem Jahr bin ich Designer geworden. Und ich bin sehr stolz auf diese Entscheidung!",
+          "note_de": "был / стал / горжу́сь + Instr."
+        },
+        {
+          "speaker": "Ната́ша",
+          "voice": "female",
+          "ru": "Како́й сме́лый шаг! А где нахо́дится твоя́ сту́дия?",
+          "de": "Was für ein mutiger Schritt! Und wo befindet sich dein Studio?",
+          "note_de": "Übergang zu Raumpräpositionen"
+        },
+        {
+          "speaker": "И́горь",
+          "voice": "male",
+          "ru": "Ря́дом со ста́нцией «Маяко́вская», ме́жду теа́тром и библиоте́кой.",
+          "de": "Direkt neben der Station „Majakowskaja“, zwischen dem Theater und der Bibliothek.",
+          "note_de": "ря́дом со + Instr.; ме́жду ... и ... + Instr."
+        },
+        {
+          "speaker": "Ната́ша",
+          "voice": "female",
+          "ru": "О, я ча́сто прохожу́ пе́ред э́тим зда́нием! Зайду́ как-нибу́дь в го́сти.",
+          "de": "Oh, ich gehe oft vor diesem Gebäude vorbei! Ich schaue irgendwann mal vorbei.",
+          "note_de": "пе́ред э́тим зда́нием (+ Instr.)"
+        }
+      ]
+    },
+    {
+      "id": "ru_l25_d02",
+      "title_de": "Wo liegen meine Unterlagen?",
+      "title_ru": "Где мои́ докуме́нты?",
+      "context_de": "Vor einem Kundentermin sucht Pavel im Arbeitszimmer nach einer Mappe.",
+      "lines": [
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "О́ля, ты не ви́дела па́пку с прое́ктом? Она́ лежа́ла за компью́тером.",
+          "de": "Olja, hast du die Projektmappe gesehen? Sie lag hinter dem Computer.",
+          "note_de": "за компью́тером (Ruhelage → Instr.)"
+        },
+        {
+          "speaker": "О́ля",
+          "voice": "female",
+          "ru": "Посмотри́ под столо́м, мо́жет быть, она́ упа́ла?",
+          "de": "Schau unter dem Tisch nach, vielleicht ist sie heruntergefallen?",
+          "note_de": "под столо́м (Ort → Instr.)"
+        },
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "Нет, под столо́м то́лько коро́бка с инструме́нтами.",
+          "de": "Nein, unter dem Tisch ist nur die Werkzeugkiste.",
+          "note_de": "под столо́м (+ Instr.)"
+        },
+        {
+          "speaker": "О́ля",
+          "voice": "female",
+          "ru": "А вот же она́! Над по́лкой на шкафу́, ме́жду словаря́ми!",
+          "de": "Ach, da ist sie ja! Über dem Regal auf dem Schrank, zwischen den Wörterbüchern!",
+          "note_de": "над по́лкой, ме́жду словаря́ми"
+        },
+        {
+          "speaker": "Па́вел",
+          "voice": "male",
+          "ru": "То́чно! Спаси́бо! Ты оказа́лась настоя́щим спаси́телем пе́ред встре́чей.",
+          "de": "Stimmt! Danke! Du hast dich vor dem Treffen als echte Retterin erwiesen.",
+          "note_de": "оказа́ться + Instr.; пе́ред встре́чей"
+        },
+        {
+          "speaker": "О́ля",
+          "voice": "female",
+          "ru": "Не за что! Уда́чной презента́ции с но́вым руково́дителем отде́ла!",
+          "de": "Gern geschehen! Viel Erfolg bei der Präsentation mit dem neuen Abteilungsleiter!",
+          "note_de": "с но́вым руково́дителем (+ Instr.)"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l25_r01",
+    "title_de": "Zwei Schwestern, zwei Wege",
+    "title_ru": "Две сестры́ — два пути́",
+    "text_ru": "В одно́й семье́ вы́росли две сестры́ — А́нна и Мари́я. Ста́ршая сестра́ А́нна с де́тства интересова́лась медици́ной. Она́ мно́го учи́лась и ста́ла о́пытным хиру́ргом. Сейча́с она́ руководи́т отде́лом в городско́й больни́це, а её о́фис нахо́дится ря́дом с гла́вным вхо́дом, ме́жду апте́кой и лаборато́рией. Мари́я выбра́ла друго́й путь: она́ увлека́лась иску́сством и фотогра́фией. По́сле университе́та она́ рабо́тала диза́йнером, а пото́м оказа́лась тала́нтливым архитекто́ром. Пе́ред на́шим до́мом да́же есть ма́ленькое кафе́ по её прое́кту — над вхо́дом виси́т краси́вая вы́веска. Роди́тели о́чень гордя́тся обе́ими дочерьми́.",
+    "translation_de": "In einer Familie wuchsen zwei Schwestern auf — Anna und Maria. Die ältere Schwester Anna interessierte sich seit ihrer Kindheit für Medizin. Sie lernte viel und wurde eine erfahrene Chirurgin. Jetzt leitet sie eine Abteilung im Stadtkrankenhaus, und ihr Büro befindet sich neben dem Haupteingang, zwischen der Apotheke und dem Labor. Maria wählte einen anderen Weg: Sie begeisterte sich für Kunst und Fotografie. Nach der Universität arbeitete sie als Designerin und erwies sich dann als talentierte Architektin. Vor unserem Haus gibt es sogar ein kleines Café nach ihrem Entwurf — über dem Eingang hängt ein schönes Schild. Die Eltern sind sehr stolz auf beide Töchter.",
+    "notes_de": "Beachten Sie die Fülle an Instrumental-Rektionen in einem kurzen Text: *интересова́лась медици́ной*, *ста́ла о́пытным хиру́ргом*, *руководи́т отде́лом*, *увлека́лась иску́сством и фотогра́фией*, *рабо́тала диза́йнером*, *оказа́лась тала́нтливым архитекто́ром*, *гордя́тся обе́ими дочерьми́* (unregelmäßiger Plural **дочерьми́**!) sowie die Raumpräpositionen *ря́дом с*, *ме́жду*, *пе́ред*, *над*."
+  },
+  "exercises": [
+    {
+      "id": "ru_l25_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Berufsform nach стать.",
+      "sentence_ru": "Моя́ сестра́ хо́чет стать ___.",
+      "sentence_de": "Meine Schwester möchte Ärztin werden.",
+      "options": [
+        "врач",
+        "врача́",
+        "врачо́м",
+        "врачу́"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Nach **стать** steht die künftige Rolle oder der Beruf immer im Instrumental: **врачо́м** (betontes -о́м nach ч)."
+    },
+    {
+      "id": "ru_l25_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Form nach интересова́ться (ohne Präposition!).",
+      "sentence_ru": "Он давно́ интересу́ется ___.",
+      "sentence_de": "Er interessiert sich schon lange für klassische Kunst.",
+      "options": [
+        "за класси́ческое иску́сство",
+        "класси́ческим иску́сством",
+        "в класси́ческом иску́сстве",
+        "о класси́ческом иску́сстве"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "**Интересова́ться** regiert direkt den **Instrumental ohne Präposition**: **класси́ческим иску́сством**."
+    },
+    {
+      "id": "ru_l25_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Achte auf den Kontrast Ort (Instrumental) vs. Richtung (Akkusativ).",
+      "sentence_ru": "Ко́шка споко́йно спит под ___.",
+      "sentence_de": "Die Katze schläft ruhig unter dem Tisch.",
+      "options": [
+        "стол",
+        "стола́",
+        "столо́м",
+        "столе́"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Schlafen beschreibt eine Ruhelage (**где?**). Deshalb verlangt **под** hier den Instrumental: **под столо́м**."
+    },
+    {
+      "id": "ru_l25_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Präposition für eine Position zwischen zwei Orten.",
+      "sentence_ru": "Библиоте́ка нахо́дится ___ теа́тром и апте́кой.",
+      "sentence_de": "Die Bibliothek befindet sich zwischen dem Theater und der Apotheke.",
+      "options": [
+        "над",
+        "ме́жду",
+        "пе́ред",
+        "под"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "„Zwischen A und B“ heißt im Russischen **ме́жду A и B** mit Instrumental: **ме́жду теа́тром и апте́кой**."
+    },
+    {
+      "id": "ru_l25_e05",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Form von горди́ться (ohne Präposition!).",
+      "sentence_ru": "Роди́тели гордя́тся свое́й ___.",
+      "sentence_de": "Die Eltern sind stolz auf ihre Tochter.",
+      "options": [
+        "дочь",
+        "до́чери",
+        "до́черью",
+        "на дочь"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "**Горди́ться** verlangt den Instrumental ohne Präposition. Der Instrumental Singular von *дочь* lautet **до́черью**."
+    },
+    {
+      "id": "ru_l25_e06",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Mein Bruder arbeitet als Programmierer in einem Verlag.“",
+      "target_tokens": [
+        "Мой",
+        "брат",
+        "рабо́тает",
+        "программи́стом",
+        "в",
+        "изда́тельстве."
+      ],
+      "distractors": [
+        "программи́ст",
+        "как",
+        "изда́тельством"
+      ],
+      "translation_ru": "Мой брат рабо́тает программи́стом в изда́тельстве.",
+      "voice": "male",
+      "explanation_de": "Nach **рабо́тать** steht der Beruf direkt im Instrumental (ohne *как*!): **программи́стом**. Der Ort steht im Präpositiv: **в изда́тельстве**."
+    },
+    {
+      "id": "ru_l25_e07",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Über dem Schreibtisch hängt eine Lampe.“",
+      "target_tokens": [
+        "Над",
+        "пи́сьменным",
+        "столо́м",
+        "виси́т",
+        "ла́мпа."
+      ],
+      "distractors": [
+        "Под",
+        "столе́",
+        "стол"
+      ],
+      "translation_ru": "Над пи́сьменным столо́м виси́т ла́мпа.",
+      "voice": "female",
+      "explanation_de": "**Над** („über“) regiert immer den Instrumental: **над пи́сьменным столо́м**."
+    },
+    {
+      "id": "ru_l25_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Setz dich an den Tisch!“ (Achtung: Richtung!)",
+      "target_tokens": [
+        "Сади́сь",
+        "за",
+        "стол!"
+      ],
+      "distractors": [
+        "столо́м",
+        "над",
+        "под"
+      ],
+      "translation_ru": "Сади́сь за стол!",
+      "voice": "male",
+      "explanation_de": "Bei einer Bewegung (**куда́?** „wohin?“) verlangt **за** den **Akkusativ**: **за стол** (erst beim Sitzen heißt es *за столо́м*)."
+    },
+    {
+      "id": "ru_l25_e09",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die richtige Bedeutung.",
+      "audio_text_ru": "Она́ свобо́дно владе́ет неме́цким и ру́сским языка́ми.",
+      "voice": "female",
+      "options": [
+        "Sie lernt seit einem Jahr Deutsch und Russisch.",
+        "Sie beherrscht Deutsch und Russisch fließend.",
+        "Sie arbeitet als Deutschlehrerin in Russland.",
+        "Sie interessiert sich für deutsche und russische Literatur."
+      ],
+      "correct_index": 1,
+      "explanation_de": "**владе́ть + Instrumental** bedeutet „(eine Sprache) beherrschen“."
+    },
+    {
+      "id": "ru_l25_e10",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die passende Antwort.",
+      "audio_text_ru": "Кем вы рабо́таете?",
+      "voice": "male",
+      "options": [
+        "Я рабо́таю инжене́ром.",
+        "Я живу́ ря́дом со шко́лой.",
+        "Я увлека́юсь фотогра́фией.",
+        "Мы встреча́емся пе́ред теа́тром."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Auf die Frage **Кем вы рабо́таете?** antwortet man mit dem Beruf im Instrumental: **Я рабо́таю инжене́ром.**"
+    },
+    {
+      "id": "ru_l25_e11",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den Text und beantworte die Frage.",
+      "passage_ru": "О́льга — бухга́лтер, но по вечера́м она́ увлека́ется фотогра́фией и занима́ется спо́ртом. В про́шлом году́ её брат ста́л пило́том, а пе́ред э́тим он два го́да был инжене́ром. Их оте́ц руководи́т больши́м отде́лом.",
+      "question_de": "Was war Olgas Bruder, bevor er Pilot wurde?",
+      "options": [
+        "Buchhalter.",
+        "Abteilungsleiter.",
+        "Ingenieur.",
+        "Fotograf."
+      ],
+      "correct_index": 2,
+      "explanation_de": "Im Text steht: *«а пе́ред э́тим он два го́да был инжене́ром»* — er war zuvor zwei Jahre lang Ingenieur."
+    },
+    {
+      "id": "ru_l25_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Höre genau hin: Beschreibt der Satz eine Position oder eine Bewegung?",
+      "audio_text_ru": "столо́м",
+      "voice": "female",
+      "phonetic_focus_de": "Endung -о́м (Instrumental: Ruhelage) vs. Nullendung (Akkusativ: Richtung)",
+      "options": [
+        {
+          "ru": "за столо́м",
+          "plain": "за столом",
+          "german": "am Tisch (Ort)"
+        },
+        {
+          "ru": "за стол",
+          "plain": "за стол",
+          "german": "an den Tisch (Richtung)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Die klare betonte Endung **-о́м** markiert den Instrumental **за столо́м** (Ruhelage)."
+    },
+    {
+      "id": "ru_l25_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Verb/Nomen hörst du?",
+      "audio_text_ru": "врачо́м",
+      "voice": "male",
+      "phonetic_focus_de": "Instrumental -о́м vs. Genitiv -а́",
+      "options": [
+        {
+          "ru": "врачо́м",
+          "plain": "врачом",
+          "german": "als Arzt (Instr.)"
+        },
+        {
+          "ru": "врача́",
+          "plain": "врача",
+          "german": "des Arztes (Gen./Akk.)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Man hört deutlich die Instrumental-Endung **-о́м**: **врачо́м**."
+    },
+    {
+      "id": "ru_l25_e14",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Verben mit Instrumental-Rektion ihrer Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "занима́ться",
+          "right": "sich beschäftigen mit"
+        },
+        {
+          "left": "горди́ться",
+          "right": "stolz sein auf"
+        },
+        {
+          "left": "восхища́ться",
+          "right": "bewundern"
+        },
+        {
+          "left": "по́льзоваться",
+          "right": "benutzen"
+        },
+        {
+          "left": "руководи́ть",
+          "right": "leiten, führen"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Alle fünf Verben verlangen im Russischen direkt den Instrumental ohne Präposition."
+    },
+    {
+      "id": "ru_l25_e15",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre genau zu und ordne die Audios den richtigen Berufs- oder Raumausdrücken zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "пе́ред до́мом",
+          "audio_ru": "пе́ред до́мом"
+        },
+        {
+          "left": "Audio 2",
+          "right": "над по́лкой",
+          "audio_ru": "над по́лкой"
+        },
+        {
+          "left": "Audio 3",
+          "right": "перево́дчиком",
+          "audio_ru": "перево́дчиком"
+        },
+        {
+          "left": "Audio 4",
+          "right": "архите́ктором",
+          "audio_ru": "архите́ктором"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Höre besonders auf die Instrumentalendungen *-ом/-ой* nach den Raumpräpositionen *пе́ред* und *над*."
+    }
+  ]
+}

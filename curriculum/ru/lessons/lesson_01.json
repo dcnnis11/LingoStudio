@@ -1,0 +1,926 @@
+{
+  "id": 1,
+  "module_id": 0,
+  "language_code": "ru",
+  "title_de": "Druck- & Kursivschrift, echte vs. falsche Freunde (В, Н, Р, С, У, Х)",
+  "title_ru": "Печа́тные бу́квы и ло́жные друзья́",
+  "subtitle_de": "Die 33 Buchstaben im Überblick, typografische Fallen und erste Wörter aus dem Stadtbild",
+  "level": "A0",
+  "estimated_minutes": 30,
+  "xp_reward": 120,
+  "summary_de": "In dieser ersten Lektion lernen Sie alle 33 Buchstaben des russischen Alphabets systematisch kennen – geordnet nach Wiedererkennungswert für Deutschsprachige: echte Freunde (А, Е, К, М, О, Т), trügerische falsche Freunde (В, Н, Р, С, У, Х) sowie die rein kyrillischen Zeichen. Zusätzlich erhalten Sie einen Überblick über die wichtigsten Abweichungen der russischen Kursivschrift (insbesondere и, т, п, д, г) und lesen sofort erste echte Wörter, Schilder und Internationalismen.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Die vier Gruppen der russischen Kyrilliza (33 Buchstaben)",
+      "body_md": "Für Deutschsprachige ist die Kyrilliza deutlich leichter zugänglich als oft vermutet: Zwölf Buchstaben sehen lateinischen Buchstaben ähnlich, und sechs davon entsprechen sogar direkt ihrem vertrauten Lautwert. Die übrigen sechs sind die berühmten **falschen Freunde**, die unbedingt automatisiert werden müssen.\n\n| Gruppe | Groß / Klein | Lautwert (deutsch orientiert) | Beispiel | Hinweis |\n| :--- | :--- | :--- | :--- | :--- |\n| **Echte Freunde (6)** | А а, Е е, К к, М м, О о, Т т | [a], [je]/[e], [k], [m], [o], [t] | **ма́ма, кот, те́ма** | **Е е** klingt im Wortanlaut und nach Vokal wie *je* (*е́вро*). |\n| **Falsche Freunde (6)** | В в, Н н, Р р, С с, У у, Х х | [w], [n], [r], [s] (stimmlos), [u], [ch] (*Bach*) | **рестора́н, нос, у́хо** | **НИКОГДА**: В ≠ B, Н ≠ H, Р ≠ P, С ≠ C/K, У ≠ Y, Х ≠ X! |\n| **Griechische Verwandte (3)** | Г г, П п, Ф ф | [g], [p], [f] | **парк, фото, грамма́тика** | Wie Gamma (Γ), Pi (Π), Phi (Φ). |\n| **Typisch kyrillisch (Konsonanten)** | Б б, Д д, Ж ж, З з, Й й, Л л, Ц ц, Ч ч, Ш ш, Щ щ | [b], [d], [ʒ] (*Garage*), [z] (*Sonne*), [j], [l], [ts], [tsch], [sch], [sch:] (lang, weich) | **дом, журнали́ст, чай, шко́ла** | **З з** sieht aus wie eine 3, ist aber stimmhaftes *s*. |\n| **Typisch kyrillisch (Vokale)** | Ё ё, И и, Э э, Ю ю, Я я, Ы ы | [jo], [i], [e] (offen), [ju], [ja], [ɨ] (hartes, dunkles i) | **метро́, э́то, я́блоко, сыр** | **Ё ё** ist stets betont; **Ы ы** hat kein direktes Äquivalent im Deutschen. |\n| **Sonderzeichen (2)** | Ъ ъ, Ь ь | stumm (steuern Härte / Weichheit) | **объе́кт, соль** | Ausführlich in Lektion 2 behandelt. |\n\n> **Achtung zur Zisch- und s-Aussprache:** Das kyrillische **С с** ist immer stimmlos wie deutsches *ß* in *Straße* (`сок` = [sok], nicht *[zok]*). Das stimmhafte deutsche *s* wie in *Sonne* schreibt man hingegen **З з** (`зо́на` = [zona]).",
+      "examples": [
+        {
+          "ru": "Э́то рестора́н и кафе́.",
+          "de": "Das sind ein Restaurant und ein Café.",
+          "note_de": "Prüfen Sie alle falschen Freunde: Р = [r], С = [s], Т = [t], Н = [n].",
+          "voice": "female"
+        },
+        {
+          "ru": "Там банк, апте́ка и метро́.",
+          "de": "Dort sind die Bank, die Apotheke und die Metro.",
+          "note_de": "Б = [b], П = [p], Е = [e], Р = [r].",
+          "voice": "male"
+        },
+        {
+          "ru": "Я ви́жу хоро́ший парк.",
+          "de": "Ich sehe einen schönen Park.",
+          "note_de": "Х = [ch] wie in Bach; Ж = stimmhaftes [sch] wie in Garage.",
+          "voice": "female"
+        },
+        {
+          "ru": "Вход здесь, а вы́ход там.",
+          "de": "Der Eingang ist hier, und der Ausgang ist dort.",
+          "note_de": "Typische Schilder im öffentlichen Raum; В = [w], Х = [ch], Ы = [ɨ].",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Druckschrift vs. Kursivschrift: Die fünf größten Überraschungen",
+      "body_md": "Auf russischen Straßenschildern, Speisekarten, Buchcovern und in kursiv gedruckten Texten begegnet Ihnen die **Kursivschrift** (`курси́в`), die sich eng an die russische Schreibschrift anlehnt. Fünf Kleinbuchstaben verändern dabei ihre Gestalt drastisch und führen bei Lernenden regelmäßig zu Verwechslungen:\n\n| Druckschrift | Kursiv / Schreibschrift (optische Ähnlichkeit) | Lautwert | Verwechslungsgefahr |\n| :--- | :--- | :--- | :--- |\n| **г** | *г* (sieht aus wie ein gespiegeltes **s**) | [g] | Wird oft mit einem geschriebenen *s* verwechselt. |\n| **д** | *д* (sieht aus wie ein lateinisches **g**) | [d] | Sehr häufig in *дом, да, а́дрес* – niemals [g] lesen! |\n| **и** | *и* (sieht aus wie ein lateinisches **u**) | [i] | Einer der häufigsten Fehler beim Lesen von Kursivtexten! |\n| **п** | *п* (sieht aus wie ein lateinisches **n**) | [p] | Nicht mit dem kyrillischen **н** verwechseln! |\n| **т** | *т* (sieht aus wie ein lateinisches **m**) | [t] | *т* = [t], während gedrucktes **м** = [m] ist. |\n\n> **Lesetraining-Tipp:** Achten Sie in kursiven Texten besonders auf die Wörter ***три*** (= *три*, „drei“) und ***пиши́*** (= *пиши́*, „schreib!“) – für ungeübte Augen sehen *м* und *n* täuschend nach *m* und *n* aus, bedeuten aber **т** und **п**!",
+      "examples": [
+        {
+          "ru": "Напиши́ пра́вильный а́дрес.",
+          "de": "Schreib die richtige Adresse auf.",
+          "note_de": "Achten Sie auf die Buchstaben п, и, д in Druck- und Kursivschrift.",
+          "voice": "male"
+        },
+        {
+          "ru": "Э́то краси́вый шрифт.",
+          "de": "Das ist eine schöne Schriftart.",
+          "note_de": "Ш = [sch], Р = [r], И = [i], Ф = [f], Т = [t].",
+          "voice": "female"
+        },
+        {
+          "ru": "Где бу́ква «т» в курси́ве?",
+          "de": "Wo ist der Buchstabe „т“ in der Kursivschrift?",
+          "note_de": "Kursives *т* ähnelt optisch dem lateinischen *m*.",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Erste Leseregeln: Е, Ё, Ю, Я und Internationalismen",
+      "body_md": "Die russischen Vokale gliedern sich paarweise in **fünf harte** (`а, э, ы, о, у`) und **fünf weiche / iotierte** (`я, е, и, ё, ю`). Nach einem Konsonanten machen `я, е, и, ё, ю` diesen Konsonanten weich (palatalisiert); im **Wortanlaut**, **nach einem anderen Vokal** sowie **nach Ъ/Ь** sprechen Sie ein deutliches **[j]** vor dem Vokal:\n\n- **е** → [je] in *Евро́па, е́сли* | **ё** → [jo] in *ёлка, моё*\n- **ю** → [ju] in *юг, каю́та* | **я** → [ja] in *я́блоко, моя́*\n\nInternationale Lehnwörter (`интернационали́змы`) sind ideale erste Lesebausteine: `такси́`, `кафе́`, `кино́`, `музе́й`, `теа́тр`, `о́пера`, `аэропо́рт`, `университе́т`, `интерне́т`, `телефо́н`.",
+      "examples": [
+        {
+          "ru": "Мы идём в музе́й и теа́тр.",
+          "de": "Wir gehen ins Museum und ins Theater.",
+          "note_de": "Ё in идём trägt die Betonung automatisch ohne Akzentzeichen.",
+          "voice": "male"
+        },
+        {
+          "ru": "Э́то хоро́шее такси́ и бы́стрый интерне́т.",
+          "de": "Das sind ein gutes Taxi und schnelles Internet.",
+          "note_de": "Internationalismen trainieren flüssiges Entziffern ohne Vokabeldruck.",
+          "voice": "female"
+        },
+        {
+          "ru": "Аэропо́рт нахо́дится да́леко от це́нтра.",
+          "de": "Der Flughafen liegt weit vom Zentrum entfernt.",
+          "note_de": "Ц in це́нтра klingt immer hart wie deutsches *z* in *Zentrum*.",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "achtung",
+      "title_de": "Die sechs falschen Freunde (В, Н, Р, С, У, Х)",
+      "body_md": "Merken Sie sich das berüchtigte Kunstwort **«РЕСТОРА́Н»** (Restaurant): Fast alle Buchstaben wirken vertraut, doch **Р = [r]** und **С = [s]**! Ebenso gilt: **В = [w]** (`вода́`), **Н = [n]** (`нос`), **У = [u]** (`у́тро`), **Х = [ch]** (`хлеб`). Überprüfen Sie beim Lesen neuer Wörter immer zuerst diese sechs Zeichen."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Eselsbrücke für В, Н, Р, У, Х",
+      "body_md": "**В** wie *Wasser* (`вода́`), **Н** wie eine *Leiter* für *N*orden (`нос`), **Р** wie ein *R*oller (`река́`), **У** wie ein *U*nterstand oder die geschwungene Schleife von *u* (`у́лица`), und **Х** wie *Ach!* oder *Bach* (`хлеб`)."
+    },
+    {
+      "kind": "merksatz",
+      "title_de": "Das Kursiv-Quartett: д, и, п, т",
+      "body_md": "In russischer Kursivschrift und auf stilisierten Café-Schildern gilt die eiserne Regel: ***д* ≠ g**, sondern **[d]**; ***и* ≠ u**, sondern **[i]**; ***п* ≠ n**, sondern **[p]**; ***т* ≠ m**, sondern **[t]**. Der Buchstabe **ё** wird übrigens in russischen Büchern und Zeitungen oft ohne Punkte als **е** gedruckt – in Lehrbüchern (und in diesem Kurs!) bleibt er stets markiert."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Почему́ «С.С.С.Р.» und «РЕСТОРА́Н»?",
+      "body_md": "Viele Lernende kennen die Abkürzung **СССР** (Sowjetunion). Mit den richtigen Lautwerten ergibt sich sofort **S-S-S-R** (*Сою́з Сове́тских Социалисти́ческих Респу́блик*). Wer diese vier Zeichen liest, kann auch die berühmtesten Metro- und Bahnhofsschilder Russlands auf Anhieb entziffern!"
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Lesen im öffentlichen Raum: Von der Metro bis zum Straßenkaffee",
+    "body_md": "In Russland prägt die Typografie das Stadtbild besonders stark. Während die großen Bahnhöfe und die Metro in Moskau und Sankt Petersburg heute oft zweisprachige (russisch-englische) Hinweistafeln besitzen, sind traditionelle Schilder wie **«ВХОД»** (Eingang), **«ВЫ́ХОД»** (Ausgang), **«КА́ССА»** (Kasse), **«АПТЕ́КА»** (Apotheke), **«БУ́ЛОЧНАЯ»** (Bäckerei) und **«СТОЛО́ВАЯ»** (Kantine) weiterhin allgegenwärtig. Zudem finden Sie an vielen Cafés moderne kursive Leuchtschriften – genau deshalb lohnt es sich, die kursiven Varianten *г, д, и, п, т* schon in der ersten Woche bewusst wahrzunehmen. Auch der Buchstabe **Ё** ist im Alltag ein interessantes Phänomen: Viele Russen lassen die zwei Punkte beim Tippen weg (z. B. *все* statt *всё*), obwohl die Aussprache unterschiedlich bleibt."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l01_v01",
+      "word": "алфави́т",
+      "plain": "алфавит",
+      "transliteration": "alfavit",
+      "german": "Alphabet",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "алфави́та", "nominative_pl": "алфави́ты", "animate": false },
+      "example_ru": "В ру́сском алфави́те три́дцать три бу́квы.",
+      "example_de": "Im russischen Alphabet gibt es dreiunddreißig Buchstaben.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v02",
+      "word": "а́збука",
+      "plain": "азбука",
+      "transliteration": "azbuka",
+      "german": "Alphabet, ABC, Fibel",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "а́збуки", "nominative_pl": "а́збуки", "animate": false },
+      "example_ru": "Кири́ллица — э́то славя́нская а́збука.",
+      "example_de": "Die Kyrilliza ist ein slawisches Alphabet.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v03",
+      "word": "бу́ква",
+      "plain": "буква",
+      "transliteration": "bukva",
+      "german": "Buchstabe",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "бу́квы", "nominative_pl": "бу́квы", "animate": false },
+      "example_ru": "Кака́я э́то бу́ква — «в» и́ли «б»?",
+      "example_de": "Welcher Buchstabe ist das – „в“ oder „б“?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v04",
+      "word": "звук",
+      "plain": "звук",
+      "transliteration": "zvuk",
+      "german": "Laut, Klang",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "зву́ка", "nominative_pl": "зву́ки", "animate": false },
+      "example_ru": "Бу́ква «р» даёт твёрдый и́ли мя́гкий звук.",
+      "example_de": "Der Buchstabe „р“ ergibt einen harten oder weichen Laut.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v05",
+      "word": "шрифт",
+      "plain": "шрифт",
+      "transliteration": "shrift",
+      "german": "Schrift, Schriftart",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "шри́фта", "nominative_pl": "шри́фты", "animate": false },
+      "example_ru": "На вы́веске о́чень краси́вый шрифт.",
+      "example_de": "Auf dem Schild ist eine sehr schöne Schriftart.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v06",
+      "word": "курси́в",
+      "plain": "курсив",
+      "transliteration": "kursiv",
+      "german": "Kursivschrift",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "курси́ва", "nominative_pl": "курси́вы", "animate": false },
+      "example_ru": "Сна́чала тру́дно чита́ть курси́в.",
+      "example_de": "Anfangs ist es schwer, Kursivschrift zu lesen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v07",
+      "word": "печа́тный",
+      "plain": "печатный",
+      "transliteration": "pechatnyy",
+      "german": "gedruckt, Druck-",
+      "pos": "adjective",
+      "grammar": { "notes": "печа́тная бу́ква = Druckbuchstabe" },
+      "example_ru": "Печа́тные бу́квы легки́ для чте́ния.",
+      "example_de": "Druckbuchstaben sind leicht zu lesen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v08",
+      "word": "гла́сный",
+      "plain": "гласный",
+      "transliteration": "glasnyy",
+      "german": "Vokal; vokalisch",
+      "pos": "adjective",
+      "grammar": { "notes": "oft substantiviert: гла́сный (m.) = Vokal" },
+      "example_ru": "«А», «о», «у» — э́то гла́сные зву́ки.",
+      "example_de": "„А“, „о“, „у“ sind Vokallaute.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v09",
+      "word": "согла́сный",
+      "plain": "согласный",
+      "transliteration": "soglasnyy",
+      "german": "Konsonant; konsonantisch",
+      "pos": "adjective",
+      "grammar": { "notes": "oft substantiviert: согла́сный (m.) = Konsonant" },
+      "example_ru": "В ру́сском языке́ два́дцать одна́ согла́сная бу́ква.",
+      "example_de": "In der russischen Sprache gibt es einundzwanzig Konsonantenbuchstaben.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v10",
+      "word": "сло́во",
+      "plain": "слово",
+      "transliteration": "slovo",
+      "german": "Wort",
+      "pos": "noun",
+      "grammar": { "gender": "n", "genitive_sg": "сло́ва", "nominative_pl": "слова́", "animate": false },
+      "example_ru": "Повтори́те э́то но́вое сло́во.",
+      "example_de": "Wiederholen Sie dieses neue Wort.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v11",
+      "word": "чита́ть",
+      "plain": "читать",
+      "transliteration": "chitat'",
+      "german": "lesen",
+      "pos": "verb",
+      "grammar": { "aspect": "impf", "aspect_pair": "прочита́ть", "conjugation": "I", "form_1sg": "чита́ю", "form_3pl": "чита́ют", "case_government": "что? (Akk.)" },
+      "example_ru": "Я уже́ чита́ю вы́вески на у́лице.",
+      "example_de": "Ich lese schon die Schilder auf der Straße.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v12",
+      "word": "писа́ть",
+      "plain": "писать",
+      "transliteration": "pisat'",
+      "german": "schreiben",
+      "pos": "verb",
+      "grammar": { "aspect": "impf", "aspect_pair": "написа́ть", "conjugation": "I", "form_1sg": "пишу́", "form_3pl": "пи́шут", "case_government": "что? (Akk.)" },
+      "example_ru": "Студе́нты пи́шут пе́рвые слова́.",
+      "example_de": "Die Studierenden schreiben die ersten Wörter.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v13",
+      "word": "произноси́ть",
+      "plain": "произносить",
+      "transliteration": "proiznosit'",
+      "german": "aussprechen",
+      "pos": "verb",
+      "grammar": { "aspect": "impf", "aspect_pair": "произнести́", "conjugation": "II", "form_1sg": "произношу́", "form_3pl": "произно́сят", "case_government": "что? (Akk.)" },
+      "example_ru": "Как пра́вильно произноси́ть э́ту бу́кву?",
+      "example_de": "Wie spricht man diesen Buchstaben richtig aus?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v14",
+      "word": "рестора́н",
+      "plain": "ресторан",
+      "transliteration": "restoran",
+      "german": "Restaurant",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "рестора́на", "nominative_pl": "рестора́ны", "animate": false },
+      "example_ru": "Спра́ва нахо́дится ру́сский рестора́н.",
+      "example_de": "Rechts befindet sich ein russisches Restaurant.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v15",
+      "word": "кафе́",
+      "plain": "кафе",
+      "transliteration": "kafe",
+      "german": "Café",
+      "pos": "noun",
+      "grammar": { "gender": "n", "genitive_sg": "кафе́", "nominative_pl": "кафе́", "animate": false },
+      "example_ru": "Мы сиди́м в ма́леньком кафе́.",
+      "example_de": "Wir sitzen in einem kleinen Café.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v16",
+      "word": "ко́фе",
+      "plain": "кофе",
+      "transliteration": "kofe",
+      "german": "Kaffee",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "ко́фе", "nominative_pl": "ко́фе", "animate": false },
+      "example_ru": "Оди́н чёрный ко́фе, пожа́луйста.",
+      "example_de": "Einen schwarzen Kaffee, bitte.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v17",
+      "word": "чай",
+      "plain": "чай",
+      "transliteration": "chay",
+      "german": "Tee",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "ча́я", "nominative_pl": "чаи́", "animate": false },
+      "example_ru": "В кафе́ есть зелёный и чёрный чай.",
+      "example_de": "Im Café gibt es grünen und schwarzen Tee.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v18",
+      "word": "меню́",
+      "plain": "меню",
+      "transliteration": "menyu",
+      "german": "Speisekarte, Menü",
+      "pos": "noun",
+      "grammar": { "gender": "n", "genitive_sg": "меню́", "nominative_pl": "меню́", "animate": false },
+      "example_ru": "Да́йте, пожа́луйста, меню́.",
+      "example_de": "Geben Sie mir bitte die Speisekarte.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v19",
+      "word": "ка́сса",
+      "plain": "касса",
+      "transliteration": "kassa",
+      "german": "Kasse",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "ка́ссы", "nominative_pl": "ка́ссы", "animate": false },
+      "example_ru": "Ка́сса рабо́тает без переры́ва.",
+      "example_de": "Die Kasse arbeitet ohne Pause.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v20",
+      "word": "вход",
+      "plain": "вход",
+      "transliteration": "vkhod",
+      "german": "Eingang",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "вхо́да", "nominative_pl": "вхо́ды", "animate": false },
+      "example_ru": "Вход в музе́й сле́ва.",
+      "example_de": "Der Eingang zum Museum ist links.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v21",
+      "word": "вы́ход",
+      "plain": "выход",
+      "transliteration": "vykhod",
+      "german": "Ausgang",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "вы́хода", "nominative_pl": "вы́ходы", "animate": false },
+      "example_ru": "Где вы́ход в го́род?",
+      "example_de": "Wo ist der Ausgang zur Stadt?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v22",
+      "word": "перехо́д",
+      "plain": "переход",
+      "transliteration": "perekhod",
+      "german": "Übergang, Umstieg",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "перехо́да", "nominative_pl": "перехо́ды", "animate": false },
+      "example_ru": "Здесь перехо́д на кра́сную ли́нию.",
+      "example_de": "Hier ist der Umstieg zur roten Linie.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v23",
+      "word": "метро́",
+      "plain": "метро",
+      "transliteration": "metro",
+      "german": "Metro, U-Bahn",
+      "pos": "noun",
+      "grammar": { "gender": "n", "genitive_sg": "метро́", "nominative_pl": "метро́", "animate": false },
+      "example_ru": "Ста́нция метро́ о́чень краси́вая.",
+      "example_de": "Die Metrostation ist sehr schön.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v24",
+      "word": "апте́ка",
+      "plain": "аптека",
+      "transliteration": "apteka",
+      "german": "Apotheke",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "апте́ки", "nominative_pl": "апте́ки", "animate": false },
+      "example_ru": "Апте́ка откры́та до ве́чера.",
+      "example_de": "Die Apotheke ist bis abends geöffnet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v25",
+      "word": "банк",
+      "plain": "банк",
+      "transliteration": "bank",
+      "german": "Bank (Geldinstitut)",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "ба́нка", "nominative_pl": "ба́нки", "animate": false },
+      "example_ru": "Э́тот банк нахо́дится в це́нтре.",
+      "example_de": "Diese Bank befindet sich im Zentrum.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v26",
+      "word": "парк",
+      "plain": "парк",
+      "transliteration": "park",
+      "german": "Park",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "па́рка", "nominative_pl": "па́рки", "animate": false },
+      "example_ru": "Мы гуля́ем в ста́ром па́рке.",
+      "example_de": "Wir spazieren im alten Park.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v27",
+      "word": "теа́тр",
+      "plain": "театр",
+      "transliteration": "teatr",
+      "german": "Theater",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "теа́тра", "nominative_pl": "теа́тры", "animate": false },
+      "example_ru": "Большо́й теа́тр изве́стен во всём ми́ре.",
+      "example_de": "Das Bolschoi-Theater ist in der ganzen Welt bekannt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v28",
+      "word": "музе́й",
+      "plain": "музей",
+      "transliteration": "muzey",
+      "german": "Museum",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "музе́я", "nominative_pl": "музе́и", "animate": false },
+      "example_ru": "Сего́дня музе́й рабо́тает до семи́.",
+      "example_de": "Heute hat das Museum bis sieben Uhr geöffnet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v29",
+      "word": "кино́",
+      "plain": "кино",
+      "transliteration": "kino",
+      "german": "Kino",
+      "pos": "noun",
+      "grammar": { "gender": "n", "genitive_sg": "кино́", "nominative_pl": "кино́", "animate": false },
+      "example_ru": "Ве́чером мы идём в кино́.",
+      "example_de": "Abends gehen wir ins Kino.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v30",
+      "word": "такси́",
+      "plain": "такси",
+      "transliteration": "taksi",
+      "german": "Taxi",
+      "pos": "noun",
+      "grammar": { "gender": "n", "genitive_sg": "такси́", "nominative_pl": "такси́", "animate": false },
+      "example_ru": "Такси́ стои́т о́коло вокза́ла.",
+      "example_de": "Das Taxi steht neben dem Bahnhof.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v31",
+      "word": "вокза́л",
+      "plain": "вокзал",
+      "transliteration": "vokzal",
+      "german": "Bahnhof",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "вокза́ла", "nominative_pl": "вокза́лы", "animate": false },
+      "example_ru": "По́езд прихо́дит на центра́льный вокза́л.",
+      "example_de": "Der Zug kommt am Hauptbahnhof an.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v32",
+      "word": "аэропо́рт",
+      "plain": "аэропорт",
+      "transliteration": "aeroport",
+      "german": "Flughafen",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "аэропо́рта", "nominative_pl": "аэропо́рты", "animate": false },
+      "example_ru": "Авто́бус е́дет в аэропо́рт.",
+      "example_de": "Der Bus fährt zum Flughafen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v33",
+      "word": "авто́бус",
+      "plain": "автобус",
+      "transliteration": "avtobus",
+      "german": "Bus",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "авто́буса", "nominative_pl": "авто́бусы", "animate": false },
+      "example_ru": "Вот идёт наш авто́бус!",
+      "example_de": "Dort kommt unser Bus!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v34",
+      "word": "у́лица",
+      "plain": "улица",
+      "transliteration": "ulitsa",
+      "german": "Straße",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "у́лицы", "nominative_pl": "у́лицы", "animate": false },
+      "example_ru": "Э́то ти́хая и краси́вая у́лица.",
+      "example_de": "Das ist eine ruhige und schöne Straße.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v35",
+      "word": "а́дрес",
+      "plain": "адрес",
+      "transliteration": "adres",
+      "german": "Adresse",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "а́дреса", "nominative_pl": "адреса́", "animate": false },
+      "example_ru": "Скажи́те, пожа́луйста, а́дрес кафе́.",
+      "example_de": "Sagen Sie bitte die Adresse des Cafés.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v36",
+      "word": "вы́веска",
+      "plain": "вывеска",
+      "transliteration": "vyveska",
+      "german": "Ladenschild, Aushängeschild",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "вы́вески", "nominative_pl": "вы́вески", "animate": false },
+      "example_ru": "Я прочита́л вы́веску «АПТЕ́КА».",
+      "example_de": "Ich habe das Schild „APOTHEKE“ gelesen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v37",
+      "word": "ка́рта",
+      "plain": "карта",
+      "transliteration": "karta",
+      "german": "Karte, Stadtplan",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "ка́рты", "nominative_pl": "ка́рты", "animate": false },
+      "example_ru": "У вас есть ка́рта метро́?",
+      "example_de": "Haben Sie einen Metroplan?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v38",
+      "word": "сувени́р",
+      "plain": "сувенир",
+      "transliteration": "suvenir",
+      "german": "Souvenir, Andenken",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "сувени́ра", "nominative_pl": "сувени́ры", "animate": false },
+      "example_ru": "Я купи́л сувени́р на па́мять.",
+      "example_de": "Ich habe ein Souvenir als Andenken gekauft.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l01_v39",
+      "word": "телефо́н",
+      "plain": "телефон",
+      "transliteration": "telefon",
+      "german": "Telefon",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "телефо́на", "nominative_pl": "телефо́ны", "animate": false },
+      "example_ru": "Мой телефо́н лежи́т на столе́.",
+      "example_de": "Mein Telefon liegt auf dem Tisch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l01_v40",
+      "word": "интерне́т",
+      "plain": "интернет",
+      "transliteration": "internet",
+      "german": "Internet",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "интерне́та", "nominative_pl": "интерне́ты", "animate": false },
+      "example_ru": "В э́том кафе́ есть беспла́тный интерне́т.",
+      "example_de": "In diesem Café gibt es kostenloses Internet.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l01_d01",
+      "title_de": "Schilder entziffern vor der Metro",
+      "title_ru": "Пе́ред метро́",
+      "context_de": "Lukas und Katja üben auf ihrem ersten Weg durch Moskau das Lesen von Schildern.",
+      "lines": [
+        {
+          "speaker": "Лу́кас",
+          "voice": "male",
+          "ru": "Ка́тя, посмотри́ на вы́веску. Э́то «П-Е-К-А-Р-Н-Я»?",
+          "de": "Katja, schau dir das Schild an. Ist das „P-E-K-A-R-N-Ja“?",
+          "note_de": "Buchstabierübung mit П = [p], Р = [r], Я = [ja]"
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "То́чно! Молоде́ц! «Р» здесь как «r», а не как «p».",
+          "de": "Genau! Gut gemacht! „Р“ ist hier wie „r“ und nicht wie „p“.",
+          "note_de": "Молоде́ц! = umgangssprachlich für „Gut gemacht / Bravo!“"
+        },
+        {
+          "speaker": "Лу́кас",
+          "voice": "male",
+          "ru": "А ря́дом апте́ка и кафе́. Пра́вильно?",
+          "de": "Und daneben sind eine Apotheke und ein Café. Richtig?",
+          "note_de": "Пра́вильно? = Richtig? / Stimmt's?"
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "Да, всё пра́вильно! И посмотри́: вон ста́нция метро́.",
+          "de": "Ja, alles richtig! Und schau: dort ist die Metrostation.",
+          "note_de": "вон = dort drüben (zeigend)"
+        },
+        {
+          "speaker": "Лу́кас",
+          "voice": "male",
+          "ru": "Ага́, «ВХОД» — зна́чит «Eingang», а «ВЫ́ХОД» — «Ausgang»!",
+          "de": "Aha, „ВХОД“ bedeutet „Eingang“ und „ВЫ́ХОД“ bedeutet „Ausgang“!",
+          "note_de": "В = [w], Х = [ch], Ы = dunkles [ɨ]"
+        },
+        {
+          "speaker": "Ка́тя",
+          "voice": "female",
+          "ru": "И́менно! Че́рез неде́лю ты бу́дешь чита́ть всё без ка́рты.",
+          "de": "Ganz genau! In einer Woche wirst du alles ohne Karte lesen.",
+          "note_de": "И́менно! = Ganz genau!"
+        }
+      ]
+    },
+    {
+      "id": "ru_l01_d02",
+      "title_de": "Im Café mit Kursiv-Speisekarte",
+      "title_ru": "В кафе́",
+      "context_de": "Anna bestellt einen Kaffee und entdeckt eine Speisekarte in Kursivschrift.",
+      "lines": [
+        {
+          "speaker": "Официа́нт",
+          "voice": "male",
+          "ru": "До́брый день! Вот ва́ше меню́.",
+          "de": "Guten Tag! Hier ist Ihre Speisekarte.",
+          "note_de": "Höfliche Sie-Form: ваш/ва́ше"
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Спаси́бо! Ой, э́то курси́в… Тут «ко́фе» и́ли «чай»?",
+          "de": "Danke! Oh, das ist Kursivschrift… Steht hier „Kaffee“ oder „Tee“?",
+          "note_de": "Тут = hier (gesprochene Variante von здесь)"
+        },
+        {
+          "speaker": "Официа́нт",
+          "voice": "male",
+          "ru": "Там напи́сано «чай», а ни́же — «чёрный ко́фе».",
+          "de": "Dort steht „Tee“, und darunter „schwarzer Kaffee“.",
+          "note_de": "напи́сано = es steht geschrieben"
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Спаси́бо за по́мощь! Тогда́ оди́н чёрный ко́фе, пожа́луйста.",
+          "de": "Danke für die Hilfe! Dann einen schwarzen Kaffee, bitte.",
+          "note_de": "Ко́фе ist traditionell maskulin (оди́н чёрный ко́фе)."
+        },
+        {
+          "speaker": "Официа́нт",
+          "voice": "male",
+          "ru": "Хорошо́. Опла́та на ка́ссе и́ли ка́ртой?",
+          "de": "Gut. Zahlung an der Kasse oder mit Karte?",
+          "note_de": "ка́ртой = Instrumental: mit Karte"
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Ка́ртой, пожа́луйста. А у вас есть интерне́т?",
+          "de": "Mit Karte, bitte. Und haben Sie Internet?",
+          "note_de": "У вас есть …? = Haben Sie …?"
+        },
+        {
+          "speaker": "Официа́нт",
+          "voice": "male",
+          "ru": "Да, паро́ль напи́сан ря́дом с ка́ссой.",
+          "de": "Ja, das Passwort steht neben der Kasse.",
+          "note_de": "ря́дом с = neben (+ Instrumental)"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l01_r01",
+    "title_de": "Erster Spaziergang durch das Zentrum",
+    "title_ru": "Пе́рвая прогу́лка по це́нтру",
+    "text_ru": "Сего́дня пе́рвый день в Москве́. У́тром мы вы́шли из оте́ля и уви́дели мно́го вы́весок. Снача́ла алфави́т ка́жется сло́жным, но знако́мые слова́ помога́ют. Вот «АПТЕ́КА», вот «БАНК», а спра́ва — краси́вое «КАФЕ́». На две́ри рестора́на краси́вый курси́в, и бу́ква «т» похо́жа на лати́нскую «m». Мы зашли́ внутрь, прочита́ли меню́ и заказа́ли чёрный ко́фе и зелёный чай. Пото́м мы нашли́ ста́нцию метро́. Указа́тель «ВХОД» ведёт вниз, а «ПЕРЕХО́Д» — на другу́ю ли́нию. В ру́сском алфави́те три́дцать три бу́квы, и ка́ждая у́лица стано́вится живы́м уче́бником!",
+    "translation_de": "Heute ist der erste Tag in Moskau. Am Morgen verließen wir das Hotel und sahen viele Schilder. Zuerst wirkt das Alphabet kompliziert, doch vertraute Wörter helfen. Hier ist «АПТЕ́КА», dort «БАНК», und rechts ein schönes «КАФЕ́». Auf der Tür des Restaurants prangt eine schöne Kursivschrift, und der Buchstabe «т» ähnelt einem lateinischen «m». Wir gingen hinein, lasen die Speisekarte und bestellten einen schwarzen Kaffee und einen grünen Tee. Danach fanden wir die Metrostation. Der Wegweiser «ВХОД» führt nach unten und «ПЕРЕХО́Д» auf eine andere Linie. Im russischen Alphabet gibt es dreiunddreißig Buchstaben, und jede Straße wird zum lebendigen Lehrbuch!",
+    "notes_de": "Achten Sie beim lauten Mitlesen auf die falschen Freunde in `рестора́на` (Р = [r], С = [s]), `у́тром` (У = [u], Р = [r]), `вход` (В = [w], Х = [ch]) und `вы́весок` (В = [w]). Achten Sie bei `уче́бником` auf die Stammbetonung auf der zweiten Silbe (**е́**)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l01_e01",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf den ersten Konsonanten (В vs. Б).",
+      "audio_text_ru": "ва́за",
+      "voice": "female",
+      "phonetic_focus_de": "Falscher Freund В [w] vs. kyrillisches Б [b]",
+      "options": [
+        { "ru": "ва́за", "plain": "ваза", "german": "Vase" },
+        { "ru": "ба́за", "plain": "база", "german": "Basis, Grundlage" }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Der Buchstabe В wird niemals wie [b] gesprochen, sondern stets wie deutsches [w] (labiodentaler Frikativ wie in *Wasser*)."
+    },
+    {
+      "id": "ru_l01_e02",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf den stimmlosen vs. stimmhaften s-Laut (С vs. З).",
+      "audio_text_ru": "коса́",
+      "voice": "male",
+      "phonetic_focus_de": "Falscher Freund С [s, stimmlos] vs. З [z, stimmhaft]",
+      "options": [
+        { "ru": "коса́", "plain": "коса", "german": "Zopf, Sense" },
+        { "ru": "коза́", "plain": "коза", "german": "Ziege" }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Kyrillisches С ist immer stimmlos wie deutsches *ß* in *Straße*, während З stimmhaft wie deutsches *s* in *Sonne* klingt."
+    },
+    {
+      "id": "ru_l01_e03",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf den Anfangslaut (Р vs. П).",
+      "audio_text_ru": "рак",
+      "voice": "female",
+      "phonetic_focus_de": "Falscher Freund Р [r] vs. П [p]",
+      "options": [
+        { "ru": "пак", "plain": "пак", "german": "Packeis / Paket" },
+        { "ru": "рак", "plain": "рак", "german": "Krebs" }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Das kyrillische Р sieht aus wie ein lateinisches P, steht aber immer für den gerollten r-Laut [r]. Für [p] benutzt das Russische П."
+    },
+    {
+      "id": "ru_l01_e04",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf den Anfangslaut (Х vs. К).",
+      "audio_text_ru": "ход",
+      "voice": "male",
+      "phonetic_focus_de": "Falscher Freund Х [ch] vs. К [k]",
+      "options": [
+        { "ru": "ход", "plain": "ход", "german": "Gang, Zug" },
+        { "ru": "код", "plain": "код", "german": "Code" }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Das kyrillische Х wird niemals [ks] gesprochen, sondern als Reibelaut [ch] (ähnlich wie in *Bach* oder *ich*)."
+    },
+    {
+      "id": "ru_l01_e05",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf den Unterschied zwischen Н [n] und Х [ch/h].",
+      "audio_text_ru": "нос",
+      "voice": "female",
+      "phonetic_focus_de": "Falscher Freund Н [n] vs. С [s]",
+      "options": [
+        { "ru": "нос", "plain": "нос", "german": "Nase" },
+        { "ru": "сон", "plain": "сон", "german": "Traum, Schlaf" }
+      ],
+      "correct_index": 0,
+      "explanation_de": "In `нос` steht Н für [n] und С für stimmloses [s] – zusammen [nos] („Nase“), die Umkehrung von `сон` [son] („Traum“)."
+    },
+    {
+      "id": "ru_l01_e06",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre das Wort aus dem Moskauer Stadtbild und wähle die richtige deutsche Bedeutung.",
+      "audio_text_ru": "вы́ход",
+      "voice": "male",
+      "options": ["Eingang", "Ausgang", "Kasse", "Apotheke"],
+      "correct_index": 1,
+      "explanation_de": "`вы́ход` bedeutet „Ausgang“ (im Gegensatz zu `вход` = „Eingang“)."
+    },
+    {
+      "id": "ru_l01_e07",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den Satz und wähle die exakt passende kyrillische Schreibung.",
+      "audio_text_ru": "Вход в музе́й сле́ва.",
+      "voice": "female",
+      "options": [
+        "Вход в музе́й сле́ва.",
+        "Вы́ход в музе́й сле́ва.",
+        "Вход в теа́тр сле́ва.",
+        "Вход в музе́й спра́ва."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Gesprochen wurde `Вход` (Eingang), `музе́й` (Museum) und `сле́ва` (links)."
+    },
+    {
+      "id": "ru_l01_e08",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage im Café und wähle die sinnvollste Antwort.",
+      "audio_text_ru": "Опла́та на ка́ссе и́ли ка́ртой?",
+      "voice": "male",
+      "options": [
+        "Ка́ртой, пожа́луйста.",
+        "Вход в метро́ сле́ва.",
+        "В алфави́те три́дцать три бу́квы.",
+        "Э́то апте́ка."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Auf die Frage nach der Zahlungsart (`на ка́ссе` = an der Kasse, `ка́ртой` = mit Karte) passt nur „Ка́ртой, пожа́луйста.“"
+    },
+    {
+      "id": "ru_l01_e09",
+      "type": "grammar_cloze",
+      "prompt_de": "Welcher Buchstabe entspricht in der russischen Kursivschrift optisch dem lateinischen Buchstaben *m*?",
+      "sentence_ru": "Курси́вная бу́ква ___ похо́жа на лати́нскую «m».",
+      "sentence_de": "Der kursive Buchstabe т ähnelt dem lateinischen „m“.",
+      "options": ["«т»", "«п»", "«д»", "«и»"],
+      "correct_index": 0,
+      "explanation_de": "In der russischen Kursivschrift sieht *т* wie ein lateinisches *m* aus; *п* ähnelt *n*, *д* ähnelt *g* und *и* ähnelt *u*."
+    },
+    {
+      "id": "ru_l01_e10",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das passende Schild für die Metrostation.",
+      "sentence_ru": "Здесь ___ на кра́сную ли́нию.",
+      "sentence_de": "Hier ist der Umstieg zur roten Linie.",
+      "options": ["перехо́д", "ка́сса", "апте́ка", "сувени́р"],
+      "correct_index": 0,
+      "explanation_de": "`перехо́д` bezeichnet in der Metro den Übergang bzw. Umstieg zu einer anderen Linie."
+    },
+    {
+      "id": "ru_l01_e11",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Aussage über die sechs falschen Freunde.",
+      "sentence_ru": "В сло́ве «рестора́н» бу́ква «Р» чита́ется как ___.",
+      "sentence_de": "Im Wort „ресторан“ wird der Buchstabe „Р“ wie [r] gelesen.",
+      "options": ["[r]", "[p]", "[w]", "[ch]"],
+      "correct_index": 0,
+      "explanation_de": "Der Buchstabe Р steht im Russischen immer für den r-Laut [r], niemals für [p]."
+    },
+    {
+      "id": "ru_l01_e12",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Dort sind die Bank, die Apotheke und die Metro.“",
+      "target_tokens": ["Там", "банк,", "апте́ка", "и", "метро́."],
+      "distractors": ["вход", "но", "меню́."],
+      "translation_ru": "Там банк, апте́ка и метро́.",
+      "voice": "female",
+      "explanation_de": "Im Präsens benötigt das Russische kein Verb für „sein“ (Null-Kopula). `Там` = dort, `и` = und."
+    },
+    {
+      "id": "ru_l01_e13",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Einen schwarzen Kaffee, bitte.“",
+      "target_tokens": ["Оди́н", "чёрный", "ко́фе,", "пожа́луйста."],
+      "distractors": ["одна́", "чёрная", "чай"],
+      "translation_ru": "Оди́н чёрный ко́фе, пожа́луйста.",
+      "voice": "male",
+      "explanation_de": "`ко́фе` ist grammatisch maskulin, daher stehen `оди́н` und `чёрный` in der maskulinen Form (nicht `одна́`/`чёрная`)."
+    },
+    {
+      "id": "ru_l01_e14",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den kurzen Text und beantworte die Frage.",
+      "passage_ru": "На у́лице ря́дом с вокза́лом есть банк, апте́ка и ма́ленькое кафе́. В кафе́ краси́вое меню́ в курси́ве, беспла́тный интерне́т и вку́сный ко́фе. Опла́та на ка́ссе и́ли ка́ртой.",
+      "question_de": "Wo befindet sich das Café?",
+      "options": [
+        "Neben dem Bahnhof",
+        "Im Flughafen",
+        "Im Theater",
+        "Hinter dem Museum"
+      ],
+      "correct_index": 0,
+      "explanation_de": "Im ersten Satz steht ausdrücklich: `ря́дом с вокза́лом` („neben dem Bahnhof“)."
+    },
+    {
+      "id": "ru_l01_e15",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die russischen Stadtbild-Wörter ihren deutschen Bedeutungen zu.",
+      "pairs": [
+        { "left": "апте́ка", "right": "Apotheke" },
+        { "left": "вы́веска", "right": "Ladenschild" },
+        { "left": "вокза́л", "right": "Bahnhof" },
+        { "left": "ка́сса", "right": "Kasse" },
+        { "left": "вы́ход", "right": "Ausgang" }
+      ],
+      "voice": "female",
+      "explanation_de": "Achten Sie bei allen fünf Begriffen auf die falschen Freunde в ([w]), к ([k]), р ([r]) und х ([ch])."
+    },
+    {
+      "id": "ru_l01_e16",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre die Wörter und ordne jedes Audio der passenden kyrillischen Schreibung zu.",
+      "pairs": [
+        { "left": "Audio 1", "right": "рестора́н", "audio_ru": "рестора́н" },
+        { "left": "Audio 2", "right": "перехо́д", "audio_ru": "перехо́д" },
+        { "left": "Audio 3", "right": "курси́в", "audio_ru": "курси́в" },
+        { "left": "Audio 4", "right": "аэропо́рт", "audio_ru": "аэропо́рт" }
+      ],
+      "voice": "male",
+      "explanation_de": "Die Übung festigt die direkte Laut-Buchstaben-Verknüpfung ohne lateinische Zwischenübersetzung."
+    }
+  ]
+}

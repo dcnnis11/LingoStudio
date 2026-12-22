@@ -1,0 +1,154 @@
+{
+  "id": 2,
+  "slug": "case-system-overview",
+  "filename": "02_Kasussystem_Ueberblick",
+  "title_de": "Das russische Kasussystem im Gesamtüberblick",
+  "level_range": "A0–B1",
+  "summary_de": "Kompakte Gesamtmatrix aller 6 russischen Kasus im direkten Vergleich zum deutschen 4-Kasus-System: Fragewörter, Kernfunktionen, typische Präpositionen, Deklinationsklassen, vollständige Singular- und Pluralendungen für Substantive, Adjektive und Pronomen sowie eine praxisnahe Entscheidungshilfe für den Alltag.",
+  "sections": [
+    {
+      "heading_de": "1. Die 6 Kasus im Vergleich zum Deutschen",
+      "body_md": "Das Russische besitzt **6 Fälle** (*падежи́*): die vier aus dem Deutschen bekannten Fälle (**Nominativ, Genitiv, Dativ, Akkusativ**) plus zwei spezifisch slawische Fälle (**Instrumental** und **Präpositiv**). Dafür gibt es **keinerlei Artikel** (*der/die/das, ein/eine*) — die Endungen am Substantiv, Adjektiv und Pronomen übernehmen sämtliche syntaktischen Signale.\n\nWährend das Deutsche Präpositionen und Artikel flexibel kombiniert, ist das russische Kasussystem **hochgradig systematisch**: Fast jede Frage, jedes Verb und jede Präposition fordert eindeutig genau einen Kasus (bei wenigen Ortspräpositionen zwei: `где?` für Zustand vs. `куда́?` für Richtung).",
+      "tables": [
+        {
+          "caption_de": "Übersichtsmatrix: Die 6 russischen Kasus im Vergleich mit dem Deutschen",
+          "headers": ["Kasus (ru. Name)", "Fragewörter (belebt / unbelebt)", "Kernfunktionen", "Typische Präpositionen", "Deutsches Äquivalent"],
+          "rows": [
+            ["**1. Nominativ** (имени́тельный)", "кто? / что?", "Subjekt, Prädikatsnomen, Anrede, Wörterbuchform", "— *(nie mit Präposition)*", "Nominativ (*Wer oder was?*)"],
+            ["**2. Genitiv** (роди́тельный)", "кого́? / чего́?", "Besitz, Abwesenheit (*нет*), Menge/Zahlen, Herkunft, Datum", "из, с, от, до, без, для, о́коло, у, по́сле, кро́ме", "Genitiv (*Wessen?*) oft + *von / aus / ohne*"],
+            ["**3. Dativ** (да́тельный)", "кому́? / чему́?", "indirektes Objekt (Adressat), Alter, unpersönl. Gefühle & Modale", "к, по, благодаря́, вопреки́", "Dativ (*Wem?*) oft + *zu / nach / an*"],
+            ["**4. Akkusativ** (вини́тельный)", "кого́? / что?", "direktes Objekt, Richtung (*куда́?*), Zeitdauer, Wochentage", "в, на *(Richtung)*, че́рез, про, за, под", "Akkusativ (*Wen oder was?*) + *in/auf + Akk.*"],
+            ["**5. Instrumental** (твори́тельный)", "кем? / чем?", "Begleitung (*с*), Werkzeug/Mittel, Beruf (быть/стать), Raumlage", "с, над, под, пе́ред, за, ме́жду, ря́дом с", "oft *mit / durch / als* oder Dativ bei Präp."],
+            ["**6. Präpositiv** (предло́жный)", "о ком? / о чём? *(где?)*", "Ort/Position (*где?*), Gesprächsthema (*о*), Monat/Jahr, Verkehrsmittel", "в, на *(Ort)*, о (об, обо), при", "meist Dativ (*in/auf/an/über + Dat.*)"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Genus, Stammtypen und die 3 Deklinationsklassen",
+      "body_md": "Das grammatische Geschlecht (*род*) ist im Russischen fast immer **direkt am letzten Buchstaben der Grundform** erkennbar:\n- **Maskulinum (мужско́й род):** harter Konsonant (`стол`, `дом`), `-й` (`музе́й`, `чай`), oder weiches `-ь` (`слова́рь`, `день`). *(Ausnahme nach natürlichem Geschlecht: `па́па, де́душка, дя́дя, мужчи́на` → dekl. wie Fem.!)*\n- **Femininum (же́нский род):** `-а` (`кни́га`, `ла́мпа`), `-я` (`неде́ля`, `ста́нция`), oder `-ь` (`тетра́дь`, `ночь`, `пло́щадь`).\n- **Neutrum (сре́дний род):** `-о` (`окно́`, `сло́во`), `-е/-ё` (`мо́ре`, `зда́ние`, `бельё`), oder die kleine `-мя`-Gruppe (`и́мя, вре́мя` — 10 Wörter).\n\n**Unveränderliche Fremdwörter** (meist auf `-о, -у, -и, -е`): `метро́, кино́, такси́, ко́фе` *(trad. mask.)*, `пальто́, меню́, кафе́, хо́бби, бюро́` werden in keinem Kasus verändert!\n\nDie russische Grammatik gliedert alle flektierten Substantive in **drei Deklinationsklassen**:",
+      "tables": [
+        {
+          "caption_de": "Die 3 traditionellen russischen Deklinationsklassen",
+          "headers": ["Klasse", "Endungen im Nom. Sg.", "Genera", "Musterwörter", "Besonderheit"],
+          "rows": [
+            ["**1. Deklination**", "-а, -я, -ия", "f. (und wenige m.: па́па, мужчи́на)", "кни́га, неде́ля, ста́нция, па́па", "-ия → Dat./Präp. Sg. auf **-ии**"],
+            ["**2. Deklination**", "Konsonant, -й, -ь (m.) · -о, -е, -ие (n.)", "m. & n.", "стол, музе́й, слова́рь, окно́, мо́ре, зда́ние", "-ий/-ие → Präp. Sg. auf **-ии**; Akk. m. unterscheidet belebt/unbelebt"],
+            ["**3. Deklination**", "-ь (und мать, дочь)", "nur f.", "тетра́дь, ночь, пло́щадь, вещь, мать, дочь", "Gen., Dat. & Präp. Sg. alle auf **-и**; Instr. auf **-ью**"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Gesamtmatrix: Substantivendungen (Singular & Plural)",
+      "body_md": "Beachte beim Lesen der Endungstabellen zwei durchgehende Prinzipien:\n1. **Harter vs. weicher Stamm:** Jede Grundendung tritt paarig auf (`-а/-я`, `-о/-е`, `-у/-ю`, `-ы/-и`, `-ом/-ем`, `-ой/-ей`, `-ами/-ями`, `-ах/-ях`).\n2. **Rechtschreibregeln beachten:** Nach `г, к, х, ж, ч, ш, щ` steht **`и`** statt `ы` (7-Regel); unbetont nach `ж, ч, ш, щ, ц` steht **`е`** statt `о` (5-Regel).",
+      "tables": [
+        {
+          "caption_de": "Substantivendungen im Singular (alle 6 Kasus)",
+          "headers": ["Kasus", "m. hart (стол)", "m. weich (музе́й / слова́рь)", "n. hart (окно́)", "n. weich (мо́ре / зда́ние)", "f. -а/-я (кни́га / неде́ля)", "f. 3. Dekl. (тетра́дь)"],
+          "rows": [
+            ["**Nom.**", "-Ø (стол)", "-й / -ь (музе́й)", "-о (окно́)", "-е (мо́ре / зда́ние)", "-а / -я (кни́га / неде́ля)", "-ь (тетра́дь)"],
+            ["**Gen.**", "-а (стола́)", "-я (музе́я)", "-а (окна́)", "-я (мо́ря)", "-ы / -и (кни́ги / неде́ли)", "-и (тетра́ди)"],
+            ["**Dat.**", "-у (столу́)", "-ю (музе́ю)", "-у (окну́)", "-ю (мо́рю)", "-е / -ии (кни́ге / ста́нции)", "-и (тетра́ди)"],
+            ["**Akk.**", "unb.=Nom. / bel.=Gen.", "unb.=Nom. / bel.=Gen.", "= Nom. (окно́)", "= Nom. (мо́ре)", "-у / -ю (кни́гу / неде́лю)", "= Nom. (тетра́дь)"],
+            ["**Instr.**", "-ом (столо́м)", "-ем / -ём (музе́ем / словарём)", "-ом (окно́м)", "-ем (мо́рем)", "-ой / -ей (кни́гой / неде́лей)", "-ью (тетра́дью)"],
+            ["**Präp.**", "-е (столе́)", "-е / -ии (музе́е / санато́рии)", "-е (окне́)", "-е / -ии (мо́ре / зда́нии)", "-е / -ии (кни́ге / ста́нции)", "-и (тетра́ди)"]
+          ]
+        },
+        {
+          "caption_de": "Substantivendungen im Plural (alle 6 Kasus)",
+          "headers": ["Kasus", "m. (столы́ / музе́и)", "n. (о́кна / моря́)", "f. (кни́ги / неде́ли)", "f. 3. Dekl. (тетра́ди)"],
+          "rows": [
+            ["**Nom.**", "-ы / -и (Ausn.: -а/-я)", "-а / -я", "-ы / -и", "-и"],
+            ["**Gen.**", "-ов / -ев / -ей", "-Ø (о́кон) / -ей (море́й)", "-Ø (книг) / -ь (неде́ль) / -ий", "-ей (тетра́дей)"],
+            ["**Dat.**", "-ам / -ям", "-ам / -ям", "-ам / -ям", "-ям"],
+            ["**Akk.**", "unb.=Nom. / bel.=Gen.", "unb.=Nom. / bel.=Gen.", "unb.=Nom. / bel.=Gen.", "unb.=Nom. / bel.=Gen."],
+            ["**Instr.**", "-ами / -ями", "-ами / -ями", "-ами / -ями", "-ями"],
+            ["**Präp.**", "-ах / -ях", "-ах / -ях", "-ах / -ях", "-ях"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "4. Gesamtmatrix: Adjektivendungen (Singular & Plural)",
+      "body_md": "Russische Adjektive stimmen in **Kasus, Numerus und (im Singular) Genus** vollständig mit ihrem Bezugswort überein. **Maskulinum und Neutrum** teilen sich im Genitiv, Dativ, Instrumental und Präpositiv dieselben Endungen! Im **Plural** verschwindet der Genus-Unterschied vollständig.\n\n**Wichtige Ausspracheregel:** Die Genitiv- und Akkusativendung **`-ого / -его`** wird immer mit **`[v]`** gesprochen: `но́вого` → `[ˈnovəvə]`, `си́него` → `[ˈsʲinʲɪvə]`!",
+      "tables": [
+        {
+          "caption_de": "Adjektivendungen: harter Stamm (но́вый) vs. weicher Stamm (си́ний)",
+          "headers": ["Kasus", "m. hart / weich", "n. hart / weich", "f. hart / weich", "Pl. hart / weich (alle Genera)"],
+          "rows": [
+            ["**Nom.**", "-ый (-о́й*) / -ий", "-ое / -ее", "-ая / -яя", "-ые / -ие"],
+            ["**Gen.**", "-ого / -его", "-ого / -его", "-ой / -ей", "-ых / -их"],
+            ["**Dat.**", "-ому / -ему", "-ому / -ему", "-ой / -ей", "-ым / -им"],
+            ["**Akk.**", "unb.=Nom. / bel.=Gen.", "= Nom.", "-ую / -юю", "unb.=Nom. / bel.=Gen."],
+            ["**Instr.**", "-ым / -им", "-ым / -им", "-ой / -ей", "-ыми / -ими"],
+            ["**Präp.**", "-ом / -ем", "-ом / -ем", "-ой / -ей", "-ых / -их"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "5. Gesamtmatrix: Personal-, Possessiv- und Demonstrativpronomen",
+      "body_md": "Nach **Präpositionen** erhalten die Personalpronomen der 3. Person (`он, оно́, она́, они́`) ein vorangestelltes **`н-`**: `у него́`, `к ней`, `с ни́ми`, `о нём`! *(Ausnahme: als Possessivpronomen „sein/ihr“ bleibt das **`н-`** weg: `у его́ дру́га`, `о её кни́ге`.)*",
+      "tables": [
+        {
+          "caption_de": "Deklination der Personalpronomen (in Klammern nach Präposition)",
+          "headers": ["Kasus", "я (ich)", "ты (du)", "он / оно́ (er / es)", "она́ (sie)", "мы (wir)", "вы (ihr / Sie)", "они́ (sie Pl.)"],
+          "rows": [
+            ["**Nom.**", "я", "ты", "он / оно́", "она́", "мы", "вы", "они́"],
+            ["**Gen.**", "меня́", "тебя́", "его́ (него́)", "её (неё)", "нас", "вас", "их (них)"],
+            ["**Dat.**", "мне", "тебе́", "ему́ (нему́)", "ей (ней)", "нам", "вам", "им (ним)"],
+            ["**Akk.**", "меня́", "тебя́", "его́ (него́)", "её (неё)", "нас", "вас", "их (них)"],
+            ["**Instr.**", "мной / мно́ю", "тобо́й / тобо́ю", "им (ним)", "ей / е́ю (ней)", "на́ми", "ва́ми", "и́ми (ни́ми)"],
+            ["**Präp.**", "обо мне", "о тебе́", "о нём", "о ней", "о нас", "о вас", "о них"]
+          ]
+        },
+        {
+          "caption_de": "Demonstrativpronomen э́тот (dieser) und Possessivpronomen мой (mein)",
+          "headers": ["Kasus", "э́тот (m./n.)", "э́та (f.)", "э́ти (Pl.)", "мой (m./n.)", "моя́ (f.)", "мои́ (Pl.)"],
+          "rows": [
+            ["**Nom.**", "э́тот / э́то", "э́та", "э́ти", "мой / моё", "моя́", "мои́"],
+            ["**Gen.**", "э́того", "э́той", "э́тих", "моего́", "мое́й", "мои́х"],
+            ["**Dat.**", "э́тому", "э́той", "э́тим", "моему́", "мое́й", "мои́м"],
+            ["**Akk.**", "Nom. / э́того", "э́ту", "Nom. / э́тих", "Nom. / моего́", "мою́", "Nom. / мои́х"],
+            ["**Instr.**", "э́тим", "э́той", "э́тими", "мои́м", "мое́й", "мои́ми"],
+            ["**Präp.**", "об э́том", "об э́той", "об э́тих", "о моём", "о мое́й", "о мои́х"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "6. Praxis-Kompass: Welchen Kasus brauche ich jetzt?",
+      "body_md": "Im freien Sprechen hilft ein schneller Drei-Schritt-Check, um sofort die richtige Endung auszuwählen:\n\n1. **Steht eine Präposition davor?** Die Präposition entscheidet fast immer allein (`без, для, из, от` → Gen.; `к, по` → Dat.; `с, над, под, пе́ред` → Instr.; `о, при` → Präp.).\n2. **Bei Raumpräpositionen (`в, на`):** Frage **„Wo?“ (`где?`) → Präpositiv**, **„Wohin?“ (`куда́?`) → Akkusativ**, **„Woher?“ (`отку́да?`) → `из/с` + Genitiv**!\n3. **Steht keine Präposition davor?** Prüfe das **Verb oder die Struktur** (`нет / мно́го / 5+` → Gen.; *geben/sagen/helfen/Alter/Gefühl* → Dat.; *direktes Objekt* → Akk.; *Werkzeug/Beruf nach был/стал* → Instr.).",
+      "tables": [
+        {
+          "caption_de": "Die goldene Raum-Trias: Wo? / Wohin? / Woher?",
+          "headers": ["Ort (Gruppe)", "Wo? (где? → Präp.)", "Wohin? (куда́? → Akk.)", "Woher? (отку́да? → Gen.)"],
+          "rows": [
+            ["Geschlossene Räume / Städte / Länder (**в**-Gruppe)", "**в** до́ме / **в** Москве́", "**в** дом / **в** Москву́", "**из** до́ма / **из** Москвы́"],
+            ["Offene Flächen / Events / Institutionen (**на**-Gruppe)", "**на** рабо́те / **на** конце́рте", "**на** рабо́ту / **на** конце́рт", "**с** рабо́ты / **с** конце́рта"],
+            ["Personen (**у / к / от**-Gruppe)", "**у** врача́ / **у** дру́га", "**к** врачу́ / **к** дру́гу", "**от** врача́ / **от** дру́га"]
+          ]
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Drei Paare, die du für immer zusammen lernen kannst",
+      "body_md": "Im Russischen fallen **überraschend viele Endungen zusammen**:\n- **Feminina Singular auf `-а/-я`:** Dativ und Präpositiv sind fast immer identisch (**`-е`** / **`-ии`**): `кни́ге, ста́нции`.\n- **3. Deklination Singular (f. auf `-ь`):** Genitiv, Dativ und Präpositiv sind immer identisch (**`-и`**): `тетра́ди, пло́щади`.\n- **Adjektive Plural:** Genitiv und Präpositiv sind immer identisch (**`-ых / -их`**): `но́вых, си́них`."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Endung -ого / -его niemals mit [g] aussprechen!",
+      "body_md": "Eine der wichtigsten Ausspracheregeln des gesamten Kasussystems: In **allen** Adjektiv- und Pronomenendungen auf **`-ого / -его`** (Genitiv und belebter Akkusativ m./n. Sg.) wird das **`г`** wie deutsches **`w` `[v]`** gesprochen — ebenso im Wort **`сего́дня`** (*heute*, `[sʲɪˈvodʲnʲə]`)!"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Der Akronym-Anker für die 6 Fälle",
+      "body_md": "Die offizielle russische Schul-Eselsbrücke für die Reihenfolge der 6 Fälle lautet:\n**И**ва́н **Р**оди́л **Д**евчо́нку, **В**еле́л **Т**ащи́ть **П**елёнку.\n- **И** = Имени́тельный (Nominativ)\n- **Р** = Роди́тельный (Genitiv)\n- **Д** = Да́тельный (Dativ)\n- **В** = Вини́тельный (Akkusativ)\n- **Т** = Твори́тельный (Instrumental)\n- **П** = Предло́жный (Präpositiv)"
+    }
+  ],
+  "related_lessons": [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
+}

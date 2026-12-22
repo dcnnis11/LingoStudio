@@ -1,0 +1,1352 @@
+{
+  "id": 37,
+  "module_id": 8,
+  "language_code": "ru",
+  "title_de": "Wortbildung & Wortbaukasten: Wurzeln & Reisen durch Russland",
+  "title_ru": "Словообразова́ние и путеше́ствия",
+  "subtitle_de": "Produktive Wortfamilien im Wortbaukasten, Suffixe (-тель, -ник, -ость, -ение) und die Kultur der Fernzüge (РЖД)",
+  "level": "B1",
+  "estimated_minutes": 40,
+  "xp_reward": 175,
+  "summary_de": "Zum Abschluss von Modul 8 wechseln Sie die Perspektive vom einzelnen Wort zum Baukastenprinzip der russischen Sprache. Sie verbinden das Wissen aus den Lektionen 33–36 direkt mit dem interaktiven **Wortbaukasten** (Root Explorer in LingoStudio) und sehen, wie Präfixe, Wurzeln (-ход-/-ид-, -езд-/-ех-, -нес-/-нос-, -пис-, -да-, -зна-) und produktive Suffixe (-тель, -ник/-ница, -ость, -ение/-ание) ganze Wortfamilien erzeugen. Zugleich meistern Sie den lebendigen Wortschatz russischer Fernzüge (РЖД, плацка́рт, купе́, проводни́к) und der Geografie.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Der Wortbaukasten: Wie Wurzeln & Präfixe Wortfamilien bilden",
+      "body_md": "Im **Wortbaukasten** von LingoStudio (`roots.json`) können Sie 20 hochproduktive russische Wurzeln erkunden. Das Bauprinzip lautet stets: **Präfix + Wurzel + Suffix + Endung**. Wer eine Wurzel kennt, entschlüsselt sofort Dutzende neuer Wörter:\n\n| Wurzel (Wortbaukasten) | Kernbedeutung | Vernetzte Ableitungen (Beispiele) |\n|---|---|---|\n| **`-ход-/-ид-`** (`root_hod_id`) | gehen (zu Fuß) | *вход* (Eingang), *вы́ход* (Ausgang), *перехо́д* (Übergang), *дохо́д* (Einkommen), *расхо́д* (Ausgabe), *пешехо́д* (Fußgänger) |\n| **`-езд-/-ех-`** (`root_ezd_eh`) | fahren | *прие́зд* (Ankunft), *отъе́зд* (Abreise), *перее́зд* (Umzug), *пое́здка* (Fahrt), *по́езд* (Zug) |\n| **`-нес-/-нос-`** (`root_nes_nos`) | tragen | *перено́с* (Übertragung), *взнос* (Beitrag), *вы́нос* (Hinaustragen), *переносно́й* (tragbar) |\n| **`-пис-`** (`root_pis`) | schreiben | *письмо́* (Brief), *за́пись* (Aufzeichnung), *подпи́ска* (Abo), *расписа́ние* (Fahrplan!), *писа́тель* (Schriftsteller) |\n| **`-да-`** (`root_da`) | geben | *переда́ча* (Sendung/Übergabe), *прода́жа* (Verkauf), *зада́ние* (Aufgabe), *вы́дача* (Ausgabe) |\n| **`-зна-`** (`root_zna`) | wissen / kennen | *зна́ние* (Wissen), *незнако́мец* (Fremder), *призна́ние* (Anerkennung), *созна́ние* (Bewusstsein) |\n\nTipp: Öffnen Sie nach dieser Lektion den **Wortbaukasten**, wählen Sie **`-ход-/-ид-`** (`root_hod_id`), **`-езд-/-ех-`** (`root_ezd_eh`) und **`-нес-/-нос-`** (`root_nes_nos`), um alle Präfixnuancen mit Audio-Beispielen zu vergleichen!",
+      "examples": [
+        {
+          "ru": "На вокза́ле виси́т но́вое расписа́ние поездо́в.",
+          "de": "Auf dem Bahnhof hängt der neue Fahrplan der Züge.",
+          "note_de": "рас- + -пис- + -ание = расписа́ние (wörtl. „Ausschreibung“)",
+          "voice": "female"
+        },
+        {
+          "ru": "Пешехо́ды иду́т че́рез подзе́мный перехо́д.",
+          "de": "Die Fußgänger gehen durch die Unterführung.",
+          "note_de": "zwei -ход- Wörter: пеш-е-хо́д und пере-хо́д!",
+          "voice": "male"
+        },
+        {
+          "ru": "В э́том ме́сяце на́ши дохо́ды вы́росли, а расхо́ды упа́ли.",
+          "de": "In diesem Monat sind unsere Einnahmen gestiegen und die Ausgaben gesunken.",
+          "note_de": "до-ход (was hereinkommt) vs. рас-ход (was weggeht)",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы получи́ли но́вое зада́ние от на́шего преподава́теля.",
+          "de": "Wir haben eine neue Aufgabe von unserem Dozenten bekommen.",
+          "note_de": "Wurzel -да-: за-да́-ние + препо-да-ва́-тель",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Die vier produktivsten Suffixgruppen im Russischen",
+      "body_md": "Anhand des **Suffixes** erkennen Sie meist auf einen Blick **Wortart, Genus und Bedeutungskategorie**:\n\n| Suffix | Genus / Wortart | Bedeutung | Beispiele |\n|---|---|---|---|\n| **`-тель`** *(f.: -тельница)* | m. (belebt) | **Handelnde Person / Beruf / Gerät** | *води́тель* (Fahrer), *писа́тель* (Schriftsteller), *чита́тель* (Leser), *жи́тель* (Bewohner), *преподава́тель* (Dozent) |\n| **`-ник`** *(f.: -ница)* | m. (belebt od. Gerät/Ort) | **Person, Funktion oder Gegenstand** | *проводни́к* (Zugbegleiter), *путеше́ственник* (Reisender), *попу́тчик* *(Variante -чик)*, *уче́бник* (Lehrbuch), *подстака́нник* (Glashalter) |\n| **`-ость`** *(immer f.!)* | **f.** (3. Dekl. auf -ь) | **Abstrakte Eigenschaft** (wie dt. *-keit / -heit*) | *ско́рость* (Geschwindigkeit), *возмо́жность* (Möglichkeit), *безопа́сность* (Sicherheit), *да́льность* (Ferne/Distanz), *новость* (Neuigkeit) |\n| **`-ение / -ание`** | **n.** (immer neutral!) | **Vorgang / Handlung / Ergebnis** (wie dt. *-ung*) | *движе́ние* (Bewegung), *отправле́ние* (Abfahrt), *направле́ние* (Richtung), *расстоя́ние* (Entfernung), *приключе́ние* (Abenteuer) |\n\nWichtig für die Deklination: **Alle Substantive auf `-ость` sind feminin** (Gen. *-ости*, Präp. *-ости*). **Alle Substantive auf `-ение / -ание` sind neutral** (Gen. *-ения*, Präp. *-ении*).",
+      "examples": [
+        {
+          "ru": "Путеше́ственники оцени́ли высо́кую ско́рость и безопа́сность но́вого по́езда.",
+          "de": "Die Reisenden schätzten die hohe Geschwindigkeit und Sicherheit des neuen Zuges.",
+          "note_de": "-ник (Reisende) + zweimal -ость (f.!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Проводни́к объяви́л вре́мя отправле́ния и дли́тельность стоя́нки.",
+          "de": "Der Zugbegleiter gab die Abfahrtszeit und die Dauer des Halts bekannt.",
+          "note_de": "-ник + -ение (n.) + -ость (f.)",
+          "voice": "male"
+        },
+        {
+          "ru": "У жи́телей Сиби́ри есть возмо́жность путеше́ствовать по Трансси́бу.",
+          "de": "Die Bewohner Sibiriens haben die Möglichkeit, mit der Transsibirischen Eisenbahn zu reisen.",
+          "note_de": "-тель (жи́тель) + -ость (возмо́жность)",
+          "voice": "female"
+        },
+        {
+          "ru": "В подстака́ннике чай не остыва́ет так бы́стро.",
+          "de": "Im Teeglashalter kühlt der Tee nicht so schnell ab.",
+          "note_de": "под- + стака́н + -ник (wörtl. „Unter-Glas-Ding“)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Fernzüge (РЖД) & Geografie Russlands",
+      "body_md": "Auf einer Zugreise durch Russland begegnen Ihnen eigene Bahnkategorien und geografische Schlüsselbegriffe:\n\n| Begriff | Erklärung |\n|---|---|\n| **РЖД** *(эр-жэ-дэ́)* | *Росси́йские желе́зные доро́ги* — die russische Staatsbahn |\n| **фи́рменный по́езд** | Moderner, schneller Markenzug mit höherem Komfort (z. B. *Сапса́н* Moskau–Petersburg) |\n| **плацка́рт** | Großraum-Schlafwagen (54 offene Plätze: *ве́рхняя / ни́жняя по́лка*, *боково́е ме́сто*) |\n| **купе́** *(n., undekl.)* | Geschlossenes 4er-Schlafabteil mit Schiebetür |\n| **СВ** *(эс-вэ́)* | *спа́льный ваго́н* — komfortables 2er-Abteil (1. Klasse) |\n| **проводни́к / проводни́ца** | Zugbegleiter/in (jeweils zuständig für einen eigenen Waggon) |\n| **стоя́нка** | Planmäßiger Halt eines Fernzuges auf einer Station |\n| **часово́й по́яс** | Zeitzone (Russland erstreckt sich über **elf** Zeitzonen!) |",
+      "examples": [
+        {
+          "ru": "Мы взя́ли ни́жнюю и ве́рхнюю по́лки в купе́.",
+          "de": "Wir haben einen unteren und einen oberen Schlafplatz im Abteil genommen.",
+          "note_de": "купе́ ist undekliniert!",
+          "voice": "female"
+        },
+        {
+          "ru": "В Новосиби́рске стоя́нка по́езда три́дцать мину́т.",
+          "de": "In Nowosibirsk hat der Zug dreißig Minuten Aufenthalt.",
+          "note_de": "стоя́нка = Bahnhofsaufenthalt",
+          "voice": "male"
+        },
+        {
+          "ru": "На са́йте РЖД мо́жно купи́ть электро́нный биле́т.",
+          "de": "Auf der Website der RZhD kann man ein elektronisches Ticket kaufen.",
+          "note_de": "Aussprache: эр-жэ-дэ́",
+          "voice": "female"
+        },
+        {
+          "ru": "Ме́жду Москво́й и Владивосто́ком семь часовы́х поясо́в ра́зницы.",
+          "de": "Zwischen Moskau und Wladiwostok liegen sieben Zeitzonen Unterschied.",
+          "note_de": "Gen. Pl.: часовы́х поясо́в",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Wortbaukasten-Check: Suffixe verraten das Genus!",
+      "body_md": "Müssen Sie bei neuen Wörtern raten? Bei diesen zwei Suffixen **nie wieder**:\n- **`-ость`** → **100 % feminin** (*ско́рость, безопа́сность, возмо́жность*).\n- **`-ение / -ание`** → **100 % neutral** (*движе́ние, расстоя́ние, направле́ние, отправле́ние*)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Купе́ und РЖД werden nicht dekliniert",
+      "body_md": "Das Fremdwort **купе́** bleibt in allen Kasus unverändert (*в купе́, из купе́, без купе́*) und ist **neutral** (*одно́ купе́*). Ebenso wird die Abkürzung **РЖД** (sprich: *эр-жэ-дэ́*) nicht gebeugt."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Wortbildungs-Trio: белье́, по́лка, боково́е",
+      "body_md": "Im **плацка́рт** unterscheidet man **ни́жняя по́лка** (unten — tagsüber Sitzplatz!), **ве́рхняя по́лка** (oben) und **боково́е ме́сто** (Längsplatz am Gang). Beim Ticketkauf bucht man das **посте́льное бельё** (Bettwäsche) oft direkt mit — *проводни́к* bringt es kurz nach der Abfahrt."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Elf Zeitzonen und der legendäre «Сапса́н»",
+      "body_md": "Zwischen Kaliningrad im Westen und Kamtschatka im Osten erstreckt sich Russland über **elf Zeitzonen** (часовы́е пояса́). Zwischen Moskau und St. Petersburg verkehrt zudem der Hochgeschwindigkeitszug **«Сапса́н»** (Wanderfalke), der die rund 650 Kilometer in knapp vier Stunden schafft — ein modernes Gegenstück zur einwöchigen Transsibirien-Reise."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Interaktives Lernen mit dem LingoStudio-Wortbaukasten",
+    "body_md": "Die russische Wortbildung ist außergewöhnlich transparent — fast wie ein Baukasten aus Bausteinen, die immer wiederkehren. Gerade nach Modul 8 lohnt sich ein bewusster Blick in den **Wortbaukasten** (Root Explorer): Vergleichen Sie dort die Familien **`-ход-/-ид-`** (`root_hod_id`), **`-езд-/-ех-`** (`root_ezd_eh`), **`-нес-/-нос-`** (`root_nes_nos`), **`-пис-`** (`root_pis`), **`-став-`** (`root_stav`) und **`-лож-/-лаг-`** (`root_lozh_lag`). Sie werden schnell bemerken, dass die Präfixe *при-, у-, в-, вы-, пере-, про-, за-, до-, об-* außerhalb der Fortbewegungsverben genau dieselben räumlichen Grundbilder übertragen!"
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l37_v01",
+      "word": "словообразова́ние",
+      "plain": "словообразование",
+      "transliteration": "slovoobrazovaniye",
+      "german": "Wortbildung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "словообразова́ния",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Словообразова́ние помога́ет бы́стро учи́ть но́вые слова́.",
+      "example_de": "Wortbildung hilft dabei, schnell neue Wörter zu lernen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v02",
+      "word": "ко́рень",
+      "plain": "корень",
+      "transliteration": "koren'",
+      "german": "Wortwurzel (auch: Baumwurzel)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ко́рня",
+        "nominative_pl": "ко́рни",
+        "animate": false
+      },
+      "example_ru": "У слов «вы́ход» и «перехо́д» оди́н и тот же ко́рень.",
+      "example_de": "Die Wörter „Ausgang“ und „Übergang“ haben dieselbe Wurzel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v03",
+      "word": "приста́вка",
+      "plain": "приставка",
+      "transliteration": "pristavka",
+      "german": "Präfix, Vorsilbe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "приста́вки",
+        "nominative_pl": "приста́вки",
+        "animate": false
+      },
+      "example_ru": "Приста́вка ме́няет смысл и вид глаго́ла.",
+      "example_de": "Das Präfix verändert die Bedeutung und den Aspekt des Verbs.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v04",
+      "word": "су́ффикс",
+      "plain": "суффикс",
+      "transliteration": "suffiks",
+      "german": "Suffix, Nachsilbe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "су́ффикса",
+        "nominative_pl": "су́ффиксы",
+        "animate": false
+      },
+      "example_ru": "Су́ффикс «-ость» всегда́ образу́ет слова́ же́нского ро́да.",
+      "example_de": "Das Suffix „-ость“ bildet immer feminine Wörter.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v05",
+      "word": "оконча́ние",
+      "plain": "окончание",
+      "transliteration": "okonchaniye",
+      "german": "Endung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "оконча́ния",
+        "nominative_pl": "оконча́ния",
+        "animate": false
+      },
+      "example_ru": "По оконча́нию ви́ден паде́ж и число́ сло́ва.",
+      "example_de": "An der Endung erkennt man Kasus und Zahl des Wortes.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v06",
+      "word": "дохо́д",
+      "plain": "доход",
+      "transliteration": "dokhod",
+      "german": "Einkommen, Einnahme (Wurzel -ход-)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "дохо́да",
+        "nominative_pl": "дохо́ды",
+        "animate": false
+      },
+      "example_ru": "Дохо́ды компа́нии в э́том году́ вы́росли.",
+      "example_de": "Die Einnahmen des Unternehmens sind dieses Jahr gestiegen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v07",
+      "word": "расхо́д",
+      "plain": "расход",
+      "transliteration": "raskhod",
+      "german": "Ausgabe, Verbrauch (Wurzel -ход-)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "расхо́да",
+        "nominative_pl": "расхо́ды",
+        "animate": false
+      },
+      "example_ru": "Ну́жно сократи́ть расхо́ды на доро́гу.",
+      "example_de": "Man muss die Reiseausgaben senken.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v08",
+      "word": "перено́с",
+      "plain": "перенос",
+      "transliteration": "perenos",
+      "german": "Verlegung, Übertragung (Wurzel -нос-)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "перено́са",
+        "nominative_pl": "перено́сы",
+        "animate": false
+      },
+      "example_ru": "Из-за перено́са ре́йса мы жда́ли в аэропорту́.",
+      "example_de": "Wegen der Verschiebung des Flugs warteten wir am Flughafen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v09",
+      "word": "писа́тель",
+      "plain": "писатель",
+      "transliteration": "pisatel'",
+      "german": "Schriftsteller (-тель)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "писа́теля",
+        "nominative_pl": "писа́тели",
+        "animate": true
+      },
+      "example_ru": "Э́тот ру́сский писа́тель мно́го путеше́ствовал.",
+      "example_de": "Dieser russische Schriftsteller reiste viel.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v10",
+      "word": "чита́тель",
+      "plain": "читатель",
+      "transliteration": "chitatel'",
+      "german": "Leser (-тель)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "чита́теля",
+        "nominative_pl": "чита́тели",
+        "animate": true
+      },
+      "example_ru": "Чита́тели лю́бят расска́зы о доро́ге.",
+      "example_de": "Leser mögen Erzählungen über das Reisen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v11",
+      "word": "жи́тель",
+      "plain": "житель",
+      "transliteration": "zhitel'",
+      "german": "Bewohner, Einwohner (-тель)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "жи́теля",
+        "nominative_pl": "жи́тели",
+        "animate": true
+      },
+      "example_ru": "Ме́стные жи́тели показа́ли нам доро́гу к о́зеру.",
+      "example_de": "Die Einheimischen zeigten uns den Weg zum See.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v12",
+      "word": "путеше́ственник",
+      "plain": "путешественник",
+      "transliteration": "puteshestvennik",
+      "german": "Reisender (-ник)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "путеше́ственника",
+        "nominative_pl": "путеше́ственники",
+        "animate": true
+      },
+      "example_ru": "О́пытный путеше́ственник всегда́ берёт ма́ло веще́й.",
+      "example_de": "Ein erfahrener Reisender nimmt immer wenig Gepäck mit.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v13",
+      "word": "проводни́к",
+      "plain": "проводник",
+      "transliteration": "provodnik",
+      "german": "Zugbegleiter, Schaffner (-ник)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "проводника́",
+        "nominative_pl": "проводники́",
+        "animate": true
+      },
+      "example_ru": "Проводни́к прове́рил биле́ты и принёс бельё.",
+      "example_de": "Der Zugbegleiter kontrollierte die Tickets und brachte die Bettwäsche.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v14",
+      "word": "проводни́ца",
+      "plain": "проводница",
+      "transliteration": "provodnitsa",
+      "german": "Zugbegleiterin, Schaffnerin (-ница)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "проводни́цы",
+        "nominative_pl": "проводни́цы",
+        "animate": true
+      },
+      "example_ru": "Проводни́ца предложи́ла нам горя́чий чай.",
+      "example_de": "Die Zugbegleiterin bot uns heißen Tee an.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v15",
+      "word": "ско́рость",
+      "plain": "скорость",
+      "transliteration": "skorost'",
+      "german": "Geschwindigkeit (-ость, f.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ско́рости",
+        "nominative_pl": "ско́рости",
+        "animate": false
+      },
+      "example_ru": "Ско́рость «Сапса́на» достига́ет двухсо́т киломе́тров в час.",
+      "example_de": "Die Geschwindigkeit des „Sapsan“ erreicht zweihundert Kilometer pro Stunde.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v16",
+      "word": "безопа́сность",
+      "plain": "безопасность",
+      "transliteration": "bezopasnost'",
+      "german": "Sicherheit (-ость, f.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "безопа́сности",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Безопа́сность пассажи́ров всегда́ на пе́рвом ме́сте.",
+      "example_de": "Die Sicherheit der Fahrgäste steht immer an erster Stelle.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v17",
+      "word": "возмо́жность",
+      "plain": "возможность",
+      "transliteration": "vozmozhnost'",
+      "german": "Möglichkeit (-ость, f.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "возмо́жности",
+        "nominative_pl": "возмо́жности",
+        "animate": false
+      },
+      "example_ru": "У нас есть возмо́жность уви́деть Байка́л.",
+      "example_de": "Wir haben die Möglichkeit, den Baikalsee zu sehen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v18",
+      "word": "да́льность",
+      "plain": "дальность",
+      "transliteration": "dal'nost'",
+      "german": "Ferne, Reichweite, Distanz (-ость, f.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "да́льности",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Поезда́ да́льнего сле́дования отправля́ются с э́того вокза́ла.",
+      "example_de": "Fernzüge fahren von diesem Bahnhof ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v19",
+      "word": "расстоя́ние",
+      "plain": "расстояние",
+      "transliteration": "rasstoyaniye",
+      "german": "Entfernung, Distanz (-ение, n.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "расстоя́ния",
+        "nominative_pl": "расстоя́ния",
+        "animate": false
+      },
+      "example_ru": "В Сиби́ри огро́мные расстоя́ния ме́жду города́ми.",
+      "example_de": "In Sibirien sind die Entfernungen zwischen den Städten riesig.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v20",
+      "word": "приключе́ние",
+      "plain": "приключение",
+      "transliteration": "priklyucheniye",
+      "german": "Abenteuer (-ение, n.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "приключе́ния",
+        "nominative_pl": "приключе́ния",
+        "animate": false
+      },
+      "example_ru": "Э́та пое́здка ста́ла настоя́щим приключе́нием!",
+      "example_de": "Diese Reise wurde zu einem echten Abenteuer!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v21",
+      "word": "впечатле́ние",
+      "plain": "впечатление",
+      "transliteration": "vpechatleniye",
+      "german": "Eindruck (-ение, n.)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "впечатле́ния",
+        "nominative_pl": "впечатле́ния",
+        "animate": false
+      },
+      "example_ru": "Пое́здка оста́вила незабыва́емое впечатле́ние.",
+      "example_de": "Die Reise hinterließ einen unvergesslichen Eindruck.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v22",
+      "word": "плацка́рт",
+      "plain": "плацкарт",
+      "transliteration": "platskart",
+      "german": "Großraum-Schlafwagen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "плацка́рта",
+        "nominative_pl": "плацка́рты",
+        "animate": false
+      },
+      "example_ru": "Биле́т в плацка́рт сто́ит деше́вле, чем в купе́.",
+      "example_de": "Ein Ticket im Plazkart kostet weniger als im Kupe.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v23",
+      "word": "купе́",
+      "plain": "купе",
+      "transliteration": "kupe",
+      "german": "4er-Schlafabteil (undekliniert)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "купе́",
+        "nominative_pl": "купе́",
+        "animate": false
+      },
+      "example_ru": "В купе́ ти́хо и мо́жно закры́ть дверь.",
+      "example_de": "Im Abteil ist es ruhig und man kann die Tür schließen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v24",
+      "word": "ваго́н-рестора́н",
+      "plain": "вагон-ресторан",
+      "transliteration": "vagon-restoran",
+      "german": "Speisewagen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ваго́на-рестора́на",
+        "nominative_pl": "ваго́ны-рестора́ны",
+        "animate": false
+      },
+      "example_ru": "В седьмо́м ваго́не нахо́дится ваго́н-рестора́н.",
+      "example_de": "Im siebten Waggon befindet sich der Speisewagen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v25",
+      "word": "по́лка",
+      "plain": "полка",
+      "transliteration": "polka",
+      "german": "Liegeplatz / Schlafpritsche (im Zug); Regal",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "по́лки",
+        "nominative_pl": "по́лки",
+        "animate": false
+      },
+      "example_ru": "Я всегда́ выбира́ю ни́жнюю по́лку.",
+      "example_de": "Ich wähle immer die untere Liege.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v26",
+      "word": "боково́е ме́сто",
+      "plain": "боковое место",
+      "transliteration": "bokovoye mesto",
+      "german": "Seitenplatz (am Gang im Plazkart)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "n., Gen. боково́го ме́ста"
+      },
+      "example_ru": "На боково́м ме́сте окно́ совсе́м ря́дом.",
+      "example_de": "Am Seitenplatz ist das Fenster ganz nah.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v27",
+      "word": "посте́льное бельё",
+      "plain": "постельное бельё",
+      "transliteration": "postel'noye bel'yo",
+      "german": "Bettwäsche",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "n., Gen. посте́льного белья́"
+      },
+      "example_ru": "Посте́льное бельё уже́ вхо́дит в сто́имость биле́та.",
+      "example_de": "Die Bettwäsche ist im Ticketpreis bereits enthalten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v28",
+      "word": "стоя́нка",
+      "plain": "стоянка",
+      "transliteration": "stoyanka",
+      "german": "Haltezeit (Fernzug); Parkplatz",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "стоя́нки",
+        "nominative_pl": "стоя́нки",
+        "animate": false
+      },
+      "example_ru": "Стоя́нка в Екате́ринбурге — со́рок мину́т.",
+      "example_de": "Der Halt in Jekaterinburg dauert vierzig Minuten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v29",
+      "word": "магистра́ль",
+      "plain": "магистраль",
+      "transliteration": "magistral'",
+      "german": "Hauptstrecke, Magistrale",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "магистра́ли",
+        "nominative_pl": "магистра́ли",
+        "animate": false
+      },
+      "example_ru": "Транссиби́рская магистра́ль свя́зывает за́пад и восто́к.",
+      "example_de": "Die Transsibirische Magistrale verbindet West und Ost.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v30",
+      "word": "гра́ница",
+      "plain": "граница",
+      "transliteration": "granitsa",
+      "german": "Grenze",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "гра́ницы",
+        "nominative_pl": "гра́ницы",
+        "animate": false
+      },
+      "example_ru": "Гра́ница ме́жду Евро́пой и А́зией прохо́дит по Ура́лу.",
+      "example_de": "Die Grenze zwischen Europa und Asien verläuft durch den Ural.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v31",
+      "word": "часово́й по́яс",
+      "plain": "часовой пояс",
+      "transliteration": "chasovoy poyas",
+      "german": "Zeitzone",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "m., Gen. часово́го по́яса, Pl. часовы́е пояса́"
+      },
+      "example_ru": "Мы пересекли́ уже́ три часовы́х по́яса.",
+      "example_de": "Wir haben schon drei Zeitzonen durchquert.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v32",
+      "word": "ме́стное вре́мя",
+      "plain": "местное время",
+      "transliteration": "mestnoye vremya",
+      "german": "Ortszeit",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "n., Gen. ме́стного вре́мени"
+      },
+      "example_ru": "По́езд отправля́ется по ме́стному вре́мени.",
+      "example_de": "Der Zug fährt nach Ortszeit ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v33",
+      "word": "пейза́ж",
+      "plain": "пейзаж",
+      "transliteration": "peyzazh",
+      "german": "Landschaft, Panorama",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пейза́жа",
+        "nominative_pl": "пейза́жи",
+        "animate": false
+      },
+      "example_ru": "За окно́м ваго́на меня́ется пейза́ж.",
+      "example_de": "Hinter dem Waggonfenster wechselt die Landschaft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v34",
+      "word": "тайга́",
+      "plain": "тайга",
+      "transliteration": "tayga",
+      "german": "Taiga (sibirischer Nadelwald)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "тайги́",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "По́езд два дня идёт че́рез бескра́йнюю тайгу́.",
+      "example_de": "Der Zug fährt zwei Tage durch die endlose Taiga.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v35",
+      "word": "равни́на",
+      "plain": "равнина",
+      "transliteration": "ravnina",
+      "german": "Ebene, Flachland",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "равни́ны",
+        "nominative_pl": "равни́ны",
+        "animate": false
+      },
+      "example_ru": "По́сле гор начина́ется широ́кая равни́на.",
+      "example_de": "Nach den Bergen beginnt eine weite Ebene.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v36",
+      "word": "полуо́стров",
+      "plain": "полуостров",
+      "transliteration": "poluostrov",
+      "german": "Halbinsel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "полуо́строва",
+        "nominative_pl": "полуо́строва",
+        "animate": false
+      },
+      "example_ru": "Камча́тка — э́то удиви́тельный полуо́стров на восто́ке.",
+      "example_de": "Kamtschatka ist eine erstaunliche Halbinsel im Osten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v37",
+      "word": "восто́к",
+      "plain": "восток",
+      "transliteration": "vostok",
+      "german": "Osten",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "восто́ка",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Мы е́дем всё да́льше на восто́к.",
+      "example_de": "Wir fahren immer weiter nach Osten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v38",
+      "word": "за́пад",
+      "plain": "запад",
+      "transliteration": "zapad",
+      "german": "Westen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "за́пада",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Со́лнце сади́тся на за́паде.",
+      "example_de": "Die Sonne geht im Westen unter.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v39",
+      "word": "путеше́ствовать",
+      "plain": "путешествовать",
+      "transliteration": "puteshestvovat'",
+      "german": "reisen (weit / aus Vergnügen)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "попутеше́ствовать",
+        "conjugation": "I",
+        "form_1sg": "путеше́ствую",
+        "form_3pl": "путеше́ствуют",
+        "case_government": "по + Dat. (Land); на + Präp."
+      },
+      "example_ru": "Я мечта́ю путеше́ствовать по Росси́и на по́езде.",
+      "example_de": "Ich träume davon, mit dem Zug durch Russland zu reisen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v40",
+      "word": "пересека́ть",
+      "plain": "пересекать",
+      "transliteration": "peresekat'",
+      "german": "durchqueren, kreuzen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пересе́чь",
+        "conjugation": "I",
+        "form_1sg": "пересека́ю",
+        "form_3pl": "пересека́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Э́тот маршру́т пересека́ет гра́ницу Евро́пы и А́зии.",
+      "example_de": "Diese Route überquert die Grenze zwischen Europa und Asien.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v41",
+      "word": "ваго́н",
+      "plain": "вагон",
+      "transliteration": "vagon",
+      "german": "Waggon, Eisenbahnwagen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ваго́на",
+        "nominative_pl": "ваго́ны",
+        "animate": false
+      },
+      "example_ru": "Наш ваго́н стои́т в са́мом нача́ле по́езда.",
+      "example_de": "Unser Waggon steht ganz am Anfang des Zuges.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v42",
+      "word": "ме́стность",
+      "plain": "местность",
+      "transliteration": "mestnost'",
+      "german": "Gegend, Gelände, Landschaft",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ме́стности",
+        "nominative_pl": "ме́стности",
+        "animate": false,
+        "notes": "gebildet aus корень мест- + Suffix -ность"
+      },
+      "example_ru": "Э́та ме́стность изве́стна свои́ми чи́стыми озёрами.",
+      "example_de": "Diese Gegend ist für ihre sauberen Seen bekannt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v43",
+      "word": "побере́жье",
+      "plain": "побережье",
+      "transliteration": "poberezh'ye",
+      "german": "Küste, Küstenregion",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "побере́жья",
+        "nominative_pl": "побере́жья",
+        "animate": false,
+        "notes": "Wortbildung: по- + бе́рег + -ье (Konsonantenwechsel г → ж)"
+      },
+      "example_ru": "На побере́жье Чёрного мо́ря ле́том всегда́ мно́го тури́стов.",
+      "example_de": "An der Küste des Schwarzen Meeres gibt es im Sommer immer viele Touristen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v44",
+      "word": "степь",
+      "plain": "степь",
+      "transliteration": "step'",
+      "german": "Steppe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "сте́пи",
+        "nominative_pl": "сте́пи",
+        "animate": false,
+        "notes": "Präpositiv nach в/на: в степи́ (endbetont)"
+      },
+      "example_ru": "По́сле лесо́в из окна́ по́езда начала́сь широ́кая степь.",
+      "example_de": "Nach den Wäldern begann vor dem Zugfenster eine weite Steppe.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v45",
+      "word": "ту́ндра",
+      "plain": "тундра",
+      "transliteration": "tundra",
+      "german": "Tundra",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ту́ндры",
+        "nominative_pl": "ту́ндры",
+        "animate": false
+      },
+      "example_ru": "На се́вере Росси́и лес сменя́ет суро́вая ту́ндра.",
+      "example_de": "Im Norden Russlands löst die raue Tundra den Wald ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v46",
+      "word": "се́вер",
+      "plain": "север",
+      "transliteration": "sever",
+      "german": "Norden",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "се́вера",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "Himmelsrichtung: на се́вере (im Norden), на се́вер (nach Norden)"
+      },
+      "example_ru": "Зима́ на се́вере дли́тся бо́льше полуго́да.",
+      "example_de": "Der Winter im Norden dauert länger als ein halbes Jahr.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l37_v47",
+      "word": "юг",
+      "plain": "юг",
+      "transliteration": "yug",
+      "german": "Süden",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ю́га",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "Himmelsrichtung: на ю́ге (im Süden), на юг (nach Süden)"
+      },
+      "example_ru": "Ка́ждое ле́то ты́сячи семе́й е́дут отдыха́ть на юг.",
+      "example_de": "Jeden Sommer fahren tausende Familien in den Süden in den Urlaub.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l37_v48",
+      "word": "достопримеча́тельность",
+      "plain": "достопримечательность",
+      "transliteration": "dostoprimechatel'nost'",
+      "german": "Sehenswürdigkeit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "достопримеча́тельности",
+        "nominative_pl": "достопримеча́тельности",
+        "animate": false,
+        "notes": "Kompositum mit Suffix -ность (typisch für Abstrakta auf -ь)"
+      },
+      "example_ru": "Мы успе́ли осмотре́ть все гла́вные достопримеча́тельности го́рода.",
+      "example_de": "Wir haben es geschafft, alle wichtigen Sehenswürdigkeiten der Stadt anzuschauen.",
+      "voice": "female"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l37_d01",
+      "title_de": "Im Schlafwagen Richtung Irkutsk",
+      "title_ru": "В купе́ по доро́ге в Ирку́тск",
+      "context_de": "Zwei Reisende unterhalten sich kurz nach der Abfahrt ihres Fernzuges im Abteil.",
+      "lines": [
+        {
+          "speaker": "Оле́г",
+          "voice": "male",
+          "ru": "Здра́вствуйте! У вас ве́рхняя по́лка и́ли ни́жняя?",
+          "de": "Guten Tag! Haben Sie die obere Liege oder die untere?"
+        },
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "Здра́вствуйте! У меня́ ни́жняя. А я ра́да, что мы взя́ли купе́, а не плацка́рт.",
+          "de": "Guten Tag! Ich habe die untere. Und ich bin froh, dass wir ein Kupe genommen haben und keinen Plazkart.",
+          "note_de": "купе́ ist undekliniert (n.)"
+        },
+        {
+          "speaker": "Оле́г",
+          "voice": "male",
+          "ru": "Да, для тако́го расстоя́ния э́то о́чень удо́бно. Проводни́ца сказа́ла, что пе́рвая дли́нная стоя́нка бу́дет в Ни́жнем Но́вгороде.",
+          "de": "Ja, für so eine Entfernung ist das sehr bequem. Die Zugbegleiterin sagte, der erste lange Halt sei in Nischni Nowgorod.",
+          "note_de": "расстоя́ние (-ение, n.); проводни́ца (-ница, f.)"
+        },
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "Кста́ти, я у́чу ру́сское словообразова́ние — в сло́ве «расстоя́ние» ко́рень «-сто-», да?",
+          "de": "Übrigens, ich lerne russische Wortbildung — im Wort «расстоя́ние» steckt die Wurzel «-сто-», stimmt's?"
+        },
+        {
+          "speaker": "Оле́г",
+          "voice": "male",
+          "ru": "То́чно! Как и в «стоя́нке»! А вы впервы́е е́дете по Трансси́бу?",
+          "de": "Genau! Wie auch in «стоя́нка»! Und fahren Sie zum ersten Mal mit der Transsibirischen Eisenbahn?"
+        },
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "Да, э́то моё гла́вное приключе́ние го́да! Хочу́ пересе́чь Ура́л и уви́деть Байка́л.",
+          "de": "Ja, das ist mein größtes Abenteuer des Jahres! Ich möchte den Ural überqueren und den Baikal sehen."
+        },
+        {
+          "speaker": "Оле́г",
+          "voice": "male",
+          "ru": "Тогда́ вам ну́жен ча́й из подстака́нника! Пойдём в ваго́н-рестора́н и́ли попьём здесь?",
+          "de": "Dann brauchen Sie Tee aus dem Teeglashalter! Gehen wir in den Speisewagen oder trinken wir hier?"
+        },
+        {
+          "speaker": "Ве́ра",
+          "voice": "female",
+          "ru": "Попьём здесь и посмо́трим на пейза́ж за окно́м!",
+          "de": "Trinken wir hier und schauen auf die Landschaft vor dem Fenster!"
+        }
+      ]
+    },
+    {
+      "id": "ru_l37_d02",
+      "title_de": "Am Fahrkartenschalter der RZhD",
+      "title_ru": "Поку́пка биле́та РЖД",
+      "context_de": "Am Schalter erkundigt sich eine Reisende nach Zugzeiten und Zeitzonen.",
+      "lines": [
+        {
+          "speaker": "Софи́я",
+          "voice": "female",
+          "ru": "Скажи́те, пожа́луйста, по какому́ вре́мени ука́зано отправле́ние в расписа́нии?",
+          "de": "Sagen Sie bitte, nach welcher Zeit ist die Abfahrt im Fahrplan angegeben?"
+        },
+        {
+          "speaker": "Касси́р",
+          "voice": "male",
+          "ru": "Сейча́с во всех биле́тах РЖД ука́зывается ме́стное вре́мя.",
+          "de": "Jetzt wird auf allen RZhD-Tickets die Ortszeit angegeben.",
+          "note_de": "ме́стное вре́мя = Ortszeit"
+        },
+        {
+          "speaker": "Софи́я",
+          "voice": "female",
+          "ru": "Поня́тно! Есть ли возмо́жность купи́ть два ме́ста в купе́, не боковы́е?",
+          "de": "Verstanden! Gibt es die Möglichkeit, zwei Plätze im Kupe zu kaufen, keine Seitenplätze?"
+        },
+        {
+          "speaker": "Касси́р",
+          "voice": "male",
+          "ru": "Коне́чно, боковы́е места́ быва́ют то́лько в плацка́рте. Посте́льное бельё включа́ем?",
+          "de": "Natürlich, Seitenplätze gibt es nur im Plazkart. Sollen wir Bettwäsche dazunehmen?"
+        },
+        {
+          "speaker": "Софи́я",
+          "voice": "female",
+          "ru": "Да, пожа́луйста! А кака́я ско́рость у фи́рменного по́езда?",
+          "de": "Ja, bitte! Und wie hoch ist die Geschwindigkeit des Markenzuges?"
+        },
+        {
+          "speaker": "Касси́р",
+          "voice": "male",
+          "ru": "Он идёт быстре́е обы́чного и обеспе́чивает высо́кую безопа́сность и комфо́рт. Счастли́вого пути́!",
+          "de": "Er fährt schneller als ein normaler Zug und bietet hohe Sicherheit und Komfort. Gute Reise!"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l37_r01",
+    "title_de": "Der Schlüssel zur Sprache: Reise und Wortbaukasten",
+    "title_ru": "Ключ к языку́: доро́га и словообразова́ние",
+    "text_ru": "Любо́й путеше́ственник, кото́рый пересека́ет Росси́ю на по́езде да́льнего сле́дования, замеча́ет, как легко́ устро́ено ру́сское словообразова́ние. Сто́ит вы́учить оди́н ко́рень «-ход-/-ид-», и сра́зу стано́вятся поня́тны деся́тки слов на вокза́ле: вход, вы́ход, перехо́д, пешехо́д. То же са́мое с су́ффиксами: «проводни́к» и «путеше́ственник» обознача́ют люде́й, «ско́рость» и «возмо́жность» — это существи́тельные же́нского ро́да, а «направле́ние», «расстоя́ние» и «приключе́ние» — всегда́ сре́днего ро́да. Загляни́те в наш «Констру́ктор корне́й» (Wortbaukasten), что́бы соедини́ть все зна́ния э́того мо́дуля!",
+    "translation_de": "Jeder Reisende, der Russland mit einem Fernzug durchquert, bemerkt, wie einfach die russische Wortbildung aufgebaut ist. Es genügt, eine einzige Wurzel „-ход-/-ид-“ zu lernen, und sofort werden Dutzende Wörter am Bahnhof verständlich: Eingang, Ausgang, Übergang, Fußgänger. Dasselbe gilt für Suffixe: „проводни́к“ und „путеше́ственник“ bezeichnen Personen, „ско́рость“ und „возмо́жность“ sind feminine Substantive, und „направле́ние“, „расстоя́ние“ und „приключе́ние“ sind immer neutral. Schauen Sie in unseren „Wortbaukasten“ (Root Explorer), um das gesamte Wissen dieses Moduls zu verknüpfen!",
+    "notes_de": "Dieser Abschlusstext fasst die drei Säulen von Lektion 37 zusammen: produktive Wurzeln (hier `-ход-/-ид-`), genusbestimmende Suffixe (`-ник`, `-ость`, `-ение`) und den direkten Verweis auf den interaktiven **Wortbaukasten** (`roots.json`)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l37_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Welches Genus haben alle russischen Substantive auf -ость?",
+      "sentence_ru": "В э́том по́езде ___ всегда́ на пе́рвом ме́сте.",
+      "sentence_de": "In diesem Zug steht eine hohe Sicherheit immer an erster Stelle.",
+      "options": [
+        "высо́кая безопа́сность",
+        "высо́кий безопа́сность",
+        "высо́кое безопа́сность",
+        "высо́кие безопа́сность"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Alle Substantive auf -ость sind ausnahmslos feminin → высо́кая безопа́сность."
+    },
+    {
+      "id": "ru_l37_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das passende Adjektiv zum Suffix -ение.",
+      "sentence_ru": "Ме́жду Москво́й и Ирку́тском ___ расстоя́ние.",
+      "sentence_de": "Zwischen Moskau und Irkutsk liegt eine enorme Entfernung.",
+      "options": [
+        "огро́мное",
+        "огро́мная",
+        "огро́мный",
+        "огро́мные"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Alle Substantive auf -ение / -ание sind neutral → огро́мное расстоя́ние."
+    },
+    {
+      "id": "ru_l37_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das richtige Wort aus der Wortfamilie -ход- für „Ausgaben“.",
+      "sentence_ru": "В э́том ме́сяце на́ши ___ на биле́ты си́льно вы́росли.",
+      "sentence_de": "In diesem Monat sind unsere Ausgaben für Tickets stark gestiegen.",
+      "options": [
+        "расхо́ды",
+        "дохо́ды",
+        "вхо́ды",
+        "вы́ходы"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Präfix рас- (auseinander/weg) + -ход- → расхо́ды (Ausgaben). Gegenstück: дохо́ды (Einkommen)."
+    },
+    {
+      "id": "ru_l37_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Form des undeklinierten Wortes купе́.",
+      "sentence_ru": "В на́шем ___ бы́ло о́чень ти́хо и чи́сто.",
+      "sentence_de": "In unserem Schlafabteil war es sehr ruhig und sauber.",
+      "options": [
+        "купе́",
+        "купе́е",
+        "купе́у",
+        "купе́а"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "купе́ ist ein undekliniertes Neutrum: в на́шем купе́."
+    },
+    {
+      "id": "ru_l37_e05",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze das passende Nomen mit dem Suffix -тель für „Bewohner“.",
+      "sentence_ru": "Ме́стные ___ показа́ли тури́стам доро́гу к тайге́.",
+      "sentence_de": "Die Einheimischen zeigten den Touristen den Weg zur Taiga.",
+      "options": [
+        "жи́тели",
+        "писа́тели",
+        "чита́тели",
+        "води́тели"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "жи́тель (von жить — leben) bedeutet „Bewohner / Einheimischer“."
+    },
+    {
+      "id": "ru_l37_e06",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die genaue deutsche Entsprechung.",
+      "audio_text_ru": "Мы взя́ли два биле́та в плацка́рт на ве́рхнюю и ни́жнюю по́лки.",
+      "voice": "male",
+      "options": [
+        "Wir haben zwei Tickets im Großraum-Schlafwagen für eine obere und eine untere Liege genommen.",
+        "Wir haben zwei Plätze im Speisewagen neben dem Fenster reserviert.",
+        "Wir haben ein geschlossenes Viererabteil für die Rückfahrt gebucht.",
+        "Wir haben Bettwäsche direkt beim Zugbegleiter bezahlt."
+      ],
+      "correct_index": 0,
+      "explanation_de": "плацка́рт = Großraum-Schlafwagen; ве́рхняя и ни́жняя по́лки = obere und untere Liege."
+    },
+    {
+      "id": "ru_l37_e07",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und bestimme die richtige Aussage.",
+      "audio_text_ru": "Отправле́ние по́езда ука́зано по ме́стному вре́мени.",
+      "voice": "female",
+      "options": [
+        "Die Abfahrt des Zuges ist nach Ortszeit angegeben.",
+        "Die Ankunft des Zuges gilt immer nach Moskauer Zeit.",
+        "Der Zug hat dreißig Minuten Aufenthalt.",
+        "Die Zeitzonen werden im Speisewagen erklärt."
+      ],
+      "correct_index": 0,
+      "explanation_de": "по ме́стному вре́мени bedeutet „nach Ortszeit“."
+    },
+    {
+      "id": "ru_l37_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Das Präfix verändert die Bedeutung des Verbs.“",
+      "target_tokens": [
+        "Приста́вка",
+        "меня́ет",
+        "смысл",
+        "глаго́ла."
+      ],
+      "distractors": [
+        "Су́ффикс",
+        "глаго́л",
+        "ко́рня"
+      ],
+      "translation_ru": "Приста́вка меня́ет смысл глаго́ла.",
+      "voice": "female",
+      "explanation_de": "приста́вка = Präfix; der Genitiv von глаго́л lautet глаго́ла."
+    },
+    {
+      "id": "ru_l37_e09",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Wir haben schon drei Zeitzonen durchquert.“",
+      "target_tokens": [
+        "Мы",
+        "уже́",
+        "пересекли́",
+        "три",
+        "часовы́х",
+        "по́яса."
+      ],
+      "distractors": [
+        "перешли́",
+        "часово́й",
+        "поясо́в"
+      ],
+      "translation_ru": "Мы уже́ пересекли́ три часовы́х по́яса.",
+      "voice": "male",
+      "explanation_de": "Nach три steht beim Adjektiv meist Genitiv Plural (часовы́х) und beim mask. Nomen Genitiv Singular (по́яса)."
+    },
+    {
+      "id": "ru_l37_e10",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Diese Reise wurde zu einem echten Abenteuer.“",
+      "target_tokens": [
+        "Э́та",
+        "пое́здка",
+        "ста́ла",
+        "настоя́щим",
+        "приключе́нием."
+      ],
+      "distractors": [
+        "настоя́щей",
+        "приключе́ние",
+        "стал"
+      ],
+      "translation_ru": "Э́та пое́здка ста́ла настоя́щим приключе́нием.",
+      "voice": "female",
+      "explanation_de": "Nach стать steht der Instrumental; da приключе́ние neutral ist (-ение!), lautet die Form настоя́щим приключе́нием."
+    },
+    {
+      "id": "ru_l37_e11",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den kurzen Text über russische Wortbildung und beantworte die Frage.",
+      "passage_ru": "В «Констру́кторе корней» (Wortbaukasten) легко́ уви́деть свя́зи ме́жду слова́ми: ко́рень «-пис-» даёт «писа́ть», «расписа́ние» и «писа́тель», а ко́рень «-ход-» — «вход», «перехо́д», «дохо́д» и «расхо́д». Так учени́к запомина́ет не одно́ сло́во, а це́лую семью́.",
+      "question_de": "Welcher Vorteil der Wortbildung wird im Text hervorgehoben?",
+      "options": [
+        "Man lernt statt einzelner Wörter ganze vernetzte Wortfamilien.",
+        "Man braucht überhaupt keine Präfixe mehr zu unterscheiden.",
+        "Alle Wörter einer Familie haben immer dasselbe grammatische Geschlecht.",
+        "Jede russische Wurzel bildet ausschließlich Verben."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Es heißt ausdrücklich: «учени́к запомина́ет не одно́ сло́во, а це́лую семью́»."
+    },
+    {
+      "id": "ru_l37_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort aus der Wurzel -ход- hörst du? (Einnahmen vs. Ausgaben)",
+      "audio_text_ru": "дохо́д",
+      "voice": "male",
+      "phonetic_focus_de": "Präfix до- vs. рас-: дохо́д vs. расхо́д",
+      "options": [
+        {
+          "ru": "дохо́д",
+          "plain": "доход",
+          "german": "Einkommen / Einnahme"
+        },
+        {
+          "ru": "расхо́д",
+          "plain": "расход",
+          "german": "Ausgabe / Verbrauch"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Zu hören ist дохо́д (Präfix до- = was hereinkommt)."
+    },
+    {
+      "id": "ru_l37_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? (Maskulinum vs. Femininum)",
+      "audio_text_ru": "проводни́ца",
+      "voice": "female",
+      "phonetic_focus_de": "Maskulines -ни́к vs. feminines -ни́ца: проводни́к vs. проводни́ца",
+      "options": [
+        {
+          "ru": "проводни́к",
+          "plain": "проводник",
+          "german": "Zugbegleiter (m.)"
+        },
+        {
+          "ru": "проводни́ца",
+          "plain": "проводница",
+          "german": "Zugbegleiterin (f.)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Das Suffix -ни́ца bildet eindeutig die feminine Form: проводни́ца."
+    },
+    {
+      "id": "ru_l37_e14",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Suffix-Beispiele und Fernzug-Begriffe der richtigen Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "ско́рость (-ость, f.)",
+          "right": "Geschwindigkeit"
+        },
+        {
+          "left": "расстоя́ние (-ение, n.)",
+          "right": "Entfernung"
+        },
+        {
+          "left": "путеше́ственник (-ник, m.)",
+          "right": "Reisender"
+        },
+        {
+          "left": "плацка́рт",
+          "right": "Großraum-Schlafwagen"
+        },
+        {
+          "left": "часово́й по́яс",
+          "right": "Zeitzone"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Wortbildungssuffixe und Eisenbahnvokabular greifen in Modul 8 nahtlos ineinander."
+    },
+    {
+      "id": "ru_l37_e15",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre das Audio und ordne es dem passenden Wort der Wortfamilie -ход- / -пис- zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "расписа́ние",
+          "audio_ru": "расписа́ние"
+        },
+        {
+          "left": "Audio 2",
+          "right": "перехо́д",
+          "audio_ru": "перехо́д"
+        },
+        {
+          "left": "Audio 3",
+          "right": "приключе́ние",
+          "audio_ru": "приключе́ние"
+        },
+        {
+          "left": "Audio 4",
+          "right": "стоя́нка",
+          "audio_ru": "стоя́нка"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Alle vier Schlüsselwörter stammen aus produktiven Wurzeln des Wortbaukastens (-пис-, -ход-, -ключ-, -сто-)."
+    }
+  ]
+}

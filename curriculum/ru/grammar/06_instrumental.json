@@ -1,0 +1,147 @@
+{
+  "id": 6,
+  "slug": "instrumental",
+  "filename": "06_Instrumental",
+  "title_de": "Der Instrumental (Твори́тельный паде́ж)",
+  "level_range": "A2–B1",
+  "summary_de": "Praxisnahes Lehrbuchkapitel zum russischen Instrumental: Endungen in Singular und Plural samt Ausnahmen, Begleitung und Speisezubereitung (с + Instr.), Werkzeuge, Mittel und Tages-/Jahreszeiten ohne Präposition, Berufe und Zustandsverben (быть, стать, рабо́тать, явля́ться), Ortspräpositionen (над, под, пе́ред, за, ме́жду, ря́дом с) im Kontrast zum Akkusativ sowie ein kompakter Überblick über die reflexiven Verben auf -ся / -сь.",
+  "sections": [
+    {
+      "heading_de": "1. Bildung des Instrumentals (Singular & Plural)",
+      "body_md": "Der **Instrumental** (*твори́тельный паде́ж* — wörtlich „Werkzeug-/Schaffensfall“, Frage: **`кем?` / `чем?`**) drückt **Begleitung, Mittel/Werkzeug, Beruf/Rolle** und **relative Raumpositionen** aus.\n\nAchte besonders auf die **5-Buchstaben-Regel** bei Maskulina, Neutra und Feminina: Nach **`ж, ч, ш, щ, ц`** steht **`-ом / -ой`** nur **unter Betonung** (`с врачо́м`, `большо́й`), **unbetont** hingegen immer **`-ем / -ей`** (`с му́жем`, `с това́рищем`, `с ту́чей`, `хоро́шей`)!",
+      "tables": [
+        {
+          "caption_de": "Instrumentalendungen im Singular und Plural",
+          "headers": ["Kategorie", "Nominativ", "Instrumental", "Endung", "Besonderheit"],
+          "rows": [
+            ["m. hart (Sg.)", "но́вый стол / брат / врач", "но́вым столо́м / бра́том / врачо́м", "-ым + -ом", "betont nach Zischlaut/ц: **`-о́м`**"],
+            ["m. weich (Sg.)", "си́ний музе́й / слова́рь / муж", "си́ним музе́ем / словарём / му́жем", "-им + -ем/-ём", "unbetont nach Zischlaut/ц: **`-ем`**"],
+            ["n. hart / weich (Sg.)", "окно́ / мо́ре / зда́ние / и́мя", "окно́м / мо́рем / зда́нием / и́менем", "-ым/-им + -ом/-ем", "`-мя` → `-менем`"],
+            ["f. hart / weich (Sg.)", "но́вая кни́га / неде́ля / свеча́", "но́вой кни́гой / неде́лей / свечо́й", "-ой/-ей + -ой/-ей", "poet./gehoben auch `-ою / -ею`"],
+            ["f. 3. Dekl. (Sg.)", "тетра́дь / ночь / мать / дочь", "тетра́дью / но́чью / ма́терью / до́черью", "-ей + **`-ью`**", "markante eigene Endung **`-ью`**!"],
+            ["Plural (alle Genera)", "но́вые столы́ / кни́ги / о́кна", "но́выми стола́ми / кни́гами / о́кнами", "-ыми/-ими + **`-ами/-ями`**", "Sonderformen: **`детьми́, людьми́, дверьми́, лошадьми́`**"],
+            ["Personalpronomen", "я, ты, он/оно́, она́, мы, вы, они́", "**мной (мно́ю), тобо́й (тобо́ю), им (ним), ей (ней), на́ми, ва́ми, и́ми (ни́ми)**", "—", "nach Präposition mit **`н-`**!"]
+          ]
+        },
+        {
+          "caption_de": "Possessiv-, Demonstrativ- und Fragepronomen im Instrumental",
+          "headers": ["Nominativ", "мой / моё / моя́ / мои́", "наш / на́ша / на́ши", "э́тот / э́та / э́ти", "кто / что"],
+          "rows": [
+            ["**Instrumental**", "мои́м / мое́й / мои́ми", "на́шим / на́шей / на́шими", "э́тим / э́той / э́тими", "**кем / чем**"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Begleitung und Zusätze: ‚с‘ + Instrumental",
+      "body_md": "Das deutsche Wort **„mit“** wird im Russischen **streng getrennt**:\n- **Begleitung, Gesellschaft oder Beilage/Zutat** → **`с` (`со`) + Instrumental**!\n- **Werkzeug oder Mittel** → **Instrumental OHNE `с`!** (`писа́ть ру́чкой` — *nicht* *с ру́чкой!*).\n\n**Wichtige Besonderheiten mit `с`:**\n1. **Allophon `со`:** Vor `мной`, `все́ми`, sowie Konsonantenclustern mit `с/з/ш/ж` (`со вку́сом`, `со мно́й`, `со студе́нтами`, `со сле́дующего дня`, `со ста́рым дру́гом`).\n2. **Typisch russisches ‚мы с …‘:** **`мы с дру́гом`** bedeutet fast immer **„mein Freund und ich“** (zwei Personen, **NICHT** *„wir und ein Freund“*!), **`вы с А́нной`** = „du und Anna / Sie und Anna“!",
+      "tables": [
+        {
+          "caption_de": "Typische Anwendungen von ‚с‘ (‚со‘) + Instrumental",
+          "headers": ["Funktion", "Russische Beispiele", "Übersetzung"],
+          "rows": [
+            ["Begleitung (Person)", "Я иду́ в кино́ **с дру́гом / с подру́гой / с роди́телями**.", "Ich gehe mit einem Freund / einer Freundin / den Eltern ins Kino."],
+            ["‚мы с …‘-Konstruktion", "**Мы с му́жем** живём в Берли́не.", "Mein Mann und ich leben in Berlin."],
+            ["Speisen & Getränke (Zutat)", "чай **с лимо́ном**, ко́фе **с молоко́м**, хлеб **с ма́слом и сы́ром**, суп **с мя́сом**, торт **с шокола́дом**", "Tee mit Zitrone, Kaffee mit Milch, Brot mit Butter und Käse, Suppe mit Fleisch, Torte mit Schokolade"],
+            ["Glückwünsche", "**С** днём рожде́ния! / **С** Но́вым го́дом! / **С** пра́здником!", "Herzlichen Glückwunsch zum Geburtstag! / Frohes neues Jahr! / Schönen Feiertag!"],
+            ["Begleitumstand", "Он слу́шал **с интере́сом / с удово́льствием / со внима́нием**.", "Er hörte mit Interesse / mit Vergnügen / aufmerksam zu."]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Werkzeuge, Mittel, Art & Weise sowie Tages-/Jahreszeiten",
+      "body_md": "Ohne Präposition drückt der Instrumental das **Werkzeug/Mittel**, **Fortbewegungsmittel**, die **Art und Weise** sowie feste **Tages- und Jahreszeitenadverbien** aus.",
+      "tables": [
+        {
+          "caption_de": "Präpositionsloser Instrumental im Alltag",
+          "headers": ["Kategorie", "Beispiele", "Übersetzung & Hinweis"],
+          "rows": [
+            ["**Werkzeug / Instrument**", "писа́ть **ру́чкой**, есть **ло́жкой / ви́лкой**, ре́зать **ножо́м**, чи́стить **зубно́й щёткой**", "mit einem Stift schreiben, mit dem Löffel / der Gabel essen, mit dem Messer schneiden, mit der Zahnbürste putzen (**ohne `с`!**)"],
+            ["**Verkehrsmittel**", "е́хать **по́ездом / авто́бусом / метро́**, лете́ть **самолётом**, идти́ **пешко́м**", "mit dem Zug / Bus / der Metro fahren, mit dem Flugzeug fliegen, zu Fuß gehen *(Altern.: `на по́езде` + Präp.)*"],
+            ["**Art & Weise**", "говори́ть **ти́хим го́лосом**, де́лать **свое́й руко́й**, пла́кать **го́рькими слеза́ми**", "mit leiser Stimme sprechen, eigenhändig tun, bittere Tränen weinen"],
+            ["**Tageszeiten** *(adverbial)*", "**у́тром** *(morgens)*, **днём** *(tagsüber)*, **ве́чером** *(abends)*, **но́чью** *(nachts)*", "immer auf die Frage *когда́?* (wann?)"],
+            ["**Jahreszeiten** *(adverbial)*", "**весно́й** *(im Frühling)*, **ле́том** *(im Sommer)*, **о́сенью** *(im Herbst)*, **зимо́й** *(im Winter)*", "immer auf die Frage *когда́?* (wann?)"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "4. Berufe, Rollen und Verben mit Instrumentalrektion",
+      "body_md": "Eine zentrale Regel für den Instrumental ist das **Prädikatsnomen** bei **`быть`**, **`стать`**, **`рабо́тать`**, **`каза́ться`** und **`явля́ться`**:\n- Im **Präsens** (Null-Kopula!) steht der Beruf im **Nominativ**: `Он **врач**.` *(Er ist Arzt.)*\n- In **Vergangenheit, Zukunft, Infinitiv und Imperativ** steht der Beruf bzw. Zustand im **Instrumental**: `Он **был врачо́м**.` / `Он **бу́дет врачо́м**.` / `Он хо́чет **стать врачо́м**.`\n- Nach **`рабо́тать`** steht die Tätigkeit **immer im Instrumental**: `Она́ рабо́тает **инжене́ром / врачо́м / учи́телем**.`",
+      "tables": [
+        {
+          "caption_de": "Hochfrequente Verben mit Instrumentalrektion",
+          "headers": ["Verb (impf. / pf.)", "Bedeutung", "Beispiel", "Übersetzung"],
+          "rows": [
+            ["быть *(Verg./Zuk./Inf.)*", "sein", "Мой де́душка **был дире́ктором**. / Я хочу́ **быть врачо́м**.", "Mein Großvater war Direktor. / Ich will Arzt sein."],
+            ["станови́ться / стать", "werden", "Она́ **ста́ла актри́сой**.", "Sie ist Schauspielerin geworden."],
+            ["рабо́тать", "arbeiten als", "Брат **рабо́тает программи́стом**.", "Der Bruder arbeitet als Programmierer."],
+            ["явля́ться", "sein / darstellen *(formell)*", "Берли́н **явля́ется столи́цей** Герма́нии.", "Berlin ist die Hauptstadt Deutschlands."],
+            ["интересова́ться", "sich interessieren für", "Я **интересу́юсь исто́рией и му́зыкой**.", "Ich interessiere mich für Geschichte und Musik."],
+            ["занима́ться", "sich beschäftigen mit / betreiben", "Он **занима́ется спо́ртом**.", "Er treibt Sport."],
+            ["увлека́ться", "begeistert sein für (Hobby)", "Она́ **увлека́ется фотогра́фией**.", "Sie begeistert sich für Fotografie."],
+            ["горди́ться", "stolz sein auf", "Роди́тели **гордя́тся сы́ном**.", "Die Eltern sind stolz auf ihren Sohn."],
+            ["по́льзоваться", "benutzen / nutzen", "Мы **по́льзуемся метро́ / словарём**.", "Wir benutzen die Metro / ein Wörterbuch."],
+            ["владе́ть", "beherrschen (Sprache / Besitz)", "Она́ свобо́дно **владе́ет ру́сским языко́м**.", "Sie beherrscht die russische Sprache fließend."],
+            ["любова́ться", "bewundern", "Тури́сты **любу́ются зака́том**.", "Die Touristen bewundern den Sonnenuntergang."],
+            ["боле́ть", "krank sein an", "Он **боле́ет гри́ппом**.", "Er ist an Grippe erkrankt."]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "5. Ortspräpositionen mit Instrumental (vs. Akkusativ)",
+      "body_md": "Sechs wichtige Raumpräpositionen beantworten die Frage **`где?` (*wo?*)** mit dem **Instrumental**. Bei **`под`** und **`за`** unterscheidet das Russische (genau wie bei `в/на`!) zwischen **Ort (`где?` → Instrumental)** und **Richtung (`куда́?` → Akkusativ)**!",
+      "tables": [
+        {
+          "caption_de": "Raumpräpositionen mit Instrumental und Akkusativ-Kontrast",
+          "headers": ["Präposition", "Bedeutung", "Wo? (где? → Instrumental)", "Wohin? (куда́? → Akkusativ)"],
+          "rows": [
+            ["**над**", "über (ohne Berührung)", "Ла́мпа виси́т **над столо́м**.", "*(nur statisch: Instrumental)*"],
+            ["**под**", "unter", "Кот спит **под столо́м**.", "Кот бежи́т **под стол**."],
+            ["**пе́ред**", "vor (räuml. & kurz zeitl.)", "Мы стои́м **пе́ред до́мом**. / **пе́ред у́жином**", "*(nur statisch / zeitl.: Instrumental)*"],
+            ["**за**", "hinter / an (Tisch)", "Сад **за до́мом**. / Сиде́ть **за столо́м**.", "Сесть **за стол**. / Зайти́ **за́ угол**."],
+            ["**ме́жду**", "zwischen", "Кре́сло стои́т **ме́жду дива́ном и окно́м**.", "*(nur statisch: Instrumental)*"],
+            ["**ря́дом с**", "neben (direkt daneben)", "Кафе́ **ря́дом со ста́нцией**.", "*(mit `с` + Instrumental!)*"]
+          ]
+        }
+      ]
+    },
+    {
+      "heading_de": "6. Reflexive Verben auf -ся / -сь im Überblick",
+      "body_md": "Da **sehr viele reflexive Verben den Instrumental regieren** (`занима́ться спо́ртом`, `интересова́ться му́зыкой`, `знако́миться с людьми́`, `горди́ться успе́хами`, `встреча́ться с друзья́ми`), lohnt hier ein systematischer Überblick über das Suffix **`-ся / -сь`** (historisch verkürzt aus *себя́* = „sich“):\n\n- **Formregel (rein phonetisch!):**\n  - Nach **Konsonant, `-ь` oder `-й`** → **`-ся`** (`учи́ться, он у́чится, они́ у́чатся, учи́лся, у́чишься`).\n  - Nach **Vokal** → **`-сь`** (`я учу́сь`, `вы у́читесь`, `она́ учи́лась`, `они́ учи́лись`; aber `мы у́чимся` nach Konsonant `м` → **`-ся`**!).",
+      "tables": [
+        {
+          "caption_de": "Die 5 Hauptbedeutungsgruppen reflexiver Verben auf -ся / -сь",
+          "headers": ["Bedeutungsgruppe", "Beispiele", "Typische Rektion / Übersetzung"],
+          "rows": [
+            ["**1. Echt reflexiv** (Handlung auf sich selbst)", "одева́ться, умыва́ться, гото́виться, бри́ться", "sich anziehen, sich waschen, sich vorbereiten, sich rasieren"],
+            ["**2. Reziprok** (gegenseitig)", "встреча́ться, знако́миться, обнима́ться, перепи́сываться", "sich treffen (**с + Instr.**), sich kennenlernen, sich umarmen, korrespondieren"],
+            ["**3. Emotional / Zustand / Veränderung**", "улыба́ться, смея́ться, боя́ться, открыва́ться, начина́ться, зака́нчиваться", "lächeln, lachen, Angst haben (Gen.), sich öffnen, beginnen, enden"],
+            ["**4. Passiv** (bei impf. Verben)", "Дом **стро́ится**. / Магази́н **открыва́ется** в 9. / Дверь **закрыва́ется**.", "Das Haus wird gebaut. / Der Laden wird um 9 geöffnet. / Die Tür schließt."],
+            ["**5. Lexikalisch gebunden** *(nur mit -ся!)*", "нра́виться, наде́яться, занима́ться, интересова́ться, горди́ться, остава́ться", "gefallen, hoffen, sich beschäftigen (**Instr.**), sich interessieren (**Instr.**), stolz sein (**Instr.**), bleiben"]
+          ]
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "‚mit‘ = Werkzeug (OHNE с) vs. Begleitung (MIT с)",
+      "body_md": "Eine der häufigsten Interferenzfehler aus dem Deutschen:\n- **Begleitung / Zutat / Gesellschaft** → **`с` + Instrumental**: `ко́фе **с** молоко́м`, `гуля́ть **с** соба́кой`, `встре́титься **с** дру́гом`.\n- **Werkzeug / Instrument / Körperteil** → **KEIN `с`!**: `писа́ть **ру́чкой**`, `есть **ви́лкой**`, `откры́ть **ключо́м**`."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "‚он врач‘ vs. ‚он был врачо́м‘ — Tempuswechsel erzwingt Kasuswechsel!",
+      "body_md": "Im Präsens steht der Beruf im **Nominativ** (`Моя́ ма́ма — **учи́тельница**.`). Sobald aber **`был/была́`, `бу́дет`, `стал/ста́ла`, `хо́чет быть`** oder **`рабо́тает`** ins Spiel kommt, **muss** der Beruf in den **Instrumental**: `Она́ **была́ учи́тельницей**.` / `Она́ **рабо́тает учи́тельницей**.`"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Wann ‚-ся‘ und wann ‚-сь‘?",
+      "body_md": "Zähle nicht — **höre auf den letzten Buchstaben** vor der Endung!\n- **Vokal davor (`а, е, и, у, ю, я`)** → kurzes **`-сь`**: `я занима́ю**сь**`, `вы занима́ете**сь**`, `она́ занима́ла**сь**`.\n- **Konsonant / `ь` / `й` davor** → volles **`-ся`**: `он занима́ет**ся**`, `мы занима́ем**ся**`, `он занима́л**ся**`, `занима́ть**ся**`."
+    }
+  ],
+  "related_lessons": [24, 25, 26, 27]
+}

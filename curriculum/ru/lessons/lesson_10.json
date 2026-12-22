@@ -1,0 +1,1387 @@
+{
+  "id": 10,
+  "module_id": 2,
+  "language_code": "ru",
+  "title_de": "Akkusativ belebt vs. unbelebt & Bestellen im Café/Restaurant",
+  "title_ru": "Вини́тельный паде́ж и зака́з в кафе́",
+  "subtitle_de": "Direkte Objekte (кого́? / что?), Belebtheitskategorie, Essen & Trinken sowie höfliches Bestellen",
+  "level": "A1",
+  "estimated_minutes": 32,
+  "xp_reward": 150,
+  "summary_de": "In dieser Lektion erarbeiten Sie den Akkusativ Singular – den wichtigsten Kasus für direkte Objekte im Satz (Fragewörter кого́? für Personen/Tiere und что? für Sachen). Besonderes Augenmerk liegt auf der russischen Unterscheidung zwischen belebten und unbelebten Maskulina sowie auf der Veränderung femininer Substantive (-а → -у, -я → -ю). Im kommunikativen Teil lernen Sie typische Speisen und Getränke kennen und üben idiomatische, höfliche Bestellformeln mit мо́жно, пожа́луйста, я бу́ду und без (+ Genitiv).",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Der Akkusativ Singular: Unbelebt vs. Belebt",
+      "body_md": "Der **Akkusativ** (вини́тельный паде́ж) markiert das **direkte Objekt** nach transitiven Verben wie `ви́деть, люби́ть, ждать, встреча́ть, есть, пить, зака́зывать, покупа́ть`. Die Fragewörter lauten **кого́?** (wen?) für belebte Wesen und **что?** (was?) für unbelebte Dinge.\n\n| Genus & Typ | Nominativ | Akkusativ | Regel |\n| :--- | :--- | :--- | :--- |\n| **m. unbelebt** | борщ, сала́т, чай | **борщ, сала́т, чай** | = Nominativ |\n| **m. belebt** | брат, друг, официа́нт | **бра́та, дру́га, официа́нта** | = Genitiv (**-а / -я**) |\n| **n. (alle)** | мя́со, меню́, окно́ | **мя́со, меню́, окно́** | = Nominativ |\n| **f. auf -а** | ры́ба, сестра́, ма́ма | **ры́бу, сестру́, ма́му** | **-а → -у** |\n| **f. auf -я / -ия** | карто́шка, статья́, фами́лия | **карто́шку, статью́, фами́лию** | **-я → -ю** |\n| **f. auf -ь** | соль, дочь, ночь | **соль, дочь, ночь** | = Nominativ |\n\n**Wichtige Besonderheit bei Maskulina auf -а/-я (z. B. па́па, де́душка):** Sie deklinieren im Singular wie Feminina → **я люблю́ де́душку и па́пу**.\n\n**Personalpronomen im Akkusativ:** `я → меня́`, `ты → тебя́`, `он/оно́ → его́`, `она́ → её`, `мы → нас`, `вы → вас`, `они́ → их`.",
+      "examples": [
+        {
+          "ru": "Я зака́зываю борщ, ры́бу и зелёный чай.",
+          "de": "Ich bestelle Borschtsch, Fisch und grünen Tee.",
+          "note_de": "борщ/чай (m. unbelebt = Nom.), ры́бу (f. -а → -у)",
+          "voice": "female"
+        },
+        {
+          "ru": "В кафе́ я жду бра́та и подру́гу.",
+          "de": "Im Café warte ich auf meinen Bruder und eine Freundin.",
+          "note_de": "бра́та (m. belebt → -а), подру́гу (f. → -у)",
+          "voice": "male"
+        },
+        {
+          "ru": "Мы ча́сто встреча́ем де́душку и ба́бушку.",
+          "de": "Wir treffen oft den Großvater und die Großmutter.",
+          "note_de": "де́душка (m. auf -а → -у)",
+          "voice": "female"
+        },
+        {
+          "ru": "Официа́нт хорошо́ зна́ет нас.",
+          "de": "Der Kellner kennt uns gut.",
+          "note_de": "Personalpronomen мы → нас im Akkusativ",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Zwei unentbehrliche Verben: есть (essen) und пить (trinken)",
+      "body_md": "Für das Thema Essen und Trinken benötigen Sie zwei besonders wichtige, nicht ganz regelmäßige Verben:\n\n| Person | есть (essen — unregelmäßig!) | пить (trinken — I. Konj.) |\n| :--- | :--- | :--- |\n| я | **ем** | **пью** |\n| ты | **ешь** | **пьёшь** |\n| он / она́ | **ест** | **пьёт** |\n| мы | **еди́м** | **пьём** |\n| вы | **еди́те** | **пьёте** |\n| они́ | **едя́т** | **пьют** |\n\nBeachten Sie bei **пить** das Weichheitszeichen **ь** in allen Präsensformen sowie **ё** in den betonten Formen `пьёшь, пьёт, пьём, пьёте`. Und **есть** ist eines der wenigen wirklich unregelmäßigen Verben der gesamten russischen Sprache!",
+      "examples": [
+        {
+          "ru": "Что ты ешь на за́втрак?",
+          "de": "Was isst du zum Frühstück?",
+          "note_de": "Unregelmäßiges Verb есть → ты ешь",
+          "voice": "female"
+        },
+        {
+          "ru": "Я ем сыр и хлеб, а брат ест блины́.",
+          "de": "Ich esse Käse und Brot, und mein Bruder isst Blini.",
+          "note_de": "я ем, он ест",
+          "voice": "male"
+        },
+        {
+          "ru": "Мы пьём чёрный ко́фе без са́хара.",
+          "de": "Wir trinken schwarzen Kaffee ohne Zucker.",
+          "note_de": "пить → мы пьём; без + Genitiv!",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Höflich bestellen im Café und Restaurant",
+      "body_md": "Im russischsprachigen Raum gelten klare, höfliche Wendungen für die Gastronomie. Mit diesen Bausteinen klingen Sie sofort natürlich:\n\n- **Мо́жно мне… (+ Akk.)?** — *Darf ich … haben? / Könnte ich … bekommen?*\n- **Принеси́те, пожа́луйста… (+ Akk.)** — *Bringen Sie bitte …*\n- **Я бу́ду… (+ Akk.)** — *Ich nehme … (wörtl. „ich werde [essen/trinken]“)*\n- **без + Genitiv** — *ohne*: `ко́фе без са́хара`, `чай без лимо́на`, `сала́т без лу́ка`\n- **Счёт, пожа́луйста!** — *Die Rechnung, bitte!*\n- **Мо́жно оплати́ть ка́ртой?** — *Kann man mit Karte bezahlen?*",
+      "examples": [
+        {
+          "ru": "Мо́жно мне меню́, пожа́луйста?",
+          "de": "Könnte ich bitte die Speisekarte haben?",
+          "note_de": "Sehr natürliche, höfliche Bitte",
+          "voice": "female"
+        },
+        {
+          "ru": "Я бу́ду пельме́ни и стака́н компо́та.",
+          "de": "Ich nehme Pelmeni und ein Glas Kompott.",
+          "note_de": "Я бу́ду + Akk. = idiomatische Bestellung",
+          "voice": "male"
+        },
+        {
+          "ru": "Принеси́те, пожа́луйста, ко́фе без молока́ и без са́хара.",
+          "de": "Bringen Sie bitte einen Kaffee ohne Milch und ohne Zucker.",
+          "note_de": "без verlangt Genitiv (молока́, са́хара)!",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die goldene Akkusativ-Formel",
+      "body_md": "Im Akkusativ Singular bleiben **Neutra** und **unbelebte Maskulina** völlig unverändert! Aktiv ändern müssen Sie nur zwei Gruppen:\n1. **Feminina auf -а/-я** → **-у/-ю** (*ры́бу, сестру́, карто́шку*)\n2. **belebte Maskulina** → **-а/-я** (*бра́та, дру́га, официа́нта*)"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Nach «без» steht Genitiv, nicht Akkusativ!",
+      "body_md": "Die Präposition **без** (ohne) verlangt **immer den Genitiv**: *без са́хара* (ohne Zucker), *без молока́* (ohne Milch), *без мя́са* (ohne Fleisch). Sagen Sie niemals `*без са́хар`!"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "«Я бу́ду…» im Restaurant",
+      "body_md": "Anstatt wörtlich „Ich möchte bestellen“ zu übersetzen, sagen Russen am Tisch kurz und elegant **Я бу́ду …** (*Ich nehme …*, z. B. *Я бу́ду борщ и чай*). Auch **Мо́жно мне …?** ist stets höflich."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Trinkgeld, Kompott und «ко́фе»",
+      "body_md": "In russischen Restaurants ist ein Trinkgeld (**чаевы́е**, wörtl. „Teegeld“) von etwa 10 % bei gutem Service üblich. Ein beliebtes traditionelles Getränk zum Mittagessen ist **компо́т** (ein leicht gesüßter Fruchtsud). Das Lehnwort **ко́фе** ist standardsprachlich **maskulin** (*чёрный ко́фе*) und indeklinabel."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Die russische Gastfreundschaft und Café-Kultur",
+    "body_md": "Essen nimmt in Russland eine stark soziale Rolle ein. Im klassischen Menü finden sich traditionelle Suppen wie **борщ** (Rote-Bete-Suppe, oft mit Sauerrahm **смета́на**), herzhafte Teigtaschen (**пельме́ни**) sowie **блины́** (dünne Pfannkuchen mit süßer oder herzhafter Füllung). In modernen Großstädten florieren gemütliche **кофе́йни** (Kaffeehäuser), in denen neben Espresso auch Kräuter- und Früchtetees sowie hausgemachte Desserts serviert werden."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l10_v01",
+      "word": "борщ",
+      "plain": "борщ",
+      "transliteration": "borshch",
+      "german": "Borschtsch (Rote-Bete-Suppe)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "борща́",
+        "nominative_pl": "борщи́",
+        "animate": false
+      },
+      "example_ru": "Я бу́ду горя́чий борщ со смета́ной.",
+      "example_de": "Ich nehme heißen Borschtsch mit Sauerrahm.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v02",
+      "word": "сала́т",
+      "plain": "салат",
+      "transliteration": "salat",
+      "german": "Salat",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сала́та",
+        "nominative_pl": "сала́ты",
+        "animate": false
+      },
+      "example_ru": "Принеси́те, пожа́луйста, све́жий сала́т.",
+      "example_de": "Bringen Sie bitte einen frischen Salat.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v03",
+      "word": "пельме́ни",
+      "plain": "пельмени",
+      "transliteration": "pel'meni",
+      "german": "Pelmeni (gefüllte Teigtaschen)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "пельме́ней",
+        "nominative_pl": "пельме́ни",
+        "animate": false,
+        "notes": "meist im Plural verwendet (Sg. пельме́нь, m.)"
+      },
+      "example_ru": "Сестра́ о́чень лю́бит пельме́ни.",
+      "example_de": "Meine Schwester isst Pelmeni sehr gern.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v04",
+      "word": "котле́та",
+      "plain": "котлета",
+      "transliteration": "kotleta",
+      "german": "Frikadelle, Fleischpflanzerl",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "котле́ты",
+        "nominative_pl": "котле́ты",
+        "animate": false
+      },
+      "example_ru": "На обе́д я ем котле́ту с карто́шкой.",
+      "example_de": "Zum Mittagessen esse ich eine Frikadelle mit Kartoffeln.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v05",
+      "word": "ры́ба",
+      "plain": "рыба",
+      "transliteration": "ryba",
+      "german": "Fisch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ры́бы",
+        "nominative_pl": "ры́бы",
+        "animate": false,
+        "notes": "als Speise unbelebt (auch lebendig im Akk. Sg. gleich: ры́бу)"
+      },
+      "example_ru": "Ве́чером мы гото́вим ры́бу с ри́сом.",
+      "example_de": "Abends bereiten wir Fisch mit Reis zu.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v06",
+      "word": "мя́со",
+      "plain": "мясо",
+      "transliteration": "myaso",
+      "german": "Fleisch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "мя́са",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Она́ не ест мя́со, она́ вегетариа́нка.",
+      "example_de": "Sie isst kein Fleisch, sie ist Vegetarierin.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v07",
+      "word": "ку́рица",
+      "plain": "курица",
+      "transliteration": "kuritsa",
+      "german": "Huhn, Hähnchen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ку́рицы",
+        "nominative_pl": "ку́ры",
+        "animate": false,
+        "notes": "als Speise unbelebt; unregelmäßiger Plural ку́ры"
+      },
+      "example_ru": "Я зака́зываю сала́т и ку́рицу.",
+      "example_de": "Ich bestelle Salat und Hähnchen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v08",
+      "word": "карто́шка",
+      "plain": "картошка",
+      "transliteration": "kartoshka",
+      "german": "Kartoffeln (Alltagswort)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "карто́шки",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "Kollektivum; offiziell карто́фель (m.)"
+      },
+      "example_ru": "Брат лю́бит жа́реную карто́шку.",
+      "example_de": "Mein Bruder mag Bratkartoffeln.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v09",
+      "word": "хлеб",
+      "plain": "хлеб",
+      "transliteration": "khleb",
+      "german": "Brot",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "хле́ба",
+        "nominative_pl": "хлеба́",
+        "animate": false
+      },
+      "example_ru": "Мо́жно ещё чёрный хлеб, пожа́луйста?",
+      "example_de": "Könnte ich bitte noch Schwarzbrot haben?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v10",
+      "word": "сыр",
+      "plain": "сыр",
+      "transliteration": "syr",
+      "german": "Käse",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сы́ра",
+        "nominative_pl": "сыры́",
+        "animate": false
+      },
+      "example_ru": "У́тром я ем хлеб и сыр.",
+      "example_de": "Morgens esse ich Brot und Käse.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v11",
+      "word": "блин",
+      "plain": "блин",
+      "transliteration": "blin",
+      "german": "Blin (dünner Pfannkuchen)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "блина́",
+        "nominative_pl": "блины́",
+        "animate": false
+      },
+      "example_ru": "Ба́бушка всегда́ гото́вит вку́сные блины́.",
+      "example_de": "Die Großmutter macht immer leckere Blini.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v12",
+      "word": "сок",
+      "plain": "сок",
+      "transliteration": "sok",
+      "german": "Saft",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "со́ка",
+        "nominative_pl": "со́ки",
+        "animate": false
+      },
+      "example_ru": "Ребёнок пьёт я́блочный сок.",
+      "example_de": "Das Kind trinkt Apfelsaft.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v13",
+      "word": "компо́т",
+      "plain": "компот",
+      "transliteration": "kompot",
+      "german": "Kompott (Fruchtgetränk)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "компо́та",
+        "nominative_pl": "компо́ты",
+        "animate": false
+      },
+      "example_ru": "Я бу́ду стака́н холо́дного компо́та.",
+      "example_de": "Ich nehme ein Glas kaltes Kompott.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v14",
+      "word": "десе́рт",
+      "plain": "десерт",
+      "transliteration": "desert",
+      "german": "Dessert, Nachtisch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "десе́рта",
+        "nominative_pl": "десе́рты",
+        "animate": false
+      },
+      "example_ru": "На десе́рт мы зака́зываем торт и ко́фе.",
+      "example_de": "Als Nachtisch bestellen wir Torte und Kaffee.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v15",
+      "word": "меню́",
+      "plain": "меню",
+      "transliteration": "menyu",
+      "german": "Speisekarte, Menü",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "меню́",
+        "nominative_pl": "меню́",
+        "animate": false,
+        "notes": "indeklinabel"
+      },
+      "example_ru": "Извини́те, мо́жно меню́?",
+      "example_de": "Entschuldigung, darf ich die Speisekarte haben?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v16",
+      "word": "зака́з",
+      "plain": "заказ",
+      "transliteration": "zakaz",
+      "german": "Bestellung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "зака́за",
+        "nominative_pl": "зака́зы",
+        "animate": false
+      },
+      "example_ru": "Ваш зака́з уже́ гото́в!",
+      "example_de": "Ihre Bestellung ist schon fertig!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v17",
+      "word": "счёт",
+      "plain": "счёт",
+      "transliteration": "schyot",
+      "german": "Rechnung (auch: Konto, Spielstand)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "счёта",
+        "nominative_pl": "счета́",
+        "animate": false
+      },
+      "example_ru": "Принеси́те, пожа́луйста, счёт!",
+      "example_de": "Bringen Sie bitte die Rechnung!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v18",
+      "word": "официа́нт",
+      "plain": "официант",
+      "transliteration": "ofitsiant",
+      "german": "Kellner",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "официа́нта",
+        "nominative_pl": "официа́нты",
+        "animate": true
+      },
+      "example_ru": "Мы зовём официа́нта.",
+      "example_de": "Wir rufen den Kellner.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v19",
+      "word": "официа́нтка",
+      "plain": "официантка",
+      "transliteration": "ofitsiantka",
+      "german": "Kellnerin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "официа́нтки",
+        "nominative_pl": "официа́нтки",
+        "animate": true
+      },
+      "example_ru": "Официа́нтка бы́стро прино́сит зака́з.",
+      "example_de": "Die Kellnerin bringt schnell die Bestellung.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v20",
+      "word": "чаевы́е",
+      "plain": "чаевые",
+      "transliteration": "chayevyye",
+      "german": "Trinkgeld",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "чаевы́х",
+        "nominative_pl": "чаевы́е",
+        "animate": false,
+        "notes": "Pluraletantum (substantiviertes Adjektiv)"
+      },
+      "example_ru": "Мы оставля́ем хоро́шие чаевы́е.",
+      "example_de": "Wir lassen ein gutes Trinkgeld da.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v21",
+      "word": "ча́шка",
+      "plain": "чашка",
+      "transliteration": "chashka",
+      "german": "Tasse",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ча́шки",
+        "nominative_pl": "ча́шки",
+        "animate": false
+      },
+      "example_ru": "Мо́жно ча́шку зелёного ча́я?",
+      "example_de": "Darf ich eine Tasse grünen Tee haben?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v22",
+      "word": "стака́н",
+      "plain": "стакан",
+      "transliteration": "stakan",
+      "german": "Glas (Trinkglas)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "стака́на",
+        "nominative_pl": "стака́ны",
+        "animate": false
+      },
+      "example_ru": "Принеси́те стака́н воды́ без га́за.",
+      "example_de": "Bringen Sie ein Glas Wasser ohne Kohlensäure.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v23",
+      "word": "са́хар",
+      "plain": "сахар",
+      "transliteration": "sakhar",
+      "german": "Zucker",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "са́хара",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Я всегда́ пью ко́фе без са́хара.",
+      "example_de": "Ich trinke Kaffee immer ohne Zucker.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v24",
+      "word": "соль",
+      "plain": "соль",
+      "transliteration": "sol'",
+      "german": "Salz",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "со́ли",
+        "nominative_pl": "со́ли",
+        "animate": false
+      },
+      "example_ru": "Переда́йте, пожа́луйста, соль.",
+      "example_de": "Reichen Sie bitte das Salz.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v25",
+      "word": "брат",
+      "plain": "брат",
+      "transliteration": "brat",
+      "german": "Bruder",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "бра́та",
+        "nominative_pl": "бра́тья",
+        "animate": true
+      },
+      "example_ru": "В кафе́ я встреча́ю бра́та.",
+      "example_de": "Im Café treffe ich meinen Bruder.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v26",
+      "word": "сестра́",
+      "plain": "сестра",
+      "transliteration": "sestra",
+      "german": "Schwester",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "сестры́",
+        "nominative_pl": "сёстры",
+        "animate": true
+      },
+      "example_ru": "Я о́чень люблю́ свою́ сестру́.",
+      "example_de": "Ich habe meine Schwester sehr lieb.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v27",
+      "word": "де́душка",
+      "plain": "дедушка",
+      "transliteration": "dedushka",
+      "german": "Großvater, Opa",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "де́душки",
+        "nominative_pl": "де́душки",
+        "animate": true,
+        "notes": "m., aber Deklination auf -а (Akk. де́душку)"
+      },
+      "example_ru": "Мы ждём де́душку у рестора́на.",
+      "example_de": "Wir warten vor dem Restaurant auf den Großvater.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v28",
+      "word": "ба́бушка",
+      "plain": "бабушка",
+      "transliteration": "babushka",
+      "german": "Großmutter, Oma",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ба́бушки",
+        "nominative_pl": "ба́бушки",
+        "animate": true
+      },
+      "example_ru": "В воскресе́нье мы навеща́ем ба́бушку.",
+      "example_de": "Am Sonntag besuchen wir die Großmutter.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v29",
+      "word": "друг",
+      "plain": "друг",
+      "transliteration": "drug",
+      "german": "Freund",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "дру́га",
+        "nominative_pl": "друзья́",
+        "animate": true
+      },
+      "example_ru": "Я хорошо́ зна́ю твоего́ дру́га.",
+      "example_de": "Ich kenne deinen Freund gut.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v30",
+      "word": "подру́га",
+      "plain": "подруга",
+      "transliteration": "podruga",
+      "german": "Freundin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "подру́ги",
+        "nominative_pl": "подру́ги",
+        "animate": true
+      },
+      "example_ru": "А́нна ви́дит ста́рую подру́гу.",
+      "example_de": "Anna sieht eine alte Freundin.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v31",
+      "word": "есть",
+      "plain": "есть",
+      "transliteration": "yest'",
+      "german": "essen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "съесть",
+        "conjugation": "irreg",
+        "form_1sg": "ем",
+        "form_3pl": "едя́т",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Днём я ем суп и сала́т.",
+      "example_de": "Mittags esse ich Suppe und Salat.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v32",
+      "word": "пить",
+      "plain": "пить",
+      "transliteration": "pit'",
+      "german": "trinken",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "вы́пить",
+        "conjugation": "I",
+        "form_1sg": "пью",
+        "form_3pl": "пьют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "У́тром мы пьём ко́фе и́ли чай.",
+      "example_de": "Morgens trinken wir Kaffee oder Tee.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v33",
+      "word": "зака́зывать",
+      "plain": "заказывать",
+      "transliteration": "zakazyvat'",
+      "german": "bestellen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "заказа́ть",
+        "conjugation": "I",
+        "form_1sg": "зака́зываю",
+        "form_3pl": "зака́зывают",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Го́сти зака́зывают десе́рт и компо́т.",
+      "example_de": "Die Gäste bestellen Dessert und Kompott.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v34",
+      "word": "приноси́ть",
+      "plain": "приносить",
+      "transliteration": "prinosit'",
+      "german": "bringen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "принести́",
+        "conjugation": "II",
+        "form_1sg": "приношу́",
+        "form_3pl": "прино́сят",
+        "case_government": "кого́? / что? (Akk.) кому́? (Dat.)"
+      },
+      "example_ru": "Официа́нт прино́сит счёт.",
+      "example_de": "Der Kellner bringt die Rechnung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v35",
+      "word": "встреча́ть",
+      "plain": "встречать",
+      "transliteration": "vstrechat'",
+      "german": "treffen, abholen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "встре́тить",
+        "conjugation": "I",
+        "form_1sg": "встреча́ю",
+        "form_3pl": "встреча́ют",
+        "case_government": "кого́? / что? (Akk.)"
+      },
+      "example_ru": "Ве́чером я встреча́ю дру́га у кафе́.",
+      "example_de": "Abends treffe ich einen Freund beim Café.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v36",
+      "word": "ждать",
+      "plain": "ждать",
+      "transliteration": "zhdat'",
+      "german": "warten auf",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "подожда́ть",
+        "conjugation": "I",
+        "form_1sg": "жду",
+        "form_3pl": "ждут",
+        "case_government": "кого́? / что? (Akk. oder Gen.)"
+      },
+      "example_ru": "Мы ждём зака́з два́дцать мину́т.",
+      "example_de": "Wir warten zwanzig Minuten auf die Bestellung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v37",
+      "word": "пожа́луйста",
+      "plain": "пожалуйста",
+      "transliteration": "pozhaluysta",
+      "german": "bitte; gern geschehen",
+      "pos": "particle",
+      "grammar": {
+        "notes": "Aussprache oft verkürzt [pɐˈʐaɫʊstə]"
+      },
+      "example_ru": "Мо́жно стака́н со́ка, пожа́луйста?",
+      "example_de": "Darf ich bitte ein Glas Saft haben?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v38",
+      "word": "вку́сный",
+      "plain": "вкусный",
+      "transliteration": "vkusnyy",
+      "german": "lecker, schmackhaft",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "m. вку́сный, f. вку́сная, n. вку́сное, pl. вку́сные"
+      },
+      "example_ru": "Э́тот борщ о́чень вку́сный!",
+      "example_de": "Dieser Borschtsch ist sehr lecker!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v39",
+      "word": "све́жий",
+      "plain": "свежий",
+      "transliteration": "svezhiy",
+      "german": "frisch",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Weiches Adjektiv nach ж: све́жая, све́жее, све́жие"
+      },
+      "example_ru": "Я покупа́ю све́жий хлеб и сыр.",
+      "example_de": "Ich kaufe frisches Brot und Käse.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v40",
+      "word": "без",
+      "plain": "без",
+      "transliteration": "bez",
+      "german": "ohne",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "verlangt immer Genitiv!"
+      },
+      "example_ru": "Мне, пожа́луйста, чай без са́хара.",
+      "example_de": "Für mich bitte Tee ohne Zucker.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v41",
+      "word": "суп",
+      "plain": "суп",
+      "transliteration": "sup",
+      "german": "Suppe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "су́па",
+        "nominative_pl": "супы́",
+        "animate": false
+      },
+      "example_ru": "На обе́д я обы́чно ем горя́чий суп.",
+      "example_de": "Zum Mittagessen esse ich normalerweise warme Suppe.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v42",
+      "word": "ка́ша",
+      "plain": "каша",
+      "transliteration": "kasha",
+      "german": "Brei, Grütze",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ка́ши",
+        "nominative_pl": "ка́ши",
+        "animate": false,
+        "notes": "Akk. Sg. ка́шу; klassisches russisches Frühstück"
+      },
+      "example_ru": "У́тром мы за́втракаем вку́сной ка́шей.",
+      "example_de": "Morgens frühstücken wir leckeren Brei.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v43",
+      "word": "бу́лка",
+      "plain": "булка",
+      "transliteration": "bulka",
+      "german": "Brötchen, Weißbrot",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "бу́лки",
+        "nominative_pl": "бу́лки",
+        "animate": false,
+        "notes": "Akk. Sg. бу́лку"
+      },
+      "example_ru": "Да́йте, пожа́луйста, све́жую бу́лку и сыр.",
+      "example_de": "Geben Sie mir bitte ein frisches Brötchen und Käse.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v44",
+      "word": "пиро́г",
+      "plain": "пирог",
+      "transliteration": "pirog",
+      "german": "Kuchen, Pastete",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пирога́",
+        "nominative_pl": "пироги́",
+        "animate": false,
+        "notes": "7-Buchstaben-Regel: г → ги"
+      },
+      "example_ru": "Мы заказа́ли пиро́г с я́блоками и чай.",
+      "example_de": "Wir haben Apfelkuchen und Tee bestellt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v45",
+      "word": "торт",
+      "plain": "торт",
+      "transliteration": "tort",
+      "german": "Torte",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "то́рта",
+        "nominative_pl": "то́рты",
+        "animate": false,
+        "notes": "Betonung bleibt im Plural auf о: то́рты!"
+      },
+      "example_ru": "На пра́здник официа́нт принёс большо́й торт.",
+      "example_de": "Für die Feier brachte der Kellner eine große Torte.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v46",
+      "word": "пече́нье",
+      "plain": "печенье",
+      "transliteration": "pechen'e",
+      "german": "Keks, Kekse, Gebäck",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "пече́нья",
+        "nominative_pl": "пече́нья",
+        "animate": false,
+        "notes": "oft als Kollektivum im Singular gebraucht"
+      },
+      "example_ru": "К ко́фе я взял сла́дкое пече́нье.",
+      "example_de": "Zum Kaffee habe ich süßes Gebäck genommen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l10_v47",
+      "word": "ча́йник",
+      "plain": "чайник",
+      "transliteration": "chaynik",
+      "german": "Teekanne, Wasserkocher",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ча́йника",
+        "nominative_pl": "ча́йники",
+        "animate": false
+      },
+      "example_ru": "Принеси́те, пожа́луйста, ча́йник зелёного ча́я.",
+      "example_de": "Bringen Sie bitte eine Kanne grünen Tee.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l10_v48",
+      "word": "кру́жка",
+      "plain": "кружка",
+      "transliteration": "kruzhka",
+      "german": "Becher, Henkeltasse",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "кру́жки",
+        "nominative_pl": "кру́жки",
+        "animate": false,
+        "notes": "Akk. Sg. кру́жку"
+      },
+      "example_ru": "На столе́ стои́т больша́я кру́жка ко́фе.",
+      "example_de": "Auf dem Tisch steht eine große Tasse Kaffee.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l10_d01",
+      "title_de": "Bestellung im Café",
+      "title_ru": "Зака́з в кафе́",
+      "context_de": "Anna bestellt in einem gemütlichen Moskauer Café ein Mittagessen und achtet auf höfliche Formulierungen.",
+      "lines": [
+        {
+          "speaker": "Официа́нт",
+          "voice": "male",
+          "ru": "До́брый день! Вот меню́. Вы уже́ гото́вы сде́лать зака́з?",
+          "de": "Guten Tag! Hier ist die Speisekarte. Sind Sie schon bereit zu bestellen?",
+          "note_de": "сде́лать зака́з = eine Bestellung aufgeben"
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "До́брый день! Да, спаси́бо. Мо́жно мне, пожа́луйста, борщ и све́жий сала́т?",
+          "de": "Guten Tag! Ja, danke. Könnte ich bitte Borschtsch und einen frischen Salat haben?",
+          "note_de": "Höfliche Bitte: Мо́жно мне, пожа́луйста…"
+        },
+        {
+          "speaker": "Официа́нт",
+          "voice": "male",
+          "ru": "Коне́чно. Борщ со смета́ной? И сала́т без лу́ка?",
+          "de": "Natürlich. Borschtsch mit Sauerrahm? Und den Salat ohne Zwiebeln?",
+          "note_de": "без лу́ка (Genitiv von лук)"
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Борщ со смета́ной, да, а сала́т, пожа́луйста, без лу́ка и без ма́сла.",
+          "de": "Borschtsch mit Sauerrahm, ja, und den Salat bitte ohne Zwiebeln und ohne Öl.",
+          "note_de": "без + Genitiv: без лу́ка, без ма́сла"
+        },
+        {
+          "speaker": "Официа́нт",
+          "voice": "male",
+          "ru": "Хорошо́. А что вы бу́дете пить?",
+          "de": "Gut. Und was werden Sie trinken?",
+          "note_de": "Standardfrage der Bedienung: Что вы бу́дете пить?"
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Я бу́ду чёрный ко́фе без са́хара и стака́н воды́ без га́за.",
+          "de": "Ich nehme schwarzen Kaffee ohne Zucker und ein Glas stilles Wasser.",
+          "note_de": "ко́фе (m.), без са́хара, без га́за (Gen.)"
+        },
+        {
+          "speaker": "Официа́нт",
+          "voice": "male",
+          "ru": "Что́-нибудь на десе́рт? У нас сего́дня вку́сные блины́.",
+          "de": "Etwas zum Nachtisch? Wir haben heute leckere Blini.",
+          "note_de": "на десе́рт = als Nachtisch"
+        },
+        {
+          "speaker": "А́нна",
+          "voice": "female",
+          "ru": "Спаси́бо, не на́до. То́лько счёт пото́м, пожа́луйста, ка́ртой.",
+          "de": "Danke, nicht nötig. Nur die Rechnung später bitte, mit Karte.",
+          "note_de": "Спаси́бо, не на́до = Danke, nein (höfliche Ablehnung)"
+        },
+        {
+          "speaker": "Официа́нт",
+          "voice": "male",
+          "ru": "Договори́лись! Прия́тного аппети́та!",
+          "de": "Abgemacht! Guten Appetit!",
+          "note_de": "Прия́тного аппети́та! (Genitiv-Wunschformel)"
+        }
+      ]
+    },
+    {
+      "id": "ru_l10_d02",
+      "title_de": "Auf wen wartest du?",
+      "title_ru": "Кого́ ты ждёшь?",
+      "context_de": "Dmitri und Jelena begegnen sich vor einem Restaurant; hier wird der belebte Akkusativ geübt.",
+      "lines": [
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "Приве́т, Еле́на! Кого́ ты ждёшь?",
+          "de": "Hallo Jelena! Auf wen wartest du?",
+          "note_de": "кого́? = Akkusativfrage für Personen"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Приве́т! Я жду бра́та и его́ подру́гу. Мы вме́сте обе́даем.",
+          "de": "Hallo! Ich warte auf meinen Bruder und seine Freundin. Wir essen zusammen zu Mittag.",
+          "note_de": "бра́та (m. belebt), подру́гу (f. -а → -у)"
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "О, я хорошо́ зна́ю твоего́ бра́та! А де́душку вы то́же ждёте?",
+          "de": "Oh, ich kenne deinen Bruder gut! Und wartet ihr auch auf den Großvater?",
+          "note_de": "де́душка (m. auf -а → -у)"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Нет, де́душку и ба́бушку мы встреча́ем ве́чером до́ма.",
+          "de": "Nein, Großvater und Großmutter treffen wir abends zu Hause.",
+          "note_de": "встреча́ть кого́? (+ Akk.)"
+        },
+        {
+          "speaker": "Дми́трий",
+          "voice": "male",
+          "ru": "А вон и официа́нт! Он уже́ прино́сит меню́ на терра́су.",
+          "de": "Und dort ist der Kellner! Er bringt schon die Speisekarte auf die Terrasse.",
+          "note_de": "приноси́ть → прино́сит (II. Konj.)"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Отли́чно! Пора́ зака́зывать обе́д.",
+          "de": "Ausgezeichnet! Es ist Zeit, das Mittagessen zu bestellen.",
+          "note_de": "пора́ + Infinitiv = es ist Zeit zu…"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l10_r01",
+    "title_de": "Familienessen im Restaurant",
+    "title_ru": "Семе́йный обе́д в рестора́не",
+    "text_ru": "В воскресе́нье вся семья́ идёт в небольшо́й рестора́н в це́нтре. У вхо́да мы встреча́ем де́душку, ба́бушку и моего́ дру́га Па́вла. Официа́нт сра́зу прино́сит меню́.\n\nДе́душка зака́зывает борщ, чёрный хлеб и стака́н компо́та. Ба́бушка не ест мя́со, поэ́тому она́ берёт ры́бу и све́жий сала́т без са́хара и без со́ли. Брат и сестра́ едя́т пельме́ни, а я зака́зываю котле́ту с карто́шкой. На десе́рт мы все пьём чай и́ли ко́фе без молока́.\n\nОбе́д о́чень вку́сный! Пото́м мы про́сим счёт, пла́тим ка́ртой и оставля́ем официа́нту хоро́шие чаевы́е.",
+    "translation_de": "Am Sonntag geht die ganze Familie in ein kleines Restaurant im Zentrum. Am Eingang treffen wir den Großvater, die Großmutter und meinen Freund Pawel. Der Kellner bringt sofort die Speisekarte.\n\nDer Großvater bestellt Borschtsch, Schwarzbrot und ein Glas Kompott. Die Großmutter isst kein Fleisch, deshalb nimmt sie Fisch und einen frischen Salat ohne Zucker und ohne Salz. Bruder und Schwester essen Pelmeni, und ich bestelle eine Frikadelle mit Kartoffeln. Zum Nachtisch trinken wir alle Tee oder Kaffee ohne Milch.\n\nDas Mittagessen ist sehr lecker! Danach bitten wir um die Rechnung, zahlen mit Karte und lassen dem Kellner ein gutes Trinkgeld da.",
+    "notes_de": "Beachten Sie das Nebeneinander von belebten Objekten (де́душку, ба́бушку, дру́га Па́вла), femininen Objekten (ры́бу, котле́ту) und unbelebten Maskulina/Neutra (борщ, хлеб, сала́т, мя́со, счёт). Nach без folgt stets der Genitiv: без са́хара, без со́ли, без молока́."
+  },
+  "exercises": [
+    {
+      "id": "ru_l10_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Akkusativform des belebten Substantivs.",
+      "sentence_ru": "В кафе́ я жду ___ и подру́гу.",
+      "sentence_de": "Im Café warte ich auf meinen Bruder und eine Freundin.",
+      "options": [
+        "брат",
+        "бра́та",
+        "бра́ту",
+        "бра́том"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "«брат» ist maskulin und belebt. Deshalb gleicht der Akkusativ Singular dem Genitiv: бра́та."
+    },
+    {
+      "id": "ru_l10_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Welcher Kasus steht nach «без»?",
+      "sentence_ru": "Мо́жно мне ко́фе без ___?",
+      "sentence_de": "Darf ich einen Kaffee ohne Zucker haben?",
+      "options": [
+        "са́хар",
+        "са́хару",
+        "са́хара",
+        "са́харом"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "Die Präposition «без» (ohne) verlangt immer den Genitiv Singular: без са́хара."
+    },
+    {
+      "id": "ru_l10_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Form des unregelmäßigen Verbs «есть».",
+      "sentence_ru": "Брат и сестра́ ___ пельме́ни.",
+      "sentence_de": "Bruder und Schwester essen Pelmeni.",
+      "options": [
+        "ем",
+        "ест",
+        "еди́м",
+        "едя́т"
+      ],
+      "correct_index": 3,
+      "voice": "female",
+      "explanation_de": "Bei zwei Personen im Subjekt (они́) lautet die Form von «есть» in der 3. Person Plural: едя́т."
+    },
+    {
+      "id": "ru_l10_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Akkusativform für «ры́ба» und «мя́со».",
+      "sentence_ru": "Я не ем мя́со, я зака́зываю ___.",
+      "sentence_de": "Ich esse kein Fleisch, ich bestelle Fisch.",
+      "options": [
+        "ры́ба",
+        "ры́бу",
+        "ры́бы",
+        "ры́бой"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Feminina auf -а erhalten im Akkusativ Singular die Endung -у: ры́бу."
+    },
+    {
+      "id": "ru_l10_e05",
+      "type": "word_bank",
+      "prompt_de": "Baue die höfliche Bestellung: „Darf ich bitte eine Tasse Kaffee ohne Zucker haben?“",
+      "target_tokens": [
+        "Мо́жно",
+        "ча́шку",
+        "ко́фе",
+        "без",
+        "са́хара,",
+        "пожа́луйста?"
+      ],
+      "distractors": [
+        "ча́шка",
+        "са́хар",
+        "ча́шки"
+      ],
+      "translation_ru": "Мо́жно ча́шку ко́фе без са́хара, пожа́луйста?",
+      "voice": "female",
+      "explanation_de": "«ча́шку» steht im Akkusativ (-а → -у), «ко́фе» ist indeklinabel, und nach «без» folgt der Genitiv «са́хара»."
+    },
+    {
+      "id": "ru_l10_e06",
+      "type": "word_bank",
+      "prompt_de": "Baue den Satz: „Wir treffen den Großvater am Restaurant.“",
+      "target_tokens": [
+        "Мы",
+        "встреча́ем",
+        "де́душку",
+        "у",
+        "рестора́на."
+      ],
+      "distractors": [
+        "де́душка",
+        "де́душки",
+        "встреча́ет"
+      ],
+      "translation_ru": "Мы встреча́ем де́душку у рестора́на.",
+      "voice": "male",
+      "explanation_de": "Obwohl «де́душка» maskulin ist, wird es wie ein Femininum auf -а dekliniert: Akkusativ де́душку."
+    },
+    {
+      "id": "ru_l10_e07",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre die Bestellung und wähle die korrekte Bedeutung.",
+      "audio_text_ru": "Я бу́ду борщ, све́жий сала́т без лу́ка и стака́н компо́та.",
+      "voice": "female",
+      "options": [
+        "Ich nehme Borschtsch, frischen Salat ohne Zwiebeln und ein Glas Kompott.",
+        "Ich nehme Pelmeni, Käse und schwarzen Kaffee mit Zucker.",
+        "Ich warte auf meinen Freund und die Kellnerin.",
+        "Ich möchte sofort die Rechnung mit Karte bezahlen."
+      ],
+      "correct_index": 0,
+      "explanation_de": "«Я бу́ду» leitet die Bestellung ein; «без лу́ка» = ohne Zwiebeln; «стака́н компо́та» = ein Glas Kompott."
+    },
+    {
+      "id": "ru_l10_e08",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage des Kellners und wähle die natürlichste Antwort.",
+      "audio_text_ru": "Что вы бу́дете пить?",
+      "voice": "male",
+      "options": [
+        "Я бу́ду зелёный чай без са́хара.",
+        "Я жду своего́ дру́га.",
+        "Нет, спаси́бо, о́чень вку́сный борщ.",
+        "Э́то моя́ сестра́ А́нна."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Auf die Frage nach dem Getränk («Что вы бу́дете пить?») passt «Я бу́ду зелёный чай без са́хара.»"
+    },
+    {
+      "id": "ru_l10_e09",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "сыр",
+      "voice": "male",
+      "phonetic_focus_de": "Harter vs. weicher Anlaut / Vokal ы vs. и: сыр / сир",
+      "options": [
+        {
+          "ru": "сыр",
+          "plain": "сыр",
+          "german": "Käse"
+        },
+        {
+          "ru": "сир",
+          "plain": "сир",
+          "german": "Sire (veraltete Anrede)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "In «сыр» bleibt das с hart vor dem tiefen Zentralvokal ы [sɨr]."
+    },
+    {
+      "id": "ru_l10_e10",
+      "type": "minimal_pair",
+      "prompt_de": "Welche Form hörst du?",
+      "audio_text_ru": "бра́та",
+      "voice": "female",
+      "phonetic_focus_de": "Nominativ vs. belebter Akkusativ (Genitivendung): брат / бра́та",
+      "options": [
+        {
+          "ru": "брат",
+          "plain": "брат",
+          "german": "Bruder (Nominativ)"
+        },
+        {
+          "ru": "бра́та",
+          "plain": "брата",
+          "german": "den Bruder (Akkusativ)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Die unbetonte Endung -а in «бра́та» wird als kurzes [ə] hörbar und kennzeichnet den belebten Akkusativ."
+    },
+    {
+      "id": "ru_l10_e11",
+      "type": "matching_pairs",
+      "mode": "nom_case",
+      "prompt_de": "Ordne jedem Substantiv im Nominativ seinen korrekten Akkusativ Singular zu.",
+      "pairs": [
+        {
+          "left": "официа́нт",
+          "right": "официа́нта"
+        },
+        {
+          "left": "сестра́",
+          "right": "сестру́"
+        },
+        {
+          "left": "де́душка",
+          "right": "де́душку"
+        },
+        {
+          "left": "борщ",
+          "right": "борщ"
+        },
+        {
+          "left": "друг",
+          "right": "дру́га"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Belebte Maskulina → -а (официа́нта, дру́га), -а-Stämme → -у (сестру́, де́душку), unbelebtes Maskulinum → unverändert (борщ)."
+    },
+    {
+      "id": "ru_l10_e12",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre genau zu und ordne jedes Audio dem passenden Gastronomiebegriff zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "пельме́ни",
+          "audio_ru": "пельме́ни"
+        },
+        {
+          "left": "Audio 2",
+          "right": "компо́т",
+          "audio_ru": "компо́т"
+        },
+        {
+          "left": "Audio 3",
+          "right": "чаевы́е",
+          "audio_ru": "чаевы́е"
+        },
+        {
+          "left": "Audio 4",
+          "right": "официа́нтка",
+          "audio_ru": "официа́нтка"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Üben Sie das Erkennen von betonten Vokalen in typischen Restaurantwörtern."
+    },
+    {
+      "id": "ru_l10_e13",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die kurze Notiz und beantworte die Frage.",
+      "passage_ru": "Па́вел и О́льга обе́дают в кафе́. Па́вел зака́зывает ку́рицу с карто́шкой и сок. О́льга не ест мя́со, поэ́тому она́ берёт ры́бу и чай без са́хара. На десе́рт они́ вме́сте зака́зывают блины́.",
+      "question_de": "Was bestellen Pawel und Olga gemeinsam zum Nachtisch?",
+      "options": [
+        "Kuchen und Kaffee",
+        "Blini (dünne Pfannkuchen)",
+        "Einen frischen Salat",
+        "Ein Glas Kompott"
+      ],
+      "correct_index": 1,
+      "explanation_de": "Im letzten Satz steht: «На десе́рт они́ вме́сте зака́зывают блины́.»"
+    },
+    {
+      "id": "ru_l10_e14",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Form von «пить».",
+      "sentence_ru": "У́тром я всегда́ ___ чёрный чай.",
+      "sentence_de": "Morgens trinke ich immer schwarzen Tee.",
+      "options": [
+        "пью",
+        "пьёшь",
+        "пьёт",
+        "пьют"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Die 1. Person Singular von пить lautet пью (mit Weichheitszeichen ь)."
+    },
+    {
+      "id": "ru_l10_e15",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Speisen und Tischbegriffe richtig zu.",
+      "pairs": [
+        {
+          "left": "счёт",
+          "right": "Rechnung"
+        },
+        {
+          "left": "ча́шка",
+          "right": "Tasse"
+        },
+        {
+          "left": "са́хар",
+          "right": "Zucker"
+        },
+        {
+          "left": "соль",
+          "right": "Salz"
+        },
+        {
+          "left": "десе́рт",
+          "right": "Nachtisch"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Diese fünf Wörter begegnen Ihnen bei fast jedem Restaurantbesuch."
+    }
+  ]
+}

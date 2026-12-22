@@ -1,0 +1,1121 @@
+{
+  "id": 5,
+  "module_id": 1,
+  "language_code": "ru",
+  "title_de": "Personalpronomen, Null-Kopula im Präsens, Herkunft & Länder",
+  "title_ru": "Местоиме́ния, стра́ны и национа́льности",
+  "subtitle_de": "Wer du bist, woher du kommst und welche Sprachen du sprichst",
+  "level": "A0–A1",
+  "estimated_minutes": 30,
+  "xp_reward": 140,
+  "summary_de": "In dieser Lektion beherrschst du die acht russischen Personalpronomen und das Herzstück der russischen Gegenwartssätze: die Null-Kopula. Du lernst, wie man ohne das Verb „sein“ Identität, Beruf, Herkunft und Sprachkenntnisse ausdrückt, und baust einen sicheren Wortschatz zu Ländern, Städten, Nationalitäten und Sprachen auf.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Die Personalpronomen (Ли́чные местоиме́ния)",
+      "body_md": "Das russische System der Personalpronomen unterscheidet im Singular der 3. Person drei Genera (`он`, `она́`, `оно́`), im Plural dagegen gibt es **nur eine gemeinsame Form** (`они́`) für Personen und Sachen.\n\n| Person | Singular | Plural |\n|---|---|---|\n| 1. Person | **я** (ich) | **мы** (wir) |\n| 2. Person | **ты** (du) | **вы** (ihr / Sie) |\n| 3. Person | **он** (er), **она́** (sie), **оно́** (es) | **они́** (sie Pl.) |\n\nWichtig für das grammatische Geschlecht: `он`, `она́` und `оно́` ersetzen nicht nur Personen, sondern **alle Substantive** entsprechend ihrem grammatischen Genus — etwa `го́род → он` (der Stadtname ist maskulin), `страна́ → она́`, `окно́ → оно́`.",
+      "examples": [
+        {
+          "ru": "Я студе́нт, а она́ преподава́тель.",
+          "de": "Ich bin Student, und sie ist Dozentin.",
+          "note_de": "Kein Verb ‚sein‘ im Präsens",
+          "voice": "male"
+        },
+        {
+          "ru": "Вот Берли́н. Он о́чень краси́вый.",
+          "de": "Hier ist Berlin. Es (wörtl. er) ist sehr schön.",
+          "note_de": "Берли́н ist maskulin → он",
+          "voice": "female"
+        },
+        {
+          "ru": "Э́то А́нна и Макс. Они́ из Герма́нии.",
+          "de": "Das sind Anna und Max. Sie kommen aus Deutschland.",
+          "note_de": "они́ für alle Plurale",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Die Null-Kopula im Präsens (und der Gedankenstrich)",
+      "body_md": "Anders als Deutsch (*ich **bin** Student*) lässt das Russische das Verb `быть` (*sein*) im Präsens **vollständig weg**. Das nennt man **Null-Kopula**. Stehen zwei Substantive (Subjekt + Prädikatsnomen) direkt nebeneinander, setzt man in der Schrift einen **Gedankenstrich (`—`, тире́)**.\n\n| Satztyp | Russisch | Wörtliche Struktur | Deutsch |\n|---|---|---|---|\n| Pronomen + Substantiv | Я врач. | Ich Arzt. | Ich bin Arzt. |\n| Substantiv + Substantiv | Москва́ **—** столи́ца. | Moskau — Hauptstadt. | Moskau ist die Hauptstadt. |\n| `Э́то` + Substantiv | Э́то Росси́я. | Dies Russland. | Das ist Russland. |\n| Verneinung mit `не` | Я **не** тури́ст. | Ich nicht Tourist. | Ich bin kein Tourist. |\n\nBei Pronomen + Substantiv (`Я врач`) und nach `э́то` (`Э́то кни́га`) steht **kein** Gedankenstrich.",
+      "examples": [
+        {
+          "ru": "Ве́на — столи́ца А́встрии.",
+          "de": "Wien ist die Hauptstadt Österreichs.",
+          "note_de": "Gedankenstrich zwischen zwei Substantiven",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы не тури́сты, мы журнали́сты.",
+          "de": "Wir sind keine Touristen, wir sind Journalisten.",
+          "note_de": "не verneint das Prädikatsnomen (kein ‚kein‘ nötig)",
+          "voice": "male"
+        },
+        {
+          "ru": "А кто вы по профе́ссии?",
+          "de": "Und was sind Sie von Beruf?",
+          "note_de": "Feste Wendung: по профе́ссии",
+          "voice": "female"
+        },
+        {
+          "ru": "Я инжене́р, а мой брат — программи́ст.",
+          "de": "Ich bin Ingenieur, und mein Bruder ist Programmierer.",
+          "note_de": "Zweiter Teilsatz: Substantiv — Substantiv",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Herkunft (`из` + Genitiv), Nationalität & Sprachen (`по-`)",
+      "body_md": "Auf die Frage **`Отку́да ты / вы?`** (*Woher kommst du / kommen Sie?*) antwortest du mit **`я из` + Land/Stadt im Genitiv**:\n\n| Land (Nominativ) | из + Genitiv (Woher?) | Национа́льность (m. / f. / pl.) | Sprache (`говори́ть по-...`) |\n|---|---|---|---|\n| Росси́я | из Росси́и | ру́сский / ру́сская / ру́сские | по-ру́сски |\n| Герма́ния | из Герма́нии | не́мец / не́мка / не́мцы | по-неме́цки |\n| А́встрия | из А́встрии | австри́ец / австри́йка / австри́йцы | по-неме́цки |\n| Швейца́рия | из Швейца́рии | швейца́рец / швейца́рка / швейца́рцы | по-неме́цки / по-францу́зски |\n| Фра́нция | из Фра́нции | францу́з / францу́женка / францу́зы | по-францу́зски |\n| А́нглия | из А́нглии | англича́нин / англича́нка / англича́не | по-англи́йски |\n| Ита́лия | из Ита́лии | италья́нец / италья́нка / италья́нцы | по-италья́нски |\n| Кита́й | из Кита́я | кита́ец / китая́нка / кита́йцы | по-кита́йски |\n\nBeachte die **Kleinschreibung**: Im Russischen schreibt man sowohl Nationalitäten (`не́мец`, `ру́сская`) als auch Sprachbezeichnungen (`ру́сский язы́к`, `по-неме́цки`) **immer klein**!",
+      "examples": [
+        {
+          "ru": "Отку́да вы? — Я из Герма́нии, из Мю́нхена.",
+          "de": "Woher kommen Sie? — Ich komme aus Deutschland, aus München.",
+          "note_de": "из verlangt den Genitiv: Герма́ния → Герма́нии, Мю́нхен → Мю́нхена",
+          "voice": "female"
+        },
+        {
+          "ru": "Она́ хорошо́ говори́т по-ру́сски и по-англи́йски.",
+          "de": "Sie spricht gut Russisch und Englisch.",
+          "note_de": "Nach говори́ть steht das Adverb mit по- und Bindestrich",
+          "voice": "male"
+        },
+        {
+          "ru": "Ру́сский язы́к — мой люби́мый язы́к.",
+          "de": "Russisch ist meine Lieblingssprache.",
+          "note_de": "Sprachname kleingeschrieben; Gedankenstrich wegen Null-Kopula",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Im Präsens fehlt ‚sein‘ — aber nicht in Vergangenheit und Zukunft!",
+      "body_md": "Die Null-Kopula gilt **nur im Präsens**. Wenn du später die Vergangenheit (`Я был студе́нтом` – *Ich war Student*) oder die Zukunft (`Я бу́ду врачо́м` – *Ich werde Arzt sein*) bildest, taucht das Verb `быть` wieder auf."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Nationalitäten und Sprachen: Immer kleingeschrieben!",
+      "body_md": "Während im Deutschen *Deutscher*, *Russin* und *Englisch* großgeschrieben werden, schreibt das Russische **alle** Nationalitäten und Sprachen klein: `не́мец`, `ру́сская`, `по-неме́цки`, `англи́йский язы́к`. Groß schreibt man nur Eigennamen von **Ländern und Städten** (`Герма́ния`, `Москва́`)."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "«ру́сский» ist Adjektiv und Substantiv zugleich",
+      "body_md": "Fast alle Nationalitäten bilden echte Substantive (`не́мец`, `францу́з`, `италья́нец`). **Einzige große Ausnahme**: `ру́сский` (*Russe*), `ру́сская` (*Russin*), `ру́сские` (*Russen*) sehen aus wie Adjektive — deshalb verhalten sie sich auch in der Deklination wie Adjektive!"
+    },
+    {
+      "kind": "kultur",
+      "title_de": "«россия́нин» vs. «ру́сский»",
+      "body_md": "Im modernen Russisch unterscheidet man zwischen **`россия́нин`** (Staatsbürger der Russischen Föderation, unabhängig von der Ethnie) und **`ру́сский`** (ethnischer Russe oder russischsprachiger Kulturkreis). In einem Vielvölkerstaat wie Russland mit über 190 Ethnien ist diese Unterscheidung im Alltag und in den Medien sehr bedeutsam."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Die Frage nach der Heimat: «Отку́да ты?» und die Weite der Geografie",
+    "body_md": "Wenn Russinnen und Russen einander fragen `Отку́да ты?`, genügt bei Inländern selten die Region allein — man nennt fast immer die konkrete Stadt (`Я из Каза́ни`, `Я из Новосиби́рска`, `Я из Калинингра́да`). Die russische Identität ist stark städtisch und literarisch-kulturell geprägt: Zwischen dem europäischen Sankt Petersburg (das wegen seiner Grachten gern „Venedig des Nordens“ genannt wird) und dem fernöstlichen Wladiwostok am Pazifik liegen fast neuntausend Kilometer und doch dasselbe Alltagsrussisch."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l05_v01",
+      "word": "я",
+      "plain": "я",
+      "transliteration": "ja",
+      "german": "ich",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "1. Pers. Sg."
+      },
+      "example_ru": "Я из Берли́на.",
+      "example_de": "Ich komme aus Berlin.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v02",
+      "word": "ты",
+      "plain": "ты",
+      "transliteration": "ty",
+      "german": "du",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "2. Pers. Sg. informell"
+      },
+      "example_ru": "Ты говори́шь по-ру́сски?",
+      "example_de": "Sprichst du Russisch?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v03",
+      "word": "он",
+      "plain": "он",
+      "transliteration": "on",
+      "german": "er",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "3. Pers. Sg. maskulin"
+      },
+      "example_ru": "Он мой сосе́д из Каза́ни.",
+      "example_de": "Er ist mein Nachbar aus Kasan.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v04",
+      "word": "она́",
+      "plain": "она",
+      "transliteration": "ona",
+      "german": "sie (Sg.)",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "3. Pers. Sg. feminin"
+      },
+      "example_ru": "Она́ о́чень тала́нтливый диза́йнер.",
+      "example_de": "Sie ist eine sehr talentierte Designerin.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v05",
+      "word": "оно́",
+      "plain": "оно",
+      "transliteration": "ono",
+      "german": "es",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "3. Pers. Sg. Neutrum"
+      },
+      "example_ru": "Где письмо́? Вот оно́, на столе́.",
+      "example_de": "Wo ist der Brief? Hier ist er, auf dem Tisch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v06",
+      "word": "мы",
+      "plain": "мы",
+      "transliteration": "my",
+      "german": "wir",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "1. Pers. Pl."
+      },
+      "example_ru": "Мы из Га́мбурга.",
+      "example_de": "Wir kommen aus Hamburg.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v07",
+      "word": "вы",
+      "plain": "вы",
+      "transliteration": "vy",
+      "german": "ihr; Sie (formell)",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "2. Pers. Pl. und Höflichkeitsform"
+      },
+      "example_ru": "Отку́да вы прие́хали?",
+      "example_de": "Woher sind Sie / seid ihr angereist?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v08",
+      "word": "они́",
+      "plain": "они",
+      "transliteration": "oni",
+      "german": "sie (Pl.)",
+      "pos": "pronoun",
+      "grammar": {
+        "notes": "3. Pers. Pl. für alle Genera"
+      },
+      "example_ru": "Они́ живу́т в Цю́рихе.",
+      "example_de": "Sie wohnen in Zürich.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v09",
+      "word": "отку́да",
+      "plain": "откуда",
+      "transliteration": "otkuda",
+      "german": "woher",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Frageadverb der Herkunft"
+      },
+      "example_ru": "Отку́да твой друг?",
+      "example_de": "Woher kommt dein Freund?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v10",
+      "word": "страна́",
+      "plain": "страна",
+      "transliteration": "strana",
+      "german": "Land",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "страны́",
+        "nominative_pl": "стра́ны",
+        "animate": false
+      },
+      "example_ru": "Росси́я — са́мая больша́я страна́ ми́ра.",
+      "example_de": "Russland ist das größte Land der Welt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v11",
+      "word": "столи́ца",
+      "plain": "столица",
+      "transliteration": "stolitsa",
+      "german": "Hauptstadt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "столи́цы",
+        "nominative_pl": "столи́цы",
+        "animate": false
+      },
+      "example_ru": "Берли́н — столи́ца Герма́нии.",
+      "example_de": "Berlin ist die Hauptstadt Deutschlands.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v12",
+      "word": "ро́дина",
+      "plain": "родина",
+      "transliteration": "rodina",
+      "german": "Heimat",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ро́дины",
+        "nominative_pl": "ро́дины",
+        "animate": false
+      },
+      "example_ru": "Моя́ ро́дина — небольшо́й го́род на ю́ге.",
+      "example_de": "Meine Heimat ist eine kleine Stadt im Süden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v13",
+      "word": "Росси́я",
+      "plain": "Россия",
+      "transliteration": "Rossija",
+      "german": "Russland",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "Росси́и",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Мои́ роди́тели живу́т в Росси́и.",
+      "example_de": "Meine Eltern leben in Russland.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v14",
+      "word": "Герма́ния",
+      "plain": "Германия",
+      "transliteration": "Germanija",
+      "german": "Deutschland",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "Герма́нии",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Он прие́хал из Герма́нии.",
+      "example_de": "Er ist aus Deutschland gekommen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v15",
+      "word": "А́встрия",
+      "plain": "Австрия",
+      "transliteration": "Avstrija",
+      "german": "Österreich",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "А́встрии",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "А́встрия сла́вится гора́ми и му́зыкой.",
+      "example_de": "Österreich ist berühmt für seine Berge und Musik.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v16",
+      "word": "Швейца́рия",
+      "plain": "Швейцария",
+      "transliteration": "Shvejtsarija",
+      "german": "Schweiz",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "Швейца́рии",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "В Швейца́рии говоря́т на четырёх языка́х.",
+      "example_de": "In der Schweiz spricht man vier Sprachen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v17",
+      "word": "Фра́нция",
+      "plain": "Франция",
+      "transliteration": "Frantsija",
+      "german": "Frankreich",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "Фра́нции",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Моя́ подру́га ро́дом из Фра́нции.",
+      "example_de": "Meine Freundin stammt aus Frankreich.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v18",
+      "word": "А́нглия",
+      "plain": "Англия",
+      "transliteration": "Anglija",
+      "german": "England",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "А́нглии",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Ло́ндон — столи́ца А́нглии.",
+      "example_de": "London ist die Hauptstadt Englands.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v19",
+      "word": "Ита́лия",
+      "plain": "Италия",
+      "transliteration": "Italija",
+      "german": "Italien",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "Ита́лии",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Ле́том мы е́дем в Ита́лию.",
+      "example_de": "Im Sommer fahren wir nach Italien.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v20",
+      "word": "Кита́й",
+      "plain": "Китай",
+      "transliteration": "Kitaj",
+      "german": "China",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "Кита́я",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Мой колле́га прие́хал из Кита́я.",
+      "example_de": "Mein Kollege ist aus China gekommen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v21",
+      "word": "Япо́ния",
+      "plain": "Япония",
+      "transliteration": "Japonija",
+      "german": "Japan",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "Япо́нии",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "То́кио нахо́дится в Япо́нии.",
+      "example_de": "Tokio liegt in Japan.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v22",
+      "word": "национа́льность",
+      "plain": "национальность",
+      "transliteration": "natsional'nost'",
+      "german": "Nationalität",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "национа́льности",
+        "nominative_pl": "национа́льности",
+        "animate": false
+      },
+      "example_ru": "Кто он по национа́льности?",
+      "example_de": "Was ist er von der Nationalität her?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v23",
+      "word": "ру́сский",
+      "plain": "русский",
+      "transliteration": "russkij",
+      "german": "Russe; russisch",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "m. ру́сский, f. ру́сская, pl. ру́сские; auch Substantiv"
+      },
+      "example_ru": "Ру́сский язы́к о́чень мелоди́чный.",
+      "example_de": "Die russische Sprache ist sehr melodisch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v24",
+      "word": "не́мец",
+      "plain": "немец",
+      "transliteration": "nemets",
+      "german": "Deutscher",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "не́мца",
+        "nominative_pl": "не́мцы",
+        "animate": true
+      },
+      "example_ru": "Я не́мец, но хорошо́ говорю́ по-ру́сски.",
+      "example_de": "Ich bin Deutscher, spreche aber gut Russisch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v25",
+      "word": "не́мка",
+      "plain": "немка",
+      "transliteration": "nemka",
+      "german": "Deutsche",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "не́мки",
+        "nominative_pl": "не́мки",
+        "animate": true
+      },
+      "example_ru": "Его́ жена́ не́мка из Ве́ны.",
+      "example_de": "Seine Frau ist eine Deutsche aus Wien.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v26",
+      "word": "францу́з",
+      "plain": "француз",
+      "transliteration": "frantsuz",
+      "german": "Franzose",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "францу́за",
+        "nominative_pl": "францу́зы",
+        "animate": true
+      },
+      "example_ru": "Э́тот по́вар — францу́з из Лио́на.",
+      "example_de": "Dieser Koch ist ein Franzose aus Lyon.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v27",
+      "word": "англича́нин",
+      "plain": "англичанин",
+      "transliteration": "anglichanin",
+      "german": "Engländer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "англича́нина",
+        "nominative_pl": "англича́не",
+        "animate": true
+      },
+      "example_ru": "Наш учи́тель — англича́нин.",
+      "example_de": "Unser Lehrer ist Engländer.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v28",
+      "word": "иностра́нец",
+      "plain": "иностранец",
+      "transliteration": "inostranets",
+      "german": "Ausländer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "иностра́нца",
+        "nominative_pl": "иностра́нцы",
+        "animate": true
+      },
+      "example_ru": "В на́шей гру́ппе есть иностра́нцы.",
+      "example_de": "In unserer Gruppe gibt es Ausländer.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v29",
+      "word": "граждани́н",
+      "plain": "гражданин",
+      "transliteration": "grazhdanin",
+      "german": "Staatsbürger",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "граждани́на",
+        "nominative_pl": "гра́ждане",
+        "animate": true
+      },
+      "example_ru": "Он граждани́н Швейца́рии.",
+      "example_de": "Er ist Staatsbürger der Schweiz.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v30",
+      "word": "россия́нин",
+      "plain": "россиянин",
+      "transliteration": "rossijanin",
+      "german": "russischer Staatsbürger",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "россия́нина",
+        "nominative_pl": "россия́не",
+        "animate": true
+      },
+      "example_ru": "Все россия́не зна́ют э́ту пе́сню.",
+      "example_de": "Alle russischen Staatsbürger kennen dieses Lied.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v31",
+      "word": "язы́к",
+      "plain": "язык",
+      "transliteration": "jazyk",
+      "german": "Sprache; Zunge",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "языка́",
+        "nominative_pl": "языки́",
+        "animate": false
+      },
+      "example_ru": "Я изуча́ю ру́сский язы́к.",
+      "example_de": "Ich lerne Russisch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v32",
+      "word": "по-ру́сски",
+      "plain": "по-русски",
+      "transliteration": "po-russki",
+      "german": "auf Russisch, Russisch (Adv.)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Sprachadverb nach говори́ть / понима́ть"
+      },
+      "example_ru": "Я уже́ понима́ю по-ру́сски.",
+      "example_de": "Ich verstehe schon Russisch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v33",
+      "word": "по-неме́цки",
+      "plain": "по-немецки",
+      "transliteration": "po-nemetski",
+      "german": "auf Deutsch, Deutsch (Adv.)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Sprachadverb"
+      },
+      "example_ru": "Мой колле́га свобо́дно говори́т по-неме́цки.",
+      "example_de": "Mein Kollege spricht fließend Deutsch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v34",
+      "word": "по-англи́йски",
+      "plain": "по-английски",
+      "transliteration": "po-anglijski",
+      "german": "auf Englisch, Englisch (Adv.)",
+      "pos": "adverb",
+      "grammar": {
+        "notes": "Sprachadverb"
+      },
+      "example_ru": "Здесь кто-нибу́дь говори́т по-англи́йски?",
+      "example_de": "Spricht hier jemand Englisch?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v35",
+      "word": "говори́ть",
+      "plain": "говорить",
+      "transliteration": "govorit'",
+      "german": "sprechen, sagen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "сказа́ть",
+        "conjugation": "II",
+        "form_1sg": "говорю́",
+        "form_3pl": "говоря́т",
+        "case_government": "по-… (Adv.) / на чём? (Präp.)"
+      },
+      "example_ru": "Мы говори́м по-ру́сски ка́ждый день.",
+      "example_de": "Wir sprechen jeden Tag Russisch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v36",
+      "word": "жить",
+      "plain": "жить",
+      "transliteration": "zhit'",
+      "german": "leben, wohnen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "прожи́ть",
+        "conjugation": "I",
+        "form_1sg": "живу́",
+        "form_3pl": "живу́т",
+        "case_government": "где? (в + Präp.)"
+      },
+      "example_ru": "Где вы живёте? — Я живу́ в Ке́льне.",
+      "example_de": "Wo wohnen Sie? — Ich wohne in Köln.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v37",
+      "word": "студе́нт",
+      "plain": "студент",
+      "transliteration": "student",
+      "german": "Student",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "студе́нта",
+        "nominative_pl": "студе́нты",
+        "animate": true
+      },
+      "example_ru": "Макси́м — студе́нт медици́нского факульте́та.",
+      "example_de": "Maxim ist Student der medizinischen Fakultät.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v38",
+      "word": "преподава́тель",
+      "plain": "преподаватель",
+      "transliteration": "prepodavatel'",
+      "german": "Dozent, Hochschullehrer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "преподава́теля",
+        "nominative_pl": "преподава́тели",
+        "animate": true
+      },
+      "example_ru": "Наш преподава́тель ро́дом из То́мска.",
+      "example_de": "Unser Dozent stammt aus Tomsk.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l05_v39",
+      "word": "инжене́р",
+      "plain": "инженер",
+      "transliteration": "inzhener",
+      "german": "Ingenieur",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "инжене́ра",
+        "nominative_pl": "инжене́ры",
+        "animate": true
+      },
+      "example_ru": "Моя́ сестра́ — инжене́р в Берли́не.",
+      "example_de": "Meine Schwester ist Ingenieurin in Berlin.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l05_v40",
+      "word": "журнали́ст",
+      "plain": "журналист",
+      "transliteration": "zhurnalist",
+      "german": "Journalist",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "журнали́ста",
+        "nominative_pl": "журнали́сты",
+        "animate": true
+      },
+      "example_ru": "Он журнали́ст, а она́ фото́граф.",
+      "example_de": "Er ist Journalist, und sie ist Fotografin.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l05_d01",
+      "title_de": "Am Flughafen: Woher kommst du?",
+      "title_ru": "В аэропорту́",
+      "context_de": "Im Wartebereich kommen ein deutscher Reisender und eine russische Journalistin ins Gespräch.",
+      "lines": [
+        {
+          "speaker": "Светла́на",
+          "voice": "female",
+          "ru": "Извини́те, вы иностра́нец? Вы о́чень хорошо́ говори́те по-ру́сски!",
+          "de": "Entschuldigen Sie, sind Sie Ausländer? Sie sprechen sehr gut Russisch!",
+          "note_de": "Null-Kopula: вы иностра́нец (kein Verb ‚sind‘)."
+        },
+        {
+          "speaker": "То́мас",
+          "voice": "male",
+          "ru": "Спаси́бо! Да, я не́мец. Я из Герма́нии, из Га́мбурга.",
+          "de": "Danke! Ja, ich bin Deutscher. Ich komme aus Deutschland, aus Hamburg.",
+          "note_de": "из + Genitiv: Герма́ния → Герма́нии, Га́мбург → Га́мбурга."
+        },
+        {
+          "speaker": "Светла́на",
+          "voice": "female",
+          "ru": "Пра́вда? А я из Росси́и, из Каза́ни. Я журнали́ст.",
+          "de": "Wirklich? Und ich komme aus Russland, aus Kasan. Ich bin Journalistin.",
+          "note_de": "Berufsbezeichnungen stehen oft auch für Frauen im Maskulinum (журнали́ст)."
+        },
+        {
+          "speaker": "То́мас",
+          "voice": "male",
+          "ru": "А я инжене́р. Но сего́дня я про́сто тури́ст.",
+          "de": "Und ich bin Ingenieur. Aber heute bin ich einfach Tourist.",
+          "note_de": "Null-Kopula in beiden Sätzen."
+        },
+        {
+          "speaker": "Светла́на",
+          "voice": "female",
+          "ru": "А на каки́х ещё языка́х вы говори́те?",
+          "de": "Und welche Sprachen sprechen Sie noch?",
+          "note_de": "Alternative Struktur: на + Präpositiv Plural."
+        },
+        {
+          "speaker": "То́мас",
+          "voice": "male",
+          "ru": "Я говорю́ по-неме́цки, по-англи́йски и немно́го по-францу́зски.",
+          "de": "Ich spreche Deutsch, Englisch und ein wenig Französisch.",
+          "note_de": "Sprachadverbien mit по- werden kleingeschrieben."
+        },
+        {
+          "speaker": "Светла́на",
+          "voice": "female",
+          "ru": "Как здоро́во! Прия́тного полёта!",
+          "de": "Wie toll! Angenehmen Flug!",
+          "note_de": "Genitiv-Wunschformel."
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l05_r01",
+    "title_de": "Eine internationale Studiengruppe",
+    "title_ru": "Интернациона́льная гру́ппа",
+    "text_ru": "Меня́ зову́т Лу́кас, я студе́нт из А́встрии. Моя́ ро́дина — Ве́на. Я живу́ в Москве́ и изуча́ю ру́сский язы́к. На́ша гру́ппа о́чень интере́сная, пото́му что мы все из ра́зных стран. А́нна — не́мка из Берли́на, она́ бу́дущий врач. Пьер — францу́з, он говори́т по-францу́зски и по-англи́йски. Его́ подру́га Со́фия из Ита́лии. Ещё у нас есть Вэй из Кита́я и Ю́ки из Япо́нии. Наш преподава́тель — Ири́на Па́вловна. Она́ россия́нка из Санкт-Петербу́рга. На уро́ке мы говори́м то́лько по-ру́сски, а по́сле заня́тий ча́сто пьём вме́сте чай и расска́зываем о свои́х ро́дных города́х!",
+    "translation_de": "Ich heiße Lukas, ich bin Student aus Österreich. Meine Heimat ist Wien. Ich wohne in Moskau und lerne Russisch. Unsere Gruppe ist sehr interessant, weil wir alle aus verschiedenen Ländern kommen. Anna ist eine Deutsche aus Berlin, sie ist angehende Ärztin. Pierre ist Franzose, er spricht Französisch und Englisch. Seine Freundin Sofia kommt aus Italien. Außerdem sind bei uns Wei aus China und Yuki aus Japan. Unsere Dozentin ist Irina Pawlowna. Sie ist russische Staatsbürgerin aus Sankt Petersburg. Im Unterricht sprechen wir nur Russisch, und nach dem Unterricht trinken wir oft zusammen Tee und erzählen von unseren Heimatstädten!",
+    "notes_de": "Im Text siehst du alle zentralen Regeln dieser Lektion vereint: Null-Kopula (`я студе́нт`, `Пьер — францу́з`, `Она́ россия́нка`), Gedankenstriche zwischen zwei Substantiven (`Моя́ ро́дина — Ве́на`, `Наш преподава́тель — Ири́на Па́вловна`), Herkunft mit `из` + Genitiv (`из А́встрии`, `из Кита́я`, `из Япо́нии`) sowie kleingeschriebene Nationalitäten und Sprachadverbien."
+  },
+  "exercises": [
+    {
+      "id": "ru_l05_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das passende Personalpronomen für das unterstrichene Substantiv.",
+      "sentence_ru": "Вот Москва́. ___ — столи́ца Росси́и.",
+      "sentence_de": "Hier ist Moskau. Es (sie) ist die Hauptstadt Russlands.",
+      "options": [
+        "Он",
+        "Она́",
+        "Оно́",
+        "Они́"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Das Wort `Москва́` endet auf `-а` und ist feminin. Deshalb verweist man darauf mit **`Она́`**."
+    },
+    {
+      "id": "ru_l05_e02",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Mein Bruder ist Programmierer.“ (mit Null-Kopula)",
+      "target_tokens": [
+        "Мой",
+        "брат",
+        "—",
+        "программи́ст."
+      ],
+      "distractors": [
+        "есть",
+        "Моя́",
+        "быть"
+      ],
+      "translation_ru": "Мой брат — программи́ст.",
+      "voice": "male",
+      "explanation_de": "Im Präsens fällt das Verb ‚sein‘ weg; zwischen zwei Substantiven steht der Gedankenstrich `—`."
+    },
+    {
+      "id": "ru_l05_e03",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die korrekte deutsche Übersetzung.",
+      "audio_text_ru": "Я не тури́ст, я журнали́ст из Швейца́рии.",
+      "voice": "male",
+      "options": [
+        "Ich bin Tourist, ich arbeite in der Schweiz.",
+        "Ich bin kein Tourist, ich bin Journalist aus der Schweiz.",
+        "Ich bin kein Journalist, ich bin Student aus Österreich.",
+        "Wir sind keine Touristen, wir kommen aus Frankreich."
+      ],
+      "correct_index": 1,
+      "explanation_de": "`не тури́ст` bedeutet ‚kein Tourist‘, `журнали́ст` ‚Journalist‘ und `из Швейца́рии` ‚aus der Schweiz‘."
+    },
+    {
+      "id": "ru_l05_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Genitivform nach «из».",
+      "sentence_ru": "Моя́ колле́га прие́хала из ___.",
+      "sentence_de": "Meine Kollegin ist aus Deutschland angereist.",
+      "options": [
+        "Герма́ния",
+        "Герма́нию",
+        "Герма́нии",
+        "Герма́нией"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Die Präposition `из` verlangt den **Genitiv**. Substantive auf `-ия` bilden den Genitiv auf **`-ии`**: `из Герма́нии`."
+    },
+    {
+      "id": "ru_l05_e05",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Länder ihren deutschen Namen zu.",
+      "pairs": [
+        {
+          "left": "А́встрия",
+          "right": "Österreich"
+        },
+        {
+          "left": "Швейца́рия",
+          "right": "Schweiz"
+        },
+        {
+          "left": "Кита́й",
+          "right": "China"
+        },
+        {
+          "left": "Япо́ния",
+          "right": "Japan"
+        },
+        {
+          "left": "Фра́нция",
+          "right": "Frankreich"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Länder auf `-ия` sind feminin (`из А́встрии`, `из Япо́нии`), `Кита́й` ist maskulin (`из Кита́я`)."
+    },
+    {
+      "id": "ru_l05_e06",
+      "type": "minimal_pair",
+      "prompt_de": "Höre genau hin: Welches Pronomen wird gesprochen?",
+      "audio_text_ru": "она́",
+      "voice": "female",
+      "phonetic_focus_de": "Betontes vs. reduziertes Endvokalpaar: она́ / оно́",
+      "options": [
+        {
+          "ru": "она́",
+          "plain": "она",
+          "german": "sie (Sg.)"
+        },
+        {
+          "ru": "оно́",
+          "plain": "оно",
+          "german": "es"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "In `она́` hörst du am Ende ein klares betontes **`а`**, in `оно́` dagegen ein gerundetes **`о`**."
+    },
+    {
+      "id": "ru_l05_e07",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Sie (Pl.) sprechen gut Russisch.“",
+      "target_tokens": [
+        "Они́",
+        "хорошо́",
+        "говоря́т",
+        "по-ру́сски."
+      ],
+      "distractors": [
+        "говори́т",
+        "ру́сский",
+        "Она́"
+      ],
+      "translation_ru": "Они́ хорошо́ говоря́т по-ру́сски.",
+      "voice": "female",
+      "explanation_de": "`они́` erfordert die 3. Person Plural `говоря́т` (II. Konjugation). Nach `говори́ть` folgt das Sprachadverb `по-ру́сски`."
+    },
+    {
+      "id": "ru_l05_e08",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die logischste Antwort.",
+      "audio_text_ru": "Отку́да ты, Анто́н?",
+      "voice": "female",
+      "options": [
+        "Я живу́ в о́фисе.",
+        "Я из Росси́и, из Каза́ни.",
+        "Я говорю́ по-неме́цки.",
+        "Меня́ зову́т Анто́н."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Auf `Отку́да?` (*Woher?*) antwortet man mit **`из` + Genitiv**: `Я из Росси́и, из Каза́ни.`"
+    },
+    {
+      "id": "ru_l05_e09",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Sprachform.",
+      "sentence_ru": "Мой сосе́д хорошо́ говори́т ___.",
+      "sentence_de": "Mein Nachbar spricht gut Deutsch.",
+      "options": [
+        "неме́цкий",
+        "по-неме́цки",
+        "не́мец",
+        "Герма́ния"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Mit dem Verb `говори́ть` verwendet man das Adverb mit `по-` und Bindestrich: **`по-неме́цки`**."
+    },
+    {
+      "id": "ru_l05_e10",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den Kurztext und beantworte die Frage.",
+      "passage_ru": "Вот наш но́вый преподава́тель. Его́ зову́т Алекса́ндр. Он россия́нин, но его́ жена́ — италья́нка из Ри́ма. Они́ живу́т в Берли́не и говоря́т до́ма по-италья́нски и по-ру́сски.",
+      "question_de": "Welche Sprachen spricht das Paar zu Hause?",
+      "options": [
+        "Nur Deutsch",
+        "Deutsch und Russisch",
+        "Italienisch und Russisch",
+        "Englisch und Italienisch"
+      ],
+      "correct_index": 2,
+      "explanation_de": "Im letzten Satz steht ausdrücklich: `говоря́т до́ма по-италья́нски и по-ру́сски`."
+    },
+    {
+      "id": "ru_l05_e11",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre das Wort und ordne es der richtigen kyrillischen Schreibung zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "столи́ца",
+          "audio_ru": "столи́ца"
+        },
+        {
+          "left": "Audio 2",
+          "right": "не́мец",
+          "audio_ru": "не́мец"
+        },
+        {
+          "left": "Audio 3",
+          "right": "иностра́нец",
+          "audio_ru": "иностра́нец"
+        },
+        {
+          "left": "Audio 4",
+          "right": "язы́к",
+          "audio_ru": "язы́к"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Achte besonders auf die Wortbetonung: `столи́ца`, `не́мец`, `иностра́нец`, `язы́к`."
+    },
+    {
+      "id": "ru_l05_e12",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Verbform von «жить».",
+      "sentence_ru": "Мы ___ в Мю́нхене, а роди́тели — в Ве́не.",
+      "sentence_de": "Wir wohnen in München, und die Eltern in Wien.",
+      "options": [
+        "живу́",
+        "живёшь",
+        "живём",
+        "живу́т"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Zu `мы` gehört die 1. Person Plural **`живём`** (mit betontem `ё`)."
+    },
+    {
+      "id": "ru_l05_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "мы",
+      "voice": "male",
+      "phonetic_focus_de": "Hinterer Vokal ы vs. vorderer Vokal и: мы / ми",
+      "options": [
+        {
+          "ru": "мы",
+          "plain": "мы",
+          "german": "wir"
+        },
+        {
+          "ru": "вы",
+          "plain": "вы",
+          "german": "ihr / Sie"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Am Wortanfang hörst du den bilabialen Nasal `м` (`мы` = *wir*), nicht das labiodentale `в` (`вы` = *ihr/Sie*)."
+    },
+    {
+      "id": "ru_l05_e14",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Woher kommt deine Freundin?“",
+      "target_tokens": [
+        "Отку́да",
+        "твоя́",
+        "подру́га?"
+      ],
+      "distractors": [
+        "Где",
+        "твой",
+        "дру́га"
+      ],
+      "translation_ru": "Отку́да твоя́ подру́га?",
+      "voice": "female",
+      "explanation_de": "`Отку́да` fragt nach der Herkunft (*Woher?*), während `Где` nach dem Ort (*Wo?*) fragt. `подру́га` ist feminin → `твоя́`."
+    },
+    {
+      "id": "ru_l05_e15",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den Satz und wähle die korrekte russische Schreibung.",
+      "audio_text_ru": "Берли́н — столи́ца Герма́нии.",
+      "voice": "male",
+      "options": [
+        "Берли́н — столи́ца Герма́нии.",
+        "Берли́н — столи́ца Герма́ния.",
+        "Берли́н — столи́тса Герма́нии.",
+        "Берли́н — столи́ца не́мцы."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Zwischen `Берли́н` und `столи́ца` steht der Gedankenstrich, und das Land steht im Genitiv (`Герма́нии`)."
+    }
+  ]
+}

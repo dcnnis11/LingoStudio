@@ -1,0 +1,1392 @@
+{
+  "id": 13,
+  "module_id": 3,
+  "language_code": "ru",
+  "title_de": "Genitiv Singular & Präpositionen (из, от, до, без, для, о́коло)",
+  "title_ru": "Роди́тельный паде́ж еди́нственного числа́",
+  "subtitle_de": "Herkunft, Zielpunkt, Besitzketten, Familie, Kleidung und Materialien ausdrücken",
+  "level": "A1",
+  "estimated_minutes": 30,
+  "xp_reward": 140,
+  "summary_de": "Der Genitiv Singular beantwortet nicht nur die Frage «wessen?», sondern steuert im Russischen die größte Gruppe von Alltagspräpositionen. In dieser Lektion erweitern Sie die Nomenendungen um Adjektive und Possessivpronomen (-ого/-его vs. -ой/-ей), beherrschen den feinen Unterschied zwischen «из» (Ort/Material) und «от» (Person/Absender) sowie «до, без, для, о́коло, по́сле, кро́ме» und bauen fehlerfreie Genitivketten für Familie, Kleidung und Werkstoffe.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Genitiv Singular: Nomen, Adjektive und Possessivpronomen",
+      "body_md": "Sobald ein Substantiv im Genitiv Singular steht, richten sich seine Begleiter (Adjektive, Demonstrativ- und Possessivpronomen) nach dessen Genus. Dabei teilen sich **Maskulinum und Neutrum** dieselbe Endung (**-ого / -его**), während das **Femininum** auf **-ой / -ей** endet.\n\n| Wortart | Maskulin / Neutrum (Gen. Sg.) | Feminin (Gen. Sg.) | Beispiel |\n| :--- | :--- | :--- | :--- |\n| Nomen (hart) | брат**а**, де́рев**а** | сестр**ы́**, ко́ж**и** (7-B.-R.) | без брат**а**, для сестр**ы́** |\n| Nomen (weich / -ь / -й) | учи́тел**я**, мо́р**я** | тёт**и**, до́чер**и** | от учи́тел**я**, у до́чер**и** |\n| Adjektiv (hart) | но́в**ого**, хоро́ш**его** | но́в**ой**, хоро́ш**ей** | из но́в**ого** до́ма |\n| Possessiv (1./2. Sg.) | **моего́ / твоего́** | **мое́й / твое́й** | для **моего́** сы́на |\n| Possessiv (1./2. Pl.) | **на́шего / ва́шего** | **на́шей / ва́шей** | о́коло **на́шей** шко́лы |\n| Demonstrativ (dieser) | **э́того** | **э́той** | по́сле **э́той** встре́чи |\n| Possessiv (3. Pers.) | **его́ / её / их** *(unveränderlich!)* | **его́ / её / их** | дом **его́** отца́ |\n\nWichtig für die **Aussprache**: Die Endungen **-ого** und **-его** spricht man im Genitiv **immer** mit **[w]** statt [g] — also **но́вого** ≈ *nówowo*, **моего́** ≈ *majewó*, **хоро́шего** ≈ *charóschewo*!",
+      "examples": [
+        {
+          "ru": "Э́то пода́рок для моего́ ста́ршего бра́та.",
+          "de": "Das ist ein Geschenk für meinen älteren Bruder.",
+          "note_de": "mask. Gen. Sg.: -его́ / -его / -а (gesprochen mit [w])",
+          "voice": "female"
+        },
+        {
+          "ru": "Мы живём о́коло на́шей ста́рой шко́лы.",
+          "de": "Wir wohnen in der Nähe unserer alten Schule.",
+          "note_de": "fem. Gen. Sg.: -ей / -ой / -ы",
+          "voice": "male"
+        },
+        {
+          "ru": "У его́ до́чери краси́вые глаза́.",
+          "de": "Seine Tochter hat schöne Augen.",
+          "note_de": "дочь → Gen. Sg. до́чери (unregelmäßig mit -ер-); sein = его́ ohne н-",
+          "voice": "female"
+        },
+        {
+          "ru": "По́сле э́того дли́нного дня я хочу́ отдохну́ть.",
+          "de": "Nach diesem langen Tag möchte ich mich ausruhen.",
+          "note_de": "э́того [étawo] + дли́нного [dlínawo] + дня (flüchtiges -е- in день)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Die zentralen Genitiv-Präpositionen",
+      "body_md": "Im Russischen verlangen mehr Präpositionen den Genitiv als jeden anderen Kasus. Die folgende Tabelle bündelt die wichtigsten Präpositionen für Herkunft, Zeit, Zweck und Raum:\n\n| Präposition | Bedeutung | Frage | Typisches Beispiel |\n| :--- | :--- | :--- | :--- |\n| **из** | aus (Ort, Land, Material) | отку́да? из чего́? | из Герма́ни**и**, из ко́ж**и** |\n| **от** | von (Person, Absender, Ausgangspunkt) | от кого́? от чего́? | письмо́ от отц**а́**, ключ от маши́н**ы** |\n| **до** | bis (Ort, Zeit) | до чего́? до когда́? | до ста́нци**и**, до у́тр**а** |\n| **без** | ohne | без кого́? без чего́? | кофе без са́хар**а** |\n| **для** | für (Zweck, Empfänger) | для кого́? для чего́? | пода́рок для ма́м**ы** |\n| **о́коло** | in der Nähe von, neben; ungefähr | где? ско́лько? | о́коло па́рк**а**, о́коло час**а́** |\n| **по́сле** | nach (zeitlich) | по́сле чего́? | по́сле рабо́т**ы** |\n| **кро́ме** | außer, abgesehen von | кро́ме кого́/чего́? | все, кро́ме сестр**ы́** |\n\nBeachten Sie den **Schlüsselunterschied zwischen из und от**: Kommt etwas aus einem *Raum, einer Stadt, einem Land* oder besteht es aus einem *Material*, heißt es **из** (*Я из Берли́на. Стол из де́рева.*). Kommt etwas von einer *Person* oder gehört als Teil zu etwas (wie ein Schlüssel zur Tür), heißt es **от** (*Пода́рок от ба́бушки. Ключ от до́ма.*).",
+      "examples": [
+        {
+          "ru": "Я из Берли́на, а мой муж — из Каза́ни.",
+          "de": "Ich bin aus Berlin, und mein Mann ist aus Kasan.",
+          "note_de": "Herkunft aus Städten und Ländern → из + Genitiv",
+          "voice": "female"
+        },
+        {
+          "ru": "Э́то письмо́ от тёти из Санкт-Петербу́рга.",
+          "de": "Das ist ein Brief von der Tante aus Sankt Petersburg.",
+          "note_de": "от = Person/Absender; из = Stadt/Ort",
+          "voice": "male"
+        },
+        {
+          "ru": "Я всегда́ пью чёрный чай без са́хара и без молока́.",
+          "de": "Ich trinke schwarzen Tee immer ohne Zucker und ohne Milch.",
+          "note_de": "без + Genitiv (са́хар → са́хара, молоко́ → молока́)",
+          "voice": "female"
+        },
+        {
+          "ru": "От на́шего до́ма до метро́ о́коло десяти́ мину́т пешко́м.",
+          "de": "Von unserem Haus bis zur Metro sind es ungefähr zehn Minuten zu Fuß.",
+          "note_de": "от ... до = von ... bis; о́коло bei Zeitangaben = ungefähr",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Genitivketten: Zugehörigkeit, Familie und Materialien",
+      "body_md": "Im Russischen steht der **Besitzer immer HINTER dem Besitz** — ganz im Gegensatz zu deutschen Zusammensetzungen (*„Bruders Haus“*, *„Lederjacke“*)! So entstehen logische **Genitivketten**, die man von links nach rechts abarbeitet:\n\n- **кварти́ра** → **кварти́ра бра́та** (die Wohnung des Bruders) → **кварти́ра ста́ршего бра́та** (die Wohnung des älteren Bruders) → **дверь кварти́ры ста́ршего бра́та** (die Tür der Wohnung des älteren Bruders).\n- **дочь отц**а́ (die Tochter des Vaters), **и́мя де́душки** (der Name des Großvaters), **рабо́та жены́** (die Arbeit der Frau).\n\nFür **Kleidung und Werkstoffe** bildet das Russische meist die Konstruktion **Nomen + из + Material (Genitiv)**:\n- **ку́ртка из ко́жи** (Lederjacke), **руба́шка из хло́пка** (Baumwollhemd), **сви́тер из ше́рсти** (Wollpullover), **стол из де́рева** (Holztisch), **кольцо́ из серебра́ / из зо́лота** (Silber-/Goldring), **паке́т из бума́ги** (Papiertüte), **буты́лка из стекла́** (Glasflasche).\n\nMerke: Die maskulinen Nomen **оте́ц** (Vater) und **кошелёк** haben **flüchtige Vokale**: *оте́ц → Gen. Sg. **отца́*** (das **е** verschwindet!). Ebenso **хло́пок → хло́пка** (das **о** fällt weg!).",
+      "examples": [
+        {
+          "ru": "На столе́ лежи́т кни́га подру́ги мое́й сестры́.",
+          "de": "Auf dem Tisch liegt das Buch der Freundin meiner Schwester.",
+          "note_de": "dreigliedrige Genitivkette: Besitz ← Besitzer 1 ← Besitzer 2",
+          "voice": "female"
+        },
+        {
+          "ru": "Э́то тёплый сви́тер из ше́рсти, а руба́шка — из хло́пка.",
+          "de": "Das ist ein warmer Wollpullover, und das Hemd ist aus Baumwolle.",
+          "note_de": "Materialangabe mit из + Gen.; хло́пок → хло́пка (flüchtiges -о-)",
+          "voice": "male"
+        },
+        {
+          "ru": "Мне нра́вится э́та су́мка из чёрной ко́жи.",
+          "de": "Mir gefällt diese Tasche aus schwarzem Leder.",
+          "note_de": "Adjektiv und Material stehen beide im Gen. Sg. fem.",
+          "voice": "female"
+        },
+        {
+          "ru": "У ма́тери и отца́ больша́я семья́.",
+          "de": "Mutter und Vater haben eine große Familie.",
+          "note_de": "мать → ма́тери (-ер-Stamm!), оте́ц → отца́ (flüchtiges -е-)",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die -ого/-его-Aussprachefalle",
+      "body_md": "Schreiben Sie **г**, sprechen Sie **[w]**! Die Genitivendungen maskuliner und neutraler Adjektive und Pronomen (**но́вого, ста́рого, моего́, твоего́, э́того, хоро́шего**) sowie **кого́, его́, ничего́, сего́дня** klingen im Standardrussischen konsequent wie **-ово / -ево**."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "из vs. от — nicht verwechseln!",
+      "body_md": "**из** = aus einem *Ort, Gebäude, Land* oder *Material* (*из Москвы́, из стекла́*). **от** = von einer *Person/Institution* oder als *Zugehörigkeit eines Teils* (*от врача́, от де́душки, ключ от кварти́ры*). Als Eselsbrücke: **из** antwortet auf „wo raus?“, **от** auf „von wem weg?“."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Unregelmäßige Verwandtschaft: мать und дочь",
+      "body_md": "Nur zwei russische Substantive schieben in allen obliquen Kasus die Silbe **-ер-** ein: **мать → ма́тери** (Mutter) und **дочь → до́чери** (Tochter). Und bei **оте́ц** fällt das **е** aus: **отца́**. Diese drei Wörter gehören zum absoluten Kernwortschatz!"
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Herkunft und Familie im russischen Small Talk",
+      "body_md": "Bei ersten Begegnungen fällt fast sofort die Frage **«Отку́да вы?»** („Woher sind Sie?“). Die Antwort nutzt **из + Stadt/Land**. Und wenn über Verwandte gesprochen wird, ist **семья́** weit gefasst: Großeltern (**ба́бушка и де́душка**), Tanten und Onkel spielen im Alltag oft eine sehr enge Rolle."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Familienbande, Geschenkkultur und die Rolle des «от кого́»",
+    "body_md": "In Russland sind Verwandtschaftsbezeichnungen und Herkunftsangaben tief im sozialen Alltag verankert. Man unterscheidet präzise zwischen leiblichen Geschwistern (**родно́й брат / родна́я сестра́**) und Cousins bzw. Cousinen (**двою́родный брат / двою́родная сестра́**, wörtlich „Bruder zweiten Grades“). Bei Geschenken (**пода́рок для ма́мы**, **от дру́га**) achtet man stark auf Qualität und Material: Ein echter Wollpullover (**из ше́рсти**), eine Lederhandtasche (**из ко́жи**) oder handgemachter Silberschmuck (**из серебра́**) gelten als zeitlose, wertschätzende Präsente — und Blumen schenkt man zu fröhlichen Anlässen stets in **ungerader** Stückzahl!"
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l13_v01",
+      "word": "из",
+      "plain": "из",
+      "transliteration": "iz",
+      "german": "aus (Ort, Land, Material)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "Herkunft aus Räumen/Ländern sowie Werkstoff"
+      },
+      "example_ru": "Моя́ подру́га из Берли́на, она́ хорошо́ зна́ет исто́рию.",
+      "example_de": "Meine Freundin ist aus Berlin, sie kennt die Geschichte gut.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v02",
+      "word": "от",
+      "plain": "от",
+      "transliteration": "ot",
+      "german": "von (Person, Absender, Ausgangspunkt)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "auch: ключ от двери (Schlüssel zur Tür)"
+      },
+      "example_ru": "Э́то краси́вый пода́рок от мое́й тёти.",
+      "example_de": "Das ist ein schönes Geschenk von meiner Tante.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v03",
+      "word": "до",
+      "plain": "до",
+      "transliteration": "do",
+      "german": "bis, vor (örtlich und zeitlich)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "Gegenstück zu от (от ... до = von ... bis)"
+      },
+      "example_ru": "От на́шего до́ма до па́рка всего́ пять мину́т.",
+      "example_de": "Von unserem Haus bis zum Park sind es nur fünf Minuten.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v04",
+      "word": "без",
+      "plain": "без",
+      "transliteration": "bez",
+      "german": "ohne",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "Gegenstück zu с (mit)"
+      },
+      "example_ru": "Сде́лайте, пожа́луйста, ко́фе без са́хара.",
+      "example_de": "Machen Sie bitte einen Kaffee ohne Zucker.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v05",
+      "word": "для",
+      "plain": "для",
+      "transliteration": "dlya",
+      "german": "für (Zweck, Empfänger)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "nicht verwechseln mit на + Akk. für Dauer/Ziel"
+      },
+      "example_ru": "Я покупа́ю цветы́ для ма́мы и ба́бушки.",
+      "example_de": "Ich kaufe Blumen für Mama und Oma.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v06",
+      "word": "о́коло",
+      "plain": "около",
+      "transliteration": "okolo",
+      "german": "in der Nähe von, neben; ungefähr",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "räumlich und bei ungefähren Mengen/Zeiten"
+      },
+      "example_ru": "Мы встреча́емся о́коло ста́нции метро́.",
+      "example_de": "Wir treffen uns in der Nähe der Metrostation.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v07",
+      "word": "по́сле",
+      "plain": "после",
+      "transliteration": "posle",
+      "german": "nach (zeitlich)",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "immer zeitlich, niemals örtlich"
+      },
+      "example_ru": "По́сле рабо́ты я ча́сто захожу́ к родите́лям.",
+      "example_de": "Nach der Arbeit schaue ich oft bei meinen Eltern vorbei.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v08",
+      "word": "кро́ме",
+      "plain": "кроме",
+      "transliteration": "krome",
+      "german": "außer, abgesehen von",
+      "pos": "preposition",
+      "grammar": {
+        "cases": [
+          "Gen."
+        ],
+        "notes": "ausschließend oder ergänzend (кро́ме того́)"
+      },
+      "example_ru": "Сего́дня приду́т все, кро́ме моего́ дя́ди.",
+      "example_de": "Heute kommen alle außer meinem Onkel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v09",
+      "word": "оте́ц",
+      "plain": "отец",
+      "transliteration": "otets",
+      "german": "Vater",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "отца́",
+        "nominative_pl": "отцы́",
+        "animate": true,
+        "notes": "flüchtiges -е-"
+      },
+      "example_ru": "Э́то ста́рые часы́ моего́ отца́.",
+      "example_de": "Das ist die alte Uhr meines Vaters.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v10",
+      "word": "мать",
+      "plain": "мать",
+      "transliteration": "mat'",
+      "german": "Mutter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ма́тери",
+        "nominative_pl": "ма́тери",
+        "animate": true,
+        "notes": "Stammerweiterung -ер- in allen obliquen Kasus"
+      },
+      "example_ru": "Мы е́дем на день рожде́ния ма́тери.",
+      "example_de": "Wir fahren zum Geburtstag der Mutter.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v11",
+      "word": "сын",
+      "plain": "сын",
+      "transliteration": "syn",
+      "german": "Sohn",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сы́на",
+        "nominative_pl": "сыновья́",
+        "animate": true,
+        "notes": "unregelmäßiger Plural сыновья́"
+      },
+      "example_ru": "У неё есть фотогра́фия сы́на на столе́.",
+      "example_de": "Sie hat ein Foto ihres Sohnes auf dem Tisch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v12",
+      "word": "дочь",
+      "plain": "дочь",
+      "transliteration": "doch'",
+      "german": "Tochter",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "до́чери",
+        "nominative_pl": "до́чери",
+        "animate": true,
+        "notes": "Stammerweiterung -ер- in allen obliquen Kasus"
+      },
+      "example_ru": "Я покупа́ю но́вую ку́ртку для до́чери.",
+      "example_de": "Ich kaufe eine neue Jacke für meine Tochter.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v13",
+      "word": "муж",
+      "plain": "муж",
+      "transliteration": "muzh",
+      "german": "Ehemann",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "му́жа",
+        "nominative_pl": "мужья́",
+        "animate": true,
+        "notes": "unregelmäßiger Plural мужья́"
+      },
+      "example_ru": "Э́то рабо́чий стол мое́го му́жа.",
+      "example_de": "Das ist der Schreibtisch meines Mannes.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v14",
+      "word": "жена́",
+      "plain": "жена",
+      "transliteration": "zhena",
+      "german": "Ehefrau",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "жены́",
+        "nominative_pl": "жёны",
+        "animate": true
+      },
+      "example_ru": "Я жду звонка́ от жены́.",
+      "example_de": "Ich warte auf einen Anruf von meiner Frau.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v15",
+      "word": "ба́бушка",
+      "plain": "бабушка",
+      "transliteration": "babushka",
+      "german": "Großmutter, Oma",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ба́бушки",
+        "nominative_pl": "ба́бушки",
+        "animate": true
+      },
+      "example_ru": "Мы ча́сто получа́ем посы́лки от ба́бушки.",
+      "example_de": "Wir bekommen oft Pakete von Oma.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v16",
+      "word": "де́душка",
+      "plain": "дедушка",
+      "transliteration": "dedushka",
+      "german": "Großvater, Opa",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "де́душки",
+        "nominative_pl": "де́душки",
+        "animate": true,
+        "notes": "grammatisch maskulin trotz Endung -а!"
+      },
+      "example_ru": "О́коло до́ма де́душки растёт большо́й сад.",
+      "example_de": "Neben dem Haus des Großvaters wächst ein großer Garten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v17",
+      "word": "тётя",
+      "plain": "тётя",
+      "transliteration": "tyotya",
+      "german": "Tante",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "тёти",
+        "nominative_pl": "тёти",
+        "animate": true
+      },
+      "example_ru": "Э́та ча́шка — пода́рок от тёти из Ки́ева.",
+      "example_de": "Diese Tasse ist ein Geschenk von der Tante aus Kiew.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v18",
+      "word": "дя́дя",
+      "plain": "дядя",
+      "transliteration": "dyadya",
+      "german": "Onkel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "дя́ди",
+        "nominative_pl": "дя́ди",
+        "animate": true,
+        "notes": "grammatisch maskulin trotz Endung -я!"
+      },
+      "example_ru": "Маши́на на́шего дя́ди стои́т у вхо́да.",
+      "example_de": "Das Auto unseres Onkels steht am Eingang.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v19",
+      "word": "роди́тели",
+      "plain": "родители",
+      "transliteration": "roditeli",
+      "german": "Eltern",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "-",
+        "nominative_pl": "роди́тели",
+        "animate": true,
+        "notes": "Pluralwort; Gen. Pl. роди́телей"
+      },
+      "example_ru": "Я живу́ недалеко́ от до́ма роди́телей.",
+      "example_de": "Ich wohne nicht weit vom Haus meiner Eltern.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v20",
+      "word": "семья́",
+      "plain": "семья",
+      "transliteration": "sem'ya",
+      "german": "Familie",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "семьи́",
+        "nominative_pl": "се́мьи",
+        "animate": false
+      },
+      "example_ru": "У мое́й семьи́ есть тради́ция собира́ться в воскресе́нье.",
+      "example_de": "Meine Familie hat die Tradition, sich sonntags zu treffen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v21",
+      "word": "подру́га",
+      "plain": "подруга",
+      "transliteration": "podruga",
+      "german": "Freundin",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "подру́ги",
+        "nominative_pl": "подру́ги",
+        "animate": true
+      },
+      "example_ru": "Сего́дня день рожде́ния мое́й лу́чшей подру́ги.",
+      "example_de": "Heute ist der Geburtstag meiner besten Freundin.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v22",
+      "word": "пода́рок",
+      "plain": "подарок",
+      "transliteration": "podarok",
+      "german": "Geschenk",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пода́рка",
+        "nominative_pl": "пода́рки",
+        "animate": false,
+        "notes": "flüchtiges -о-"
+      },
+      "example_ru": "Я не могу́ прийти́ в го́сти без пода́рка.",
+      "example_de": "Ich kann nicht ohne Geschenk zu Besuch kommen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v23",
+      "word": "ку́ртка",
+      "plain": "куртка",
+      "transliteration": "kurtka",
+      "german": "Jacke",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ку́ртки",
+        "nominative_pl": "ку́ртки",
+        "animate": false
+      },
+      "example_ru": "Э́то тёплая ку́ртка из чёрной ко́жи.",
+      "example_de": "Das ist eine warme Jacke aus schwarzem Leder.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v24",
+      "word": "пальто́",
+      "plain": "пальто",
+      "transliteration": "pal'to",
+      "german": "Mantel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "пальто́",
+        "nominative_pl": "пальто́",
+        "animate": false,
+        "notes": "undeklinierbares Fremdwort!"
+      },
+      "example_ru": "Зимо́й без пальто́ о́чень хо́лодно.",
+      "example_de": "Im Winter ist es ohne Mantel sehr kalt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v25",
+      "word": "руба́шка",
+      "plain": "рубашка",
+      "transliteration": "rubashka",
+      "german": "Hemd, Bluse",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "руба́шки",
+        "nominative_pl": "руба́шки",
+        "animate": false
+      },
+      "example_ru": "У бра́та есть бе́лая руба́шка из хло́пка.",
+      "example_de": "Mein Bruder hat ein weißes Baumwollhemd.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v26",
+      "word": "сви́тер",
+      "plain": "свитер",
+      "transliteration": "sviter",
+      "german": "Pullover",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сви́тера",
+        "nominative_pl": "сви́теры",
+        "animate": false
+      },
+      "example_ru": "Я хочу́ сви́тер из мя́гкой ше́рсти.",
+      "example_de": "Ich möchte einen Pullover aus weicher Wolle.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v27",
+      "word": "пла́тье",
+      "plain": "платье",
+      "transliteration": "plat'ye",
+      "german": "Kleid",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "пла́тья",
+        "nominative_pl": "пла́тья",
+        "animate": false
+      },
+      "example_ru": "Э́то ле́тнее пла́тье из льна для сестры́.",
+      "example_de": "Das ist ein Sommerkleid aus Leinen für meine Schwester.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v28",
+      "word": "шарф",
+      "plain": "шарф",
+      "transliteration": "sharf",
+      "german": "Schal",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ша́рфа",
+        "nominative_pl": "ша́рфы",
+        "animate": false
+      },
+      "example_ru": "Осе́нний шарф из ше́рсти согрева́ет в ве́тер.",
+      "example_de": "Ein Herbstschal aus Wolle wärmt im Wind.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v29",
+      "word": "ко́жа",
+      "plain": "кожа",
+      "transliteration": "kozha",
+      "german": "Leder; Haut",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ко́жи",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Мы купи́ли су́мку из натура́льной ко́жи.",
+      "example_de": "Wir haben eine Tasche aus echtem Leder gekauft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v30",
+      "word": "хло́пок",
+      "plain": "хлопок",
+      "transliteration": "khlopok",
+      "german": "Baumwolle",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "хло́пка",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "flüchtiges -о-"
+      },
+      "example_ru": "Ле́том лу́чше носи́ть оде́жду из хло́пка.",
+      "example_de": "Im Sommer trägt man besser Kleidung aus Baumwolle.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v31",
+      "word": "шерсть",
+      "plain": "шерсть",
+      "transliteration": "sherst'",
+      "german": "Wolle",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ше́рсти",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Носки́ из ше́рсти о́чень тёплые.",
+      "example_de": "Wollsocken sind sehr warm.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v32",
+      "word": "де́рево",
+      "plain": "дерево",
+      "transliteration": "derevo",
+      "german": "Holz; Baum",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "де́рева",
+        "nominative_pl": "дере́вья",
+        "animate": false
+      },
+      "example_ru": "На ку́хне стои́т ста́рый стол из де́рева.",
+      "example_de": "In der Küche steht ein alter Holztisch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v33",
+      "word": "стекло́",
+      "plain": "стекло",
+      "transliteration": "steklo",
+      "german": "Glas (Material)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "стекла́",
+        "nominative_pl": "стёкла",
+        "animate": false
+      },
+      "example_ru": "На столе́ стои́т ва́за из си́него стекла́.",
+      "example_de": "Auf dem Tisch steht eine Vase aus blauem Glas.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v34",
+      "word": "бума́га",
+      "plain": "бумага",
+      "transliteration": "bumaga",
+      "german": "Papier",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "бума́ги",
+        "nominative_pl": "бума́ги",
+        "animate": false
+      },
+      "example_ru": "В магази́не тепе́рь паке́ты из бума́ги.",
+      "example_de": "Im Geschäft gibt es jetzt Papiertüten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v35",
+      "word": "серебро́",
+      "plain": "серебро",
+      "transliteration": "serebro",
+      "german": "Silber",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "серебра́",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Она́ но́сит кольцо́ из серебра́.",
+      "example_de": "Sie trägt einen Silberring.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v36",
+      "word": "зо́лото",
+      "plain": "золото",
+      "transliteration": "zoloto",
+      "german": "Gold",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "зо́лота",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Э́ти ста́рые се́рьги из зо́лота.",
+      "example_de": "Diese alten Ohrringe sind aus Gold.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v37",
+      "word": "выбира́ть",
+      "plain": "выбирать",
+      "transliteration": "vybirat'",
+      "german": "auswählen, aussuchen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "вы́брать",
+        "conjugation": "I",
+        "form_1sg": "выбира́ю",
+        "form_3pl": "выбира́ют",
+        "case_government": "что? для кого́? (Akk. / для + Gen.)"
+      },
+      "example_ru": "Я до́лго выбира́ю пода́рок для бра́та.",
+      "example_de": "Ich suche lange ein Geschenk für meinen Bruder aus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v38",
+      "word": "дари́ть",
+      "plain": "дарить",
+      "transliteration": "darit'",
+      "german": "schenken",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "подари́ть",
+        "conjugation": "II",
+        "form_1sg": "дарю́",
+        "form_3pl": "да́рят",
+        "case_government": "кому́? что? (Dat. + Akk.)"
+      },
+      "example_ru": "Мы да́рим ма́ме плато́к из шёлка.",
+      "example_de": "Wir schenken Mama ein Tuch aus Seide.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v39",
+      "word": "носи́ть",
+      "plain": "носить",
+      "transliteration": "nosit'",
+      "german": "tragen (Kleidung regelmäßig)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "-",
+        "conjugation": "II",
+        "form_1sg": "ношу́",
+        "form_3pl": "но́сят",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Мой оте́ц ре́дко но́сит га́лстук без костю́ма.",
+      "example_de": "Mein Vater trägt selten eine Krawatte ohne Anzug.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v40",
+      "word": "приезжа́ть",
+      "plain": "приезжать",
+      "transliteration": "priezzhat'",
+      "german": "ankommen, zu Besuch kommen (fahrend)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "прие́хать",
+        "conjugation": "I",
+        "form_1sg": "приезжа́ю",
+        "form_3pl": "приезжа́ют",
+        "case_government": "отку́да? из/от + Gen."
+      },
+      "example_ru": "Ба́бушка приезжа́ет к нам из дере́вни.",
+      "example_de": "Oma kommt aus dem Dorf zu uns zu Besuch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v41",
+      "word": "брю́ки",
+      "plain": "брюки",
+      "transliteration": "bryuki",
+      "german": "Hose",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "-",
+        "nominative_pl": "брю́ки",
+        "animate": false,
+        "notes": "Pluraletantum (nur Plural); Gen. Pl. брюк"
+      },
+      "example_ru": "Я купи́л чёрные брю́ки из хло́пка.",
+      "example_de": "Ich habe eine schwarze Baumwollhose gekauft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v42",
+      "word": "ю́бка",
+      "plain": "юбка",
+      "transliteration": "yubka",
+      "german": "Rock",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ю́бки",
+        "nominative_pl": "ю́бки",
+        "animate": false
+      },
+      "example_ru": "На витри́не виси́т ю́бка из шёлка.",
+      "example_de": "Im Schaufenster hängt ein Seidenrock.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v43",
+      "word": "футбо́лка",
+      "plain": "футболка",
+      "transliteration": "futbolka",
+      "german": "T-Shirt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "футбо́лки",
+        "nominative_pl": "футбо́лки",
+        "animate": false
+      },
+      "example_ru": "Э́то пода́рок от бра́та — бе́лая футбо́лка.",
+      "example_de": "Das ist ein Geschenk vom Bruder — ein weißes T-Shirt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v44",
+      "word": "ша́пка",
+      "plain": "шапка",
+      "transliteration": "shapka",
+      "german": "Mütze",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ша́пки",
+        "nominative_pl": "ша́пки",
+        "animate": false
+      },
+      "example_ru": "Зимо́й не выходи́ на у́лицу без ша́пки.",
+      "example_de": "Geh im Winter nicht ohne Mütze nach draußen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v45",
+      "word": "бе́лый",
+      "plain": "белый",
+      "transliteration": "belyy",
+      "german": "weiß",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "m. бе́лый, f. бе́лая, n. бе́лое, pl. бе́лые; Gen. Sg. бе́лого / бе́лой"
+      },
+      "example_ru": "Для де́душки я выбира́ю бе́лую руба́шку.",
+      "example_de": "Für Opa wähle ich ein weißes Hemd aus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v46",
+      "word": "чёрный",
+      "plain": "чёрный",
+      "transliteration": "chyornyy",
+      "german": "schwarz",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "m. чёрный, f. чёрная, n. чёрное, pl. чёрные (ohne Akzent auf ё)"
+      },
+      "example_ru": "У ма́мы нет чёрного пальто́.",
+      "example_de": "Mama hat keinen schwarzen Mantel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l13_v47",
+      "word": "кра́сный",
+      "plain": "красный",
+      "transliteration": "krasnyy",
+      "german": "rot",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "m. кра́сный, f. кра́сная, n. кра́сное, pl. кра́сные"
+      },
+      "example_ru": "Мы купи́ли кра́сный шарф для тёти.",
+      "example_de": "Wir haben einen roten Schal für Tante gekauft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l13_v48",
+      "word": "си́ний",
+      "plain": "синий",
+      "transliteration": "siniy",
+      "german": "blau, dunkelblau",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "weiches Adjektiv: m. си́ний, f. си́няя, n. си́нее, pl. си́ние; Gen. Sg. си́него / си́ней"
+      },
+      "example_ru": "Па́па ча́сто но́сит си́ний сви́тер.",
+      "example_de": "Papa trägt oft einen dunkelblauen Pullover.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l13_d01",
+      "title_de": "Ein Geschenk für Mama",
+      "title_ru": "Пода́рок для ма́мы",
+      "context_de": "Alina und ihr Bruder Maksim suchen in einem Geschäft nahe dem Park ein Geburtstagsgeschenk für ihre Mutter.",
+      "lines": [
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "Макси́м, мы до́лго выбира́ем пода́рок для ма́мы. Что ты ду́маешь об э́той су́мке?",
+          "de": "Maksim, wir suchen schon lange ein Geschenk für Mama. Was hältst du von dieser Tasche?",
+          "note_de": "для ма́мы (für + Gen.)"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Краси́вая! Она́ из натура́льной ко́жи?",
+          "de": "Schön! Ist sie aus echtem Leder?",
+          "note_de": "Materialangabe: из натура́льной ко́жи"
+        },
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "Да, и без ли́шних дета́лей. Но, мо́жет быть, ма́ме лу́чше шарф из ше́рсти?",
+          "de": "Ja, und ohne unnötige Details. Aber vielleicht ist ein Wollschal besser für Mama?",
+          "note_de": "без + Gen. Pl.; из ше́рсти (Material)"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Шарф у неё уже́ есть — пода́рок от тёти из Санкт-Петербу́рга.",
+          "de": "Einen Schal hat sie schon — ein Geschenk von der Tante aus Sankt Petersburg.",
+          "note_de": "от (Person) vs. из (Stadt)"
+        },
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "То́чно! Тогда́ берём су́мку, а я ещё куплю́ кольцо́ из серебра́.",
+          "de": "Stimmt! Dann nehmen wir die Tasche, und ich kaufe noch einen Silberring.",
+          "note_de": "из серебра́"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Отли́чная иде́я. По́сле магази́на зае́дем до цве́тов о́коло ста́нции.",
+          "de": "Tolle Idee. Nach dem Laden fahren wir noch bis zum Blumenladen nahe der Station.",
+          "note_de": "по́сле, до, о́коло + Genitiv"
+        },
+        {
+          "speaker": "Али́на",
+          "voice": "female",
+          "ru": "Хорошо́, то́лько не забу́дь откры́тку от на́шей семьи́.",
+          "de": "Gut, vergiss nur die Grußkarte von unserer Familie nicht.",
+          "note_de": "от на́шей семьи́ (fem. Gen. Sg.)"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Без откры́тки мы не пойдём!",
+          "de": "Ohne Karte gehen wir nicht!",
+          "note_de": "без откры́тки"
+        }
+      ]
+    },
+    {
+      "id": "ru_l13_d02",
+      "title_de": "Woher kommst du und wo wohnt deine Familie?",
+      "title_ru": "Отку́да ты и где живёт твоя́ семья́?",
+      "context_de": "Zwei neue Kollegen unterhalten sich in der Mittagspause über ihre Herkunft und Verwandtschaft.",
+      "lines": [
+        {
+          "speaker": "Ви́ктор",
+          "voice": "male",
+          "ru": "Ле́на, ты из Москвы́?",
+          "de": "Lena, bist du aus Moskau?",
+          "note_de": "из Москвы́ (Herkunft aus Stadt)"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Нет, я из Ни́жнего Но́вгорода, но роди́тели сейча́с живу́т о́коло Каза́ни.",
+          "de": "Nein, ich bin aus Nischni Nowgorod, aber meine Eltern leben jetzt in der Nähe von Kasan.",
+          "note_de": "Ни́жний Но́вгород → Gen. Sg. Ни́жнего Но́вгорода"
+        },
+        {
+          "speaker": "Ви́ктор",
+          "voice": "male",
+          "ru": "Далеко́! А здесь, в Москве́, у тебя́ есть родны́е?",
+          "de": "Weit weg! Und hast du hier in Moskau Verwandte?",
+          "note_de": "родны́е (Substantiviertes Adjektiv: Verwandte)"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Да, кварти́ра мое́й ста́ршей сестры́ ря́дом, до её до́ма де́сять мину́т пешко́м.",
+          "de": "Ja, die Wohnung meiner älteren Schwester ist gleich nebenan, bis zu ihrem Haus sind es zehn Minuten zu Fuß.",
+          "note_de": "Genitivkette: кварти́ра мое́й ста́ршей сестры́"
+        },
+        {
+          "speaker": "Ви́ктор",
+          "voice": "male",
+          "ru": "Здо́рово. А у меня́ все, кро́ме де́душки, живу́т за грани́цей.",
+          "de": "Super. Bei mir leben alle außer dem Großvater im Ausland.",
+          "note_de": "кро́ме де́душки (де́душка ist mask., Endung -и)"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Наве́рное, ты ча́сто получа́ешь от них пи́сьма и звонки́.",
+          "de": "Du bekommst wahrscheinlich oft Briefe und Anrufe von ihnen.",
+          "note_de": "от них (euphonisches н- nach от)"
+        },
+        {
+          "speaker": "Ви́ктор",
+          "voice": "male",
+          "ru": "Да, осо́бенно от отца́ и ма́тери по воскресе́ньям.",
+          "de": "Ja, besonders sonntags von Vater und Mutter.",
+          "note_de": "оте́ц → отца́; мать → ма́тери"
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Э́то прекра́сная тради́ция для ка́ждой семьи́.",
+          "de": "Das ist eine wunderbare Tradition für jede Familie.",
+          "note_de": "для ка́ждой семьи́"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l13_r01",
+    "title_de": "Ein Brief von meiner Schwester aus Kasan",
+    "title_ru": "Письмо́ от сестры́ из Каза́ни",
+    "text_ru": "Вчера́ я получи́л дли́нное письмо́ от мое́й мла́дшей сестры́ из Каза́ни. Она́ пи́шет, что по́сле экза́мена наконе́ц свобо́дна и приезжа́ет в го́сти на сле́дующей неде́ле. Мы живём недалеко́ от це́нтра, о́коло краси́вого па́рка. От во́кзала до на́шего до́ма легко́ дое́хать на автобу́се без переса́дки. Сестра́ везёт пода́рки для всей семьи́: тёплый шарф из ше́рсти для отца́, ча́шку из то́нкого стекла́ для ма́тери и су́мку из ко́жи для мое́й жены́. Для меня́ у неё то́же есть сюрпри́з, но она́ не пи́шет, како́й. Кро́ме сестры́, прие́дет её муж. Он ро́дом из Герма́нии, но уже́ три го́да рабо́тает в Росси́и. Вся на́ша семья́ о́чень ждёт э́того дня!",
+    "translation_de": "Gestern habe ich einen langen Brief von meiner jüngeren Schwester aus Kasan erhalten. Sie schreibt, dass sie nach der Prüfung endlich frei hat und nächste Woche zu Besuch kommt. Wir wohnen nicht weit vom Zentrum, in der Nähe eines schönen Parks. Vom Bahnhof bis zu unserem Haus kommt man leicht mit dem Bus ohne Umsteigen. Die Schwester bringt Geschenke für die ganze Familie mit: einen warmen Wollschal für den Vater, eine Tasse aus dünnem Glas für die Mutter und eine Ledertasche für meine Frau. Für mich hat sie auch eine Überraschung, aber sie schreibt nicht, welche. Außer der Schwester kommt auch ihr Mann. Er stammt aus Deutschland, arbeitet aber schon drei Jahre in Russland. Unsere ganze Familie wartet sehr auf diesen Tag!",
+    "notes_de": "Verfolgen Sie die Präpositionsketten: **от** мое́й мла́дшей сестры́ (Person) + **из** Каза́ни (Stadt), **по́сле** экза́мена, **недалеко́ от** це́нтра, **о́коло** краси́вого па́рка, **от** во́кзала **до** на́шего до́ма, **без** переса́дки, **для** всей семьи́ / отца́ / ма́тери / мое́й жены́, **из** ше́рсти / то́нкого стекла́ / ко́жи, **кро́ме** сестры́, **из** Герма́нии."
+  },
+  "exercises": [
+    {
+      "id": "ru_l13_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die richtige Präposition für die Herkunft von einer Person.",
+      "sentence_ru": "Э́то дли́нное письмо́ ___ моего́ де́душки.",
+      "sentence_de": "Das ist ein langer Brief von meinem Großvater.",
+      "options": [
+        "из",
+        "от",
+        "до",
+        "для"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "Bei Personen und Absendern steht immer от (+ Genitiv), nicht из (Ort/Land/Material)."
+    },
+    {
+      "id": "ru_l13_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Adjektiv- und Nomenendung im Genitiv Singular.",
+      "sentence_ru": "Мы сиди́м о́коло ___.",
+      "sentence_de": "Wir sitzen in der Nähe des alten Parks.",
+      "options": [
+        "ста́рый парк",
+        "ста́рого па́рка",
+        "ста́рой па́рки",
+        "ста́ром па́рке"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "о́коло verlangt den Genitiv. Maskulin Singular: -ого + -а → ста́рого па́рка (gesprochen [stárawo párka])."
+    },
+    {
+      "id": "ru_l13_e03",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Das ist ein Geschenk für meinen älteren Bruder.“",
+      "target_tokens": [
+        "Э́то",
+        "пода́рок",
+        "для",
+        "моего́",
+        "ста́ршего",
+        "бра́та."
+      ],
+      "distractors": [
+        "мое́й",
+        "брат.",
+        "от"
+      ],
+      "translation_ru": "Э́то пода́рок для моего́ ста́ршего бра́та.",
+      "voice": "female",
+      "explanation_de": "für = для + Genitiv. Maskuline Begleiter enden auf -его́ / -его, das Nomen auf -а."
+    },
+    {
+      "id": "ru_l13_e04",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die genaue deutsche Übersetzung.",
+      "audio_text_ru": "Я всегда́ пью чёрный чай без са́хара и молока́.",
+      "voice": "male",
+      "options": [
+        "Ich trinke schwarzen Tee immer mit Zucker und Milch.",
+        "Ich trinke schwarzen Tee immer ohne Zucker und Milch.",
+        "Ich kaufe schwarzen Tee für meine Familie.",
+        "Nach dem Essen trinke ich schwarzen Tee."
+      ],
+      "correct_index": 1,
+      "explanation_de": "без са́хара и молока́ bedeutet „ohne Zucker und Milch“ (beide Substantive im Gen. Sg.)."
+    },
+    {
+      "id": "ru_l13_e05",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne jede Genitiv-Präposition ihrer deutschen Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "для",
+          "right": "für (Zweck/Empfänger)"
+        },
+        {
+          "left": "без",
+          "right": "ohne"
+        },
+        {
+          "left": "о́коло",
+          "right": "in der Nähe von; ungefähr"
+        },
+        {
+          "left": "кро́ме",
+          "right": "außer"
+        },
+        {
+          "left": "по́сле",
+          "right": "nach (zeitlich)"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Alle fünf Präpositionen regieren im Russischen ausschließlich den Genitiv."
+    },
+    {
+      "id": "ru_l13_e06",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänze die korrekte Genitivform des Verwandtschaftsworts.",
+      "sentence_ru": "Э́то ку́ртка для ___.",
+      "sentence_de": "Das ist eine Jacke für die Tochter.",
+      "options": [
+        "дочь",
+        "до́чки",
+        "до́чери",
+        "до́черя"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Die unregelmäßigen Feminina мать und дочь fügen -ер- ein: мать → ма́тери, дочь → до́чери."
+    },
+    {
+      "id": "ru_l13_e07",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "отца́",
+      "voice": "male",
+      "phonetic_focus_de": "Stammänderung durch flüchtigen Vokal: оте́ц vs. отца́",
+      "options": [
+        {
+          "ru": "оте́ц",
+          "plain": "отец",
+          "german": "Vater (Nominativ)"
+        },
+        {
+          "ru": "отца́",
+          "plain": "отца",
+          "german": "des Vaters (Genitiv)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "In den obliquen Kasus fällt das flüchtige -е- von оте́ц aus, und die Betonung springt auf die Endung: отца́."
+    },
+    {
+      "id": "ru_l13_e08",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Meine Mutter hat eine Tasche aus Leder.“",
+      "target_tokens": [
+        "У",
+        "мое́й",
+        "ма́тери",
+        "есть",
+        "су́мка",
+        "из",
+        "ко́жи."
+      ],
+      "distractors": [
+        "моего́",
+        "мать",
+        "ко́жа."
+      ],
+      "translation_ru": "У мое́й ма́тери есть су́мка из ко́жи.",
+      "voice": "female",
+      "explanation_de": "Beide Genitive werden ausgelöst: у + мое́й ма́тери (fem. Besitzerin) und из + ко́жи (Material)."
+    },
+    {
+      "id": "ru_l13_e09",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den Text und beantworte die Frage.",
+      "passage_ru": "И́горь прие́хал из Сиби́ри, а его́ жена́ — из Бела́руси. Они́ живу́т в ма́ленькой кварти́ре о́коло реки́. По́сле рабо́ты они́ ча́сто гуля́ют до ста́рого моста́. На столе́ стои́т ва́за из стекла́ — пода́рок от роди́телей жены́.",
+      "question_de": "Woher stammt die Glasvase auf dem Tisch?",
+      "options": [
+        "Aus einem Laden neben der Brücke",
+        "Von den Eltern seiner Frau",
+        "Aus Sibirien von Igors Vater",
+        "Von einer Freundin aus Belarus"
+      ],
+      "correct_index": 1,
+      "explanation_de": "Im letzten Satz steht: «пода́рок от роди́телей жены́» — ein Geschenk von den Eltern der Ehefrau."
+    },
+    {
+      "id": "ru_l13_e10",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre die Audio-Wörter und ordne sie dem richtigen Material oder Kleidungsstück zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "хло́пок",
+          "audio_ru": "хло́пок"
+        },
+        {
+          "left": "Audio 2",
+          "right": "серебро́",
+          "audio_ru": "серебро́"
+        },
+        {
+          "left": "Audio 3",
+          "right": "руба́шка",
+          "audio_ru": "руба́шка"
+        },
+        {
+          "left": "Audio 4",
+          "right": "де́рево",
+          "audio_ru": "де́рево"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Achten Sie auf die Betonung: хло́пок (Baumwolle; Gegensatz zu хлопо́к = Klatsch!), серебро́, руба́шка, де́рево."
+    },
+    {
+      "id": "ru_l13_e11",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Materialform nach «из».",
+      "sentence_ru": "Мне нра́вится э́та руба́шка из ___.",
+      "sentence_de": "Mir gefällt dieses Hemd aus Baumwolle.",
+      "options": [
+        "хло́пок",
+        "хло́пке",
+        "хло́пка",
+        "хло́пку"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "из verlangt den Genitiv; хло́пок hat einen flüchtigen Vokal -о- → из хло́пка."
+    },
+    {
+      "id": "ru_l13_e12",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die passende Antwort.",
+      "audio_text_ru": "Отку́да прие́хал твой дя́дя?",
+      "voice": "female",
+      "options": [
+        "Он прие́хал из Каза́ни.",
+        "Он рабо́тает по́сле обе́да.",
+        "Э́то сви́тер из ше́рсти.",
+        "До ста́нции пять мину́т."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Die Frage «Отку́да ...?» (Woher ...?) wird mit из + Ort im Genitiv beantwortet: из Каза́ни."
+    },
+    {
+      "id": "ru_l13_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du?",
+      "audio_text_ru": "из",
+      "voice": "female",
+      "phonetic_focus_de": "Stimmhaftes vs. stimmloses s-Verhalten / Präpositionskontrast: из vs. от",
+      "options": [
+        {
+          "ru": "из",
+          "plain": "из",
+          "german": "aus (Ort/Material)"
+        },
+        {
+          "ru": "от",
+          "plain": "от",
+          "german": "von (Person/Absender)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Achten Sie auf den Vokal-Konsonant-Kontrast: из (kurzes i + z) vs. от (o + t)."
+    },
+    {
+      "id": "ru_l13_e14",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Von unserem Haus bis zum Park sind es fünf Minuten.“",
+      "target_tokens": [
+        "От",
+        "на́шего",
+        "до́ма",
+        "до",
+        "па́рка",
+        "пять",
+        "мину́т."
+      ],
+      "distractors": [
+        "из",
+        "на́шей",
+        "дом"
+      ],
+      "translation_ru": "От на́шего до́ма до па́рка пять мину́т.",
+      "voice": "male",
+      "explanation_de": "Die Kombination от ... до markiert Start- und Zielpunkt und verlangt auf beiden Seiten den Genitiv."
+    },
+    {
+      "id": "ru_l13_e15",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den Satz und wähle die korrekte russische Schreibweise.",
+      "audio_text_ru": "Кварти́ра ста́ршего бра́та о́коло метро́.",
+      "voice": "female",
+      "options": [
+        "Кварти́ра ста́рого бра́та о́коло метро́.",
+        "Кварти́ра ста́ршего бра́та о́коло метро́.",
+        "Кварти́ры ста́ршего бра́та о́коло метро́.",
+        "Кварти́ра ста́ршей сестры́ о́коло метро́."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Hören Sie genau auf das Komparativ-Adjektiv ста́ршего [stárschewo] („des älteren“) im Unterschied zu ста́рого („des alten“)."
+    }
+  ]
+}

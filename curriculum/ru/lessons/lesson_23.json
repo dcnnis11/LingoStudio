@@ -1,0 +1,1389 @@
+{
+  "id": 23,
+  "module_id": 5,
+  "language_code": "ru",
+  "title_de": "Gesundheit, Arztbesuch, Termine & Gefühlsnuancen",
+  "title_ru": "Здоро́вье, у врача́ и самочу́вствие",
+  "subtitle_de": "Körperteile, Symptome, Arzttermine, Apotheke sowie feine Gefühls- und Empathieformeln im Alltag",
+  "level": "A2",
+  "estimated_minutes": 35,
+  "xp_reward": 160,
+  "summary_de": "In der Abschlusslektion von Modul 5 bündeln Sie Dativ, Genitiv und Modalausdrücke in hochpraktischen Lebenssituationen: Sie lernen, Körperteile, Symptome und Schmerzen präzise zu beschreiben (у меня́ боли́т голова́ / боля́т глаза́, мне пло́хо), einen Arzttermin zu vereinbaren (записа́ться к врачу́ на приём), in der Apotheke nach Medikamenten zu fragen sowie seelische Nuancen und herzliche Anteilnahme natürlich auf Russisch auszudrücken.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Schmerzen, Symptome & Befinden ausdrücken",
+      "body_md": "Für körperliche Beschwerden und allgemeines Befinden kombiniert das Russische drei Kernmuster:\n\n| Muster | Grammatik | Beispiele | Übersetzung |\n|---|---|---|---|\n| **у кого́? (Gen.) + боли́т / боля́т + Körperteil (Nom.)** | Verb kongruiert mit dem **Körperteil**! | У меня́ **боли́т** голова́. / У него́ **боля́т** зу́бы. | Mir tut der Kopf weh. / Ihm tun die Zähne weh. |\n| **у кого́? (Gen.) + Symptom (Nom.)** | Null-Kopula im Präsens | У меня́ **температу́ра**, **на́сморк** и **ка́шель**. | Ich habe Fieber, Schnupfen und Husten. |\n| **кому́? (Dat.) + Prädikativ / меня́ тошни́т** | unpersönliche Empfindung | **Мне пло́хо / лу́чше / бо́льно.** / **Меня́ тошни́т.** | Mir ist schlecht / besser / es tut mir weh. / Mir ist übel. |\n| **чувствовать себя́ + Adverb** | reflexives Verb (Akk. = себя́) | Как вы **себя́ чу́вствуете**? — Спаси́бо, уже́ **хорошо́**. | Wie fühlen Sie sich? — Danke, schon gut. |\n\nWichtig: In der Vergangenheit steht bei `боли́т`: *боле́ла голова́* (f.), *боле́л живо́т* (m.), *боле́ло го́рло* (n.), *боле́ли но́ги* (Pl.)!",
+      "examples": [
+        {
+          "ru": "У меня́ со вчера́шнего дня си́льно боли́т го́рло и есть температу́ра.",
+          "de": "Mir tut seit gestern der Hals stark weh und ich habe Fieber.",
+          "note_de": "го́рло (n. Sg.) → боли́т",
+          "voice": "female"
+        },
+        {
+          "ru": "По́сле до́лгой рабо́ты за компью́тером у него́ боля́т глаза́ и спина́.",
+          "de": "Nach langer Arbeit am Computer tun ihm die Augen und der Rücken weh.",
+          "note_de": "глаза́ (Pl.) → боля́т!",
+          "voice": "male"
+        },
+        {
+          "ru": "К ве́черу мне ста́ло значи́тельно лу́чше, спаси́бо за забо́ту.",
+          "de": "Gegen Abend ging es mir deutlich besser, danke für die Fürsorge.",
+          "note_de": "мне ста́ло лу́чше (Dativ!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Как вы себя́ чу́вствуете по́сле уко́ла? — Немно́го кру́жится голова́.",
+          "de": "Wie fühlen Sie sich nach der Spritze? — Mir ist etwas schwindelig.",
+          "note_de": "idiomatisch: кру́жится голова́ = mir ist schwindelig",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Arztbesuch, Termine & Apotheke (Präpositionen im Zusammenspiel)",
+      "body_md": "Rund um Arzttermine und Medikamente treffen **Dativ (`к`), Genitiv (`у`, `от`, `без`) und Akkusativ (`на`, `в`)** direkt aufeinander — ideal zur Vernetzung von Modul 3–5:\n\n| Situation | Russische Formel | Kasus | Beispiel |\n|---|---|---|---|\n| **Termin vereinbaren** | **записа́ться к врачу́ на приём** | Dat. + Akk. | Я хочу́ записа́ться **к терапе́вту** **на пя́тницу**. |\n| **Beim Arzt sein** | **быть у врача́ на приёме** | Gen. + Präp. | Она́ сейча́с **у стомато́лога**. |\n| **Mittel gegen etwas** | **лека́рство / табле́тки от + Gen.** | Genitiv | Да́йте, пожа́луйста, ка́пли **от на́сморка**. |\n| **Rezeptpflicht** | **по реце́пту / без реце́пта** | Dat. / Gen. | Э́то сре́дство продаётся то́лько **по реце́пту**. |\n| **Einnahme** | **принима́ть по + Dat.** | Dativ | Принима́йте **по одно́й табле́тке** три ра́за в день. |\n| **Krankheitsname** | **боле́ть + Instr. / у меня́ + Nom.** | Instr. / Nom. | Она́ боле́ет **гри́ппом**. / У неё **аллерги́я**. |",
+      "examples": [
+        {
+          "ru": "Запиши́те меня́, пожа́луйста, к терапе́вту на за́втра у́тром.",
+          "de": "Tragen Sie mich bitte für morgen früh beim Hausarzt ein.",
+          "note_de": "записа́ться к + Dat. на + Akk.",
+          "voice": "female"
+        },
+        {
+          "ru": "Врач вы́писал мне реце́пт и сказа́л принима́ть табле́тки по́сле еды́.",
+          "de": "Der Arzt stellte mir ein Rezept aus und sagte, ich solle die Tabletten nach dem Essen nehmen.",
+          "note_de": "вы́писать кому́? (Dat.) реце́пт (Akk.)",
+          "voice": "male"
+        },
+        {
+          "ru": "В апте́ке мне да́ли хоро́ший сиро́п от ка́шля без реце́пта.",
+          "de": "In der Apotheke gab man mir einen guten Hustensaft ohne Rezept.",
+          "note_de": "от + Gen. (gegen); без + Gen. (ohne)",
+          "voice": "female"
+        },
+        {
+          "ru": "На́до оста́ться до́ма, что́бы скоре́е вы́здороветь.",
+          "de": "Man muss zu Hause bleiben, um schneller gesund zu werden.",
+          "note_de": "вы́здороветь (pf.) = genesen",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Gefühlsnuancen, Sorgen & herzliche Empathieformeln",
+      "body_md": "Über einfache Adjektive hinaus verfügt das Russische über feine Ausdrücke für **emotionale Zustände** und **Mitgefühl**:\n\n| Nuance | Russisch | Konstruktion / Verwendung |\n|---|---|---|\n| **erschöpft / müde** | **я уста́л(а)** / **нет сил** | У меня́ совсе́м **нет сил**. (Ich habe gar keine Kraft mehr.) |\n| **sich Sorgen machen** | **пережива́ть / волнова́ться** | Не **пережива́й** за меня́! (Mach dir keine Sorgen um mich!) |\n| **sich aufregen / ärgern** | **нервничать** / **зли́ться** | Он о́чень **не́рвничает** пе́ред приёмом. |\n| **Mitgefühl / Trost** | **сочу́вствовать** (+ Dat.) | Я тебе́ о́чень **сочу́вствую**! (Du tust mir so leid / Ich fühle mit dir!) |\n| **Mut zusprechen** | **Держи́сь!** / **Всё бу́дет хорошо́!** | *Halt durch! / Alles wird gut!* |\n| **Gute Besserung** | **Выздора́вливай!** / **Поправля́йся!** | *informell; höflich:* **Выздора́вливайте! / Ско́рого выздоровле́ния!** |\n| **Dank für Teilnahme** | **Береги́ себя́!** | *Pass auf dich auf!* |",
+      "examples": [
+        {
+          "ru": "Поправля́йся скоре́е! Е́сли что́-то ну́жно, звони́ мне в любо́е вре́мя.",
+          "de": "Werd schnell wieder gesund! Wenn du etwas brauchst, ruf mich jederzeit an.",
+          "note_de": "Empathie + Hilfsangebot",
+          "voice": "female"
+        },
+        {
+          "ru": "Я о́чень уста́ла на э́той неде́ле — у меня́ про́сто нет сил.",
+          "de": "Ich bin diese Woche sehr müde geworden — ich habe einfach keine Kraft mehr.",
+          "note_de": "уста́ла (f. Verg. = ich bin müde!)",
+          "voice": "female"
+        },
+        {
+          "ru": "Я вам и́скренне сочу́вствую. Наде́юсь, всё ско́ро нала́дится.",
+          "de": "Ich fühle aufrichtig mit Ihnen. Ich hoffe, alles regelt sich bald.",
+          "note_de": "сочу́вствовать кому́? (Dat.!)",
+          "voice": "male"
+        },
+        {
+          "ru": "Не волну́йся, анали́зы в поря́дке! Береги́ себя́ и бо́льше отдыха́й.",
+          "de": "Mach dir keine Sorgen, die Laborwerte sind in Ordnung! Pass auf dich auf und ruh dich mehr aus.",
+          "note_de": "в поря́дке = in Ordnung; береги́ себя́",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "боли́т vs. боля́т — der Körperteil ist das Subjekt!",
+      "body_md": "Verwechseln Sie Singular und Plural bei Schmerzen nie:\n- *У меня́ **боли́т** рука́ / голова́ / спина́ / го́рло / живо́т.* (Sg.!)\n- *У меня́ **боля́т** ру́ки / но́ги / зу́бы / глаза́ / у́ши.* (Pl.!)\n\nUnd für die **Art des Schmerzes** sagt man im Dativ: *Мне **бо́льно** глота́ть / ходи́ть.* (Mir tut das Schlucken / Gehen weh.)"
+    },
+    {
+      "kind": "achtung",
+      "title_de": "боле́ть (krank sein) vs. боле́ть (weh tun)!",
+      "body_md": "Dasselbe Verb **`боле́ть`** hat zwei Konjugationen und Bedeutungen:\n1. **Krank sein** (I. Konj.): *Я **боле́ю**, ты **боле́ешь**, они́ **боле́ют**.* (*Он боле́ет гри́ппом.*)\n2. **Weh tun** (II. Konj., nur 3. Pers.): *У меня́ **боли́т** зуб / **боля́т** зу́бы.*\n\nUnd **„ich bin müde“** lautet fast immer Perfektiv-Vergangenheit: *Я **уста́л** (m.) / Я **уста́ла** (f.)!*"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Termin-Trio: к — у — на",
+      "body_md": "Merken Sie sich den Weg eines Arztbesuchs in drei Präpositionen:\n1. **Hin / Termin machen:** **`к`** + Dativ → *записа́ться **к врачу́***\n2. **Dort sein:** **`у`** + Genitiv → *сиде́ть **у врача́***\n3. **Veranstaltung / Sprechstunde:** **`на`** + Akk./Präp. → *идти́ **на приём** / быть **на приёме***"
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Поликли́ника, апте́ка und traditionelle Hausmittel",
+      "body_md": "In Russland geht man für die Grundversorgung meist in eine **`поликли́ника`** (öffentliche Poliklinik mit Fachärzten unter einem Dach), zuerst zum **`терапе́вт`** (Allgemeinmediziner). Bei Notfällen ruft man die **`ско́рая по́мощь`** (103 oder 112). In der Hausapotheke schwört man bei Erkältung nach wie vor auf heißen Tee mit Zitrone, Honig und Himbeermarmelade (*мали́новое варе́нье*) sowie auf ein **`бо́льничный`** (Krankschreibung für den Arbeitgeber)."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Empathie, «Бу́дьте здоро́вы!» und die Sorge um die Gesundheit",
+    "body_md": "Gesundheitswünsche prägen den russischen Alltag erstaunlich stark. Wenn jemand niest, sagt man selbstverständlich **`Будь здоро́в!`** (m.), **`Бу́дь здоро́ва!`** (f.) oder höflich **`Бу́дьте здоро́вы!`** — auch unter Kollegen. Beim Trinken wird die alte Klischeevorstellung *„Na zdorovje“* in Russland übrigens nicht als Trinkspruch genutzt (*на здоро́вье!* bedeutet „gerne geschehen!“ nach einem Dank fürs Essen). Ein echtes Anzeichen enger Freundschaft ist es, wenn sich Bekannte bei Krankheit erkundigen (*«Как ты? Температу́ра спа́ла?»*) und ungefragt anbieten, Medikamente aus der Apotheke vorbeizubringen. Auch der traditionelle Glückwunsch **`С лёгким па́ром!`** („Mit leichtem Dampf!“) nach einem Banja-Besuch oder einer heißen Dusche zeugt von dieser tief verwurzelten Gesundheits- und Wohlfühlkultur."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l23_v01",
+      "word": "здоро́вье",
+      "plain": "здоровье",
+      "transliteration": "zdorov'ye",
+      "german": "Gesundheit",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "здоро́вья",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Жела́ю вам кре́пкого здоро́вья и сча́стья!",
+      "example_de": "Ich wünsche Ihnen feste Gesundheit und Glück!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v02",
+      "word": "самочу́вствие",
+      "plain": "самочувствие",
+      "transliteration": "samochuvstviye",
+      "german": "Befinden, Wohlbefinden",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "самочу́вствия",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Врач спроси́л о моём самочу́вствии по́сле опера́ции.",
+      "example_de": "Der Arzt fragte nach meinem Befinden nach der Operation.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v03",
+      "word": "голова́",
+      "plain": "голова",
+      "transliteration": "golova",
+      "german": "Kopf",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "головы́",
+        "nominative_pl": "го́ловы",
+        "animate": false
+      },
+      "example_ru": "У меня́ со вчера́шнего ве́чера боли́т голова́.",
+      "example_de": "Mir tut seit gestern Abend der Kopf weh.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v04",
+      "word": "го́рло",
+      "plain": "горло",
+      "transliteration": "gorlo",
+      "german": "Hals, Kehle (innen)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "го́рла",
+        "nominative_pl": "го́рла",
+        "animate": false
+      },
+      "example_ru": "Когда́ боли́т го́рло, помо́гает тёплый чай с мёдом.",
+      "example_de": "Wenn der Hals weh tut, hilft warmer Tee mit Honig.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v05",
+      "word": "живо́т",
+      "plain": "живот",
+      "transliteration": "zhivot",
+      "german": "Bauch",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "живота́",
+        "nominative_pl": "животы́",
+        "animate": false
+      },
+      "example_ru": "Ребёнок жа́луется, что у него́ боли́т живо́т.",
+      "example_de": "Das Kind klagt darüber, dass ihm der Bauch weh tut.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v06",
+      "word": "спина́",
+      "plain": "спина",
+      "transliteration": "spina",
+      "german": "Rücken",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "спины́",
+        "nominative_pl": "спи́ны",
+        "animate": false
+      },
+      "example_ru": "Из-за неудо́бного сту́ла у меня́ боли́т спина́.",
+      "example_de": "Wegen des unbequemen Stuhls tut mir der Rücken weh.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v07",
+      "word": "зуб",
+      "plain": "зуб",
+      "transliteration": "zub",
+      "german": "Zahn",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "зу́ба",
+        "nominative_pl": "зу́бы",
+        "animate": false
+      },
+      "example_ru": "Е́сли боли́т зуб, на́до сро́чно идти́ к стомато́логу.",
+      "example_de": "Wenn ein Zahn weh tut, muss man dringend zum Zahnarzt gehen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v08",
+      "word": "се́рдце",
+      "plain": "сердце",
+      "transliteration": "serdtse",
+      "german": "Herz",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "се́рдца",
+        "nominative_pl": "сердца́",
+        "animate": false
+      },
+      "example_ru": "От си́льного волне́ния у неё бы́стро бьётся се́рдце.",
+      "example_de": "Vor starker Aufregung schlägt ihr Herz schnell.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v09",
+      "word": "у́хо",
+      "plain": "ухо",
+      "transliteration": "ukho",
+      "german": "Ohr",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "у́ха",
+        "nominative_pl": "у́ши",
+        "animate": false
+      },
+      "example_ru": "У ма́льчика по́сле бассе́йна боля́т у́ши.",
+      "example_de": "Dem Jungen tun nach dem Schwimmbad die Ohren weh.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v10",
+      "word": "глаз",
+      "plain": "глаз",
+      "transliteration": "glaz",
+      "german": "Auge",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "гла́за",
+        "nominative_pl": "глаза́",
+        "animate": false
+      },
+      "example_ru": "К ве́черу у меня́ устаю́т и боля́т глаза́.",
+      "example_de": "Gegen Abend werden meine Augen müde und tun weh.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v11",
+      "word": "боль",
+      "plain": "боль",
+      "transliteration": "bol'",
+      "german": "Schmerz",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "бо́ли",
+        "nominative_pl": "бо́ли",
+        "animate": false
+      },
+      "example_ru": "Э́та табле́тка бы́стро снима́ет головну́ю боль.",
+      "example_de": "Diese Tablette lindert Kopfschmerzen schnell.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v12",
+      "word": "температу́ра",
+      "plain": "температура",
+      "transliteration": "temperatura",
+      "german": "Temperatur, Fieber",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "температу́ры",
+        "nominative_pl": "температу́ры",
+        "animate": false
+      },
+      "example_ru": "У него́ высо́кая температу́ра — три́дцать во́семь и пять.",
+      "example_de": "Er hat hohes Fieber — achtunddreißig Komma fünf.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v13",
+      "word": "на́сморк",
+      "plain": "насморк",
+      "transliteration": "nasmork",
+      "german": "Schnupfen",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "на́сморка",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Да́йте, пожа́луйста, ка́пли от си́льного на́сморка.",
+      "example_de": "Geben Sie mir bitte Tropfen gegen starken Schnupfen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v14",
+      "word": "ка́шель",
+      "plain": "кашель",
+      "transliteration": "kashel'",
+      "german": "Husten",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ка́шля",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Но́чью мне меша́л спать сухо́й ка́шель.",
+      "example_de": "Nachts störte mich ein trockener Husten beim Schlafen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v15",
+      "word": "просту́да",
+      "plain": "простуда",
+      "transliteration": "prostuda",
+      "german": "Erkältung",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "просту́ды",
+        "nominative_pl": "просту́ды",
+        "animate": false
+      },
+      "example_ru": "Э́то не грипп, а обы́чная лёгкая просту́да.",
+      "example_de": "Das ist keine Grippe, sondern eine gewöhnliche leichte Erkältung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v16",
+      "word": "грипп",
+      "plain": "грипп",
+      "transliteration": "gripp",
+      "german": "Grippe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "гри́ппа",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Зимо́й мно́гие боле́ют гри́ппом.",
+      "example_de": "Im Winter erkranken viele an der Grippe.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v17",
+      "word": "аллерги́я",
+      "plain": "аллергия",
+      "transliteration": "allergiya",
+      "german": "Allergie",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "аллерги́и",
+        "nominative_pl": "аллерги́и",
+        "animate": false
+      },
+      "example_ru": "У сестры́ аллерги́я на оре́хи и ко́шек.",
+      "example_de": "Die Schwester hat eine Allergie gegen Nüsse und Katzen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v18",
+      "word": "давле́ние",
+      "plain": "давление",
+      "transliteration": "davleniye",
+      "german": "Blutdruck; Druck",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "давле́ния",
+        "nominative_pl": "-",
+        "animate": false
+      },
+      "example_ru": "Медсестра́ изме́рила пацие́нту давле́ние.",
+      "example_de": "Die Krankenschwester maß dem Patienten den Blutdruck.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v19",
+      "word": "терапе́вт",
+      "plain": "терапевт",
+      "transliteration": "terapevt",
+      "german": "Hausarzt, Allgemeinmediziner",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "терапе́вта",
+        "nominative_pl": "терапе́вты",
+        "animate": true
+      },
+      "example_ru": "Снача́ла вам на́до записа́ться к терапе́вту.",
+      "example_de": "Zuerst müssen Sie einen Termin beim Hausarzt machen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v20",
+      "word": "стомато́лог",
+      "plain": "стоматолог",
+      "transliteration": "stomatolog",
+      "german": "Zahnarzt",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "стомато́лога",
+        "nominative_pl": "стомато́логи",
+        "animate": true
+      },
+      "example_ru": "Я хожу́ к стомато́логу на прове́рку два ра́за в год.",
+      "example_de": "Ich gehe zweimal im Jahr zur Kontrolle zum Zahnarzt.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v21",
+      "word": "поликли́ника",
+      "plain": "поликлиника",
+      "transliteration": "poliklinika",
+      "german": "Poliklinik, Ärztehaus",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "поликли́ники",
+        "nominative_pl": "поликли́ники",
+        "animate": false
+      },
+      "example_ru": "На́ша поликли́ника нахо́дится ря́дом с остано́вкой.",
+      "example_de": "Unsere Poliklinik befindet sich neben der Haltestelle.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v22",
+      "word": "приём",
+      "plain": "приём",
+      "transliteration": "priyom",
+      "german": "Sprechstunde, Arzttermin; Einnahme",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "приёма",
+        "nominative_pl": "приёмы",
+        "animate": false
+      },
+      "example_ru": "Приём у врача́ начина́ется в де́вять утра́.",
+      "example_de": "Die Sprechstunde beim Arzt beginnt um neun Uhr morgens.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v23",
+      "word": "апте́ка",
+      "plain": "аптека",
+      "transliteration": "apteka",
+      "german": "Apotheke",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "апте́ки",
+        "nominative_pl": "апте́ки",
+        "animate": false
+      },
+      "example_ru": "Ближа́йшая апте́ка рабо́тает круглосу́точно.",
+      "example_de": "Die nächste Apotheke hat rund um die Uhr geöffnet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v24",
+      "word": "лека́рство",
+      "plain": "лекарство",
+      "transliteration": "lekarstvo",
+      "german": "Medikament, Arznei",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "лека́рства",
+        "nominative_pl": "лека́рства",
+        "animate": false
+      },
+      "example_ru": "Не забыва́й принима́ть лека́рство по́сле за́втрака.",
+      "example_de": "Vergiss nicht, das Medikament nach dem Frühstück einzunehmen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v25",
+      "word": "табле́тка",
+      "plain": "таблетка",
+      "transliteration": "tabletka",
+      "german": "Tablette",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "табле́тки",
+        "nominative_pl": "табле́тки",
+        "animate": false
+      },
+      "example_ru": "Пе́йте по одно́й табле́тке у́тром и ве́чером.",
+      "example_de": "Nehmen Sie je eine Tablette morgens und abends.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v26",
+      "word": "реце́пт",
+      "plain": "рецепт",
+      "transliteration": "retsept",
+      "german": "Rezept (Arzt / Küche)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "реце́пта",
+        "nominative_pl": "реце́пты",
+        "animate": false
+      },
+      "example_ru": "Антибио́тики продаю́тся то́лько по реце́пту врача́.",
+      "example_de": "Antibiotika werden nur auf ärztliches Rezept verkauft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v27",
+      "word": "больни́чный",
+      "plain": "больничный",
+      "transliteration": "bol'nichnyj",
+      "german": "Krankschreibung, Krankenschein",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "больни́чного",
+        "nominative_pl": "больни́чные",
+        "animate": false
+      },
+      "example_ru": "Терапе́вт откры́л мне больни́чный до понеде́льника.",
+      "example_de": "Der Hausarzt stellte mir eine Krankschreibung bis Montag aus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v28",
+      "word": "боле́ть",
+      "plain": "болеть",
+      "transliteration": "bolet'",
+      "german": "weh tun (II) / krank sein (I)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "заболе́ть",
+        "conjugation": "II",
+        "form_1sg": "боле́ю",
+        "form_3pl": "боля́т",
+        "case_government": "у кого́? (Gen.) + Nom. / боле́ть чем? (Instr.)"
+      },
+      "example_ru": "У меня́ со вчера́шнего дня боля́т но́ги.",
+      "example_de": "Mir tun seit gestern die Beine weh.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v29",
+      "word": "записа́ться",
+      "plain": "записаться",
+      "transliteration": "zapisat'sya",
+      "german": "einen Termin machen, sich anmelden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "запи́сываться",
+        "conjugation": "I",
+        "form_1sg": "запишу́сь",
+        "form_3pl": "запи́шутся",
+        "case_government": "к кому́? (Dat.) на что? (Akk.)"
+      },
+      "example_ru": "Мо́жно записа́ться к кардио́логу че́рез интерне́т?",
+      "example_de": "Kann man online einen Termin beim Kardiologen buchen?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v30",
+      "word": "лечи́ться",
+      "plain": "лечиться",
+      "transliteration": "lechit'sya",
+      "german": "sich behandeln lassen, eine Therapie machen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "вы́лечиться",
+        "conjugation": "II",
+        "form_1sg": "лечу́сь",
+        "form_3pl": "ле́чатся",
+        "case_government": "от чего́? (Gen.) у кого́? (Gen.)"
+      },
+      "example_ru": "Он ле́чится от просту́ды до́ма тёплым ча́ем.",
+      "example_de": "Er kuriert die Erkältung zu Hause mit warmem Tee aus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v31",
+      "word": "вы́здороветь",
+      "plain": "выздороветь",
+      "transliteration": "vyzdorovet'",
+      "german": "gesund werden, genesen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "выздора́вливать",
+        "conjugation": "I",
+        "form_1sg": "вы́здоровею",
+        "form_3pl": "вы́здоровеют",
+        "case_government": "intransitiv"
+      },
+      "example_ru": "Наде́юсь, что к выходны́м ты полно́стью вы́здоровеешь!",
+      "example_de": "Ich hoffe, dass du bis zum Wochenende völlig gesund wirst!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v32",
+      "word": "чу́вствовать",
+      "plain": "чувствовать",
+      "transliteration": "chuvstvovat'",
+      "german": "fühlen, empfinden",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "почу́вствовать",
+        "conjugation": "I",
+        "form_1sg": "чу́вствую",
+        "form_3pl": "чу́вствуют",
+        "case_government": "себя́ + Adv. / что? (Akk.)"
+      },
+      "example_ru": "Сего́дня я чу́вствую себя́ намно́го бодре́е.",
+      "example_de": "Heute fühle ich mich viel munterer.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v33",
+      "word": "пережива́ть",
+      "plain": "переживать",
+      "transliteration": "perezhivat'",
+      "german": "sich Sorgen machen; durchleben",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пережи́ть",
+        "conjugation": "I",
+        "form_1sg": "пережива́ю",
+        "form_3pl": "пережива́ют",
+        "case_government": "за кого́? (Akk.) / из-за чего́? (Gen.)"
+      },
+      "example_ru": "Ма́ма всегда́ пережива́ет за меня́, е́сли я не звоню́.",
+      "example_de": "Mama macht sich immer Sorgen um mich, wenn ich nicht anrufe.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v34",
+      "word": "волнова́ться",
+      "plain": "волноваться",
+      "transliteration": "volnovat'sya",
+      "german": "aufgeregt sein, sich beunruhigen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "разволнова́ться",
+        "conjugation": "I",
+        "form_1sg": "волну́юсь",
+        "form_3pl": "волну́ются",
+        "case_government": "из-за чего́? (Gen.) / о ком? (Präp.)"
+      },
+      "example_ru": "Не волну́йтесь, врач о́чень о́пытный!",
+      "example_de": "Seien Sie unbesorgt, der Arzt ist sehr erfahren!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v35",
+      "word": "сочу́вствовать",
+      "plain": "сочувствовать",
+      "transliteration": "sochuvstvovat'",
+      "german": "mitfühlen, bemitleiden (+ Dat.)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "посочу́вствовать",
+        "conjugation": "I",
+        "form_1sg": "сочу́вствую",
+        "form_3pl": "сочу́вствуют",
+        "case_government": "кому́? (Dat.)"
+      },
+      "example_ru": "Я тебе́ о́чень сочу́вствую, держи́сь!",
+      "example_de": "Ich fühle sehr mit dir, halt durch!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v36",
+      "word": "уста́ть",
+      "plain": "устать",
+      "transliteration": "ustat'",
+      "german": "müde werden (уста́л/уста́ла = ich bin müde)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "устава́ть",
+        "conjugation": "I",
+        "form_1sg": "уста́ну",
+        "form_3pl": "уста́нут",
+        "case_government": "от чего́? (Gen.)"
+      },
+      "example_ru": "По́сле перелёта мы си́льно уста́ли.",
+      "example_de": "Nach dem Flug waren wir sehr müde.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v37",
+      "word": "бо́льно",
+      "plain": "больно",
+      "transliteration": "bol'no",
+      "german": "es tut weh, schmerzhaft",
+      "pos": "adverb",
+      "grammar": {
+        "cases": [
+          "Dat."
+        ],
+        "notes": "мне бо́льно глота́ть = das Schlucken tut mir weh"
+      },
+      "example_ru": "Мне бо́льно наступа́ть на пра́вую но́гу.",
+      "example_de": "Es tut mir weh, auf den rechten Fuß zu treten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v38",
+      "word": "ско́рая по́мощь",
+      "plain": "скорая помощь",
+      "transliteration": "skoraya pomoshch'",
+      "german": "Rettungswagen, Notruf (103)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "вы́звать ско́рую по́мощь = den Notarzt rufen"
+      },
+      "example_ru": "При о́чень высо́кой температу́ре мо́жно вы́звать ско́рую по́мощь.",
+      "example_de": "Bei sehr hohem Fieber kann man den Notruf rufen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v39",
+      "word": "выздора́вливай",
+      "plain": "выздоравливай",
+      "transliteration": "vyzdoravlivaj",
+      "german": "gute Besserung! (informell)",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Imperativ von выздора́вливать; höflich: выздора́вливайте"
+      },
+      "example_ru": "Выздора́вливай скоре́е, мы все по тебе́ скуча́ем!",
+      "example_de": "Werd schnell gesund, wir vermissen dich alle!",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v40",
+      "word": "береги́ себя́",
+      "plain": "береги себя",
+      "transliteration": "beregi sebya",
+      "german": "pass auf dich auf!",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "Imperativ von бере́чь; höflich: береги́те себя́"
+      },
+      "example_ru": "Зимо́й одева́йся тепле́е и береги́ себя́!",
+      "example_de": "Zieh dich im Winter wärmer an und pass auf dich auf!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v41",
+      "word": "озно́б",
+      "plain": "озноб",
+      "transliteration": "oznob",
+      "german": "Schüttelfrost, Frösteln",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "озно́ба",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "у меня́ озно́б = ich habe Schüttelfrost"
+      },
+      "example_ru": "У меня́ си́льный озно́б и высо́кая температу́ра.",
+      "example_de": "Ich habe starken Schüttelfrost und hohes Fieber.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v42",
+      "word": "мазь",
+      "plain": "мазь",
+      "transliteration": "maz'",
+      "german": "Salbe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ма́зи",
+        "nominative_pl": "ма́зи",
+        "animate": false,
+        "notes": "3. Deklination (wie боль)"
+      },
+      "example_ru": "Врач посове́товал купи́ть в апте́ке мазь для спины́.",
+      "example_de": "Der Arzt hat geraten, in der Apotheke eine Salbe für den Rücken zu kaufen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v43",
+      "word": "сиро́п",
+      "plain": "сироп",
+      "transliteration": "sirop",
+      "german": "Hustensaft, Sirup",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сиро́па",
+        "nominative_pl": "сиро́пы",
+        "animate": false,
+        "notes": "сиро́п от ка́шля = Hustensaft"
+      },
+      "example_ru": "Ребёнку даю́т сла́дкий сиро́п от ка́шля три ра́за в день.",
+      "example_de": "Dem Kind gibt man dreimal täglich süßen Hustensaft.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v44",
+      "word": "пла́стырь",
+      "plain": "пластырь",
+      "transliteration": "plastyr'",
+      "german": "Pflaster",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "пла́стыря",
+        "nominative_pl": "пла́стыри",
+        "animate": false
+      },
+      "example_ru": "У тебя́ есть пла́стырь? Я пора́нил па́лец.",
+      "example_de": "Hast du ein Pflaster? Ich habe mir den Finger verletzt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v45",
+      "word": "гра́дусник",
+      "plain": "градусник",
+      "transliteration": "gradusnik",
+      "german": "Fieberthermometer",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "гра́дусника",
+        "nominative_pl": "гра́дусники",
+        "animate": false,
+        "notes": "Alltagswort; Fachbegriff: термо́метр"
+      },
+      "example_ru": "Принеси́, пожа́луйста, гра́дусник, мне ка́жется, у меня́ жар.",
+      "example_de": "Bring bitte das Fieberthermometer, ich glaube, ich habe Fieber.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v46",
+      "word": "головокруже́ние",
+      "plain": "головокружение",
+      "transliteration": "golovokruzheniye",
+      "german": "Schwindel, Schwindelgefühl",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "головокруже́ния",
+        "nominative_pl": "-",
+        "animate": false,
+        "notes": "Präp. Sg.: о головокруже́нии (-ии); у меня́ головокруже́ние = mir ist schwindelig"
+      },
+      "example_ru": "Из-за жары́ у неё ча́сто быва́ет головокруже́ние.",
+      "example_de": "Wegen der Hitze hat sie oft Schwindelgefühle.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l23_v47",
+      "word": "коле́но",
+      "plain": "колено",
+      "transliteration": "koleno",
+      "german": "Knie",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "коле́на",
+        "nominative_pl": "коле́ни",
+        "animate": false,
+        "notes": "unregelmäßiger Plural: коле́ни, Gen. Pl.: коле́ней"
+      },
+      "example_ru": "По́сле пробе́жки у него́ боли́т пра́вое коле́но.",
+      "example_de": "Nach dem Joggen tut ihm das rechte Knie weh.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l23_v48",
+      "word": "ра́дость",
+      "plain": "радость",
+      "transliteration": "radost'",
+      "german": "Freude",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ра́дости",
+        "nominative_pl": "ра́дости",
+        "animate": false,
+        "notes": "3. Deklination; с ра́достью = mit Freude, sehr gerne"
+      },
+      "example_ru": "Э́та до́брая но́вость принесла́ нам огро́мную ра́дость.",
+      "example_de": "Diese gute Nachricht hat uns riesige Freude gebracht.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l23_d01",
+      "title_de": "Beim Hausarzt in der Poliklinik",
+      "title_ru": "На приёме у терапе́вта",
+      "context_de": "Ein Patient beschreibt seine Symptome und erhält ein Rezept und eine Krankschreibung.",
+      "lines": [
+        {
+          "speaker": "Врач",
+          "voice": "female",
+          "ru": "Здра́вствуйте! Проходи́те, сади́тесь. На что вы жа́луетесь?",
+          "de": "Guten Tag! Kommen Sie herein, setzen Sie sich. Worüber klagen Sie?",
+          "note_de": "Standardfrage beim Arzt: жа́ловаться на + Akk."
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "До́ктор, мне вчера́ ста́ло пло́хо: боли́т го́рло, си́льный на́сморк и ка́шель.",
+          "de": "Doktor, mir ist gestern schlecht geworden: der Hals tut weh, starker Schnupfen und Husten.",
+          "note_de": "мне ста́ло пло́хо; боли́т го́рло"
+        },
+        {
+          "speaker": "Врач",
+          "voice": "female",
+          "ru": "А температу́ра есть? Дава́йте изме́рим и послу́шаем вас.",
+          "de": "Und haben Sie Fieber? Lassen Sie uns messen und Sie abhören.",
+          "note_de": "дава́йте + 1. Pers. Pl."
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "У́тром бы́ло три́дцать во́семь. У меня́ совсе́м нет сил, о́чень уста́л.",
+          "de": "Morgens waren es achtunddreißig Grad. Ich habe überhaupt keine Kraft, ich bin sehr müde.",
+          "note_de": "нет сил (Gen. Pl.); уста́л"
+        },
+        {
+          "speaker": "Врач",
+          "voice": "female",
+          "ru": "Похо́же на си́льную просту́ду. У вас есть аллерги́я на каки́е-нибу́дь лека́рства?",
+          "de": "Es sieht nach einer starken Erkältung aus. Haben Sie eine Allergie gegen irgendwelche Medikamente?",
+          "note_de": "аллерги́я на + Akk."
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Нет, аллерги́и нет. Мне ну́жен больни́чный?",
+          "de": "Nein, keine Allergie. Brauche ich eine Krankschreibung?",
+          "note_de": "ну́жен + m. Sg. Nom."
+        },
+        {
+          "speaker": "Врач",
+          "voice": "female",
+          "ru": "Да, обяза́тельно. Я откро́ю больни́чный до пя́тницы и вы́пишу реце́пт. Принима́йте табле́тки по одно́й три ра́за в день по́сле еды́.",
+          "de": "Ja, unbedingt. Ich stelle eine Krankschreibung bis Freitag aus und schreibe ein Rezept. Nehmen Sie je eine Tablette dreimal täglich nach dem Essen.",
+          "note_de": "по одно́й табле́тке (Dativ!)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Спаси́бо большо́е, до́ктор! До свида́ния.",
+          "de": "Vielen Dank, Doktor! Auf Wiedersehen.",
+          "note_de": "höflicher Abschied"
+        }
+      ]
+    },
+    {
+      "id": "ru_l23_d02",
+      "title_de": "In der Apotheke und ein Anruf der Freundin",
+      "title_ru": "В апте́ке и звоно́к от подру́ги",
+      "context_de": "Daria holt Medikamente ab und telefoniert anschließend mit ihrem erkrankten Freund.",
+      "lines": [
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Здра́вствуйте! У меня́ реце́пт. Подскажи́те, что ещё мо́жно взять от ка́шля?",
+          "de": "Guten Tag! Ich habe ein Rezept. Sagen Sie, was kann man noch gegen Husten nehmen?",
+          "note_de": "от ка́шля (Gen.)"
+        },
+        {
+          "speaker": "Фармаце́вт",
+          "voice": "male",
+          "ru": "Вот ва́ше лека́рство по реце́пту. А от ка́шля сове́тую э́тот сиро́п — он без реце́пта.",
+          "de": "Hier ist Ihr verschreibungspflichtiges Medikament. Und gegen Husten empfehle ich diesen Sirup — er ist rezeptfrei.",
+          "note_de": "по реце́пту (Dat.) vs. без реце́пта (Gen.)"
+        },
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Спаси́бо! Артём, приве́т! Как ты себя́ чу́вствуешь?",
+          "de": "Danke! Artjom, hallo! Wie fühlst du dich?",
+          "note_de": "чу́вствовать себя́"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Чуть лу́чше, но всё равно́ сла́бость и боли́т голова́. Мне гру́стно пропуска́ть рабо́ту.",
+          "de": "Etwas besser, aber trotzdem Schwäche und Kopfschmerzen. Es macht mich traurig, die Arbeit zu verpassen.",
+          "note_de": "мне гру́стно + Inf."
+        },
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Не пережива́й, я тебе́ о́чень сочу́вствую! Сейча́с принесу́ лека́рства, лимо́н и мали́новое варе́нье.",
+          "de": "Mach dir keine Sorgen, ich fühle sehr mit dir! Ich bringe gleich Medikamente, Zitrone und Himbeermarmelade.",
+          "note_de": "сочу́вствую тебе́ (Dat.)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Спаси́бо, Да́ша, ты настоя́щий друг!",
+          "de": "Danke, Dascha, du bist eine echte Freundin!",
+          "note_de": "друг auch für Frauen umgangssprachlich üblich"
+        },
+        {
+          "speaker": "Да́рья",
+          "voice": "female",
+          "ru": "Выздора́вливай скоре́е и береги́ себя́!",
+          "de": "Werd schnell gesund und pass auf dich auf!",
+          "note_de": "herzliche Genesungsformel"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l23_r01",
+    "title_de": "Auf sich selbst hören — auch mitten im Stress",
+    "title_ru": "Слу́шать себя́ да́же в стре́ссе",
+    "text_ru": "В ноя́бре мно́гие жа́луются на уста́лость и плохо́е настрое́ние. У одно́го боли́т спина́ от сидя́чей рабо́ты, у друго́го — голова́ и глаза́ от экра́на. Когда́ на у́лице темно́ и сы́ро, органи́зму не хвата́ет со́лнца и движе́ния.\n\nВрачи́ сове́туют не ждать, пока́ ста́нет совсе́м пло́хо. Е́сли вы чу́вствуете, что уста́ли и не́рвничаете, вам ну́жно останови́ться и отдохну́ть. Поле́зно вы́йти на све́жий во́здух, побо́льше спать и во́время записа́ться к терапе́вту на прове́рку. По́мните: здоро́вье — не то, о чём сто́ит ду́мать то́лько в апте́ке. Береги́те себя́, говори́те бли́зким о свои́х чу́вствах и ча́ще жела́йте друг дру́гу добра́!",
+    "translation_de": "Im November klagen viele über Müdigkeit und schlechte Laune. Dem einen tut der Rücken von der sitzenden Arbeit weh, dem anderen der Kopf und die Augen vom Bildschirm. Wenn es draußen dunkel und feucht ist, fehlen dem Organismus Sonne und Bewegung.\n\nÄrzte raten, nicht zu warten, bis es ganz schlecht wird. Wenn Sie spüren, dass Sie müde und nervös sind, müssen Sie anhalten und sich ausruhen. Es ist nützlich, an die frische Luft zu gehen, mehr zu schlafen und sich rechtzeitig zur Kontrolle beim Hausarzt anzumelden. Denken Sie daran: Gesundheit ist nichts, worüber man erst in der Apotheke nachdenken sollte. Passen Sie auf sich auf, sprechen Sie mit Nahestehenden über Ihre Gefühle und wünschen Sie einander öfter Gutes!",
+    "notes_de": "Dieser Abschlusstext verbindet alle Grammatikthemen von Modul 5: *у одно́го боли́т спина́* (Gen. + Schmerz), *органи́зму не хвата́ет* (Dat.!), *ста́нет совсе́м пло́хо* (unpers. Prädikativ), *вам ну́жно останови́ться* (Dat. + Modal), *записа́ться к терапе́вту на прове́рку* (Dat. + Akk.), *сто́ит ду́мать* und *друг дру́гу* (Dat. Reziprokpronomen)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l23_e01",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Hören Sie den Satz und wählen Sie die korrekte deutsche Übersetzung.",
+      "audio_text_ru": "У меня́ со вчера́шнего дня боля́т глаза́ и спина́.",
+      "voice": "male",
+      "options": [
+        "Mir tun seit gestern die Augen und der Rücken weh.",
+        "Mir tut seit gestern der Kopf und der Hals weh.",
+        "Ich habe seit gestern Fieber und Schnupfen.",
+        "Ich war gestern beim Zahnarzt wegen Zahnschmerzen."
+      ],
+      "correct_index": 0,
+      "explanation_de": "«глаза́» (Augen, Pl.) und «спина́» (Rücken) verlangen wegen des Plurals «боля́т»."
+    },
+    {
+      "id": "ru_l23_e02",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Hören Sie die Äußerung und wählen Sie die einfühlsamste Antwort.",
+      "audio_text_ru": "У меня́ грипп и высо́кая температу́ра, я остаю́сь до́ма.",
+      "voice": "female",
+      "options": [
+        "Выздора́вливай скоре́е! Тебе́ что́-нибудь принести́?",
+        "Запрещено́ сиде́ть в за́ле!",
+        "Ско́лько тебе́ лет?",
+        "Поздравля́ю с юбиле́ем!"
+      ],
+      "correct_index": 0,
+      "explanation_de": "Bei Krankheit reagiert man empathisch mit «Выздора́вливай скоре́е!» (Gute Besserung!) und einem Hilfsangebot."
+    },
+    {
+      "id": "ru_l23_e03",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Welchen Satz hören Sie?",
+      "audio_text_ru": "Принима́йте по одно́й табле́тке три ра́за в день.",
+      "voice": "male",
+      "options": [
+        "Принима́йте по одно́й табле́тке три ра́за в день.",
+        "Принима́йте по две табле́тки три ра́за в день.",
+        "Покупа́йте одну́ табле́тку оди́н раз в день.",
+        "Принима́йте табле́тки то́лько без реце́пта."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Zu hören ist die Dosierungsformel mit «по + Dativ»: «по одно́й табле́тке три ра́за в день»."
+    },
+    {
+      "id": "ru_l23_e04",
+      "type": "word_bank",
+      "prompt_de": "Bauen Sie den russischen Satz: „Ich möchte einen Termin beim Hausarzt für Freitag machen.“",
+      "target_tokens": [
+        "Я",
+        "хочу́",
+        "записа́ться",
+        "к",
+        "терапе́вту",
+        "на",
+        "пя́тницу."
+      ],
+      "distractors": [
+        "у",
+        "терапе́вта",
+        "в"
+      ],
+      "translation_ru": "Я хочу́ записа́ться к терапе́вту на пя́тницу.",
+      "voice": "female",
+      "explanation_de": "Bei Terminen zu Personen steht «к + Dativ» («к терапе́вту»), der Wochentag des Termins mit «на + Akkusativ» («на пя́тницу»)."
+    },
+    {
+      "id": "ru_l23_e05",
+      "type": "word_bank",
+      "prompt_de": "Bauen Sie den russischen Satz: „Geben Sie mir bitte Tropfen gegen Schnupfen.“",
+      "target_tokens": [
+        "Да́йте,",
+        "пожа́луйста,",
+        "ка́пли",
+        "от",
+        "на́сморка."
+      ],
+      "distractors": [
+        "для",
+        "на́сморк.",
+        "по"
+      ],
+      "translation_ru": "Да́йте, пожа́луйста, ка́пли от на́сморка.",
+      "voice": "male",
+      "explanation_de": "Medikamente *gegen* ein Symptom werden immer mit «от + Genitiv» ausgedrückt («от на́сморка», nicht «для»!)."
+    },
+    {
+      "id": "ru_l23_e06",
+      "type": "word_bank",
+      "prompt_de": "Bauen Sie den russischen Satz: „Ich fühle sehr mit dir, halt durch!“",
+      "target_tokens": [
+        "Я",
+        "тебе́",
+        "о́чень",
+        "сочу́вствую,",
+        "держи́сь!"
+      ],
+      "distractors": [
+        "тебя́",
+        "о",
+        "тебе́,"
+      ],
+      "translation_ru": "Я тебе́ о́чень сочу́вствую, держи́сь!",
+      "voice": "female",
+      "explanation_de": "«сочу́вствовать» verlangt den Dativ («тебе́»), und «держи́сь!» bedeutet „halt durch!“."
+    },
+    {
+      "id": "ru_l23_e07",
+      "type": "grammar_cloze",
+      "prompt_de": "Wählen Sie die korrekte Verbform: боли́т oder боля́т?",
+      "sentence_ru": "По́сле похо́да в го́ры у меня́ си́льно ___ но́ги.",
+      "sentence_de": "Nach der Wanderung in die Berge tun mir die Beine stark weh.",
+      "options": [
+        "боля́т",
+        "боли́т",
+        "боле́ю",
+        "боле́ют"
+      ],
+      "correct_index": 0,
+      "voice": "male",
+      "explanation_de": "Das Subjekt «но́ги» (Beine) steht im Plural, daher lautet die II. Konjugation «боля́т»."
+    },
+    {
+      "id": "ru_l23_e08",
+      "type": "grammar_cloze",
+      "prompt_de": "Wählen Sie die richtige Präposition für „auf ärztliches Rezept“.",
+      "sentence_ru": "Э́ти табле́тки продаю́тся то́лько ___ реце́пту врача́.",
+      "sentence_de": "Diese Tabletten werden nur auf ärztliches Rezept verkauft.",
+      "options": [
+        "по",
+        "от",
+        "к",
+        "без"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "„Auf Rezept“ heißt idiomatisch «по реце́пту» (Dativ); das Gegenteil „ohne Rezept“ lautet «без реце́пта» (Genitiv)."
+    },
+    {
+      "id": "ru_l23_e09",
+      "type": "grammar_cloze",
+      "prompt_de": "Ergänzen Sie die korrekte Form von «уста́ть» für eine Sprecherin.",
+      "sentence_ru": "Извини́, я сего́дня совсе́м ___ и хочу́ спать.",
+      "sentence_de": "Entschuldige, ich (weiblich) bin heute völlig müde und möchte schlafen.",
+      "options": [
+        "уста́ла",
+        "уста́л",
+        "уста́ло",
+        "уста́ть"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "„Ich bin müde“ wird im Russischen als Vergangenheitsform von «уста́ть» ausgedrückt: Femininum «уста́ла», Maskulinum «уста́л»."
+    },
+    {
+      "id": "ru_l23_e10",
+      "type": "reading_comprehension",
+      "prompt_de": "Lesen Sie die kurze Notiz und beantworten Sie die Frage.",
+      "passage_ru": "Уважа́емый Па́вел Серге́евич! Ваш приём у стомато́лога переноси́тся со сре́ды на четве́рг в 14:30. Пожа́луйста, возьми́те с собо́й па́спорт и стра́ховку.",
+      "question_de": "Wann findet der verschobene Zahnarzttermin nun statt?",
+      "options": [
+        "Am Donnerstag um 14:30 Uhr.",
+        "Am Mittwoch um 14:30 Uhr.",
+        "Am Freitag um 10:00 Uhr.",
+        "Er wurde ersatzlos abgesagt."
+      ],
+      "correct_index": 0,
+      "explanation_de": "«переноси́тся со сре́ды на четве́рг в 14:30» bedeutet, dass der Termin auf Donnerstag um 14:30 Uhr verschoben wurde."
+    },
+    {
+      "id": "ru_l23_e11",
+      "type": "reading_comprehension",
+      "prompt_de": "Lesen Sie die Packungsbeilage und wählen Sie die richtige Aussage.",
+      "passage_ru": "Ка́пли от на́сморка: принима́ть по две ка́пли три ра́за в день. Не бо́лее пяти́ дней. Е́сли температу́ра вы́ше 38,5, обрати́тесь к врачу́.",
+      "question_de": "Was soll man laut dem Hinweis bei über 38,5 °C Fieber tun?",
+      "options": [
+        "Sich an einen Arzt wenden.",
+        "Die Tropfen zehn Tage lang weiternehmen.",
+        "Sofort vier Tropfen auf einmal nehmen.",
+        "Sport treiben."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Im letzten Satz steht: «Е́сли температу́ра вы́ше 38,5, обрати́тесь к врачу́.»"
+    },
+    {
+      "id": "ru_l23_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hören Sie?",
+      "audio_text_ru": "боле́ю",
+      "voice": "male",
+      "phonetic_focus_de": "Bedeutung & Form: боле́ю (ich bin krank) vs. боли́т (es tut weh)",
+      "options": [
+        {
+          "ru": "боле́ю",
+          "plain": "болею",
+          "german": "ich bin krank"
+        },
+        {
+          "ru": "боли́т",
+          "plain": "болит",
+          "german": "es tut weh"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "«боле́ю» (1. Pers. Sg. I. Konj.) bedeutet „ich bin krank“; «боли́т» (3. Pers. Sg. II. Konj.) bedeutet „es tut weh“."
+    },
+    {
+      "id": "ru_l23_e13",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hören Sie?",
+      "audio_text_ru": "боль",
+      "voice": "female",
+      "phonetic_focus_de": "Weiches vs. hartes л im Auslaut: боль (Schmerz) vs. пол (Boden)",
+      "options": [
+        {
+          "ru": "боль",
+          "plain": "боль",
+          "german": "Schmerz"
+        },
+        {
+          "ru": "пол",
+          "plain": "пол",
+          "german": "Fußboden / Geschlecht"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "In «боль» hört man das stimmhafte /b/ am Anfang und das palatalisierte (weiche) /lʲ/ am Ende."
+    },
+    {
+      "id": "ru_l23_e14",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordnen Sie die Gesundheits- und Symptombegriffe richtig zu.",
+      "pairs": [
+        {
+          "left": "на́сморк",
+          "right": "Schnupfen"
+        },
+        {
+          "left": "больни́чный",
+          "right": "Krankschreibung"
+        },
+        {
+          "left": "давле́ние",
+          "right": "Blutdruck"
+        },
+        {
+          "left": "го́рло",
+          "right": "Hals (innen)"
+        },
+        {
+          "left": "ка́шель",
+          "right": "Husten"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Alle fünf Begriffe gehören zum zentralen Alltagswortschatz bei Erkältung und Arztbesuch."
+    },
+    {
+      "id": "ru_l23_e15",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Hören Sie die Wörter und ordnen Sie sie der korrekten Schreibweise zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "стомато́лог",
+          "audio_ru": "стомато́лог"
+        },
+        {
+          "left": "Audio 2",
+          "right": "самочу́вствие",
+          "audio_ru": "самочу́вствие"
+        },
+        {
+          "left": "Audio 3",
+          "right": "аллерги́я",
+          "audio_ru": "аллерги́я"
+        },
+        {
+          "left": "Audio 4",
+          "right": "вы́здороветь",
+          "audio_ru": "вы́здороветь"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Achten Sie auf die Betonung in «аллерги́я» (auf и́!), «стомато́лог» und auf der ersten Silbe in «вы́здороветь»."
+    }
+  ]
+}

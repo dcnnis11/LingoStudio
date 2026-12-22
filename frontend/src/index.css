@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  --bg-canvas: #0E1116;
+  --bg-card: #151922;
+  --bg-elevated: #1D2330;
+  --bg-hover: #242B3B;
+  --border-subtle: #2A3142;
+  --border-strong: #394257;
+  --text-primary: #EDEAE2;
+  --text-secondary: #B9C0CE;
+  --text-muted: #8C95A8;
+  --accent: #D96B43;
+  --accent-hover: #E57C56;
+  --accent-soft: rgba(217, 107, 67, 0.14);
+  --gold: #D4A853;
+  --gold-soft: rgba(212, 168, 83, 0.13);
+  --sage: #4EA87E;
+  --sage-soft: rgba(78, 168, 126, 0.14);
+  --crimson: #D65A5A;
+  --crimson-soft: rgba(214, 90, 90, 0.14);
+  --indigo: #7B8CDE;
+  --indigo-soft: rgba(123, 140, 222, 0.14);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.28);
+}
+
+[data-theme="light"] {
+  --bg-canvas: #F7F4EC;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #F1EDE3;
+  --bg-hover: #E9E3D5;
+  --border-subtle: #DFD8C8;
+  --border-strong: #C9BFA8;
+  --text-primary: #1B1E26;
+  --text-secondary: #3C4252;
+  --text-muted: #666E80;
+  --accent: #B84A24;
+  --accent-hover: #9E3E1D;
+  --accent-soft: rgba(184, 74, 36, 0.10);
+  --gold: #9A7420;
+  --gold-soft: rgba(154, 116, 32, 0.10);
+  --sage: #2D7D58;
+  --sage-soft: rgba(45, 125, 88, 0.10);
+  --crimson: #B83A3A;
+  --crimson-soft: rgba(184, 58, 58, 0.10);
+  --indigo: #4556B0;
+  --indigo-soft: rgba(69, 86, 176, 0.10);
+  --shadow-card: 0 6px 22px rgba(27, 30, 38, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.font-cyrillic {
+  font-family: "PT Serif", Georgia, "Times New Roman", serif;
+  line-height: 1.78;
+  letter-spacing: 0.012em;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Crisp scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-strong);
+}
+
+/* Editorial card surface */
+.editorial-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+}
+
+.editorial-elevated {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+}
+
+/* Subtle clickable word highlight in reading passages */
+.ru-word-token {
+  border-radius: 4px;
+  padding: 0 2px;
+  margin: 0 -1px;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+.ru-word-token:hover,
+.ru-word-token:active {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* Safe area padding for mobile PWA bottom nav */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Markdown prose inside textbook grammar sections */
+.prose-editorial p {
+  margin: 0.55rem 0;
+  line-height: 1.68;
+  color: var(--text-secondary);
+}
+.prose-editorial strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+.prose-editorial em {
+  font-style: italic;
+}
+.prose-editorial code {
+  font-family: "PT Serif", "JetBrains Mono", monospace;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  padding: 0.08rem 0.35rem;
+  border-radius: 5px;
+  font-size: 0.94em;
+  color: var(--text-primary);
+}
+.prose-editorial ul,
+.prose-editorial ol {
+  margin: 0.5rem 0;
+  padding-left: 1.35rem;
+  color: var(--text-secondary);
+}
+.prose-editorial li {
+  margin: 0.25rem 0;
+  line-height: 1.6;
+}
+.prose-editorial h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0.9rem 0 0.35rem;
+}
+.prose-editorial table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.85rem 0;
+  font-size: 0.88rem;
+}
+.prose-editorial th {
+  text-align: left;
+  padding: 0.55rem 0.7rem;
+  background-color: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+.prose-editorial td {
+  padding: 0.5rem 0.7rem;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  vertical-align: top;
+}
+.prose-editorial tr:last-child td {
+  border-bottom: none;
+}

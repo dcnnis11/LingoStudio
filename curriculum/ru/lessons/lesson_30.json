@@ -1,0 +1,1369 @@
+{
+  "id": 30,
+  "module_id": 7,
+  "language_code": "ru",
+  "title_de": "Bildung von Aspektpaaren: Präfixe, Suffixe & Suppletive",
+  "title_ru": "Образова́ние видовы́х пар",
+  "subtitle_de": "Die vier Bildungsmechanismen russischer Aspektpaare: reine Präfigierung, sekundäre Imperfektivierung (-ыва-/-ива-), Stamm-/Betonungswechsel und Suppletivpaare",
+  "level": "A2–B1",
+  "estimated_minutes": 40,
+  "xp_reward": 175,
+  "summary_de": "Woher weiß man, welches Verb das genaue Gegenstück eines anderen ist? In dieser Lektion systematisieren Sie die vier Bildungsmechanismen russischer Aspektpaare: (1) reine Präfigierung (НСВ → СВ), (2) sekundäre Imperfektivierung durch Suffixe wie -ыва-/-ива- und -а-/-я- (СВ → НСВ), (3) interne Stamm-, Suffix- oder Betonungsverschiebungen (реша́ть/реши́ть, разреза́ть/разре́зать) sowie (4) die unverzichtbaren Suppletivpaare mit komplett unterschiedlichen Wurzeln (говори́ть/сказа́ть, брать/взять, класть/положи́ть, лови́ть/пойма́ть).",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Typ I: Reine Präfigierung (НСВ → СВ)",
+      "body_md": "Viele Basisverben sind von Haus aus **unvollendet (НСВ)**. Durch ein bedeutungsneutrales (*reines*) Präfix werden sie **vollendet (СВ)** — ohne dass sich die lexikalische Grundbedeutung ändert. Das jeweils passende Präfix muss zusammen mit dem Verb gelernt werden:\n\n| Präfix | НСВ (Basis) | СВ (+ Präfix) | Bedeutung |\n|---|---|---|---|\n| **с-** | де́лать, есть, фотографи́ровать | **с**де́лать, **съ**есть, **с**фотографи́ровать | machen, essen, fotografieren |\n| **на-** | писа́ть, рисова́ть, учи́ться | **на**писа́ть, **на**рисова́ть, **на**учи́ться | schreiben, zeichnen, lernen |\n| **про-** | чита́ть, прове́рить *(s.u.)*, слу́шать | **про**чита́ть, **про**слу́шать *(ganz)* | (durch)lesen, (zu Ende) anhören |\n| **по-** | смотре́ть, звони́ть, проси́ть, стро́ить, за́втракать | **по**смотре́ть, **по**звони́ть, **по**проси́ть, **по**стро́ить, **по**за́втракать | schauen, anrufen, bitten, bauen, frühstücken |\n| **вы-** | пить, учи́ть, мыть | **вы́**пить, **вы́**учить, **вы́**мыть | trinken, (auswendig) lernen, waschen |\n| **при-** | гото́вить | **при**гото́вить | zubereiten, vorbereiten |\n| **у-** | ви́деть, слы́шать, знать | **у**ви́деть, **у**слы́шать, **у**знать | sehen/erblicken, hören, erfahren |\n\nWichtig: Trägt das Präfix **вы́-** den vollendeten Aspekt, zieht es in **jeder** Verbform die Betonung auf sich: *вы́учить, вы́учу, вы́учил, вы́учила*!",
+      "examples": [
+        {
+          "ru": "Он нарисова́л схе́му и сфотографи́ровал её на телефо́н.",
+          "de": "Er zeichnete das Schema und fotografierte es mit dem Telefon.",
+          "note_de": "на- (рисова́ть), с- (фотографи́ровать)",
+          "voice": "male"
+        },
+        {
+          "ru": "Вчера́ я наконе́ц уви́дел э́ту вы́ставку и узна́л мно́го но́вого.",
+          "de": "Gestern sah ich endlich diese Ausstellung und erfuhr viel Neues.",
+          "note_de": "у- bildet reine СВ-Paare bei Wahrnehmungsverben!",
+          "voice": "female"
+        },
+        {
+          "ru": "Сестра́ вы́мыла посу́ду и пригото́вила чай.",
+          "de": "Die Schwester spülte das Geschirr ab und bereitete Tee zu.",
+          "note_de": "вы́- zieht die Betonung auf sich: вы́мыла!",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Typ II: Sekundäre Imperfektivierung (СВ → НСВ durch Suffixe)",
+      "body_md": "Sobald ein **bedeutungsveränderndes Präfix** (z. B. *пере-*, *под-*, *рас-*, *от-*, *за-*, *до-*) an ein Basisverb tritt, entsteht ein neues СВ-Verb (z. B. *переписа́ть* = abschreiben/umschreiben). Um davon wieder ein НСВ-Verb zu bilden, hängt das Russische ein **Suffix** an — meist **-ыва-/-ива-**, **-ва-** oder **-а-/-я-** (häufig mit Vokalwechsel **о → а** in der Wurzel!):\n\n| Suffix | СВ (präfigiert) | НСВ (sekundär imperfektiv) | Bedeutung |\n|---|---|---|---|\n| **-ыва- / -ива-** | перепис**а́**ть | перепи́с**ыва**ть | abschreiben, umschreiben |\n| **-ыва- / -ива-** | подпис**а́**ть | подпи́с**ыва**ть | unterschreiben |\n| **-ыва- / -ива-** | рассказ**а́**ть | расска́з**ыва**ть | erzählen |\n| **-ыва- / -ива-** | опозд**а́**ть *(о → а!)* | опа́зд**ыва**ть | sich verspäten |\n| **-ыва- / -ива-** | зак**а**за́ть | зака́з**ыва**ть | bestellen |\n| **-ва-** | откр**ы́**ть / закр**ы́**ть | откры**ва́**ть / закры**ва́**ть | öffnen / schließen |\n| **-ва-** | успе́ть / забы́ть | успе**ва́**ть / забы**ва́**ть | rechtzeitig schaffen / vergessen |\n| **-ва-** | встать / дать | вста**ва́**ть / да**ва́**ть | aufstehen / geben |\n| **-а- / -я-** | объясни́ть | объясн**я́**ть | erklären |\n| **-а- / -я-** | повтори́ть | повтор**я́**ть | wiederholen |\n| **-а- / -я-** | вы́полнить | выполн**я́**ть | erfüllen, ausführen |\n| **-а- / -я-** | спр**о**си́ть *(о → а!)* | спра́ш**ива**ть | fragen |",
+      "examples": [
+        {
+          "ru": "Ка́ждый ве́чер она́ зака́зывает проду́кты, а вчера́ заказа́ла их у́тром.",
+          "de": "Jeden Abend bestellt sie Lebensmittel, doch gestern bestellte sie sie morgens.",
+          "note_de": "зака́зывать (НСВ, -ыва-) vs. заказа́ть (СВ)",
+          "voice": "female"
+        },
+        {
+          "ru": "Не опа́здывайте! На про́шлой неде́ле он уже́ опозда́л два ра́за.",
+          "de": "Verspäten Sie sich nicht! Letzte Woche hat er sich schon zweimal verspätet.",
+          "note_de": "Vokalwechsel о → а im НСВ: опозда́ть / опа́здывать!",
+          "voice": "male"
+        },
+        {
+          "ru": "Профе́ссор терпели́во объясня́ет прави́ло, пока́ все не пойму́т.",
+          "de": "Der Professor erklärt geduldig die Regel, bis alle sie verstehen.",
+          "note_de": "объясня́ть (НСВ, -я-) vs. объясни́ть (СВ)",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Typ III & IV: Stamm-/Suffixwechsel, Betonung & Suppletivpaare",
+      "body_md": "Eine zentrale Gruppe hochfrequenter Verben bildet ihr Paar **ohne Präfix** durch bloßen Suffixwechsel (**-а- / -и-**), **Betonungswechsel** oder sogar durch **zwei völlig verschiedene Wurzeln (Suppletivpaare)**:\n\n**Typ III — Suffixwechsel (-а- НСВ vs. -и-/-ну- СВ) & Betonungswechsel:**\n| НСВ | СВ | Bedeutung | Besonderheit |\n|---|---|---|---|\n| реш**а́**ть | реш**и́**ть | lösen, entscheiden | -а- / -и- |\n| получ**а́**ть | получ**и́**ть | bekommen, erhalten | -а- / -и- |\n| изуч**а́**ть | изуч**и́**ть | gründlich studieren | -а- / -и- |\n| помог**а́**ть | помо́**чь** | helfen | Stammwechsel г/ч |\n| встреч**а́**ть | встре́т**и**ть | treffen, abholen | ч/т Wechsel |\n| отдохну́ть *(СВ)* | отдых**а́**ть *(НСВ)* | sich ausruhen | -а- / -ну- (einmalig) |\n| нарез**а́**ть / отреза́ть | наре́з**а**ть / отре́зать | schneiden | **nur Betonung!** |\n| высып**а́**ть | вы́сып**а**ть | ausschütten | **nur Betonung!** |\n\n**Typ IV — Die wichtigsten Suppletivpaare (unbedingt auswendig!):**\n| НСВ (Prozess / Gewohnheit) | СВ (Resultat / einmalig) | Bedeutung |\n|---|---|---|\n| **говори́ть** | **сказа́ть** | sprechen / sagen |\n| **брать** | **взять** | nehmen |\n| **класть** *(Präsens: кладу́)* | **положи́ть** *(Futur: положу́)* | legen (waagerecht) |\n| **лови́ть** | **пойма́ть** | fangen |\n| **покупа́ть** | **купи́ть** | kaufen |\n| **находи́ть** | **найти́** | finden |\n| **сади́ться** | **сесть** | sich setzen |\n| **ложи́ться** | **лечь** | sich hinlegen |\n| **возвраща́ться** | **верну́ться** | zurückkehren |",
+      "examples": [
+        {
+          "ru": "Он всегда́ кладёт ключи́ на ту́мбочку, а сего́дня положи́л их на стол.",
+          "de": "Er legt die Schlüssel immer auf das Schränkchen, doch heute legte er sie auf den Tisch.",
+          "note_de": "Suppletivpaar: класть (НСВ) / положи́ть (СВ)!",
+          "voice": "male"
+        },
+        {
+          "ru": "Мы до́лго говори́ли о зада́че, и наконе́ц она́ сказа́ла пра́вильный отве́т.",
+          "de": "Wir sprachen lange über die Aufgabe, und endlich sagte sie die richtige Antwort.",
+          "note_de": "Suppletivpaar: говори́ть (НСВ) / сказа́ть (СВ)",
+          "voice": "female"
+        },
+        {
+          "ru": "Я обы́чно беру́ кни́ги в библиоте́ке, а вчера́ взял их у дру́га.",
+          "de": "Normalerweise leihe ich Bücher in der Bibliothek aus, aber gestern nahm ich sie von einem Freund.",
+          "note_de": "Suppletivpaar: брать (НСВ) / взять (СВ)",
+          "voice": "male"
+        },
+        {
+          "ru": "На стадио́не врата́рь лови́л сло́жные мячи́ и в конце́ пойма́л реша́ющий уда́р.",
+          "de": "Im Stadion fing der Torwart schwierige Bälle und parierte am Ende den entscheidenden Schuss.",
+          "note_de": "Suppletivpaar: лови́ть (НСВ) / пойма́ть (СВ)",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Lerne jedes russische Verb immer als Paar!",
+      "body_md": "Ein Verb isoliert zu lernen ist wie ein Schuh ohne Gegenstück. Notiere im Vokabelheft **immer НСВ / СВ**: *говори́ть / сказа́ть*, *реша́ть / реши́ть*, *перепи́сывать / переписа́ть*. Achte besonders auf den Vokalwechsel **о → а** in sekundären Imperfektiva (*опозда́ть → опа́здывать*, *спроси́ть → спра́шивать*)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Vorsicht bei класть / положи́ть — zwei Stämme ohne Mischformen!",
+      "body_md": "Es gibt im Standardrussischen **kein** ~~покласть~~ und **kein** ~~ложить~~! Für das **Präsens und wiederholte Handlungen** gilt ausschließlich **класть** (*кладу́, кладёшь, клал*). Für das **Resultat und einmalige Handlungen** gilt ausschließlich **положи́ть** (*положу́, поло́жишь, положи́л*)."
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Der -ыва-/-ива-Detektor",
+      "body_md": "Siehst du im Infinitiv ein langes **-ыва-** oder **-ива-** (wie *перепи́сывать, подпи́сывать, зака́зывать, расска́зывать, опа́здывать, спра́шивать*), ist das Verb mit **99 % Sicherheit НСВ**! Das kurze Gegenstück ohne dieses Suffix (*переписа́ть, заказа́ть, опозда́ть*) ist **СВ**."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Präfixe verändern auch die Bedeutung (nicht nur den Aspekt!)",
+      "body_md": "Merke: *писа́ть → написа́ть* ist ein reines Aspektpaar („schreiben“). Aber *писа́ть → переписа́ть* („um-/abschreiben“), *подписа́ть* („unterschreiben“), *записа́ть* („notieren“) oder *описа́ть* („beschreiben“) sind **neue Verben** — und diese brauchen jeweils ihr eigenes НСВ auf **-ывать** (*перепи́сывать, подпи́сывать, запи́сывать, опи́сывать*)!"
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Doppelaspektige Lehnwörter (двувидовы́е глаго́лы) im modernen Russisch",
+    "body_md": "Eine interessante Sonderrolle spielen im Russischen internationale Fremdwörter auf **-овать / -ировать** wie *организова́ть* (organisieren), *использо́вать* (benutzen), *иссле́довать* (erforschen), *гаранти́ровать* (garantieren) oder *информи́ровать* (informieren). Sie sind historisch **doppelaspektig (двувидовы́е)** — das heißt, dieselbe Form kann je nach Kontext НСВ oder СВ sein! *Он организу́ет конфере́нции* (regelmäßig = Präsens НСВ) vs. *Он организу́ет встре́чу за́втра* (einmalig = Futur СВ). Im Alltag neigt die gesprochene Sprache jedoch stark dazu, für häufige Wörter doch eigene Paare zu bilden, etwa *ремонти́ровать / отремонти́ровать* oder *фотографи́ровать / сфотографи́ровать*."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l30_v01",
+      "word": "видова́я па́ра",
+      "plain": "видовая пара",
+      "transliteration": "vidovaya para",
+      "german": "Aspektpaar",
+      "pos": "phrase",
+      "grammar": {
+        "notes": "f. Sg.; Pl. видовы́е па́ры"
+      },
+      "example_ru": "В словаре́ всегда́ ука́зывается видова́я па́ра глаго́ла.",
+      "example_de": "Im Wörterbuch wird immer das Aspektpaar des Verbs angegeben.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v02",
+      "word": "приста́вка",
+      "plain": "приставка",
+      "transliteration": "pristavka",
+      "german": "Präfix, Vorsilbe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "приста́вки",
+        "nominative_pl": "приста́вки",
+        "animate": false
+      },
+      "example_ru": "Приста́вка мо́жет измени́ть не то́лько вид, но и смысл сло́ва.",
+      "example_de": "Ein Präfix kann nicht nur den Aspekt, sondern auch die Bedeutung des Wortes verändern.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v03",
+      "word": "су́ффикс",
+      "plain": "суффикс",
+      "transliteration": "suffiks",
+      "german": "Suffix, Nachsilbe",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "су́ффикса",
+        "nominative_pl": "су́ффиксы",
+        "animate": false
+      },
+      "example_ru": "Су́ффикс -ыва- образу́ет глаго́лы несоверше́нного ви́да.",
+      "example_de": "Das Suffix -ыва- bildet Verben des unvollendeten Aspekts.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v04",
+      "word": "ко́рень",
+      "plain": "корень",
+      "transliteration": "koren'",
+      "german": "Wurzel (auch Wortwurzel)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ко́рня",
+        "nominative_pl": "ко́рни",
+        "animate": false
+      },
+      "example_ru": "У су́пплетивных пар ра́зные ко́рни.",
+      "example_de": "Suppletivpaare haben unterschiedliche Wurzeln.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v05",
+      "word": "осно́ва",
+      "plain": "основа",
+      "transliteration": "osnova",
+      "german": "Stamm (Wortstamm); Grundlage",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "осно́вы",
+        "nominative_pl": "осно́вы",
+        "animate": false
+      },
+      "example_ru": "Обрати́те внима́ние на чередова́ние гла́сных в осно́ве.",
+      "example_de": "Achten Sie auf den Vokalwechsel im Stamm.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v06",
+      "word": "ударе́ние",
+      "plain": "ударение",
+      "transliteration": "udareniye",
+      "german": "Betonung, Wortakzent",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "ударе́ния",
+        "nominative_pl": "ударе́ния",
+        "animate": false
+      },
+      "example_ru": "Иногда́ вид глаго́ла зави́сит то́лько от ударе́ния.",
+      "example_de": "Manchmal hängt der Verbalaspekt allein von der Betonung ab.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v07",
+      "word": "чередова́ние",
+      "plain": "чередование",
+      "transliteration": "cheredovaniye",
+      "german": "Wechsel, Alternation (Lautwechsel)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "чередова́ния",
+        "nominative_pl": "чередова́ния",
+        "animate": false
+      },
+      "example_ru": "В па́ре спроси́ть — спра́шивать ви́дно чередова́ние о и а.",
+      "example_de": "Im Paar спроси́ть — спра́шивать sieht man den Wechsel von o und a.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v08",
+      "word": "исключе́ние",
+      "plain": "исключение",
+      "transliteration": "isklyucheniye",
+      "german": "Ausnahme",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "исключе́ния",
+        "nominative_pl": "исключе́ния",
+        "animate": false
+      },
+      "example_ru": "В ру́сской грамма́тике ка́ждое исключе́ние ва́жно запо́мнить.",
+      "example_de": "In der russischen Grammatik ist es wichtig, sich jede Ausnahme einzuprägen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v09",
+      "word": "реша́ть",
+      "plain": "решать",
+      "transliteration": "reshat'",
+      "german": "lösen, entscheiden (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "реши́ть",
+        "conjugation": "I",
+        "form_1sg": "реша́ю",
+        "form_3pl": "реша́ют",
+        "case_government": "что? (Akk.) / + Inf."
+      },
+      "example_ru": "Мы обы́чно реша́ем сло́жные вопро́сы на о́бщем собра́нии.",
+      "example_de": "Wir klären schwierige Fragen gewöhnlich auf der allgemeinen Versammlung.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v10",
+      "word": "реши́ть",
+      "plain": "решить",
+      "transliteration": "reshit'",
+      "german": "lösen, beschließen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "реша́ть",
+        "conjugation": "II",
+        "form_1sg": "решу́",
+        "form_3pl": "реша́т",
+        "case_government": "что? (Akk.) / + Inf."
+      },
+      "example_ru": "Они́ реши́ли перее́хать бли́же к рабо́те.",
+      "example_de": "Sie beschlossen, näher an die Arbeit zu ziehen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v11",
+      "word": "сказа́ть",
+      "plain": "сказать",
+      "transliteration": "skazat'",
+      "german": "sagen (СВ zu говори́ть)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "говори́ть",
+        "conjugation": "I",
+        "form_1sg": "скажу́",
+        "form_3pl": "ска́жут",
+        "case_government": "что? (Akk.); кому́? (Dat.)"
+      },
+      "example_ru": "Она́ сказа́ла пра́вду и сра́зу почу́вствовала облегче́ние.",
+      "example_de": "Sie sagte die Wahrheit und empfand sofort Erleichterung.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v12",
+      "word": "взять",
+      "plain": "взять",
+      "transliteration": "vzyat'",
+      "german": "nehmen (СВ zu брать)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "брать",
+        "conjugation": "I",
+        "form_1sg": "возьму́",
+        "form_3pl": "возьму́т",
+        "case_government": "что? (Akk.) у кого́? (Gen.)"
+      },
+      "example_ru": "Я взял зонт, потому́ что собира́лся дождь.",
+      "example_de": "Ich nahm den Regenschirm, weil Regen aufzog.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v13",
+      "word": "класть",
+      "plain": "класть",
+      "transliteration": "klast'",
+      "german": "legen (НСВ zu положи́ть)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "положи́ть",
+        "conjugation": "I",
+        "form_1sg": "кладу́",
+        "form_3pl": "кладу́т",
+        "case_government": "что? (Akk.) куда́? (в/на + Akk.)"
+      },
+      "example_ru": "Он всегда́ кладёт па́спорт в э́тот карма́н.",
+      "example_de": "Er legt den Pass immer in diese Tasche.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v14",
+      "word": "положи́ть",
+      "plain": "положить",
+      "transliteration": "polozhit'",
+      "german": "hinlegen (СВ zu класть)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "класть",
+        "conjugation": "II",
+        "form_1sg": "положу́",
+        "form_3pl": "поло́жат",
+        "case_government": "что? (Akk.) куда́? (в/на + Akk.)"
+      },
+      "example_ru": "Я положи́л догово́р на стол дире́ктора.",
+      "example_de": "Ich legte den Vertrag auf den Tisch des Direktors.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v15",
+      "word": "лови́ть",
+      "plain": "ловить",
+      "transliteration": "lovit'",
+      "german": "fangen (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "пойма́ть",
+        "conjugation": "II",
+        "form_1sg": "ловлю́",
+        "form_3pl": "ло́вят",
+        "case_government": "кого́?/что? (Akk.)"
+      },
+      "example_ru": "На берегу́ реки́ де́душка весь день лови́л ры́бу.",
+      "example_de": "Am Flussufer fischte der Großvater den ganzen Tag.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v16",
+      "word": "пойма́ть",
+      "plain": "поймать",
+      "transliteration": "poymat'",
+      "german": "fangen, erwischen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "лови́ть",
+        "conjugation": "I",
+        "form_1sg": "пойма́ю",
+        "form_3pl": "пойма́ют",
+        "case_government": "кого́?/что? (Akk.)"
+      },
+      "example_ru": "Нам повезло́: мы пойма́ли такси́ за две мину́ты.",
+      "example_de": "Wir hatten Glück: Wir erwischten in zwei Minuten ein Taxi.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v17",
+      "word": "перепи́сывать",
+      "plain": "переписывать",
+      "transliteration": "perepisyvat'",
+      "german": "abschreiben, umschreiben (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "переписа́ть",
+        "conjugation": "I",
+        "form_1sg": "перепи́сываю",
+        "form_3pl": "перепи́сывают",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Я не люблю́ по сто раз перепи́сывать одно́ и то же письмо́.",
+      "example_de": "Ich schreibe ein und denselben Brief nicht gern hundertmal um.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v18",
+      "word": "переписа́ть",
+      "plain": "переписать",
+      "transliteration": "perepisat'",
+      "german": "abschreiben, umschreiben (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "перепи́сывать",
+        "conjugation": "I",
+        "form_1sg": "перепишу́",
+        "form_3pl": "перепи́шут",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Ему́ пришло́сь по́лностью переписа́ть заключе́ние.",
+      "example_de": "Er musste das Fazit vollständig umschreiben.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v19",
+      "word": "подпи́сывать",
+      "plain": "подписывать",
+      "transliteration": "podpisyvat'",
+      "german": "unterschreiben (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "подписа́ть",
+        "conjugation": "I",
+        "form_1sg": "подпи́сываю",
+        "form_3pl": "подпи́сывают",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Дире́ктор сейча́с подпи́сывает но́вые контра́кты.",
+      "example_de": "Der Direktor unterschreibt gerade neue Verträge.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v20",
+      "word": "подписа́ть",
+      "plain": "подписать",
+      "transliteration": "podpisat'",
+      "german": "unterschreiben (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "подпи́сывать",
+        "conjugation": "I",
+        "form_1sg": "подпишу́",
+        "form_3pl": "подпи́шут",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Мы подписа́ли догово́р о сотру́дничестве в понеде́льник.",
+      "example_de": "Wir unterzeichneten den Kooperationsvertrag am Montag.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v21",
+      "word": "расска́зывать",
+      "plain": "рассказывать",
+      "transliteration": "rasskazyvat'",
+      "german": "erzählen (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "рассказа́ть",
+        "conjugation": "I",
+        "form_1sg": "расска́зываю",
+        "form_3pl": "расска́зывают",
+        "case_government": "о ком?/о чём? (Präp.); кому́? (Dat.)"
+      },
+      "example_ru": "Де́душка ча́сто расска́зывал о свои́х путе́шествиях.",
+      "example_de": "Der Großvater erzählte oft von seinen Reisen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v22",
+      "word": "рассказа́ть",
+      "plain": "рассказать",
+      "transliteration": "rasskazat'",
+      "german": "erzählen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "расска́зывать",
+        "conjugation": "I",
+        "form_1sg": "расскажу́",
+        "form_3pl": "расска́жут",
+        "case_government": "о ком?/о чём? (Präp.); кому́? (Dat.)"
+      },
+      "example_ru": "Расскажи́, пожа́луйста, что произошло́ на конфере́нции.",
+      "example_de": "Erzähl bitte, was auf der Konferenz geschehen ist.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v23",
+      "word": "опа́здывать",
+      "plain": "опаздывать",
+      "transliteration": "opazdyvat'",
+      "german": "sich verspäten (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "опозда́ть",
+        "conjugation": "I",
+        "form_1sg": "опа́здываю",
+        "form_3pl": "опа́здывают",
+        "case_government": "куда́? (на/в + Akk.)"
+      },
+      "example_ru": "Наш авто́бус нере́дко опа́здывает из-за про́бок.",
+      "example_de": "Unser Bus hat wegen Staus nicht selten Verspätung.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v24",
+      "word": "опозда́ть",
+      "plain": "опоздать",
+      "transliteration": "opozdat'",
+      "german": "sich verspäten (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "опа́здывать",
+        "conjugation": "I",
+        "form_1sg": "опозда́ю",
+        "form_3pl": "опозда́ют",
+        "case_government": "куда́? (на/в + Akk.)"
+      },
+      "example_ru": "Извини́те, я опозда́л на де́сять мину́т.",
+      "example_de": "Entschuldigen Sie, ich habe mich um zehn Minuten verspätet.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v25",
+      "word": "зака́зывать",
+      "plain": "заказывать",
+      "transliteration": "zakazyvat'",
+      "german": "bestellen (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "заказа́ть",
+        "conjugation": "I",
+        "form_1sg": "зака́зываю",
+        "form_3pl": "зака́зывают",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "В э́том кафе́ мы обы́чно зака́зываем сырники.",
+      "example_de": "In diesem Café bestellen wir gewöhnlich Quarkpfannkuchen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v26",
+      "word": "заказа́ть",
+      "plain": "заказать",
+      "transliteration": "zakazat'",
+      "german": "bestellen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "зака́зывать",
+        "conjugation": "I",
+        "form_1sg": "закажу́",
+        "form_3pl": "зака́жут",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Я уже́ заказа́л сто́лик у окна́ на семь ве́чера.",
+      "example_de": "Ich habe schon einen Tisch am Fenster für sieben Uhr abends reserviert.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v27",
+      "word": "спра́шивать",
+      "plain": "спрашивать",
+      "transliteration": "sprashivat'",
+      "german": "fragen (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "спроси́ть",
+        "conjugation": "I",
+        "form_1sg": "спра́шиваю",
+        "form_3pl": "спра́шивают",
+        "case_government": "кого́? (Akk.) о чём? (Präp.)"
+      },
+      "example_ru": "Журнали́ст всё вре́мя спра́шивал о пла́нах на год.",
+      "example_de": "Der Journalist fragte die ganze Zeit nach den Plänen für das Jahr.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v28",
+      "word": "спроси́ть",
+      "plain": "спросить",
+      "transliteration": "sprosit'",
+      "german": "fragen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "спра́шивать",
+        "conjugation": "II",
+        "form_1sg": "спрошу́",
+        "form_3pl": "спро́сят",
+        "case_government": "кого́? (Akk.) о чём? (Präp.)"
+      },
+      "example_ru": "Спроси́те, пожа́луйста, у администра́тора про паро́ль.",
+      "example_de": "Fragen Sie bitte bei der Rezeption nach dem Passwort.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v29",
+      "word": "объясня́ть",
+      "plain": "объяснять",
+      "transliteration": "ob'yasnyat'",
+      "german": "erklären (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "объясни́ть",
+        "conjugation": "I",
+        "form_1sg": "объясня́ю",
+        "form_3pl": "объясня́ют",
+        "case_government": "что? (Akk.); кому́? (Dat.)"
+      },
+      "example_ru": "Учи́тельница подро́бно объясня́ет но́вое прави́ло.",
+      "example_de": "Die Lehrerin erklärt die neue Regel ausführlich.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v30",
+      "word": "объясни́ть",
+      "plain": "объяснить",
+      "transliteration": "ob'yasnit'",
+      "german": "erklären (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "объясня́ть",
+        "conjugation": "II",
+        "form_1sg": "объясню́",
+        "form_3pl": "объясня́т",
+        "case_government": "что? (Akk.); кому́? (Dat.)"
+      },
+      "example_ru": "Она́ о́чень про́сто объясни́ла разни́цу ме́жду ви́дами.",
+      "example_de": "Sie erklärte den Unterschied zwischen den Aspekten sehr einfach.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v31",
+      "word": "забыва́ть",
+      "plain": "забывать",
+      "transliteration": "zabyvat'",
+      "german": "vergessen (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "забы́ть",
+        "conjugation": "I",
+        "form_1sg": "забыва́ю",
+        "form_3pl": "забыва́ют",
+        "case_government": "что?/кого́? (Akk.) / о чём? (Präp.)"
+      },
+      "example_ru": "Не забыва́йте проверя́ть ударе́ния в но́вых слова́х.",
+      "example_de": "Vergessen Sie nicht, die Betonungen in neuen Wörtern zu prüfen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v32",
+      "word": "забы́ть",
+      "plain": "забыть",
+      "transliteration": "zabyt'",
+      "german": "vergessen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "забыва́ть",
+        "conjugation": "I",
+        "form_1sg": "забу́ду",
+        "form_3pl": "забу́дут",
+        "case_government": "что?/кого́? (Akk.) / о чём? (Präp.)"
+      },
+      "example_ru": "Я чуть не забы́л про на́шу встре́чу в сре́ду.",
+      "example_de": "Ich hätte unser Treffen am Mittwoch beinahe vergessen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v33",
+      "word": "получа́ть",
+      "plain": "получать",
+      "transliteration": "poluchat'",
+      "german": "erhalten, bekommen (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "получи́ть",
+        "conjugation": "I",
+        "form_1sg": "получа́ю",
+        "form_3pl": "получа́ют",
+        "case_government": "что? (Akk.) от кого́? (Gen.)"
+      },
+      "example_ru": "Я ка́ждую неде́лю получа́ю пи́сьма от роди́телей.",
+      "example_de": "Ich bekomme jede Woche Briefe von den Eltern.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v34",
+      "word": "получи́ть",
+      "plain": "получить",
+      "transliteration": "poluchit'",
+      "german": "erhalten, bekommen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "получа́ть",
+        "conjugation": "II",
+        "form_1sg": "получу́",
+        "form_3pl": "полу́чат",
+        "case_government": "что? (Akk.) от кого́? (Gen.)"
+      },
+      "example_ru": "Вчера́ я получи́л посы́лку из Мю́нхена.",
+      "example_de": "Gestern erhielt ich ein Paket aus München.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v35",
+      "word": "выполня́ть",
+      "plain": "выполнять",
+      "transliteration": "vypolnyat'",
+      "german": "ausführen, erledigen (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "вы́полнить",
+        "conjugation": "I",
+        "form_1sg": "выполня́ю",
+        "form_3pl": "выполня́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Сотру́дники всегда́ во́время выполня́ют зада́ния.",
+      "example_de": "Die Mitarbeiter erledigen Aufgaben immer rechtzeitig.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v36",
+      "word": "вы́полнить",
+      "plain": "выполнить",
+      "transliteration": "vypolnit'",
+      "german": "ausführen, erledigen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "выполня́ть",
+        "conjugation": "II",
+        "form_1sg": "вы́полню",
+        "form_3pl": "вы́полнят",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Кома́нда вы́полнила весь план до пя́тницы.",
+      "example_de": "Das Team erfüllte den gesamten Plan vor Freitag.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v37",
+      "word": "отдыха́ть",
+      "plain": "отдыхать",
+      "transliteration": "otdykhat'",
+      "german": "sich ausruhen, Urlaub machen (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "отдохну́ть",
+        "conjugation": "I",
+        "form_1sg": "отдыха́ю",
+        "form_3pl": "отдыха́ют",
+        "case_government": "где? (в/на + Präp.)"
+      },
+      "example_ru": "По воскресе́ньям мы обы́чно отдыха́ем на да́че.",
+      "example_de": "Sonntags ruhen wir uns gewöhnlich auf der Datscha aus.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v38",
+      "word": "отдохну́ть",
+      "plain": "отдохнуть",
+      "transliteration": "otdokhnut'",
+      "german": "sich (einmalig) ausruhen, erholen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "отдыха́ть",
+        "conjugation": "I",
+        "form_1sg": "отдохну́",
+        "form_3pl": "отдохну́т",
+        "case_government": "где? (в/на + Präp.)"
+      },
+      "example_ru": "По́сле тру́дной неде́ли мне ну́жно хорошо́ отдохну́ть.",
+      "example_de": "Nach einer schweren Woche muss ich mich gut ausruhen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v39",
+      "word": "организова́ть",
+      "plain": "организовать",
+      "transliteration": "organizovat'",
+      "german": "organisieren (doppelaspektig)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "biaspectual",
+        "aspect_pair": "организо́вывать",
+        "conjugation": "I",
+        "form_1sg": "организу́ю",
+        "form_3pl": "организу́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "На́ша компа́ния организова́ла осе́нний фо́рум.",
+      "example_de": "Unser Unternehmen organisierte das Herbstforum.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v40",
+      "word": "испо́льзовать",
+      "plain": "использовать",
+      "transliteration": "ispol'zovat'",
+      "german": "benutzen, verwenden (doppelaspektig)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "biaspectual",
+        "aspect_pair": "испо́льзовать",
+        "conjugation": "I",
+        "form_1sg": "испо́льзую",
+        "form_3pl": "испо́льзуют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "В презента́ции он испо́льзовал све́жие статисти́ческие да́нные.",
+      "example_de": "In der Präsentation verwendete er aktuelle statistische Daten.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v41",
+      "word": "открыва́ть",
+      "plain": "открывать",
+      "transliteration": "otkryvat'",
+      "german": "öffnen (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "откры́ть",
+        "conjugation": "I",
+        "form_1sg": "открыва́ю",
+        "form_3pl": "открыва́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Ка́ждое у́тро бари́ста открыва́ет кафе́ ро́вно в во́семь.",
+      "example_de": "Jeden Morgen öffnet der Barista das Café punkt acht Uhr.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v42",
+      "word": "откры́ть",
+      "plain": "открыть",
+      "transliteration": "otkryt'",
+      "german": "öffnen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "открыва́ть",
+        "conjugation": "I",
+        "form_1sg": "откро́ю",
+        "form_3pl": "откро́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Откро́й, пожа́луйста, окно́: в ко́мнате ста́ло ду́шно.",
+      "example_de": "Mach bitte das Fenster auf: im Zimmer ist es stickig geworden.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v43",
+      "word": "изуча́ть",
+      "plain": "изучать",
+      "transliteration": "izuchat'",
+      "german": "studieren, erlernen (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "изучи́ть",
+        "conjugation": "I",
+        "form_1sg": "изуча́ю",
+        "form_3pl": "изуча́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Мы изуча́ем ру́сский язы́к уже́ полго́да.",
+      "example_de": "Wir lernen schon seit einem halben Jahr Russisch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v44",
+      "word": "изучи́ть",
+      "plain": "изучить",
+      "transliteration": "izuchit'",
+      "german": "gründlich erlernen, untersuchen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "изуча́ть",
+        "conjugation": "II",
+        "form_1sg": "изучу́",
+        "form_3pl": "изу́чат",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Юри́ст внима́тельно изучи́л все пу́нкты догово́ра.",
+      "example_de": "Der Jurist hat alle Punkte des Vertrags sorgfältig geprüft.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v45",
+      "word": "закрыва́ть",
+      "plain": "закрывать",
+      "transliteration": "zakryvat'",
+      "german": "schließen (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "закры́ть",
+        "conjugation": "I",
+        "form_1sg": "закрыва́ю",
+        "form_3pl": "закрыва́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Не забыва́й закрыва́ть входну́ю дверь на ключ.",
+      "example_de": "Vergiss nicht, die Haustür abzuschließen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v46",
+      "word": "закры́ть",
+      "plain": "закрыть",
+      "transliteration": "zakryt'",
+      "german": "schließen (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "закрыва́ть",
+        "conjugation": "I",
+        "form_1sg": "закро́ю",
+        "form_3pl": "закро́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "Закро́йте, пожа́луйста, кни́ги — начина́ем тест.",
+      "example_de": "Schließt bitte die Bücher — wir beginnen mit dem Test.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l30_v47",
+      "word": "включа́ть",
+      "plain": "включать",
+      "transliteration": "vklyuchat'",
+      "german": "einschalten; beinhalten (НСВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "включи́ть",
+        "conjugation": "I",
+        "form_1sg": "включа́ю",
+        "form_3pl": "включа́ют",
+        "case_government": "что? (Akk.)"
+      },
+      "example_ru": "У́тром я сра́зу включа́ю свет на ку́хне.",
+      "example_de": "Morgens mache ich sofort das Licht in der Küche an.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l30_v48",
+      "word": "включи́ть",
+      "plain": "включить",
+      "transliteration": "vklyuchit'",
+      "german": "einschalten (СВ)",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "pf",
+        "aspect_pair": "включа́ть",
+        "conjugation": "II",
+        "form_1sg": "включу́",
+        "form_3pl": "включа́т",
+        "case_government": "что? (Akk.)",
+        "notes": "Endbetonung in der Literaturnorm: включи́т, включа́т"
+      },
+      "example_ru": "Мо́жешь включи́ть отопле́ние? Ста́ло прохла́дно.",
+      "example_de": "Kannst du die Heizung anmachen? Es ist kühl geworden.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l30_d01",
+      "title_de": "Im Büro: Verträge, Unterschriften und Schlüssel",
+      "title_ru": "В о́фисе: догово́ры, по́дписи и ключи́",
+      "context_de": "Lena und Artjom besprechen vor einem Kundentermin die erledigten Unterlagen.",
+      "lines": [
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "Артём, ты уже́ подписа́л догово́р с партнёрами?",
+          "de": "Artjom, hast du den Vertrag mit den Partnern schon unterschrieben?",
+          "note_de": "подписа́ть (СВ) vs. подпи́сывать (НСВ)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Ещё нет! Я перепи́сывал второ́й пункт, потому́ что в нём была́ оши́бка.",
+          "de": "Noch nicht! Ich habe den zweiten Punkt umgeschrieben, weil ein Fehler darin war.",
+          "note_de": "перепи́сывать (-ыва- = Prozess!)"
+        },
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "А куда́ ты положи́л оригина́л?",
+          "de": "Und wohin hast du das Original gelegt?",
+          "note_de": "Suppletivpaar: положи́ть (СВ, Resultat)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Я обы́чно кладу́ все оригина́лы в си́нюю па́пку, но сего́дня положи́л их пря́мо на твой стол.",
+          "de": "Normalerweise lege ich alle Originale in die blaue Mappe, aber heute habe ich sie direkt auf deinen Tisch gelegt.",
+          "note_de": "кладу́ (НСВ, Gewohnheit) vs. положи́л (СВ, einmalig)"
+        },
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "Отли́чно, нашла́! А что сказа́л дире́ктор о на́ших сро́ках?",
+          "de": "Super, gefunden! Und was sagte der Direktor über unsere Fristen?",
+          "note_de": "Suppletivpaar: сказа́ть (СВ zu говори́ть)"
+        },
+        {
+          "speaker": "Артём",
+          "voice": "male",
+          "ru": "Мы до́лго говори́ли о гра́фике, и он разреши́л сдать прое́кт в пя́тницу. Гла́вное — не опозда́ть!",
+          "de": "Wir sprachen lange über den Zeitplan, und er erlaubte, das Projekt am Freitag abzugeben. Hauptsache, nicht zu spät kommen!",
+          "note_de": "говори́ли (НСВ, до́лго) vs. разреши́л (СВ); не опозда́ть"
+        },
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "Не пережива́й! Мы никогда́ не опа́здываем и всегда́ выполня́ем зака́з во́время.",
+          "de": "Mach dir keine Sorgen! Wir verspäten uns nie und führen jeden Auftrag immer rechtzeitig aus.",
+          "note_de": "опа́здываем (о→а, -ыва-) und выполня́ем (-я-): beide НСВ!"
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l30_r01",
+    "title_de": "Wie aus einer Wurzel ganze Wortfamilien entstehen",
+    "title_ru": "Как из одно́го ко́рня выраста́ют це́лые се́мьи слов",
+    "text_ru": "Ру́сский глаго́л напомина́ет констру́ктор. Возьмём просто́й глаго́л «писа́ть». Е́сли мы доба́вим приста́вку «на-», полу́чится чи́стая видова́я па́ра «писа́ть — написа́ть». Но сто́ит присоедини́ть приста́вку «пере-» или «под-», как рожда́ется но́вый смысл: «переписа́ть» зна́чит «написа́ть за́ново», а «подписа́ть» — «поста́вить по́дпись». Что́бы вновь получи́ть несоверше́нный вид, язы́к добавля́ет су́ффикс «-ыва-»: «перепи́сывать», «подпи́сывать». Осо́бенно хи́тры су́пплетивные па́ры, где ко́рни меня́ются целико́м. Мы говори́м о пого́де, но ска́жем два сло́ва дру́гу; мы берём биле́ты, но уже́ взя́ли их в ка́ссе; мы кладём кни́ги на по́лку, но положи́ли тетра́дь в су́мку. Кто поня́л э́ту ло́гику, тот легко́ запомина́ет со́тни но́вых глаго́лов.",
+    "translation_de": "Das russische Verb erinnert an einen Baukasten. Nehmen wir das einfache Verb „писа́ть“. Fügen wir das Präfix „на-“ hinzu, entsteht das reine Aspektpaar „писа́ть — написа́ть“. Doch kaum hängt man das Präfix „пере-“ oder „под-“ an, wird eine neue Bedeutung geboren: „переписа́ть“ bedeutet „neu abschreiben“, und „подписа́ть“ bedeutet „eine Unterschrift setzen“. Um erneut den unvollendeten Aspekt zu erhalten, fügt die Sprache das Suffix „-ыва-“ hinzu: „перепи́сывать“, „подпи́сывать“. Besonders raffiniert sind Suppletivpaare, bei denen die Wurzeln komplett wechseln. Wir sprechen (говори́м) über das Wetter, aber sagen (ска́жем) einem Freund zwei Worte; wir nehmen (берём) Karten, haben sie aber schon an der Kasse geholt (взя́ли); wir legen (кладём) Bücher ins Regal, haben aber das Heft in die Tasche gelegt (положи́ли). Wer diese Logik verstanden hat, merkt sich mühelos Hunderte neuer Verben.",
+    "notes_de": "Achten Sie im Text auf die beiden Bildungsrichtungen: (1) НСВ → СВ durch reines Präfix (писа́ть → написа́ть), (2) präfigiertes СВ → sekundäres НСВ durch Suffix -ыва- (переписа́ть → перепи́сывать, подписа́ть → подпи́сывать). Beachten Sie die Betonung bei возьмём (СВ), по́лку (Akk. von по́лка = Regal) und целико́м (vollständig)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l30_e01",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die wichtigsten Suppletivpaare (НСВ / СВ) einander zu.",
+      "pairs": [
+        {
+          "left": "говори́ть",
+          "right": "сказа́ть"
+        },
+        {
+          "left": "брать",
+          "right": "взять"
+        },
+        {
+          "left": "класть",
+          "right": "положи́ть"
+        },
+        {
+          "left": "лови́ть",
+          "right": "пойма́ть"
+        },
+        {
+          "left": "сади́ться",
+          "right": "сесть"
+        }
+      ],
+      "voice": "male",
+      "explanation_de": "Bei Suppletivpaaren teilen НСВ und СВ keine gemeinsame Wurzel — sie müssen als feste Paare auswendig gelernt werden."
+    },
+    {
+      "id": "ru_l30_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das korrekte НСВ-Verb (Präsens, Gewohnheit) aus dem Suppletivpaar класть / положи́ть.",
+      "sentence_ru": "Оте́ц всегда́ ___ очки́ ря́дом с ла́мпой.",
+      "sentence_de": "Der Vater legt die Brille immer neben die Lampe.",
+      "options": [
+        "покладёт",
+        "поло́жит",
+        "кладёт",
+        "ло́жит"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Für Gewohnheit/Präsens wird ausschließlich класть (он кладёт) verwendet. поло́жит ist Futur СВ; ло́жит und покладёт existieren im Standardrussischen nicht!"
+    },
+    {
+      "id": "ru_l30_e03",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das sekundäre Imperfektivum (НСВ) zu опозда́ть.",
+      "sentence_ru": "По у́трам э́тот по́езд ча́сто ___ на пять мину́т.",
+      "sentence_de": "Morgens hat dieser Zug oft fünf Minuten Verspätung.",
+      "options": [
+        "опо́здывает",
+        "опозда́л",
+        "опозда́ет",
+        "опа́здывает"
+      ],
+      "correct_index": 3,
+      "voice": "male",
+      "explanation_de": "Das sekundäre Imperfektivum zu опозда́ть zeigt den charakteristischen Vokalwechsel о → а und das Suffix -ыва-: опа́здывать → опа́здывает."
+    },
+    {
+      "id": "ru_l30_e04",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das passende Verbpaar (СВ) zu реша́ть.",
+      "sentence_ru": "По́сле до́лгих спо́ров мы наконе́ц ___ э́ту пробле́му.",
+      "sentence_de": "Nach langen Diskussionen haben wir dieses Problem endlich gelöst.",
+      "options": [
+        "реши́ли",
+        "пореша́ли",
+        "реша́ем",
+        "реша́ли"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "наконе́ц fordert den СВ. реша́ть (НСВ, -а-) bildet sein Paar über Suffixwechsel auf -и-: реши́ть → реши́ли."
+    },
+    {
+      "id": "ru_l30_e05",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte СВ-Form für „er nahm“ (zu брать).",
+      "sentence_ru": "Он ___ свой па́спорт и вы́шел из кабине́та.",
+      "sentence_de": "Er nahm seinen Pass und verließ das Büro.",
+      "options": [
+        "брал",
+        "взял",
+        "взя́ла",
+        "побра́л"
+      ],
+      "correct_index": 1,
+      "voice": "male",
+      "explanation_de": "In der Handlungskette (... и вы́шел) steht das Suppletivverb взять im СВ Maskulinum: взял."
+    },
+    {
+      "id": "ru_l30_e06",
+      "type": "minimal_pair",
+      "prompt_de": "Höre genau auf die Betonung: Handelt es sich um НСВ (разреза́ть) oder СВ (разре́зать)?",
+      "audio_text_ru": "разреза́ть",
+      "voice": "female",
+      "phonetic_focus_de": "Aspektunterscheidung allein durch Betonung: разреза́ть vs. разре́зать",
+      "options": [
+        {
+          "ru": "разреза́ть",
+          "plain": "разрезать",
+          "german": "zerschneiden (НСВ)"
+        },
+        {
+          "ru": "разре́зать",
+          "plain": "разрезать",
+          "german": "zerschneiden (СВ)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Endbetontes разреза́ть ist unvollendet (НСВ, wie alle Verben auf -а́ть), stammbetontes разре́зать dagegen vollendet (СВ)."
+    },
+    {
+      "id": "ru_l30_e07",
+      "type": "minimal_pair",
+      "prompt_de": "Höre genau hin: Spricht die Sprecherin das СВ- oder НСВ-Verb?",
+      "audio_text_ru": "спроси́ть",
+      "voice": "female",
+      "phonetic_focus_de": "Suffixwechsel + о/а-Alternation: спра́шивать (НСВ) vs. спроси́ть (СВ)",
+      "options": [
+        {
+          "ru": "спра́шивать",
+          "plain": "спрашивать",
+          "german": "fragen (НСВ)"
+        },
+        {
+          "ru": "спроси́ть",
+          "plain": "спросить",
+          "german": "fragen (СВ)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "спроси́ть ist der vollendete Partner (СВ) mit Stammvokal о. спра́шивать bildet das sekundäre НСВ mit а und -ива-."
+    },
+    {
+      "id": "ru_l30_e08",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die korrekte Bedeutung.",
+      "audio_text_ru": "Дире́ктор уже́ подписа́л все докуме́нты, и секрета́рь положи́ла их в па́пку.",
+      "voice": "male",
+      "options": [
+        "Der Direktor hat vergessen, die Dokumente zu lesen.",
+        "Der Direktor unterschreibt gerade die Dokumente, während die Sekretärin die Mappe sucht.",
+        "Der Direktor hat bereits alle Dokumente unterschrieben, und die Sekretärin legte sie in die Mappe.",
+        "Der Direktor wird die Dokumente abschreiben, und die Sekretärin wird sie später ablegen."
+      ],
+      "correct_index": 2,
+      "explanation_de": "подписа́л (СВ von подписа́ть = unterschrieb) und положи́ла (СВ von положи́ть = legte hin) markieren zwei abgeschlossene Handlungen."
+    },
+    {
+      "id": "ru_l30_e09",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den Satz genau und wähle die exakt passende russische Schreibweise.",
+      "audio_text_ru": "Не забыва́й спра́шивать, е́сли что-то непоня́тно!",
+      "voice": "female",
+      "options": [
+        "Не забу́дь спра́шивал, е́сли что-то непоня́тно!",
+        "Не забыва́ешь спроси́ть, е́сли что-то непоня́тно!",
+        "Не забы́ть спроси́ть, е́сли что-то непоня́тно!",
+        "Не забыва́й спра́шивать, е́сли что-то непоня́тно!"
+      ],
+      "correct_index": 3,
+      "explanation_de": "Gesprochen werden die beiden sekundären Imperfektiva (НСВ): забыва́й (von забыва́ть) und спра́шивать."
+    },
+    {
+      "id": "ru_l30_e10",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Sie erzählte uns von ihrer Reise.“",
+      "target_tokens": [
+        "Она́",
+        "рассказа́ла",
+        "нам",
+        "о",
+        "пое́здке."
+      ],
+      "distractors": [
+        "расска́зывала",
+        "нас",
+        "об"
+      ],
+      "translation_ru": "Она́ рассказа́ла нам о пое́здке.",
+      "voice": "male",
+      "explanation_de": "Einmaliges Erzählen → рассказа́ла (СВ). кому́? → нам (Dat.). Vor dem Konsonanten п steht о (nicht об): о пое́здке."
+    },
+    {
+      "id": "ru_l30_e11",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Ich habe die Torte schon angeschnitten.“",
+      "target_tokens": [
+        "Я",
+        "уже́",
+        "разре́зал",
+        "торт."
+      ],
+      "distractors": [
+        "разреза́л",
+        "то́рта",
+        "на"
+      ],
+      "translation_ru": "Я уже́ разре́зал торт.",
+      "voice": "male",
+      "explanation_de": "уже́ betont das fertige Resultat → СВ: разре́зал (Betonung auf е!). Bei разреза́л läge sie auf а (НСВ)."
+    },
+    {
+      "id": "ru_l30_e12",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre die vier Verben und ordne sie den richtigen russischen Formen zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "перепи́сывать",
+          "audio_ru": "перепи́сывать"
+        },
+        {
+          "left": "Audio 2",
+          "right": "переписа́ть",
+          "audio_ru": "переписа́ть"
+        },
+        {
+          "left": "Audio 3",
+          "right": "пойма́ть",
+          "audio_ru": "пойма́ть"
+        },
+        {
+          "left": "Audio 4",
+          "right": "лови́ть",
+          "audio_ru": "лови́ть"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Die Audios stellen ein sekundäres Imperfektivpaar (перепи́сывать/переписа́ть) und ein Suppletivpaar (лови́ть/пойма́ть) gegenüber."
+    },
+    {
+      "id": "ru_l30_e13",
+      "type": "grammar_cloze",
+      "prompt_de": "Welches reine Präfix macht aus „ви́деть“ (sehen) das vollendete Paar „erblicken / sehen“?",
+      "sentence_ru": "Когда́ мы вы́шли из метро́, мы сра́зу ___ собо́р.",
+      "sentence_de": "Als wir aus der Metro kamen, erblickten wir sofort die Kathedrale.",
+      "options": [
+        "уви́дели",
+        "нави́дели",
+        "сви́дели",
+        "пови́дели"
+      ],
+      "correct_index": 0,
+      "voice": "female",
+      "explanation_de": "Die Wahrnehmungsverben ви́деть, слы́шать und знать bilden ihr reines СВ-Paar mit dem Präfix у-: уви́деть, услы́шать, узна́ть."
+    },
+    {
+      "id": "ru_l30_e14",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies die kurze Grammatiknotiz und beantworte die Frage.",
+      "passage_ru": "Глаго́л «организова́ть» относи́тся к двувидовы́м глаго́лам: в предложе́нии «Он ча́сто организу́ет вы́ставки» э́то несоверше́нный вид, а в предложе́нии «За́втра он организу́ет встре́чу» — соверше́нный вид.",
+      "question_de": "Was kennzeichnet ein doppelaspektiges Verb (двувидово́й глаго́л) laut dem Text?",
+      "options": [
+        "Es kann ausschließlich im Präteritum verwendet werden.",
+        "Dieselbe Verbform kann je nach Kontext sowohl НСВ als auch СВ ausdrücken.",
+        "Es verliert im Maskulinum immer das Suffix -л.",
+        "Es verlangt nach sich immer einen Genitiv Plural."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Der Text zeigt genau diese Doppelfunktion: ча́сто организу́ет (НСВ Präsens) vs. за́втра организу́ет (СВ Futur)."
+    },
+    {
+      "id": "ru_l30_e15",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das korrekte Präfix für das reine Aspektpaar zu „фотографи́ровать“.",
+      "sentence_ru": "Тури́ст ___ ста́рый мост и отпра́вил сни́мок семье́.",
+      "sentence_de": "Der Tourist fotografierte die alte Brücke und schickte das Bild an die Familie.",
+      "options": [
+        "вы́фотографировал",
+        "пофотографи́ровал",
+        "сфотографи́ровал",
+        "нафотографи́ровал"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "Das reine resultative Aspektpaar zu фотографи́ровать lautet сфотографи́ровать (mit dem Präfix с-, ähnlich wie с-де́лать)."
+    }
+  ]
+}

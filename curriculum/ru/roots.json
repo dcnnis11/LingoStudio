@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "root_pis",
+    "root_ru": "-пис-",
+    "core_meaning_de": "schreiben",
+    "explanation_de": "Im Präsens der Basis tritt der Konsonantenwechsel с → ш auf (писа́ть: пишу́, пи́шешь). Unpräfigiert ist das Verb imperfektiv; durch Präfixe entstehen perfektive Verben, deren imperfektive Partner meist mit dem erweiterten Suffix -пи́сывать gebildet werden (z. B. подписа́ть → подпи́сывать). Bei вы́писать trägt das perfektive Präfix вы́- stets den Wortakzent.",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "писа́ть",
+        "plain": "писать",
+        "aspect": "impf.",
+        "german": "schreiben (als Tätigkeit)",
+        "nuance_de": "Unpräfigierte Basis: betont den laufenden Schreibvorgang oder eine Gewohnheit, ohne Abschluss anzugeben. I. Konjugation mit Wechsel с → ш.",
+        "example_ru": "Он до́лго пи́шет э́то письмо́.",
+        "example_de": "Er schreibt schon lange an diesem Brief.",
+        "voice": "male"
+      },
+      {
+        "prefix": "на-",
+        "word_ru": "написа́ть",
+        "plain": "написать",
+        "aspect": "pf.",
+        "german": "aufschreiben, fertig schreiben",
+        "nuance_de": "Rein aspektbildendes Präfix на-: verwandelt писа́ть in den perfektiven Partner mit Fokus auf das abgeschlossene Ergebnis.",
+        "example_ru": "Я уже́ написа́л письмо́.",
+        "example_de": "Ich habe den Brief schon geschrieben.",
+        "voice": "female"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "переписа́ть",
+        "plain": "переписать",
+        "aspect": "pf.",
+        "german": "abschreiben, umschreiben, neu schreiben",
+        "nuance_de": "Das Präfix пере- drückt Wiederholung oder Übertragung von einem Träger auf einen anderen aus (wie dt. ‚um-‘ oder ‚ab-‘).",
+        "example_ru": "Ну́жно переписа́ть текст без оши́бок.",
+        "example_de": "Der Text muss ohne Fehler abgeschrieben werden.",
+        "voice": "male"
+      },
+      {
+        "prefix": "под-",
+        "word_ru": "подписа́ть",
+        "plain": "подписать",
+        "aspect": "pf.",
+        "german": "unterschreiben, unterzeichnen",
+        "nuance_de": "Räumliche Metapher под- (‚unter‘): seinen Namen unter ein Dokument setzen. Imperfektiver Partner: подпи́сывать.",
+        "example_ru": "Дире́ктор подписа́л но́вый догово́р.",
+        "example_de": "Der Direktor hat den neuen Vertrag unterzeichnet.",
+        "voice": "female"
+      },
+      {
+        "prefix": "за-",
+        "word_ru": "записа́ться",
+        "plain": "записаться",
+        "aspect": "pf.",
+        "german": "sich anmelden, einen Termin buchen",
+        "nuance_de": "Fixierungspräfix за- (‚hinein-/festschreiben‘) plus Reflexivsuffix -ся: sich selbst auf eine Liste oder für einen Termin eintragen.",
+        "example_ru": "Я записа́лся к врачу́ на за́втра.",
+        "example_de": "Ich habe für morgen einen Arzttermin vereinbart.",
+        "voice": "male"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́писать",
+        "plain": "выписать",
+        "aspect": "pf.",
+        "german": "herausschreiben, verschreiben, abonnieren",
+        "nuance_de": "Herauslösepräfix вы́- (im Perfektiv stets betont!): einen Auszug machen, ein Rezept ausstellen oder eine Zeitschrift bestellen.",
+        "example_ru": "Врач вы́писал мне лека́рство.",
+        "example_de": "Der Arzt hat mir ein Medikament verschrieben.",
+        "voice": "female"
+      },
+      {
+        "prefix": "о-",
+        "word_ru": "описа́ть",
+        "plain": "описать",
+        "aspect": "pf.",
+        "german": "beschreiben, schildern",
+        "nuance_de": "Umfassendes Präfix о- (‚ringsum erfassen‘): einen Gegenstand oder ein Ereignis in Worten vollständig umreißen.",
+        "example_ru": "Она́ подро́бно описа́ла э́тот го́род.",
+        "example_de": "Sie hat diese Stadt ausführlich beschrieben.",
+        "voice": "male"
+      }
+    ]
+  },
+  {
+    "id": "root_hod_id",
+    "root_ru": "-ход-/-ид-",
+    "core_meaning_de": "gehen (zu Fuß)",
+    "explanation_de": "Suppletives Bewegungspaar: -ид- (идти́: иду́, идёшь; Präteritum шёл, шла) steht für gerichtete Bewegung, -ход- (ходи́ть: хожу́, хо́дишь mit Wechsel д → ж) für ungerichtete Bewegung. Mit Präfixen verschmilzt -ид- zu -йти́ (pf.), während -ход- das imperfektive Gegenstück -ходи́ть bildet.",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "ходи́ть",
+        "plain": "ходить",
+        "aspect": "impf.",
+        "german": "gehen (regelmäßig / hin und her)",
+        "nuance_de": "Ungerichtetes Fortbewegungsverb für wiederholte Gänge, Gewohnheiten oder Bewegung ohne festes Einzelziel.",
+        "example_ru": "Ка́ждое у́тро я хожу́ в бассе́йн.",
+        "example_de": "Jeden Morgen gehe ich ins Schwimmbad.",
+        "voice": "female"
+      },
+      {
+        "prefix": "при-",
+        "word_ru": "прийти́",
+        "plain": "прийти",
+        "aspect": "pf.",
+        "german": "ankommen, herbeikommen (zu Fuß)",
+        "nuance_de": "Zielpräfix при-: betont das Eintreffen am Ort des Sprechers oder am Bestimmungsort. Imperfektiver Partner: приходи́ть.",
+        "example_ru": "Го́сти приду́т ро́вно в семь.",
+        "example_de": "Die Gäste kommen punkt sieben Uhr.",
+        "voice": "male"
+      },
+      {
+        "prefix": "у-",
+        "word_ru": "уйти́",
+        "plain": "уйти",
+        "aspect": "pf.",
+        "german": "weggehen, fortgehen, verlassen",
+        "nuance_de": "Entfernungspräfix у-: bezeichnet das Verlassen eines Ortes für längere Zeit oder ganz (mit из/с + Gen.).",
+        "example_ru": "Он ушёл из о́фиса ра́но.",
+        "example_de": "Er hat das Büro früh verlassen.",
+        "voice": "female"
+      },
+      {
+        "prefix": "во-",
+        "word_ru": "войти́",
+        "plain": "войти",
+        "aspect": "pf.",
+        "german": "hineingehen, eintreten",
+        "nuance_de": "Richtungspräfix в-/во- (mit Sprossvokal о vor Konsonantenhäufung): eine Schwelle nach innen überschreiten (в + Akk.).",
+        "example_ru": "Пожа́луйста, войди́те в ко́мнату!",
+        "example_de": "Bitte treten Sie ins Zimmer ein!",
+        "voice": "male"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́йти",
+        "plain": "выйти",
+        "aspect": "pf.",
+        "german": "hinausgehen, aussteigen",
+        "nuance_de": "Gegenstück zu войти́: einen Innenraum oder ein Verkehrsmittel nach außen verlassen. Im Perfektiv ist вы́- betont.",
+        "example_ru": "Мы вы́шли из метро́ у па́рка.",
+        "example_de": "Wir sind am Park aus der Metro gestiegen.",
+        "voice": "female"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "перейти́",
+        "plain": "перейти",
+        "aspect": "pf.",
+        "german": "überqueren, hinübergehen, wechseln",
+        "nuance_de": "Das Präfix пере- bezeichnet das Überschreiten einer Grenze, Straße oder Brücke (Akkusativ oder че́рез + Akk.).",
+        "example_ru": "Осторо́жно перейди́те э́ту у́лицу.",
+        "example_de": "Überqueren Sie diese Straße vorsichtig.",
+        "voice": "male"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́ход",
+        "plain": "выход",
+        "aspect": "Subst.",
+        "german": "Ausgang, Ausweg (m.)",
+        "nuance_de": "Substantivbildung direkt aus dem Stamm -ход-: bezeichnet sowohl den physischen Ausgang als auch eine Lösung im übertragenen Sinn.",
+        "example_ru": "Где нахо́дится вы́ход из вокза́ла?",
+        "example_de": "Wo befindet sich der Ausgang des Bahnhofs?",
+        "voice": "female"
+      }
+    ]
+  },
+  {
+    "id": "root_govor",
+    "root_ru": "-говор-",
+    "core_meaning_de": "sprechen",
+    "explanation_de": "Ostslawische Vollvokalwurzel (-оро- / Polnoglasije). Die Basis говори́ть gehört zur II. Konjugation (говорю́, говори́шь) mit festem Endungsakzent. In abgeleiteten Substantiven wie разгово́р oder перегово́ры bleibt der Stammakzent auf dem letzten о.",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "говори́ть",
+        "plain": "говорить",
+        "aspect": "impf.",
+        "german": "sprechen, sagen, reden",
+        "nuance_de": "Grundverb der sprachlichen Äußerung und Sprachbeherrschung (mit по-ру́сски, по-неме́цки usw.). Perfektiver Partner für ‚sagen‘ ist suppletiv: сказа́ть.",
+        "example_ru": "Она́ свобо́дно говори́т по-ру́сски.",
+        "example_de": "Sie spricht fließend Russisch.",
+        "voice": "male"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "поговори́ть",
+        "plain": "поговорить",
+        "aspect": "pf.",
+        "german": "ein wenig sprechen, sich unterhalten",
+        "nuance_de": "Delimitives Präfix по-: grenzt ein Gespräch zeitlich ab (‚ein Gespräch führen, kurz reden‘).",
+        "example_ru": "Нам ну́жно поговори́ть о прое́кте.",
+        "example_de": "Wir müssen über das Projekt sprechen.",
+        "voice": "female"
+      },
+      {
+        "prefix": "до-",
+        "word_ru": "договори́ться",
+        "plain": "договориться",
+        "aspect": "pf.",
+        "german": "sich einigen, sich verabreden",
+        "nuance_de": "Erreichungspräfix до- plus -ся: durch gegenseitiges Sprechen zu einer festen Vereinbarung gelangen.",
+        "example_ru": "Мы договори́лись встре́титься в суббо́ту.",
+        "example_de": "Wir haben uns verabredet, uns am Samstag zu treffen.",
+        "voice": "male"
+      },
+      {
+        "prefix": "раз-",
+        "word_ru": "разгово́р",
+        "plain": "разговор",
+        "aspect": "Subst.",
+        "german": "Gespräch, Unterhaltung (m.)",
+        "nuance_de": "Nullsuffigierte Ableitung von разгова́ривать: das Präfix раз- betont den gegenseitigen, lebendigen Gedankenaustausch.",
+        "example_ru": "У нас был интере́сный разгово́р.",
+        "example_de": "Wir hatten ein interessantes Gespräch.",
+        "voice": "female"
+      },
+      {
+        "prefix": "от-",
+        "word_ru": "отговори́ть",
+        "plain": "отговорить",
+        "aspect": "pf.",
+        "german": "ausreden, abbringen",
+        "nuance_de": "Abwendungspräfix от-: jemanden mit Worten von einer geplanten Handlung wegführen (кого́? от чего́?).",
+        "example_ru": "Друг отговори́л меня́ от э́той пое́здки.",
+        "example_de": "Ein Freund hat mir diese Reise ausgeredet.",
+        "voice": "male"
+      },
+      {
+        "prefix": "у-",
+        "word_ru": "уговори́ть",
+        "plain": "уговорить",
+        "aspect": "pf.",
+        "german": "überreden, überzeugen",
+        "nuance_de": "Gegenstück zu отговори́ть: jemanden durch Zureden für eine Handlung gewinnen (кого́? + Infinitiv).",
+        "example_ru": "Она́ уговори́ла бра́та пойти́ в кино́.",
+        "example_de": "Sie hat ihren Bruder überredet, ins Kino zu gehen.",
+        "voice": "female"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "перегово́ры",
+        "plain": "переговоры",
+        "aspect": "Subst.",
+        "german": "Verhandlungen (Pl.)",
+        "nuance_de": "Pluraletantum mit Präfix пере- (‚hin und her sprechen‘): bezeichnet formelle, oft geschäftliche oder diplomatische Verhandlungen.",
+        "example_ru": "Перегово́ры дли́лись два часа́.",
+        "example_de": "Die Verhandlungen dauerten zwei Stunden.",
+        "voice": "male"
+      }
+    ]
+  },
+  {
+    "id": "root_chit",
+    "root_ru": "-чит-",
+    "core_meaning_de": "lesen / zählen",
+    "explanation_de": "Historische Wurzel für ‚zählen, lesen‘, die per Ablaut mit -чет-/-чёт- (z. B. счёт ‚Rechnung‘, расчёт ‚Berechnung‘) verwandt ist. Die unpräfigierte Basis чита́ть folgt der I. Konjugation (чита́ю, чита́ешь). Das Präfix с- verschiebt die Bedeutung auf ‚zählen, meinen‘.",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "чита́ть",
+        "plain": "читать",
+        "aspect": "impf.",
+        "german": "lesen",
+        "nuance_de": "Grundverb für den Vorgang oder die Gewohnheit des Lesens ohne Bezug auf den Abschluss des Textes.",
+        "example_ru": "По вечера́м де́душка чита́ет газе́ту.",
+        "example_de": "Abends liest der Großvater Zeitung.",
+        "voice": "female"
+      },
+      {
+        "prefix": "про-",
+        "word_ru": "прочита́ть",
+        "plain": "прочитать",
+        "aspect": "pf.",
+        "german": "durchlesen, zu Ende lesen",
+        "nuance_de": "Durchdringungspräfix про-: bildet den neutralen perfektiven Partner für einen vollständig gelesenen Text.",
+        "example_ru": "Я прочита́л весь рома́н за три дня.",
+        "example_de": "Ich habe den ganzen Roman in drei Tagen durchgelesen.",
+        "voice": "male"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "перечита́ть",
+        "plain": "перечитать",
+        "aspect": "pf.",
+        "german": "noch einmal lesen, erneut lesen",
+        "nuance_de": "Wiederholungspräfix пере-: einen Text ein zweites Mal oder sehr genau durchlesen. Imperfektiv: перечи́тывать.",
+        "example_ru": "Я обяза́тельно перечита́ю э́тот расска́з.",
+        "example_de": "Ich werde diese Erzählung unbedingt noch einmal lesen.",
+        "voice": "female"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́читать",
+        "plain": "вычитать",
+        "aspect": "pf.",
+        "german": "Korrektur lesen; abziehen (Subtraktion)",
+        "nuance_de": "Mit betontem вы́-: beim Korrekturlesen Fehler herausfinden oder in der Mathematik eine Zahl abziehen.",
+        "example_ru": "Реда́ктор внима́тельно вы́читал статью́.",
+        "example_de": "Der Redakteur hat den Artikel aufmerksam Korrektur gelesen.",
+        "voice": "male"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "почита́ть",
+        "plain": "почитать",
+        "aspect": "pf.",
+        "german": "eine Weile lesen",
+        "nuance_de": "Delimitives Präfix по-: betont die begrenzte Dauer der Tätigkeit (‚etwas lesen‘), nicht den Abschluss eines ganzen Buches.",
+        "example_ru": "Пе́ред сном я люблю́ почита́ть.",
+        "example_de": "Vor dem Schlafengehen lese ich gern ein bisschen.",
+        "voice": "female"
+      },
+      {
+        "prefix": "с-",
+        "word_ru": "счита́ть",
+        "plain": "считать",
+        "aspect": "impf.",
+        "german": "zählen; meinen, halten für",
+        "nuance_de": "Achtung Aspekt! Trotz Präfix с- ist счита́ть imperfektiv (perfektiv: посчита́ть). Es bewahrt die ältere Bedeutung ‚zählen‘ und ‚beurteilen‘.",
+        "example_ru": "Я счита́ю, что э́то отли́чная иде́я.",
+        "example_de": "Ich finde, dass das eine ausgezeichnete Idee ist.",
+        "voice": "male"
+      },
+      {
+        "prefix": "до-",
+        "word_ru": "дочита́ть",
+        "plain": "дочитать",
+        "aspect": "pf.",
+        "german": "bis zu einer Stelle / bis zum Ende lesen",
+        "nuance_de": "Grenzpräfix до-: fokussiert auf das Erreichen eines bestimmten Punkts im Text (до конца́ ‚bis zum Ende‘).",
+        "example_ru": "Он наконе́ц дочита́л сло́жную главу́.",
+        "example_de": "Er hat das schwierige Kapitel endlich zu Ende gelesen.",
+        "voice": "female"
+      }
+    ]
+  },
+  {
+    "id": "root_stav",
+    "root_ru": "-став-",
+    "core_meaning_de": "stellen / setzen",
+    "explanation_de": "Kausative Wurzel (‚zum Stehen bringen‘), verwandt mit стоя́ть (‚stehen‘). In der II. Konjugation tritt in der 1. Sg. die Lippenlaut-Epenthese в → вл auf (ста́вить: ста́влю, ста́вишь). Mit Präfixen entstehen zentrale abstrakte Verben wie ‚vorstellen‘, ‚liefern‘ und ‚zusammenstellen‘.",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "ста́вить",
+        "plain": "ставить",
+        "aspect": "impf.",
+        "german": "stellen (senkrecht), setzen",
+        "nuance_de": "Positionsverb für Gegenstände, die stehen (Flasche, Tasse, Vase) — im Gegensatz zu класть (waagerecht legen).",
+        "example_ru": "Я всегда́ ста́влю ча́шку на стол.",
+        "example_de": "Ich stelle die Tasse immer auf den Tisch.",
+        "voice": "male"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "поста́вить",
+        "plain": "поставить",
+        "aspect": "pf.",
+        "german": "hinstellen, aufstellen, eine Note geben",
+        "nuance_de": "Rein aspektbildendes Präfix по- für das einmalige, abgeschlossene Hinstellen sowie Wendungen wie поста́вить оце́нку.",
+        "example_ru": "Поста́вь, пожа́луйста, ва́зу на окно́.",
+        "example_de": "Stell die Vase bitte auf die Fensterbank.",
+        "voice": "female"
+      },
+      {
+        "prefix": "пред-",
+        "word_ru": "предста́вить",
+        "plain": "представить",
+        "aspect": "pf.",
+        "german": "vorstellen (Person / Idee), sich vorstellen",
+        "nuance_de": "Das Präfix пред- (‚vor‘) entspricht exakt dt. ‚vor-stellen‘: sowohl jemanden bekannt machen als auch (mit себе́) imaginieren.",
+        "example_ru": "Разреши́те предста́вить вам моего́ колле́гу.",
+        "example_de": "Gestatten Sie, dass ich Ihnen meinen Kollegen vorstelle.",
+        "voice": "male"
+      },
+      {
+        "prefix": "о-",
+        "word_ru": "оста́вить",
+        "plain": "оставить",
+        "aspect": "pf.",
+        "german": "zurücklassen, dalassen, übrig lassen",
+        "nuance_de": "Verweilpräfix о-: etwas oder jemanden an einem Ort belassen (z. B. Schlüssel, Nachricht, Trinkgeld).",
+        "example_ru": "Я оста́вил ключи́ на столе́.",
+        "example_de": "Ich habe die Schlüssel auf dem Tisch liegen lassen.",
+        "voice": "female"
+      },
+      {
+        "prefix": "до-",
+        "word_ru": "доста́вить",
+        "plain": "доставить",
+        "aspect": "pf.",
+        "german": "liefern, zustellen, bereiten (Freude)",
+        "nuance_de": "Zielpräfix до-: etwas bis zum Empfänger bringen (Lieferdienst) oder abstrakt eine Empfindung vermitteln (доста́вить ра́дость).",
+        "example_ru": "Курье́р доста́вит посы́лку за́втра.",
+        "example_de": "Der Kurier wird das Paket morgen zustellen.",
+        "voice": "male"
+      },
+      {
+        "prefix": "со-",
+        "word_ru": "соста́вить",
+        "plain": "составить",
+        "aspect": "pf.",
+        "german": "zusammenstellen, verfassen (Plan / Liste)",
+        "nuance_de": "Vereinigungspräfix со-: Einzelteile zu einem geordneten Ganzen fügen (Plan, Bericht, Wörterbuch).",
+        "example_ru": "Мы соста́вили план на ме́сяц.",
+        "example_de": "Wir haben einen Plan für den Monat zusammengestellt.",
+        "voice": "female"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́ставка",
+        "plain": "выставка",
+        "aspect": "Subst.",
+        "german": "Ausstellung (f.)",
+        "nuance_de": "Abgeleitet von вы́ставить (‚herausstellen, ausstellen‘): zeigt das Suffix -к- zur Bildung konkreter Substantive.",
+        "example_ru": "В музе́е откры́лась но́вая вы́ставка.",
+        "example_de": "Im Museum wurde eine neue Ausstellung eröffnet.",
+        "voice": "male"
+      }
+    ]
+  },
+  {
+    "id": "root_lozh_lag",
+    "root_ru": "-лож-/-лаг-",
+    "core_meaning_de": "legen",
+    "explanation_de": "Klassischer Stammwechsel zwischen dem perfektiven Allomorph -лож- (положи́ть, II. Konj.: положу́, поло́жишь) und dem imperfektiven Allomorph -лаг- (предлага́ть, I. Konj.: предлага́ю). Merksatz der russischen Orthografie: vor г steht а (-лаг-), vor ж steht о (-лож-). Unpräfigiert tritt suppletiv класть ein.",
+    "derivations": [
+      {
+        "prefix": "по-",
+        "word_ru": "положи́ть",
+        "plain": "положить",
+        "aspect": "pf.",
+        "german": "hinlegen, legen (waagerecht)",
+        "nuance_de": "Perfektiver Partner zum suppletiven класть: etwas waagerecht platzieren. Ohne Präfix existiert *ложи́ть in der Standardsprache nicht.",
+        "example_ru": "Положи́те тетра́ди на па́рту.",
+        "example_de": "Legen Sie die Hefte auf die Schulbank.",
+        "voice": "female"
+      },
+      {
+        "prefix": "пред-",
+        "word_ru": "предложи́ть",
+        "plain": "предложить",
+        "aspect": "pf.",
+        "german": "vorschlagen, anbieten",
+        "nuance_de": "Mit пред- (‚vor‘): wörtlich ‚vorlegen‘ → jemandem eine Idee, Hilfe oder ein Getränk anbieten (кому́? что? / + Inf.).",
+        "example_ru": "Он предложи́л пойти́ в теа́тр.",
+        "example_de": "Er schlug vor, ins Theater zu gehen.",
+        "voice": "male"
+      },
+      {
+        "prefix": "пред-",
+        "word_ru": "предлага́ть",
+        "plain": "предлагать",
+        "aspect": "impf.",
+        "german": "vorschlagen, anbieten (Stamm -лаг-)",
+        "nuance_de": "Imperfektiver Aspektpartner zu предложи́ть: zeigt den regelmäßigen Wechsel -лож- → -лаг- mit а vor г.",
+        "example_ru": "Официа́нт предлага́ет десе́рт и ко́фе.",
+        "example_de": "Der Kellner bietet Dessert und Kaffee an.",
+        "voice": "female"
+      },
+      {
+        "prefix": "от-",
+        "word_ru": "отложи́ть",
+        "plain": "отложить",
+        "aspect": "pf.",
+        "german": "verschieben, aufschieben, beiseitelegen",
+        "nuance_de": "Trennungspräfix от-: etwas zur Seite legen (Geld sparen) oder zeitlich auf später verschieben (Termin).",
+        "example_ru": "Встре́чу отложи́ли на сле́дующую неде́лю.",
+        "example_de": "Das Treffen wurde auf nächste Woche verschoben.",
+        "voice": "male"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́ложить",
+        "plain": "выложить",
+        "aspect": "pf.",
+        "german": "herauslegen, auslegen, hochladen",
+        "nuance_de": "Mit betontem вы́-: Dinge aus einer Tasche herauslegen; im modernen Sprachgebrauch auch für ‚online posten/hochladen‘.",
+        "example_ru": "Она́ вы́ложила фотогра́фии в интерне́т.",
+        "example_de": "Sie hat die Fotos ins Internet hochgeladen.",
+        "voice": "female"
+      },
+      {
+        "prefix": "при-",
+        "word_ru": "приложи́ть",
+        "plain": "приложить",
+        "aspect": "pf.",
+        "german": "anlegen, beifügen, aufwenden (Mühe)",
+        "nuance_de": "Annäherungspräfix при-: ein Dokument beifügen oder im abstrakten Gebrauch Kraft bzw. Mühe einsetzen.",
+        "example_ru": "Ну́жно приложи́ть уси́лие, что́бы победи́ть.",
+        "example_de": "Man muss sich anstrengen, um zu gewinnen.",
+        "voice": "male"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "переложи́ть",
+        "plain": "переложить",
+        "aspect": "pf.",
+        "german": "umlegen, umlagern, abwälzen",
+        "nuance_de": "Transferpräfix пере-: Gegenstände von einem Ort an einen anderen legen oder Verantwortung auf jemand anderen übertragen.",
+        "example_ru": "Я переложи́л кни́ги в друго́й шкаф.",
+        "example_de": "Ich habe die Bücher in einen anderen Schrank umgelegt.",
+        "voice": "female"
+      }
+    ]
+  },
+  {
+    "id": "root_da",
+    "root_ru": "-да-",
+    "core_meaning_de": "geben",
+    "explanation_de": "Archaisches athematisches Verb: дать besitzt eine einzigartige unregelmäßige Konjugation (дам, дашь, даст, дади́м, дади́те, даду́т). Alle imperfektiven Partner erweitern die Wurzel um das Suffix -ва- (дава́ть: даю́, даёшь; продава́ть; передава́ть).",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "дава́ть",
+        "plain": "давать",
+        "aspect": "impf.",
+        "german": "geben (wiederholt / als Vorgang)",
+        "nuance_de": "Imperfektive Basis mit Erweiterungssuffix -ва- (fällt im Präsens aus: даю́, даёшь). Für gewohnte oder fortlaufende Übergaben.",
+        "example_ru": "Преподава́тель даёт нам но́вые зада́ния.",
+        "example_de": "Der Dozent gibt uns neue Aufgaben.",
+        "voice": "male"
+      },
+      {
+        "prefix": "∅",
+        "word_ru": "дать",
+        "plain": "дать",
+        "aspect": "pf.",
+        "german": "geben (einmalig / abgeschlossen)",
+        "nuance_de": "Unpräfigierter perfektiver Gegenpol zu дава́ть: einmalige, punktuelle Übergabe oder Erlaubnis (дай ‚gib!‘).",
+        "example_ru": "Дай мне, пожа́луйста, ру́чку.",
+        "example_de": "Gib mir bitte einen Stift.",
+        "voice": "female"
+      },
+      {
+        "prefix": "про-",
+        "word_ru": "прода́ть",
+        "plain": "продать",
+        "aspect": "pf.",
+        "german": "verkaufen",
+        "nuance_de": "Präfix про- (‚weg-, fortgeben‘): eine Sache gegen Geld abgeben. Imperfektiver Partner: продава́ть.",
+        "example_ru": "Они́ прода́ли ста́рую маши́ну.",
+        "example_de": "Sie haben ihr altes Auto verkauft.",
+        "voice": "male"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "переда́ть",
+        "plain": "передать",
+        "aspect": "pf.",
+        "german": "übergeben, weitergeben, Grüße ausrichten",
+        "nuance_de": "Transferpräfix пере-: einen Gegenstand, eine Nachricht oder Grüße an eine dritte Person weiterleiten.",
+        "example_ru": "Переда́й приве́т свое́й сестре́!",
+        "example_de": "Richte deiner Schwester liebe Grüße aus!",
+        "voice": "female"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́дать",
+        "plain": "выдать",
+        "aspect": "pf.",
+        "german": "ausgeben, aushändigen, verraten",
+        "nuance_de": "Mit betontem вы́-: offiziell aushändigen (Ausweis, Buch, Lohn) oder im übertragenen Sinn ein Geheimnis preisgeben.",
+        "example_ru": "В библиоте́ке мне вы́дали кни́гу.",
+        "example_de": "In der Bibliothek hat man mir das Buch ausgehändigt.",
+        "voice": "male"
+      },
+      {
+        "prefix": "с-",
+        "word_ru": "сдать",
+        "plain": "сдать",
+        "aspect": "pf.",
+        "german": "abgeben, bestehen (Prüfung), vermieten",
+        "nuance_de": "Sehr produktives Verb mit с-: Hausarbeiten abgeben, eine Prüfung bestehen (сдать экза́мен) oder eine Wohnung vermieten.",
+        "example_ru": "Студе́нт успе́шно сдал экза́мен.",
+        "example_de": "Der Student hat die Prüfung erfolgreich bestanden.",
+        "voice": "female"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "пода́рок",
+        "plain": "подарок",
+        "aspect": "Subst.",
+        "german": "Geschenk (m.)",
+        "nuance_de": "Substantiv zu подари́ть/по-да- mit Suffix -ок (flüchtiges о: Gen. пода́рка). Bewahrt die Grundwurzel des Schenkens/Gebens.",
+        "example_ru": "Спаси́бо за прекра́сный пода́рок!",
+        "example_de": "Danke für das wunderbare Geschenk!",
+        "voice": "male"
+      }
+    ]
+  },
+  {
+    "id": "root_ber_bra",
+    "root_ru": "-бер-/-бра-",
+    "core_meaning_de": "nehmen",
+    "explanation_de": "Typischer Wurzelablaut: im Infinitiv und Präteritum erscheint -бра- (брать, брал), im Präsens/Futur das Vollstufen-Allomorph -бер- (беру́, берёшь). Bei abgeleiteten imperfektiven Präfixverben tritt regelmäßig die Dehnstufe -бир- ein (выбира́ть, собира́ть, убира́ть).",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "брать",
+        "plain": "брать",
+        "aspect": "impf.",
+        "german": "nehmen, mitnehmen",
+        "nuance_de": "Imperfektive Grundform; der perfektive Gegenpol ist suppletiv: взять. Im Präsens mit -бер- (беру́, беру́т).",
+        "example_ru": "Я всегда́ беру́ зонт в дождли́вую пого́ду.",
+        "example_de": "Ich nehme bei Regenwetter immer einen Regenschirm mit.",
+        "voice": "female"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́брать",
+        "plain": "выбрать",
+        "aspect": "pf.",
+        "german": "auswählen, wählen",
+        "nuance_de": "Mit betontem вы́-: aus einer Menge gezielt herausnehmen (Waren, Beruf, Kandidaten). Imperfektiv: выбира́ть.",
+        "example_ru": "Мы вы́брали лу́чший рестора́н в це́нтре.",
+        "example_de": "Wir haben das beste Restaurant im Zentrum ausgewählt.",
+        "voice": "male"
+      },
+      {
+        "prefix": "со-",
+        "word_ru": "собра́ть",
+        "plain": "собрать",
+        "aspect": "pf.",
+        "german": "sammeln, zusammenbauen, packen",
+        "nuance_de": "Vereinigungspräfix со- (mit flüchtigem о: соберу́): Einzelteile oder Personen an einem Ort zusammenbringen.",
+        "example_ru": "Он бы́стро собра́л ве́щи в доро́гу.",
+        "example_de": "Er hat seine Sachen schnell für die Reise gepackt.",
+        "voice": "female"
+      },
+      {
+        "prefix": "у-",
+        "word_ru": "убра́ть",
+        "plain": "убрать",
+        "aspect": "pf.",
+        "german": "aufräumen, wegräumen, entfernen",
+        "nuance_de": "Entfernungspräfix у-: Unordnung beseitigen oder einen Gegenstand von seinem Platz räumen (убра́ть ко́мнату).",
+        "example_ru": "По́сле обе́да мы убра́ли ку́хню.",
+        "example_de": "Nach dem Mittagessen haben wir die Küche aufgeräumt.",
+        "voice": "male"
+      },
+      {
+        "prefix": "за-",
+        "word_ru": "забра́ть",
+        "plain": "забрать",
+        "aspect": "pf.",
+        "german": "abholen, mitnehmen, an sich nehmen",
+        "nuance_de": "Zugriffs- und Abholpräfix за-: etwas oder jemanden gezielt von einem Ort abholen (z. B. Paket oder Kinder).",
+        "example_ru": "Ма́ма заберёт дете́й из шко́лы.",
+        "example_de": "Die Mutter holt die Kinder von der Schule ab.",
+        "voice": "female"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "перебра́ть",
+        "plain": "перебрать",
+        "aspect": "pf.",
+        "german": "durchsehen, sortieren",
+        "nuance_de": "Das Präfix пере- drückt das Durchgehen einzelner Stücke aus (Papiere, Fotos, Beeren aussortieren). Im Prät. fem.: перебрала́.",
+        "example_ru": "Она́ перебрала́ ста́рые фотогра́фии.",
+        "example_de": "Sie hat die alten Fotos durchgesehen und sortiert.",
+        "voice": "male"
+      },
+      {
+        "prefix": "раз-",
+        "word_ru": "разобра́ться",
+        "plain": "разобраться",
+        "aspect": "pf.",
+        "german": "sich zurechtfinden, klären, verstehen",
+        "nuance_de": "Trennungspräfix раз- (mit Sprossvokal о vor бр) plus -ся: eine verwickelte Lage gedanklich ‚auseinandernehmen‘ und durchdringen.",
+        "example_ru": "Помоги́ мне разобра́ться с э́той зада́чей.",
+        "example_de": "Hilf mir, diese Aufgabe zu verstehen.",
+        "voice": "female"
+      }
+    ]
+  },
+  {
+    "id": "root_nes_nos",
+    "root_ru": "-нес-/-нос-",
+    "core_meaning_de": "tragen (zu Fuß)",
+    "explanation_de": "Ablautendes Bewegungspaar: -нес- (нести́: несу́, несёшь; Prät. нёс, несла́) bezeichnet gerichtetes Tragen, -нос- (носи́ть: ношу́, но́сишь mit Wechsel с → ш) ungerichtetes Tragen sowie das Tragen von Kleidung. Mit Präfixen entstehen die Aspektpaare -нести́ (pf.) / -носи́ть (impf.).",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "носи́ть",
+        "plain": "носить",
+        "aspect": "impf.",
+        "german": "tragen (wiederholt / Kleidung)",
+        "nuance_de": "Ungerichtetes Verb: wird für wiederholtes Tragen sowie regelmäßig für Kleidung, Brillen, Bärte oder Namen verwendet.",
+        "example_ru": "Зимо́й она́ но́сит тёплое пальто́.",
+        "example_de": "Im Winter trägt sie einen warmen Mantel.",
+        "voice": "male"
+      },
+      {
+        "prefix": "при-",
+        "word_ru": "принести́",
+        "plain": "принести",
+        "aspect": "pf.",
+        "german": "herbeibringen, mitbringen",
+        "nuance_de": "Zielpräfix при-: etwas zu Fuß zum Sprecher oder Zielort bringen (Gegensatz zu привезти́ ‚herbeifahren‘).",
+        "example_ru": "Принеси́те, пожа́луйста, меню́ и во́ду!",
+        "example_de": "Bringen Sie bitte die Speisekarte und Wasser!",
+        "voice": "female"
+      },
+      {
+        "prefix": "у-",
+        "word_ru": "унести́",
+        "plain": "унести",
+        "aspect": "pf.",
+        "german": "wegtragen, forttragen",
+        "nuance_de": "Entfernungspräfix у-: etwas forttragen oder (bei Wind/Strömung) mit sich fortreißen.",
+        "example_ru": "Ве́тер унёс его́ шля́пу.",
+        "example_de": "Der Wind hat seinen Hut davongetragen.",
+        "voice": "male"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́нести",
+        "plain": "вынести",
+        "aspect": "pf.",
+        "german": "hinaustragen; ertragen, aushalten",
+        "nuance_de": "Mit betontem вы́-: konkret nach draußen bringen (Müll) oder übertragen eine Belastung aushalten. Imperfektiv: выноси́ть.",
+        "example_ru": "Не забу́дь вы́нести му́сор!",
+        "example_de": "Vergiss nicht, den Müll hinauszubringen!",
+        "voice": "female"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "перенести́",
+        "plain": "перенести",
+        "aspect": "pf.",
+        "german": "hinübertragen; verschieben (Termin)",
+        "nuance_de": "Transferpräfix пере-: räumlich an einen anderen Ort bringen oder zeitlich einen Termin verlegen.",
+        "example_ru": "Мы перенесли́ встре́чу на пя́тницу.",
+        "example_de": "Wir haben das Treffen auf Freitag verschoben.",
+        "voice": "male"
+      },
+      {
+        "prefix": "от-",
+        "word_ru": "отнести́",
+        "plain": "отнести",
+        "aspect": "pf.",
+        "german": "hinbringen, abgeben; zuordnen",
+        "nuance_de": "Richtungspräfix от-: etwas an seinen Ziel- oder Rückgabeort bringen (Bibliothek, Post) oder etwas einer Kategorie zuordnen.",
+        "example_ru": "Я отнёс кни́гу обра́тно в библиоте́ку.",
+        "example_de": "Ich habe das Buch zurück in die Bibliothek gebracht.",
+        "voice": "female"
+      },
+      {
+        "prefix": "в-",
+        "word_ru": "внести́",
+        "plain": "внести",
+        "aspect": "pf.",
+        "german": "hineintragen; einzahlen, einbringen",
+        "nuance_de": "Präfix в-: physisch hineintragen oder übertragen einen Betrag einzahlen (внести́ зало́г) bzw. Änderungen einbringen.",
+        "example_ru": "Он внёс зало́г за кварти́ру.",
+        "example_de": "Er hat die Kaution für die Wohnung eingezahlt.",
+        "voice": "male"
+      }
+    ]
+  },
+  {
+    "id": "root_ezd_eh",
+    "root_ru": "-езд-/-ех-",
+    "core_meaning_de": "fahren",
+    "explanation_de": "Paar der motorisierten bzw. fahrzeuggebundenen Fortbewegung: -ех- (е́хать: е́ду, е́дешь; Imperativ поезжа́й!) für gerichtete Bewegung, -езд- (е́здить: е́зжу, е́здишь mit Wechsel зд → зж) für ungerichtete Bewegung. Bei präfigierten imperfektiven Verben steht regelmäßig -езжа́ть (приезжа́ть, уезжа́ть).",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "е́здить",
+        "plain": "ездить",
+        "aspect": "impf.",
+        "german": "fahren (regelmäßig / hin und her)",
+        "nuance_de": "Ungerichtetes Fortbewegungsverb für regelmäßige Fahrten, Reisen oder den allgemeinen Umgang mit Fahrzeugen.",
+        "example_ru": "Ка́ждое ле́то мы е́здим на мо́ре.",
+        "example_de": "Jeden Sommer fahren wir ans Meer.",
+        "voice": "female"
+      },
+      {
+        "prefix": "при-",
+        "word_ru": "прие́хать",
+        "plain": "приехать",
+        "aspect": "pf.",
+        "german": "ankommen, herfahren",
+        "nuance_de": "Zielpräfix при-: bezeichnet das Eintreffen per Fahrzeug (Auto, Zug, Bus, Bahn). Imperfektiver Partner: приезжа́ть.",
+        "example_ru": "По́езд прие́дет в де́вять часо́в.",
+        "example_de": "Der Zug kommt um neun Uhr an.",
+        "voice": "male"
+      },
+      {
+        "prefix": "у-",
+        "word_ru": "уе́хать",
+        "plain": "уехать",
+        "aspect": "pf.",
+        "german": "wegfahren, abreisen",
+        "nuance_de": "Entfernungspräfix у-: einen Ort per Fahrzeug für längere Zeit verlassen (из/с + Gen.).",
+        "example_ru": "Брат уе́хал в командиро́вку в понеде́льник.",
+        "example_de": "Mein Bruder ist am Montag auf Dienstreise gefahren.",
+        "voice": "female"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́ехать",
+        "plain": "выехать",
+        "aspect": "pf.",
+        "german": "abfahren, herausfahren",
+        "nuance_de": "Mit betontem вы́-: den Startpunkt verlassen (‚losfahren‘, im Gegensatz zu уе́хать, das stärker die Abwesenheit betont).",
+        "example_ru": "Мы вы́ехали из до́ма на рассве́те.",
+        "example_de": "Wir sind bei Sonnenaufgang von zu Hause losgefahren.",
+        "voice": "male"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "перее́хать",
+        "plain": "переехать",
+        "aspect": "pf.",
+        "german": "umziehen; hinüberfahren, überfahren",
+        "nuance_de": "Transferpräfix пере-: den Wohnort wechseln (перее́хать в но́вый го́род) oder eine Brücke/Straße befahren.",
+        "example_ru": "Ле́том они́ перее́хали в но́вый райо́н.",
+        "example_de": "Im Sommer sind sie in einen neuen Stadtteil umgezogen.",
+        "voice": "female"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "пое́здка",
+        "plain": "поездка",
+        "aspect": "Subst.",
+        "german": "Reise, Fahrt, Ausflug (f.)",
+        "nuance_de": "Gebildet mit Suffix -к- vom Stamm -езд-: bezeichnet eine konkrete, zeitlich begrenzte Fahrt oder Reise.",
+        "example_ru": "На́ша пое́здка в Каза́нь была́ незабыва́емой.",
+        "example_de": "Unsere Reise nach Kasan war unvergesslich.",
+        "voice": "male"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "по́езд",
+        "plain": "поезд",
+        "aspect": "Subst.",
+        "german": "Zug (m.)",
+        "nuance_de": "Maskulines Substantiv mit festem Präfixakzent im Singular (Plural: поезда́). Bezeichnet den Eisenbahnzug.",
+        "example_ru": "Ско́рый по́езд отправля́ется с тре́тьего пути́.",
+        "example_de": "Der Schnellzug fährt von Gleis drei ab.",
+        "voice": "female"
+      }
+    ]
+  },
+  {
+    "id": "root_del",
+    "root_ru": "-дел-",
+    "core_meaning_de": "machen / tun",
+    "explanation_de": "Eine der produktivsten Alltagswurzeln der I. Konjugation (де́лать: де́лаю, де́лаешь) mit festem Stammakzent auf е́. Auf demselben Stamm beruht das Substantiv де́ло (‚Sache, Angelegenheit, Geschäft‘), aus dem zahlreiche Präfix-Substantive wie отде́л und разде́л entstehen.",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "де́лать",
+        "plain": "делать",
+        "aspect": "impf.",
+        "german": "machen, tun",
+        "nuance_de": "Universelles Tätigkeitsverb für Handlungen, Prozesse und Gewohnheiten ohne Fokus auf das fertige Produkt.",
+        "example_ru": "Что ты обы́чно де́лаешь по выходны́м?",
+        "example_de": "Was machst du normalerweise am Wochenende?",
+        "voice": "male"
+      },
+      {
+        "prefix": "с-",
+        "word_ru": "сде́лать",
+        "plain": "сделать",
+        "aspect": "pf.",
+        "german": "machen, erledigen, fertigstellen",
+        "nuance_de": "Rein aspektbildendes Präfix с-: betont das erfolgreiche Abschließen einer Aufgabe oder Herstellung.",
+        "example_ru": "Я уже́ сде́лал всю дома́шнюю рабо́ту.",
+        "example_de": "Ich habe die ganze Hausaufgabe schon erledigt.",
+        "voice": "female"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "переде́лать",
+        "plain": "переделать",
+        "aspect": "pf.",
+        "german": "umarbeiten, neu machen, ändern",
+        "nuance_de": "Wiederholungs- und Änderungspräfix пере-: etwas noch einmal anders machen (weil das erste Ergebnis nicht passte).",
+        "example_ru": "Нам пришло́сь переде́лать полови́ну отчёта.",
+        "example_de": "Wir mussten die Hälfte des Berichts neu machen.",
+        "voice": "male"
+      },
+      {
+        "prefix": "до-",
+        "word_ru": "доде́лать",
+        "plain": "доделать",
+        "aspect": "pf.",
+        "german": "zu Ende machen, fertigstellen",
+        "nuance_de": "Grenzpräfix до-: eine bereits begonnene Arbeit bis zum Abschluss fortführen.",
+        "example_ru": "Он обяза́тельно доде́лает презента́цию к ве́черу.",
+        "example_de": "Er wird die Präsentation unbedingt bis zum Abend fertigstellen.",
+        "voice": "female"
+      },
+      {
+        "prefix": "под-",
+        "word_ru": "подде́лка",
+        "plain": "подделка",
+        "aspect": "Subst.",
+        "german": "Fälschung, Imitation (f.)",
+        "nuance_de": "Von подде́лать (‚nachmachen, fälschen‘): das Präfix под- hat hier die Bedeutung ‚unecht unterschieben‘.",
+        "example_ru": "Экспе́рт сра́зу распозна́л подде́лку.",
+        "example_de": "Der Experte hat die Fälschung sofort erkannt.",
+        "voice": "male"
+      },
+      {
+        "prefix": "от-",
+        "word_ru": "отде́л",
+        "plain": "отдел",
+        "aspect": "Subst.",
+        "german": "Abteilung, Bereich (m.)",
+        "nuance_de": "Abgeleitet von отдели́ть (‚abtrennen‘): ein organisatorisch abgegrenzter Teil eines Unternehmens oder Geschäfts.",
+        "example_ru": "Она́ рабо́тает в отде́ле прода́ж.",
+        "example_de": "Sie arbeitet in der Verkaufsabteilung.",
+        "voice": "female"
+      },
+      {
+        "prefix": "раз-",
+        "word_ru": "разде́л",
+        "plain": "раздел",
+        "aspect": "Subst.",
+        "german": "Abschnitt, Kapitel, Rubrik (m.)",
+        "nuance_de": "Abgeleitet von раздели́ть (‚unterteilen‘): bezeichnet ein Kapitel eines Buchs, einer Website oder eine Aufteilung.",
+        "example_ru": "В э́том разде́ле со́браны ва́жные пра́вила.",
+        "example_de": "In diesem Abschnitt sind wichtige Regeln gesammelt.",
+        "voice": "male"
+      }
+    ]
+  },
+  {
+    "id": "root_zna",
+    "root_ru": "-зна-",
+    "core_meaning_de": "wissen / kennen",
+    "explanation_de": "Offene Vokalwurzel (знать: I. Konj., зна́ю, зна́ешь). In präfigierten imperfektiven Verben tritt das Suffix -ва- hinzu (узна́ть → узнава́ть: узнаю́; призна́ть → признава́ть), wobei das -ва- in der Präsenskonjugation ausfällt. Durch Nominalisierung mit -ние entstehen abstrakte Begriffe wie зна́ние und созна́ние.",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "знать",
+        "plain": "знать",
+        "aspect": "impf.",
+        "german": "wissen, kennen",
+        "nuance_de": "Zustandsverb: deckt im Russischen sowohl dt. ‚wissen‘ (Fakten) als auch ‚kennen‘ (Personen, Orte, Sprachen) ab.",
+        "example_ru": "Я хорошо́ зна́ю э́тот райо́н.",
+        "example_de": "Ich kenne dieses Viertel gut.",
+        "voice": "female"
+      },
+      {
+        "prefix": "у-",
+        "word_ru": "узна́ть",
+        "plain": "узнать",
+        "aspect": "pf.",
+        "german": "erfahren, herausfinden, wiedererkennen",
+        "nuance_de": "Erkenntnispräfix у-: bezeichnet sowohl das Erfahren einer Neuigkeit als auch das Erkennen einer vertrauten Person.",
+        "example_ru": "Вчера́ я узна́л о́чень ва́жную но́вость.",
+        "example_de": "Gestern habe ich eine sehr wichtige Neuigkeit erfahren.",
+        "voice": "male"
+      },
+      {
+        "prefix": "при-",
+        "word_ru": "призна́ть",
+        "plain": "признать",
+        "aspect": "pf.",
+        "german": "anerkennen, zugeben, eingestehen",
+        "nuance_de": "Mit при-: eine Tatsache oder einen Fehler offiziell oder persönlich gelten lassen (призна́ть вину́ / оши́бку).",
+        "example_ru": "Он че́стно призна́л свою́ оши́бку.",
+        "example_de": "Er hat seinen Fehler ehrlich zugegeben.",
+        "voice": "female"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "позна́ть",
+        "plain": "познать",
+        "aspect": "pf.",
+        "german": "erkennen, ergründen (geh.)",
+        "nuance_de": "Gehobener Stil: bezeichnet eine tiefe, umfassende Erkenntnis (Wahrheit, Welt, Kultur). Imperfektiv: познава́ть.",
+        "example_ru": "Она́ стреми́тся позна́ть ру́сскую культу́ру.",
+        "example_de": "Sie strebt danach, die russische Kultur zu ergründen.",
+        "voice": "male"
+      },
+      {
+        "prefix": "со-",
+        "word_ru": "созна́ние",
+        "plain": "сознание",
+        "aspect": "Subst.",
+        "german": "Bewusstsein (n.)",
+        "nuance_de": "Lehnübersetzung von lat. con-scientia: со- (‚mit-‘) + -зна- + -ние. Bezeichnet das Wachbewusstsein oder innere Erkenntnis.",
+        "example_ru": "Э́то собы́тие измени́ло его́ созна́ние.",
+        "example_de": "Dieses Ereignis hat sein Bewusstsein verändert.",
+        "voice": "female"
+      },
+      {
+        "prefix": "о-со-",
+        "word_ru": "осозна́ть",
+        "plain": "осознать",
+        "aspect": "pf.",
+        "german": "sich bewusst machen, begreifen",
+        "nuance_de": "Doppelpräfix о- + со- (aus созна́ние rückgebildet): einen Zusammenhang endlich in seiner vollen Tragweite erfassen.",
+        "example_ru": "Я наконе́ц осозна́л, как ва́жен о́пыт.",
+        "example_de": "Ich habe endlich begriffen, wie wichtig Erfahrung ist.",
+        "voice": "male"
+      },
+      {
+        "prefix": "∅",
+        "word_ru": "зна́ние",
+        "plain": "знание",
+        "aspect": "Subst.",
+        "german": "Wissen, Kenntnis (n.)",
+        "nuance_de": "Zentrales Bildungsnomen mit Suffix -ние; im Plural зна́ния oft im Sinne von ‚Kenntnisse‘ (z. B. Sprachkenntnisse).",
+        "example_ru": "Глубо́кие зна́ния помога́ют в рабо́те.",
+        "example_de": "Tiefe Kenntnisse helfen bei der Arbeit.",
+        "voice": "female"
+      }
+    ]
+  },
+  {
+    "id": "root_smotr",
+    "root_ru": "-смотр-",
+    "core_meaning_de": "schauen / ansehen",
+    "explanation_de": "Verb der II. Konjugation auf -еть (смотре́ть: смотрю́, смо́тришь) mit beweglichem Akzent (ab 2. Sg. auf о́). In den imperfektiven Präfixpartnern wechselt der Wurzelvokal systematisch о → а und es tritt das Suffix -ивать hinzu (осмотре́ть → осма́тривать, рассмотре́ть → рассма́тривать).",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "смотре́ть",
+        "plain": "смотреть",
+        "aspect": "impf.",
+        "german": "schauen, ansehen, gucken",
+        "nuance_de": "Aktive, bewusste Blickrichtung (im Gegensatz zur passiven Wahrnehmung ви́деть): einen Film sehen, auf die Uhr schauen.",
+        "example_ru": "Ве́чером мы смо́трим документа́льный фильм.",
+        "example_de": "Abends schauen wir einen Dokumentarfilm.",
+        "voice": "male"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "посмотре́ть",
+        "plain": "посмотреть",
+        "aspect": "pf.",
+        "german": "anschauen, kurz hinschauen",
+        "nuance_de": "Rein aspektbildendes Präfix по- für ‚einmal hinschauen‘ oder ‚einen Film vollständig anschauen‘ (mit на + Akk. oder Akk.).",
+        "example_ru": "Посмотри́ на э́ту интере́сную карти́ну!",
+        "example_de": "Schau dir dieses interessante Bild an!",
+        "voice": "female"
+      },
+      {
+        "prefix": "о-",
+        "word_ru": "осмотре́ть",
+        "plain": "осмотреть",
+        "aspect": "pf.",
+        "german": "besichtigen, untersuchen",
+        "nuance_de": "Umfassendes Präfix о- (‚ringsum besehen‘): Sehenswürdigkeiten besichtigen oder Patienten ärztlich untersuchen.",
+        "example_ru": "Тури́сты осмотре́ли ста́рый за́мок.",
+        "example_de": "Die Touristen haben das alte Schloss besichtigt.",
+        "voice": "male"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "пересмотре́ть",
+        "plain": "пересмотреть",
+        "aspect": "pf.",
+        "german": "noch einmal ansehen, überdenken",
+        "nuance_de": "Wiederholungspräfix пере-: konkret einen Film erneut ansehen oder übertragen einen Beschluss bzw. Vertrag revidieren.",
+        "example_ru": "Мы реши́ли пересмотре́ть усло́вия контра́кта.",
+        "example_de": "Wir haben beschlossen, die Vertragsbedingungen zu überprüfen.",
+        "voice": "female"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́смотреть",
+        "plain": "высмотреть",
+        "aspect": "pf.",
+        "german": "erspähen, ausfindig machen",
+        "nuance_de": "Mit betontem вы́-: durch aufmerksames Suchen mit den Augen etwas oder jemanden herauspicken.",
+        "example_ru": "Она́ вы́смотрела подру́гу в толпе́.",
+        "example_de": "Sie hat ihre Freundin in der Menge erspäht.",
+        "voice": "male"
+      },
+      {
+        "prefix": "про-",
+        "word_ru": "просмо́тр",
+        "plain": "просмотр",
+        "aspect": "Subst.",
+        "german": "Durchsicht, Besichtigung, Aufruf (m.)",
+        "nuance_de": "Nullsuffigiertes Substantiv von просмотре́ть: im digitalen Alltag vor allem ‚Videoaufruf‘ oder ‚Seitenaufruf‘.",
+        "example_ru": "Ви́део собра́ло ты́сячу просмо́тров.",
+        "example_de": "Das Video hat tausend Aufrufe gesammelt.",
+        "voice": "female"
+      },
+      {
+        "prefix": "рас-",
+        "word_ru": "рассмотре́ть",
+        "plain": "рассмотреть",
+        "aspect": "pf.",
+        "german": "genau betrachten, prüfen, erörtern",
+        "nuance_de": "Präfix раз-/рас- (stimmlos vor с): Einzelheiten erkennen oder in Ausschüssen einen Antrag offiziell prüfen.",
+        "example_ru": "Коми́ссия рассмо́трит ва́шу зая́вку на неде́ле.",
+        "example_de": "Die Kommission wird Ihren Antrag im Laufe der Woche prüfen.",
+        "voice": "male"
+      }
+    ]
+  },
+  {
+    "id": "root_slush",
+    "root_ru": "-слуш-",
+    "core_meaning_de": "hören / zuhören",
+    "explanation_de": "Bildet zusammen mit -слыш- (‚hören‘ als Sinneseindruck) ein Bedeutungsfeld: -слуш- bezeichnet das bewusste, aktive Zuhören (слу́шать: I. Konj., слу́шаю, слу́шаешь, fester Stammakzent auf у́). Imperfektive Präfixpartner nutzen das Suffix -ивать (выслу́шивать, подслу́шивать).",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "слу́шать",
+        "plain": "слушать",
+        "aspect": "impf.",
+        "german": "zuhören, anhören, hören (Musik)",
+        "nuance_de": "Aktive Handlung: Musik, Podcasts, Nachrichten oder einem Gesprächspartner bewusst Aufmerksamkeit schenken.",
+        "example_ru": "У́тром я слу́шаю но́вости по ра́дио.",
+        "example_de": "Morgens höre ich Nachrichten im Radio.",
+        "voice": "female"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "послу́шать",
+        "plain": "послушать",
+        "aspect": "pf.",
+        "german": "eine Weile zuhören, sich anhören",
+        "nuance_de": "Perfektiver Partner mit по-: betont das Anhören einer konkreten Aufnahme oder das Befolgen eines Rats.",
+        "example_ru": "Послу́шай э́ту пе́сню — она́ замеча́тельная!",
+        "example_de": "Hör dir dieses Lied an — es ist großartig!",
+        "voice": "male"
+      },
+      {
+        "prefix": "про-",
+        "word_ru": "прослу́шать",
+        "plain": "прослушать",
+        "aspect": "pf.",
+        "german": "vollständig anhören; überhören",
+        "nuance_de": "Typische Ambivalenz von про-: entweder ‚von Anfang bis Ende anhören‘ oder ‚aus Unachtsamkeit verpassen/überhören‘.",
+        "example_ru": "Я внима́тельно прослу́шал весь диало́г.",
+        "example_de": "Ich habe mir den gesamten Dialog aufmerksam angehört.",
+        "voice": "female"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́слушать",
+        "plain": "выслушать",
+        "aspect": "pf.",
+        "german": "geduldig zu Ende anhören",
+        "nuance_de": "Mit betontem вы́-: jemandem Raum geben und ihn aufmerksam ausreden lassen (ein Anliegen, eine Beschwerde).",
+        "example_ru": "Врач споко́йно вы́слушал жа́лобу пацие́нта.",
+        "example_de": "Der Arzt hat sich die Beschwerde des Patienten ruhig angehört.",
+        "voice": "male"
+      },
+      {
+        "prefix": "под-",
+        "word_ru": "подслу́шать",
+        "plain": "подслушать",
+        "aspect": "pf.",
+        "german": "belauschen, heimlich mithören",
+        "nuance_de": "Das Präfix под- markiert oft heimliche, verdeckte Handlungen (wie auch in подсмотре́ть ‚heimlich beobachten‘).",
+        "example_ru": "Он случа́йно подслу́шал их разгово́р.",
+        "example_de": "Er hat ihr Gespräch zufällig mitgehört.",
+        "voice": "female"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "послу́шный",
+        "plain": "послушный",
+        "aspect": "Adj.",
+        "german": "folgsam, gehorsam",
+        "nuance_de": "Adjektiv zu послу́шаться (‚auf jemanden hören‘): beschreibt ein Kind oder Haustier, das bereitwillig folgt.",
+        "example_ru": "У сосе́дей о́чень послу́шная соба́ка.",
+        "example_de": "Die Nachbarn haben einen sehr folgsamen Hund.",
+        "voice": "male"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "переслу́шать",
+        "plain": "переслушать",
+        "aspect": "pf.",
+        "german": "noch einmal anhören",
+        "nuance_de": "Wiederholungspräfix пере-: eine Audioaufnahme, Sprachnachricht oder ein Lied erneut abspielen.",
+        "example_ru": "Ну́жно переслу́шать э́ту аудиоза́пись.",
+        "example_de": "Wir müssen diese Audioaufnahme noch einmal anhören.",
+        "voice": "female"
+      }
+    ]
+  },
+  {
+    "id": "root_vid",
+    "root_ru": "-вид-",
+    "core_meaning_de": "sehen",
+    "explanation_de": "Verb der II. Konjugation auf -еть (ви́деть: ви́жу, ви́дишь) mit Konsonantenwechsel д → ж in der 1. Sg. und festem Stammakzent auf и́. Präfixe erschließen ein weites semantisches Feld von der Sinneswahrnehmung (уви́деть) bis zu Emotionen (ненави́деть, зави́довать).",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "ви́деть",
+        "plain": "видеть",
+        "aspect": "impf.",
+        "german": "sehen (Wahrnehmung)",
+        "nuance_de": "Bezeichnet die bloße visuelle Wahrnehmungsfähigkeit oder einen Zustand (im Gegensatz zur gezielten Aktivität смотре́ть).",
+        "example_ru": "Из окна́ мы ви́дим зелёный парк.",
+        "example_de": "Aus dem Fenster sehen wir einen grünen Park.",
+        "voice": "male"
+      },
+      {
+        "prefix": "у-",
+        "word_ru": "уви́деть",
+        "plain": "увидеть",
+        "aspect": "pf.",
+        "german": "erblicken, plötzlich sehen, wiedersehen",
+        "nuance_de": "Wahrnehmungspräfix у-: macht das Zustandsverb punktuell (‚etwas zu Gesicht bekommen‘, ‚jemanden treffen‘).",
+        "example_ru": "Вчера́ я уви́дел ста́рого дру́га в метро́.",
+        "example_de": "Gestern habe ich einen alten Freund in der Metro gesehen.",
+        "voice": "female"
+      },
+      {
+        "prefix": "пред-",
+        "word_ru": "предви́деть",
+        "plain": "предвидеть",
+        "aspect": "pf.",
+        "german": "vorhersehen, voraussehen",
+        "nuance_de": "Präfix пред- (‚vor‘): entspricht wörtlich dt. ‚voraus-sehen‘. Auch als impf. verwendbar (zweiaspektiges Verb).",
+        "example_ru": "Никто́ не мог предви́деть тако́й результа́т.",
+        "example_de": "Niemand konnte ein solches Ergebnis vorhersehen.",
+        "voice": "male"
+      },
+      {
+        "prefix": "не-на-",
+        "word_ru": "ненави́деть",
+        "plain": "ненавидеть",
+        "aspect": "impf.",
+        "german": "hassen",
+        "nuance_de": "Doppelpräfix не- + на-: historisch ‚nicht ansehen wollen‘. Behält den Wechsel д → ж (ненави́жу) und den festen Stammakzent.",
+        "example_ru": "Она́ ненави́дит стоя́ть в про́бках.",
+        "example_de": "Sie hasst es, im Stau zu stehen.",
+        "voice": "female"
+      },
+      {
+        "prefix": "за-",
+        "word_ru": "зави́довать",
+        "plain": "завидовать",
+        "aspect": "impf.",
+        "german": "beneiden",
+        "nuance_de": "Historisch ‚jemanden mit Blicken verfolgen‘ (vgl. dt. ‚scheel ansehen‘). Regiert den Dativ (кому́? чему́?).",
+        "example_ru": "Не сто́ит зави́довать чужо́му успе́ху.",
+        "example_de": "Es lohnt sich nicht, fremden Erfolg zu beneiden.",
+        "voice": "male"
+      },
+      {
+        "prefix": "∅",
+        "word_ru": "вид",
+        "plain": "вид",
+        "aspect": "Subst.",
+        "german": "Aussicht, Ausblick, Art, Aspekt (m.)",
+        "nuance_de": "Grundnomen der Wurzel: je nach Kontext ‚Ausblick‘, ‚Erscheinungsbild‘, ‚Tier-/Pflanzenart‘ oder grammatischer ‚Verbalaspekt‘.",
+        "example_ru": "С балко́на открыва́ется краси́вый вид.",
+        "example_de": "Vom Balkon eröffnet sich eine schöne Aussicht.",
+        "voice": "female"
+      },
+      {
+        "prefix": "с-",
+        "word_ru": "свиде́тель",
+        "plain": "свидетель",
+        "aspect": "Subst.",
+        "german": "Zeuge (m.)",
+        "nuance_de": "Personenbezeichnung mit Suffix -тель: ursprünglich ‚jemand, der etwas mit eigenen Augen gesehen hat‘.",
+        "example_ru": "Свиде́тель подро́бно описа́л э́то собы́тие.",
+        "example_de": "Der Zeuge hat dieses Ereignis ausführlich beschrieben.",
+        "voice": "male"
+      }
+    ]
+  },
+  {
+    "id": "root_kup",
+    "root_ru": "-куп-",
+    "core_meaning_de": "kaufen",
+    "explanation_de": "Handelswurzel der II. Konjugation mit Lippenlaut-Epenthese п → пл in der 1. Sg. (купи́ть: куплю́, ку́пишь) und beweglichem Akzent. Die abgeleiteten imperfektiven Verben wechseln zur I. Konjugation auf -а́ть (покупа́ть, выкупа́ть, закупа́ть).",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "купи́ть",
+        "plain": "купить",
+        "aspect": "pf.",
+        "german": "kaufen (einmalig / abgeschlossen)",
+        "nuance_de": "Achtung: Eines der wenigen unpräfigierten Verben, das perfektiv ist! Bezeichnet einen abgeschlossenen Einzelkauf.",
+        "example_ru": "Я купи́л све́жий хлеб и сыр.",
+        "example_de": "Ich habe frisches Brot und Käse gekauft.",
+        "voice": "female"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "покупа́ть",
+        "plain": "покупать",
+        "aspect": "impf.",
+        "german": "kaufen (wiederholt / regelmäßig)",
+        "nuance_de": "Ungewöhnliches Paar: hier bildet das präfigierte покупа́ть den imperfektiven Partner zum unpräfigierten купи́ть!",
+        "example_ru": "По суббо́там мы покупа́ем проду́кты на ры́нке.",
+        "example_de": "Samstags kaufen wir Lebensmittel auf dem Markt ein.",
+        "voice": "male"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "поку́пка",
+        "plain": "покупка",
+        "aspect": "Subst.",
+        "german": "Einkauf, Kauf (f.)",
+        "nuance_de": "Abgeleitet von покупа́ть mit Suffix -к-: im Plural (поку́пки) sehr häufig für die erledigten Einkäufe.",
+        "example_ru": "Все поку́пки уже́ лежа́т в су́мке.",
+        "example_de": "Alle Einkäufe liegen schon in der Tasche.",
+        "voice": "female"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́купить",
+        "plain": "выкупить",
+        "aspect": "pf.",
+        "german": "freikaufen, aufkaufen, auslösen",
+        "nuance_de": "Mit betontem вы́-: reservierte Karten endgültig bezahlen, Anteile übernehmen oder eine verpfändete Sache auslösen.",
+        "example_ru": "Он вы́купил биле́ты за день до пое́здки.",
+        "example_de": "Er hat die Tickets einen Tag vor der Reise endgültig gekauft.",
+        "voice": "male"
+      },
+      {
+        "prefix": "за-",
+        "word_ru": "закупи́ть",
+        "plain": "закупить",
+        "aspect": "pf.",
+        "german": "auf Vorrat einkaufen, beschaffen",
+        "nuance_de": "Das Präfix за- signalisiert einen größeren, planmäßigen Einkauf für Haushalt oder Unternehmen (заку́пка ‚Beschaffung‘).",
+        "example_ru": "Компа́ния закупи́ла но́вое обору́дование.",
+        "example_de": "Das Unternehmen hat neue Ausrüstung beschafft.",
+        "voice": "female"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "перекупи́ть",
+        "plain": "перекупить",
+        "aspect": "pf.",
+        "german": "abkaufen, überbieten, abwerben",
+        "nuance_de": "Das Präfix пере- drückt den Eigentümerwechsel oder das Überbieten eines Konkurrenten aus.",
+        "example_ru": "Инве́стор перекупи́л э́тот уча́сток земли́.",
+        "example_de": "Der Investor hat dieses Grundstück abgekauft.",
+        "voice": "male"
+      },
+      {
+        "prefix": "под-",
+        "word_ru": "подкупи́ть",
+        "plain": "подкупить",
+        "aspect": "pf.",
+        "german": "bestechen; für sich einnehmen",
+        "nuance_de": "Mit dem ‚verdeckten‘ Präfix под-: negativ ‚durch Geld korrumpieren‘, positiv auch ‚durch Charme für sich gewinnen‘.",
+        "example_ru": "Невозмо́жно подкупи́ть че́стного судью́.",
+        "example_de": "Es ist unmöglich, einen ehrlichen Richter zu bestechen.",
+        "voice": "female"
+      }
+    ]
+  },
+  {
+    "id": "root_uch",
+    "root_ru": "-уч-",
+    "core_meaning_de": "lernen / lehren",
+    "explanation_de": "Zentrale Bildungswurzel der II. Konjugation (учи́ть: учу́, у́чишь) mit beweglichem Präsensakzent (ab 2. Sg. auf у́). Ohne -ся bedeutet учи́ть sowohl ‚auswendig lernen‘ als auch ‚jemanden unterrichten‘; mit dem Reflexivsuffix -ся (учи́ться) heißt es ‚lernen, zur Schule gehen, studieren‘.",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "учи́ть",
+        "plain": "учить",
+        "aspect": "impf.",
+        "german": "lernen (auswendig); unterrichten",
+        "nuance_de": "Transitives Verb: mit unbelebtem Akk. ‚etwas lernen‘ (Wörter, Regeln), mit belebtem Akk. + Dat. ‚jemanden etwas lehren‘.",
+        "example_ru": "Ка́ждый день я учу́ но́вые слова́.",
+        "example_de": "Jeden Tag lerne ich neue Wörter.",
+        "voice": "male"
+      },
+      {
+        "prefix": "∅",
+        "word_ru": "учи́ться",
+        "plain": "учиться",
+        "aspect": "impf.",
+        "german": "lernen, studieren (reflexiv)",
+        "nuance_de": "Intransitives Reflexivverb: bezeichnet die allgemeine Ausbildung an Schule/Universität (где?) oder das Erlernen einer Fähigkeit (+ Inf.).",
+        "example_ru": "Мой брат у́чится в университе́те.",
+        "example_de": "Mein Bruder studiert an der Universität.",
+        "voice": "female"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́учить",
+        "plain": "выучить",
+        "aspect": "pf.",
+        "german": "auswendig lernen, fertig lernen",
+        "nuance_de": "Mit betontem вы́-: perfektiver Partner zu учи́ть (‚etwas lernen‘) mit Fokus auf das sichere Beherrschen des Stoffs.",
+        "example_ru": "За неде́лю я вы́учил все падежи́.",
+        "example_de": "In einer Woche habe ich alle Fälle gelernt.",
+        "voice": "male"
+      },
+      {
+        "prefix": "на-",
+        "word_ru": "научи́ться",
+        "plain": "научиться",
+        "aspect": "pf.",
+        "german": "erlernen (eine Fertigkeit)",
+        "nuance_de": "Perfektiver Partner zu учи́ться bei praktischen Fähigkeiten: mit Dativ oder Infinitiv (z. B. schwimmen, Gitarre spielen).",
+        "example_ru": "Он бы́стро научи́лся игра́ть на гита́ре.",
+        "example_de": "Er hat schnell gelernt, Gitarre zu spielen.",
+        "voice": "female"
+      },
+      {
+        "prefix": "из-",
+        "word_ru": "изучи́ть",
+        "plain": "изучить",
+        "aspect": "pf.",
+        "german": "gründlich studieren, erforschen",
+        "nuance_de": "Wissenschaftliches Präfix из-: tiefgehende, systematische Analyse eines Themas oder Faches. Imperfektiv: изуча́ть.",
+        "example_ru": "Учёные изучи́ли влия́ние кли́мата.",
+        "example_de": "Die Wissenschaftler haben den Einfluss des Klimas erforscht.",
+        "voice": "male"
+      },
+      {
+        "prefix": "при-",
+        "word_ru": "приучи́ть",
+        "plain": "приучить",
+        "aspect": "pf.",
+        "german": "gewöhnen an, erziehen zu",
+        "nuance_de": "Präfix при- (‚hinzu-/an-‘): jemandem durch Erziehung oder Übung eine dauerhafte Gewohnheit vermitteln (к + Dat.).",
+        "example_ru": "Роди́тели приучи́ли его́ к поря́дку.",
+        "example_de": "Die Eltern haben ihn an Ordnung gewöhnt.",
+        "voice": "female"
+      },
+      {
+        "prefix": "∅",
+        "word_ru": "уче́бник",
+        "plain": "учебник",
+        "aspect": "Subst.",
+        "german": "Lehrbuch (m.)",
+        "nuance_de": "Gebildet mit Adjektivsuffix -ебн- und Personalsuffix -ик: bezeichnet das systematische Buch zum Lernen und Lehren.",
+        "example_ru": "Э́тот уче́бник по́лон поня́тных приме́ров.",
+        "example_de": "Dieses Lehrbuch ist voller verständlicher Beispiele.",
+        "voice": "male"
+      }
+    ]
+  },
+  {
+    "id": "root_zhi",
+    "root_ru": "-жи-",
+    "core_meaning_de": "leben",
+    "explanation_de": "Historisch erweiterte Wurzel -жи-/-жив-: im Präsens von жить (I. Konj.) tritt das alte в-Suffix wieder zutage (живу́, живёшь). Dasselbe -в- erscheint in den imperfektiven Präfixpartnern (пережива́ть, выжива́ть) sowie im Adjektiv живо́й. Nach ж wird orthografisch immer и geschrieben.",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "жить",
+        "plain": "жить",
+        "aspect": "impf.",
+        "german": "leben, wohnen",
+        "nuance_de": "Grundverb sowohl für das Existieren als auch für den dauerhaften Wohnsitz (Präpositiv mit в/на).",
+        "example_ru": "Мои́ роди́тели живу́т в небольшо́м го́роде.",
+        "example_de": "Meine Eltern wohnen in einer kleinen Stadt.",
+        "voice": "female"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "пожи́ть",
+        "plain": "пожить",
+        "aspect": "pf.",
+        "german": "eine Zeit lang leben / wohnen",
+        "nuance_de": "Delimitives Präfix по-: drückt einen begrenzten Lebens- oder Wohnabschnitt aus (oft mit Dauerangabe im Akkusativ).",
+        "example_ru": "Она́ мечта́ет пожи́ть год у мо́ря.",
+        "example_de": "Sie träumt davon, ein Jahr am Meer zu leben.",
+        "voice": "male"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "пережи́ть",
+        "plain": "пережить",
+        "aspect": "pf.",
+        "german": "durchmachen, überstehen, überleben",
+        "nuance_de": "Präfix пере-: schwere Zeiten durchleben oder länger leben als jemand anders. Im Präteritum feminin: пережила́.",
+        "example_ru": "Семья́ пережила́ тру́дные времена́.",
+        "example_de": "Die Familie hat schwierige Zeiten durchgemacht.",
+        "voice": "female"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́жить",
+        "plain": "выжить",
+        "aspect": "pf.",
+        "german": "überleben (Gefahr / Krise)",
+        "nuance_de": "Mit betontem вы́-: eine lebensbedrohliche Situation oder harte Bedingungen heil überstehen. Imperfektiv: выжива́ть.",
+        "example_ru": "Расте́ние вы́жило да́же в си́льный моро́з.",
+        "example_de": "Die Pflanze hat sogar bei starkem Frost überlebt.",
+        "voice": "male"
+      },
+      {
+        "prefix": "про-",
+        "word_ru": "прожи́ть",
+        "plain": "прожить",
+        "aspect": "pf.",
+        "german": "verleben, eine Dauer leben",
+        "nuance_de": "Duratives Präfix про-: fasst eine genau bezifferte Lebens- oder Aufenthaltsspanne als geschlossenes Ganzes zusammen.",
+        "example_ru": "Они́ плани́руют прожи́ть там три го́да.",
+        "example_de": "Sie planen, dort drei Jahre zu leben.",
+        "voice": "female"
+      },
+      {
+        "prefix": "до-",
+        "word_ru": "дожи́ть",
+        "plain": "дожить",
+        "aspect": "pf.",
+        "german": "erleben, ein bestimmtes Alter erreichen",
+        "nuance_de": "Grenzpräfix до-: betont das Erreichen eines Alters oder historischen Moments (до + Gen.).",
+        "example_ru": "Он мечта́ет дожи́ть до ста лет.",
+        "example_de": "Er träumt davon, hundert Jahre alt zu werden.",
+        "voice": "male"
+      },
+      {
+        "prefix": "∅",
+        "word_ru": "жизнь",
+        "plain": "жизнь",
+        "aspect": "Subst.",
+        "german": "Leben (f.)",
+        "nuance_de": "Feminines Substantiv der III. Deklination (Gen. жи́зни) mit Suffix -знь: bildet zahlreiche feste Wendungen.",
+        "example_ru": "Жизнь в столи́це о́чень динами́чна.",
+        "example_de": "Das Leben in der Hauptstadt ist sehr dynamisch.",
+        "voice": "female"
+      }
+    ]
+  },
+  {
+    "id": "root_rab",
+    "root_ru": "-раб-",
+    "core_meaning_de": "arbeiten",
+    "explanation_de": "Kirchenslawisch geprägte Lautung -раб- (vgl. ostslawisch ро́бот ‚Roboter‘ aus *орб-/*роб-). Das Grundverb рабо́тать folgt der I. Konjugation (рабо́таю, рабо́таешь) mit festem Akzent auf о́. Präfixe erschließen das gesamte berufliche und wirtschaftliche Wortfeld (Entwicklung, Verdienst, Recycling).",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "рабо́тать",
+        "plain": "работать",
+        "aspect": "impf.",
+        "german": "arbeiten, funktionieren",
+        "nuance_de": "Gilt sowohl für menschliche Arbeitstätigkeit als auch für das einwandfreie Funktionieren von Geräten, Programmen oder Projekten.",
+        "example_ru": "Э́тот прое́кт рабо́тает без сбо́ев.",
+        "example_de": "Dieses Projekt läuft ohne Störungen.",
+        "voice": "male"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "порабо́тать",
+        "plain": "поработать",
+        "aspect": "pf.",
+        "german": "eine Weile arbeiten",
+        "nuance_de": "Delimitives Präfix по-: bezeichnet einen begrenzten Arbeitsabschnitt an einer Sache (над + Instr.).",
+        "example_ru": "Мне ну́жно ещё порабо́тать над отчётом.",
+        "example_de": "Ich muss noch ein wenig an dem Bericht arbeiten.",
+        "voice": "female"
+      },
+      {
+        "prefix": "раз-",
+        "word_ru": "разрабо́тать",
+        "plain": "разработать",
+        "aspect": "pf.",
+        "german": "entwickeln, ausarbeiten",
+        "nuance_de": "Präfix раз- (‚entfalten, ausdifferenzieren‘): ein Konzept, Gesetz oder Softwareprodukt systematisch entwickeln.",
+        "example_ru": "Инжене́ры разрабо́тали но́вое приложе́ние.",
+        "example_de": "Die Ingenieure haben eine neue App entwickelt.",
+        "voice": "male"
+      },
+      {
+        "prefix": "вы-",
+        "word_ru": "вы́работать",
+        "plain": "выработать",
+        "aspect": "pf.",
+        "german": "erarbeiten, produzieren, sich angewöhnen",
+        "nuance_de": "Mit betontem вы́-: Energie/Waren herstellen oder eine feste Gewohnheit bzw. Strategie formen.",
+        "example_ru": "Кома́нда вы́работала чёткую страте́гию.",
+        "example_de": "Das Team hat eine klare Strategie erarbeitet.",
+        "voice": "female"
+      },
+      {
+        "prefix": "за-",
+        "word_ru": "зарабо́тать",
+        "plain": "заработать",
+        "aspect": "pf.",
+        "german": "verdienen (Geld); anspringen",
+        "nuance_de": "Zwei Bedeutungen von за-: resultativ ‚Geld erarbeiten‘ oder inchoativ ‚anfangen zu arbeiten/funktionieren‘ (Motor, App).",
+        "example_ru": "За ле́то он зарабо́тал на но́вый ноутбу́к.",
+        "example_de": "Im Sommer hat er sich einen neuen Laptop verdient.",
+        "voice": "male"
+      },
+      {
+        "prefix": "пере-",
+        "word_ru": "перерабо́тать",
+        "plain": "переработать",
+        "aspect": "pf.",
+        "german": "überarbeiten, recyceln; Überstunden machen",
+        "nuance_de": "Präfix пере-: Rohstoffe umwandeln/recyceln, Texte überarbeiten oder das Arbeitsmaß überschreiten.",
+        "example_ru": "Фа́брика перерабо́тала ста́рое сырьё.",
+        "example_de": "Die Fabrik hat die alten Rohstoffe wiederverwertet.",
+        "voice": "female"
+      },
+      {
+        "prefix": "без-",
+        "word_ru": "безрабо́тный",
+        "plain": "безработный",
+        "aspect": "Adj.",
+        "german": "arbeitslos (auch subst. ‚Arbeitsloser‘)",
+        "nuance_de": "Privativpräfix без- (‚ohne‘): bildet das direkte Antonym zu ‚beschäftigt‘ und wird häufig auch substantiviert gebraucht.",
+        "example_ru": "В го́роде откры́лись ку́рсы для безрабо́тных.",
+        "example_de": "In der Stadt wurden Kurse für Arbeitslose eröffnet.",
+        "voice": "male"
+      }
+    ]
+  },
+  {
+    "id": "root_lyub",
+    "root_ru": "-люб-",
+    "core_meaning_de": "lieben / mögen",
+    "explanation_de": "Verb der II. Konjugation (люби́ть: люблю́, лю́бишь) mit Lippenlaut-Epenthese б → бл in der 1. Sg. und beweglichem Akzent (ab 2. Sg. auf ю́). Dasselbe -л- erscheint in abgeleiteten imperfektiven Verben wie недолю́бливать sowie im Nomen любо́вь (mit flüchtigem о: Gen. любви́).",
+    "derivations": [
+      {
+        "prefix": "∅",
+        "word_ru": "люби́ть",
+        "plain": "любить",
+        "aspect": "impf.",
+        "german": "lieben, gern haben, mögen",
+        "nuance_de": "Drückt tiefe Zuneigung zu Personen wie auch allgemeine Vorlieben (Musik, Essen, Hobbys + Akk. oder Inf.) aus.",
+        "example_ru": "Я о́чень люблю́ класси́ческую му́зыку.",
+        "example_de": "Ich mag klassische Musik sehr.",
+        "voice": "female"
+      },
+      {
+        "prefix": "по-",
+        "word_ru": "полюби́ть",
+        "plain": "полюбить",
+        "aspect": "pf.",
+        "german": "liebgewinnen, sein Herz schenken",
+        "nuance_de": "Inchoatives Präfix по-: bezeichnet den Beginn einer Zuneigung oder einer dauerhaften Vorliebe.",
+        "example_ru": "Де́ти сра́зу полюби́ли но́вого тре́нера.",
+        "example_de": "Die Kinder haben den neuen Trainer sofort liebgewonnen.",
+        "voice": "male"
+      },
+      {
+        "prefix": "в-",
+        "word_ru": "влюби́ться",
+        "plain": "влюбиться",
+        "aspect": "pf.",
+        "german": "sich verlieben (in jmdn./etw.)",
+        "nuance_de": "Präfix в- plus -ся: entspricht wörtlich dt. ‚sich ver-lieben in‘ (в + Akk.), auch für Orte oder Ideen.",
+        "example_ru": "Он влюби́лся в э́тот го́род с пе́рвого взгля́да.",
+        "example_de": "Er hat sich auf den ersten Blick in diese Stadt verliebt.",
+        "voice": "female"
+      },
+      {
+        "prefix": "раз-",
+        "word_ru": "разлюби́ть",
+        "plain": "разлюбить",
+        "aspect": "pf.",
+        "german": "aufhören zu lieben",
+        "nuance_de": "Umkehrpräfix раз-: hebt den vorherigen Zustand des Liebens oder Mögens auf (wie auch in разучи́ться ‚verlernen‘).",
+        "example_ru": "Со вре́менем она́ разлюби́ла шу́мные вечери́нки.",
+        "example_de": "Mit der Zeit verlor sie die Lust an lauten Partys.",
+        "voice": "male"
+      },
+      {
+        "prefix": "∅",
+        "word_ru": "любо́вь",
+        "plain": "любовь",
+        "aspect": "Subst.",
+        "german": "Liebe (f.)",
+        "nuance_de": "Feminines Substantiv der III. Deklination mit flüchtigem о (Gen. любви́, Instr. любо́вью); regiert к + Dativ.",
+        "example_ru": "Любо́вь к чте́нию помога́ет в жи́зни.",
+        "example_de": "Die Liebe zum Lesen hilft im Leben.",
+        "voice": "female"
+      },
+      {
+        "prefix": "∅",
+        "word_ru": "люби́мый",
+        "plain": "любимый",
+        "aspect": "Adj.",
+        "german": "Lieblings-, geliebt",
+        "nuance_de": "Passives Partizip Präsens auf -имый, heute als Adjektiv lexikalisiert (люби́мое вре́мя го́да ‚Lieblingsjahreszeit‘).",
+        "example_ru": "Моё люби́мое вре́мя го́да — о́сень.",
+        "example_de": "Meine Lieblingsjahreszeit ist der Herbst.",
+        "voice": "male"
+      },
+      {
+        "prefix": "не-до-",
+        "word_ru": "недолю́бливать",
+        "plain": "недолюбливать",
+        "aspect": "impf.",
+        "german": "nicht besonders mögen",
+        "nuance_de": "Doppelpräfix не-до- (‚zu wenig‘) mit epenthetischem л: drückt eine milde Abneigung aus — schwächer als ненави́деть.",
+        "example_ru": "Он недолю́бливает до́лгие совеща́ния.",
+        "example_de": "Er mag lange Besprechungen nicht besonders.",
+        "voice": "female"
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+[Unit]
+Description=LingoStudio — Textbook-Grade Interactive Russian Learning Platform
+After=network-online.target tailscaled.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/dennis/projects/LingoMaxxing
+ExecStart=/home/dennis/projects/LingoMaxxing/start.sh
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+Environment=LINGOSTUDIO_PORT=8765
+
+[Install]
+WantedBy=default.target

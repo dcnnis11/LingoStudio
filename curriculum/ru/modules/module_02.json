@@ -1,0 +1,134 @@
+{
+  "id": 2,
+  "language_code": "ru",
+  "slug": "alltag-praesens-akkusativ",
+  "title_de": "Alltag, Präsens-Konjugation & Akkusativ",
+  "title_ru": "Повседне́вная жизнь и вини́тельный паде́ж",
+  "level": "A1",
+  "summary_de": "Dieses Modul erschließt den Kernbereich russischer Alltagssprache auf dem Niveau A1. Sie erlernen beide regelmäßigen Konjugationsklassen im Präsens einschließlich des wichtigen Konsonantenwechsels in der 1. Person Singular. Parallel dazu erwerben Sie den Akkusativ Singular – sowohl zur Markierung des direkten Objekts (mit der zentralen Unterscheidung zwischen belebten und unbelebten Maskulina) als auch zum Ausdruck von Richtungsangaben mit в und на. Nach Abschluss des Moduls können Sie Ihren Tagesablauf und Ihre Hobbys beschreiben, im Café und Restaurant höflich bestellen sowie Wegbeschreibungen und Fortbewegungsarten im Stadtverkehr sicher formulieren.",
+  "learning_goals": [
+    "Verben der I. Konjugation (-ать, -ять, -еть, -овать) und der II. Konjugation (-ить sowie ausgewählte -еть/-ать) im Präsens sicher konjugieren.",
+    "Den Konsonantenwechsel in der 1. Person Singular (z. B. люблю́, сижу́, хожу́, пишу́) erkennen und korrekt anwenden.",
+    "Den Akkusativ Singular belebter und unbelebter Substantive bilden und im Kontext von Alltag, Familie und Gastronomie verwenden.",
+    "Im Café oder Restaurant höfliche Bestellungen formulieren (мо́жно, пожа́луйста, без + Genitiv, я бу́ду).",
+    "Zwischen den Richtungspräpositionen в und на + Akkusativ unterscheiden und erste Fortbewegungsverben (идти́, е́хать) einsetzen."
+  ],
+  "lesson_ids": [8, 9, 10, 11],
+  "reading_essay": {
+    "id": "ru_m02_essay",
+    "title_de": "Zwei Hauptstädte, zwei Charaktere: Moskau und Sankt Petersburg",
+    "title_ru": "Две столи́цы — два хара́ктера: Москва́ и Санкт-Петербу́рг",
+    "theme": "Zwei Hauptstädte, zwei Charaktere: Moskau und Sankt Petersburg",
+    "text_ru": "В Росси́и ча́сто говоря́т, что у страны́ есть две столи́цы: официа́льная Москва́ и культу́рная Санкт-Петербу́рг. Города́ о́чень ра́зные, и ка́ждый жи́тель обы́чно лю́бит свой го́род и защища́ет его́ хара́ктер.\n\nМосква́ живёт бы́стро. Э́то огро́мный мегапо́лис, где лю́ди у́тром спеша́т на рабо́ту, е́дут в о́фис на метро́ и́ли стоя́т в про́бках на широ́ких проспе́ктах. В це́нтре го́рода дре́вние хра́мы и Кремль сосе́дствуют с совреме́нными небоскрёбами. Ве́чером москвичи́ иду́т в рестора́ны, слу́шают конце́рты, встреча́ют друзе́й и гуля́ют по ночны́м у́лицам.\n\nСанкт-Петербу́рг — друго́й. Его́ основа́л Пётр Пе́рвый в 1703 году́ как «окно́ в Евро́пу». Го́род стро́гий, элега́нтный и споко́йный. Зде́сь прямы́е проспе́кты, кана́лы, ста́рые мосты́ и дворцы́. Ме́стные жи́тели не спеша́т так, как в Москве́. Они́ лю́бят пить ко́фе в ма́леньких пека́рнях, чита́ть кни́ги, ходи́ть в музе́и и Эрмита́ж. Ле́том в Петербу́рге наступа́ют знамени́тые бе́лые но́чи: на у́лице све́тло да́же в по́лночь, и тури́сты смо́трят, как открыва́ют мосты́ над Нево́й.\n\nИнтере́сно, что в двух города́х лю́ди да́же говоря́т немно́го по-ра́зному. В Москве́ говоря́т «подъе́зд», «бордю́р» и «бу́лочная», а в Петербу́рге — «пара́дная», «поре́брик» и «пека́рня». Москва́ и Петербу́рг спо́рят, но вме́сте они́ создаю́т бога́тый и живо́й о́браз Росси́и.",
+    "translation_de": "In Russland sagt man oft, dass das Land zwei Hauptstädte hat: das offizielle Moskau und das kulturelle Sankt Petersburg. Die Städte sind sehr verschieden, und jeder Einwohner liebt gewöhnlich seine eigene Stadt und verteidigt ihren Charakter.\n\nMoskau lebt schnell. Es ist eine riesige Metropole, in der die Menschen morgens zur Arbeit eilen, mit der Metro ins Büro fahren oder auf breiten Prospekten im Stau stehen. Im Stadtzentrum stehen alte Kirchen und der Kreml neben modernen Wolkenkratzern. Abends gehen die Moskauer in Restaurants, hören Konzerte, treffen Freunde und spazieren durch die nächtlichen Straßen.\n\nSankt Petersburg ist anders. Peter der Große gründete es im Jahr 1703 als „Fenster nach Europa“. Die Stadt ist streng, elegant und ruhig. Hier gibt es gerade Prospekte, Kanäle, alte Brücken und Paläste. Die Einheimischen eilen nicht so sehr wie in Moskau. Sie trinken gern Kaffee in kleinen Bäckereien, lesen Bücher, gehen in Museen und in die Eremitage. Im Sommer beginnen in Petersburg die berühmten Weißen Nächte: Auf der Straße ist es sogar um Mitternacht hell, und Touristen schauen zu, wie die Brücken über der Newa geöffnet werden.\n\nInteressant ist, dass die Menschen in den beiden Städten sogar ein wenig unterschiedlich sprechen. In Moskau sagt man „pod’ezd“ (Hauseingang), „bordjur“ (Bordstein) und „buločnaja“ (Bäckerei), und in Petersburg – „paradnaja“, „porebrik“ und „pekarnja“. Moskau und Petersburg streiten miteinander, aber gemeinsam erschaffen sie ein reiches und lebendiges Bild Russlands.",
+    "cultural_context_de": "Die Rivalität zwischen Moskau und Sankt Petersburg (umgangssprachlich Пи́тер) prägt die russische Kulturgeschichte seit dem frühen 18. Jahrhundert. Als Peter der Große 1703 die neue Hauptstadt an der Newa gründete, wurde das traditionelle Moskau vorübergehend abgelöst – erst 1918 kehrte der Regierungssitz nach Moskau zurück. Der Unterschied zeigt sich nicht nur in Architektur und Lebensrhythmus, sondern auch im Wortschatz (sogenannte регионали́змы): Der Kontrast von подъе́зд/пара́дная oder шаурма́/шаве́рма gilt im Russischen als charmantes Erkennungsmerkmal der Herkunft. Ein besonderes Naturphänomen in Sankt Petersburg sind die Weißen Nächte (бе́лые но́чи) im Juni, wenn die Sonne nur kurz unter den Horizont sinkt und die Klappbrücken (разводны́е мосты́) über der Newa geöffnet werden.",
+    "glossary": [
+      {
+        "word": "столи́ца",
+        "plain": "столица",
+        "german": "Hauptstadt",
+        "note": "f., Gen. столи́цы, Pl. столи́цы"
+      },
+      {
+        "word": "жи́тель",
+        "plain": "житель",
+        "german": "Einwohner",
+        "note": "m., belebt, Gen. жи́теля"
+      },
+      {
+        "word": "защища́ть",
+        "plain": "защищать",
+        "german": "verteidigen",
+        "note": "impf., I. Konj., защища́ю / защища́ют"
+      },
+      {
+        "word": "мегапо́лис",
+        "plain": "мегаполис",
+        "german": "Metropole, Großstadt",
+        "note": "m., Gen. мегапо́лиса"
+      },
+      {
+        "word": "про́бка",
+        "plain": "пробка",
+        "german": "Verkehrsstau (auch: Korken)",
+        "note": "f., Gen. про́бки, Pl. про́бки"
+      },
+      {
+        "word": "небоскрёб",
+        "plain": "небоскрёб",
+        "german": "Wolkenkratzer",
+        "note": "m., Gen. небоскрёба (ohne Akzent auf ё)"
+      },
+      {
+        "word": "дворе́ц",
+        "plain": "дворец",
+        "german": "Palast",
+        "note": "m., Gen. дворца́ (flüchtiges е)"
+      },
+      {
+        "word": "пека́рня",
+        "plain": "пекарня",
+        "german": "Bäckerei",
+        "note": "f., Gen. пека́рни (bes. in Sankt Petersburg)"
+      },
+      {
+        "word": "по́лночь",
+        "plain": "полночь",
+        "german": "Mitternacht",
+        "note": "f., Gen. полу́ночи / по́лночи"
+      },
+      {
+        "word": "создава́ть",
+        "plain": "создавать",
+        "german": "erschaffen, kreieren",
+        "note": "impf., I. Konj., создаю́ / создаю́т"
+      }
+    ],
+    "comprehension_questions": [
+      {
+        "question_de": "Wie werden Moskau und Sankt Petersburg im ersten Absatz charakterisiert?",
+        "options": [
+          "Moskau als offizielle Hauptstadt und Sankt Petersburg als kulturelle Hauptstadt",
+          "Moskau als ruhige Hafenstadt und Sankt Petersburg als Industriestadt",
+          "Beide Städte als fast identisch in Architektur und Tempo",
+          "Sankt Petersburg als älter als Moskau"
+        ],
+        "correct_index": 0,
+        "explanation_de": "Im ersten Satz heißt es ausdrücklich: официа́льная Москва́ и культу́рная Санкт-Петербу́рг."
+      },
+      {
+        "question_de": "Was kennzeichnet laut Text den Lebensrhythmus in Moskau?",
+        "options": [
+          "Die Menschen trinken den ganzen Tag ruhig Kaffee in Kanälen.",
+          "Die Stadt ist ruhig, streng und hat keine modernen Hochhäuser.",
+          "Die Menschen eilen morgens zur Arbeit, fahren Metro oder stehen im Stau.",
+          "Es gibt im Sommer berühmte Weiße Nächte."
+        ],
+        "correct_index": 2,
+        "explanation_de": "Im zweiten Absatz steht: лю́ди у́тром спеша́т на рабо́ту, е́дут в о́фис на метро́ и́ли сто́ят в про́бках."
+      },
+      {
+        "question_de": "Was passiert im Sommer während der Weißen Nächte in Sankt Petersburg?",
+        "options": [
+          "Die Museen und Bäckereien bleiben rund um die Uhr geschlossen.",
+          "Es bleibt sogar um Mitternacht hell, und die Brücken über der Newa werden geöffnet.",
+          "Alle Einwohner reisen nach Moskau.",
+          "Die Metro fährt nicht mehr ins Stadtzentrum."
+        ],
+        "correct_index": 1,
+        "explanation_de": "Der Text beschreibt: на у́лице све́тло да́же в по́лночь, и тури́сты смо́трят, как открыва́ют мосты́ над Нево́й."
+      },
+      {
+        "question_de": "Welches Wortpaar nennt der Text als Beispiel für sprachliche Unterschiede?",
+        "options": [
+          "у́лица (Moskau) vs. проспе́кт (Petersburg)",
+          "ко́фе (Moskau) vs. чай (Petersburg)",
+          "подъе́зд (Moskau) vs. пара́дная (Petersburg)",
+          "метро́ (Moskau) vs. трамва́й (Petersburg)"
+        ],
+        "correct_index": 2,
+        "explanation_de": "Im letzten Absatz werden die Paare подъе́зд/пара́дная, бордю́р/поре́брик und бу́лочная/пека́рня gegenübergestellt."
+      }
+    ]
+  }
+}

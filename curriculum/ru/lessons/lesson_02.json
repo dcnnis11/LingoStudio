@@ -1,0 +1,925 @@
+{
+  "id": 2,
+  "module_id": 0,
+  "language_code": "ru",
+  "title_de": "Harte & weiche Konsonanten, Ъ/Ь, Palatalisierung & Zischlaute",
+  "title_ru": "Твёрдые и мя́гкие согла́сные, Ъ и Ь",
+  "subtitle_de": "Palatalisierte Lautpaare, die stummen Steuerzeichen Ь und Ъ sowie die russischen Zischlaute",
+  "level": "A0",
+  "estimated_minutes": 30,
+  "xp_reward": 125,
+  "summary_de": "Der Gegensatz zwischen harten (nicht palatalisierten) und weichen (palatalisierten) Konsonanten ist das wichtigste Unterscheidungsmerkmal des russischen Lautsystems – ein einziges Weichheitszeichen (Ь) kann die Wortbedeutung komplett verändern (z. B. мат vs. мать, у́гол vs. у́голь). In dieser Lektion erlernen Sie alle Konsonantenpaare, den Einsatz von Ь und Ъ sowie die Besonderheiten der vier Zischlaute ж, ш, щ, ч und der Affrikate ц.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Harte vs. weiche Konsonanten (Palatalisierung)",
+      "body_md": "Fast alle russischen Konsonanten treten als **hart-weiches Paar** auf (15 Paare: **б/бь, в/вь, г/гь, д/дь, з/зь, к/кь, л/ль, м/мь, н/нь, п/пь, р/рь, с/сь, т/ть, ф/фь, х/хь**). Bei einem **weichen (palatalisierten)** Konsonanten hebt sich der Zungenrücken gleichzeitig nach oben zum harten Gaumen (*Palatum*), ähnlich als würde man ein winziges *j* mitsprechen.\n\n**Wann wird ein Konsonant weich?**\n- Vor den fünf weichen Vokalen **е, ё, и, ю, я** (`нет` = [nʲet], `дя́дя` = [dʲadʲə])\n- Vor dem Weichheitszeichen **Ь** (`мать` = [matʲ], `соль` = [solʲ])\n\n**Wann bleibt ein Konsonant hart?**\n- Vor den fünf harten Vokalen **а, э, ы, о, у** (`нос` = [nos], `сыр` = [sɨr])\n- Vor einem anderen harten Konsonanten oder am Wortende ohne **Ь** (`брат` = [brat], `стол` = [stol])\n\n| Kontrastpaar | Hartes Wort | Bedeutung | Weiches Wort | Bedeutung |\n| :--- | :--- | :--- | :--- | :--- |\n| **т / ть** | **брат** | Bruder | **брать** | nehmen |\n| **л / ль** | **у́гол** | Ecke, Winkel | **у́голь** | Kohle |\n| **л / ль** | **мел** | Kreide | **мель** | Sandbank, Untiefe |\n| **с / сь** | **вес** | Gewicht | **весь** | ganz, all- |\n| **н / нь** | **кон** | Einsatz (Spiel) | **конь** | Ross, Pferd |",
+      "examples": [
+        {
+          "ru": "Мой брат хо́чет брать уро́ки.",
+          "de": "Mein Bruder möchte Unterricht nehmen.",
+          "note_de": "Minimalpaar im Satz: hartes т in брат vs. weiches ть in брать.",
+          "voice": "male"
+        },
+        {
+          "ru": "В углу́ лежи́т чёрный у́голь.",
+          "de": "In der Ecke liegt schwarze Kohle.",
+          "note_de": "у́гол (Ecke, Lok. в углу́) vs. у́голь (Kohle, weiches ль).",
+          "voice": "female"
+        },
+        {
+          "ru": "Где моя́ бе́лая тетра́дь и слова́рь?",
+          "de": "Wo sind mein weißes Heft und mein Wörterbuch?",
+          "note_de": "Beide Nomen enden auf Ь: weiches дь und рь.",
+          "voice": "female"
+        },
+        {
+          "ru": "Весь э́тот вес сли́шком тяжёлый.",
+          "de": "Dieses ganze Gewicht ist zu schwer.",
+          "note_de": "весь [vʲesʲ] vs. вес [vʲes]: nur das finale с/сь unterscheidet beide Wörter.",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Das Weichheitszeichen (Ь) und das Härtezeichen (Ъ)",
+      "body_md": "Weder **Ь** (*мя́гкий знак*) noch **Ъ** (*твёрдый знак*) haben einen eigenen Lautwert. Sie steuern jedoch entscheidend die Aussprache ihrer Nachbarlaute:\n\n| Zeichen | Funktion | Typische Position | Beispiel |\n| :--- | :--- | :--- | :--- |\n| **Ь (Weichheitszeichen)** | 1. Macht den vorangehenden Konsonanten weich. | Am Wortende oder vor Konsonant | **день**, **соль**, **письмо́** |\n| **Ь (Trennungszeichen)** | 2. Trennt Konsonant und folgenden Vokal (**е, ё, ю, я, и**), sodass ein deutliches **[j]** entsteht und der Konsonant weich bleibt. | Im Wortinneren | **семья́** [sʲɪmʲˈja], **друзья́** |\n| **Ъ (Härtezeichen)** | Trennt ein **hartes Präfix** (auf Konsonant) von den iotierten Vokalen **е, ё, ю, я**, sodass der Konsonant **hart** bleibt und ein deutliches **[j]** gesprochen wird. | Zwischen Präfix und Wurzel | **подъе́зд** [pɐdˈjest], **объявле́ние** |\n\n> **Merke für das Deutsche:** Ein getrenntes *j* wie in **подъе́зд** klingt wie der Glottis-/Neueinsatz zwischen zwei Silben (*Ab-fahrt* → *pod-jezd*).",
+      "examples": [
+        {
+          "ru": "Моя́ семья́ живёт в большо́м до́ме.",
+          "de": "Meine Familie wohnt in einem großen Haus.",
+          "note_de": "Trennendes Ь in семья́: deutliches [j] nach weichem мь.",
+          "voice": "female"
+        },
+        {
+          "ru": "Вход в подъе́зд откры́т.",
+          "de": "Der Eingang ins Treppenhaus ist offen.",
+          "note_de": "Härtezeichen Ъ in подъе́зд verhindert die Erweichung von д.",
+          "voice": "male"
+        },
+        {
+          "ru": "На стене́ виси́т ва́жное объявле́ние.",
+          "de": "An der Wand hängt eine wichtige Bekanntmachung.",
+          "note_de": "Präfix об- + Ъ + явление → [ɐbjɪˈvlʲenʲɪjə].",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Die immer harten und immer weichen Konsonanten (Zischlaute & Ц)",
+      "body_md": "Sechs russische Konsonanten entziehen sich dem hart-weichen Paarungsprinzip – ihre Qualität ist **unveränderlich**, selbst wenn nach ihnen ein widersprüchlicher Vokal oder ein **Ь** steht!\n\n| Eigenschaft | Konsonanten | Lautbeschreibung | Wichtige Rechtschreibregel |\n| :--- | :--- | :--- | :--- |\n| **Immer HART** | **ж, ш, ц** | ж = stimmhaftes *sch* (*Garage*); ш = dumpfes, hartes *sch*; ц = hartes *z* (*Katze*) | Selbst in **жи, ши** (`маши́на`, `жизнь`) klingt das **и** wie hartes **ы** [ɨ]! **Ь** nach ж/ш (`ночь`, `дочь`, `мышь`) ist rein grammatikalisch (markiert feminines Genus). |\n| **Immer WEICH** | **ч, щ, й** | ч = weiches *tsch*; щ = langes, sehr weiches *schj* (Zungenspitze unten); й = kurzes *j* | Nach **ч, щ** schreibt man **а, у** statt я, ю (**ча́шка**, **чу́до**, **пло́щадь**). |\n\n> **Aussprachetipp für Ш vs. Щ:** Bei **ш** (`шко́ла`, `шум`) ziehen Sie die Zunge leicht zurück – der Laut klingt tief und rau wie *Rauschen*. Bei **щ** (`борщ`, `плащ`, `вещь`) drücken Sie den vorderen Zungenrücken nach oben gegen den Gaumen und lächeln leicht – der Laut klingt hell, gezischt und **deutlich länger**.",
+      "examples": [
+        {
+          "ru": "Мы ку́шаем горя́чий борщ.",
+          "de": "Wir essen heißen Borschtsch.",
+          "note_de": "ч in горя́чий und щ in борщ sind beide stets weich.",
+          "voice": "male"
+        },
+        {
+          "ru": "Э́та шко́ла и цирк нахо́дятся на пло́щади.",
+          "de": "Diese Schule und der Zirkus befinden sich auf dem Platz.",
+          "note_de": "ш und ц sind immer hart; щ in пло́щади ist immer weich.",
+          "voice": "female"
+        },
+        {
+          "ru": "Врач взял ключ и плащ.",
+          "de": "Der Arzt nahm den Schlüssel und den Regenmantel.",
+          "note_de": "ч am Wortende (врач, ключ) vs. langes weiches щ (плащ).",
+          "voice": "male"
+        },
+        {
+          "ru": "Кака́я краси́вая и ти́хая ночь!",
+          "de": "Was für eine schöne und ruhige Nacht!",
+          "note_de": "Das Ь nach ч in ночь verändert den Laut nicht – es zeigt nur das feminine Genus an.",
+          "voice": "female"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die eiserne Regel: Ж, Ш, Ц immer hart — Ч, Щ, Й immer weich",
+      "body_md": "Egal welcher Vokal folgt: **жи** und **ши** spricht man immer hart wie **«жы»** und **«шы»** (`жизнь`, `маши́на`). Umgekehrt spricht man **ч, щ, й** immer weich – deshalb gilt die Schulregel **«ча-ща пиши́ с бу́квой А, чу-щу пиши́ с бу́квой У»**."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "Ь nach Zischlauten ist ein Grammatik-Signal",
+      "body_md": "Bei **дочь** (Tochter), **ночь** (Nacht) und **вещь** (Sache) ist das Weichheitszeichen **Ь** rein morphologisch: Es kennzeichnet feminine Substantive der III. Deklination. Bei maskulinen Nomen wie **врач** (Arzt), **ключ** (Schlüssel), **борщ** (Borschtsch) und **плащ** (Regenmantel) steht **kein Ь**!"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "Ш vs. Щ akustisch auseinanderhalten",
+      "body_md": "Stellen Sie sich **ш** wie den tiefen Wind vor (`шум`, *schchch*). **Щ** hingegen klingt wie ein helles, langes Zischen eines Dampfbügeleisens (`ще́пка`, `борщ`, `плащ`) – die Lippen ziehen sich dabei leicht in die Breite."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Борщ und Щи – Zischlaute auf dem Speiseplan",
+      "body_md": "Die beiden wohl berühmtesten Suppen der russischen Küche – **борщ** (Rote-Bete-Suppe) und **щи** (Kohlsuppe) – enthalten beide den Laut **щ**. Wenn Sie ihn schön weich und lang aussprechen, klingt Ihre Bestellung sofort authentisch!"
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Wörter auf -Ь: Geschlechterfalle und Eleganz",
+    "body_md": "Viele internationale Lernende stolpern am Anfang über Substantive auf **-ь**, da die Endung nicht auf den ersten Blick verrät, ob ein Wort maskulin oder feminin ist. Im Alltag sind beide Gruppen extrem häufig: **день** (Tag), **слова́рь** (Wörterbuch) und **ого́нь** (Feuer) sind maskulin, während **тетра́дь** (Heft), **дверь** (Tür), **пло́щадь** (Platz), **жизнь** (Leben) und **любо́вь** (Liebe) feminin sind. Hilfreich ist eine kleine Faustregel für abstrakte Begriffe: Wörter auf **-ость** (wie *пи́сьменность*, *ра́дость*) sind stets feminin, und Wörter auf **-жь, -шь, -щь, -чь** (mit Ь!) ebenso."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l02_v01",
+      "word": "мать",
+      "plain": "мать",
+      "transliteration": "mat'",
+      "german": "Mutter",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "ма́тери", "nominative_pl": "ма́тери", "animate": true },
+      "example_ru": "Мать чита́ет сы́ну ска́зку.",
+      "example_de": "Die Mutter liest dem Sohn ein Märchen vor.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v02",
+      "word": "брат",
+      "plain": "брат",
+      "transliteration": "brat",
+      "german": "Bruder",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "бра́та", "nominative_pl": "бра́тья", "animate": true },
+      "example_ru": "Мой ста́рший брат рабо́тает врачо́м.",
+      "example_de": "Mein älterer Bruder arbeitet als Arzt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v03",
+      "word": "брать",
+      "plain": "брать",
+      "transliteration": "brat'",
+      "german": "nehmen",
+      "pos": "verb",
+      "grammar": { "aspect": "impf", "aspect_pair": "взять", "conjugation": "I", "form_1sg": "беру́", "form_3pl": "беру́т", "case_government": "что? (Akk.)" },
+      "example_ru": "Я всегда́ беру́ тетра́дь на уро́к.",
+      "example_de": "Ich nehme immer ein Heft zum Unterricht mit.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v04",
+      "word": "у́гол",
+      "plain": "угол",
+      "transliteration": "ugol",
+      "german": "Ecke, Winkel",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "угла́", "nominative_pl": "углы́", "animate": false },
+      "example_ru": "Стол стои́т в пра́вом углу́ ко́мнаты.",
+      "example_de": "Der Tisch steht in der rechten Ecke des Zimmers.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v05",
+      "word": "у́голь",
+      "plain": "уголь",
+      "transliteration": "ugol'",
+      "german": "Kohle",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "у́гля", "nominative_pl": "у́гли", "animate": false },
+      "example_ru": "Э́тот у́голь даёт мно́го тепла́.",
+      "example_de": "Diese Kohle gibt viel Wärme.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v06",
+      "word": "мел",
+      "plain": "мел",
+      "transliteration": "mel",
+      "german": "Kreide",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "ме́ла", "nominative_pl": "-", "animate": false },
+      "example_ru": "На доске́ лежи́т бе́лый мел.",
+      "example_de": "An der Tafel liegt weiße Kreide.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v07",
+      "word": "мель",
+      "plain": "мель",
+      "transliteration": "mel'",
+      "german": "Sandbank, Untiefe",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "ме́ли", "nominative_pl": "ме́ли", "animate": false },
+      "example_ru": "Ло́дка чуть не се́ла на мель.",
+      "example_de": "Das Boot wäre fast auf Grund gelaufen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v08",
+      "word": "конь",
+      "plain": "конь",
+      "transliteration": "kon'",
+      "german": "Pferd, Ross (auch Springer im Schach)",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "коня́", "nominative_pl": "ко́ни", "animate": true },
+      "example_ru": "Чёрный конь стои́т в це́нтре доски́.",
+      "example_de": "Der schwarze Springer steht in der Mitte des Bretts.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v09",
+      "word": "вес",
+      "plain": "вес",
+      "transliteration": "ves",
+      "german": "Gewicht",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "ве́са", "nominative_pl": "веса́", "animate": false },
+      "example_ru": "Вес чемода́на — два́дцать килогра́ммов.",
+      "example_de": "Das Gewicht des Koffers beträgt zwanzig Kilogramm.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v10",
+      "word": "весь",
+      "plain": "весь",
+      "transliteration": "ves'",
+      "german": "ganz, alle (m.)",
+      "pos": "pronoun",
+      "grammar": { "notes": "Deklination: весь (m.), вся (f.), всё (n.), все (pl.)" },
+      "example_ru": "Весь день мы гуля́ли по го́роду.",
+      "example_de": "Den ganzen Tag spazierten wir durch die Stadt.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v11",
+      "word": "сталь",
+      "plain": "сталь",
+      "transliteration": "stal'",
+      "german": "Stahl",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "ста́ли", "nominative_pl": "-", "animate": false },
+      "example_ru": "Э́тот мост сде́лан из кре́пкой ста́ли.",
+      "example_de": "Diese Brücke ist aus festem Stahl gebaut.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v12",
+      "word": "даль",
+      "plain": "даль",
+      "transliteration": "dal'",
+      "german": "Ferne, Weite",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "да́ли", "nominative_pl": "да́ли", "animate": false },
+      "example_ru": "Из окна́ видна́ голуба́я даль.",
+      "example_de": "Aus dem Fenster sieht man die blaue Ferne.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v13",
+      "word": "пыль",
+      "plain": "пыль",
+      "transliteration": "pyl'",
+      "german": "Staub",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "пы́ли", "nominative_pl": "-", "animate": false },
+      "example_ru": "На ста́ром словаре́ лежи́т пыль.",
+      "example_de": "Auf dem alten Wörterbuch liegt Staub.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v14",
+      "word": "соль",
+      "plain": "соль",
+      "transliteration": "sol'",
+      "german": "Salz",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "со́ли", "nominative_pl": "со́ли", "animate": false },
+      "example_ru": "Переда́йте, пожа́луйста, соль.",
+      "example_de": "Reichen Sie bitte das Salz.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v15",
+      "word": "боль",
+      "plain": "боль",
+      "transliteration": "bol'",
+      "german": "Schmerz",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "бо́ли", "nominative_pl": "бо́ли", "animate": false },
+      "example_ru": "По́сле лека́рства боль прошла́.",
+      "example_de": "Nach der Medizin verging der Schmerz.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v16",
+      "word": "день",
+      "plain": "день",
+      "transliteration": "den'",
+      "german": "Tag",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "дня", "nominative_pl": "дни", "animate": false },
+      "example_ru": "Сего́дня прекра́сный тёплый день.",
+      "example_de": "Heute ist ein herrlicher warmer Tag.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v17",
+      "word": "ночь",
+      "plain": "ночь",
+      "transliteration": "noch'",
+      "german": "Nacht",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "но́чи", "nominative_pl": "но́чи", "animate": false },
+      "example_ru": "Ле́том в Петербу́рге бе́лые но́чи.",
+      "example_de": "Im Sommer gibt es in Petersburg weiße Nächte.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v18",
+      "word": "дочь",
+      "plain": "дочь",
+      "transliteration": "doch'",
+      "german": "Tochter",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "до́чери", "nominative_pl": "до́чери", "animate": true },
+      "example_ru": "На́ша дочь уже́ хо́дит в шко́лу.",
+      "example_de": "Unsere Tochter geht schon zur Schule.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v19",
+      "word": "тетра́дь",
+      "plain": "тетрадь",
+      "transliteration": "tetrad'",
+      "german": "Heft",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "тетра́ди", "nominative_pl": "тетра́ди", "animate": false },
+      "example_ru": "Откро́йте ва́ши тетра́ди.",
+      "example_de": "Schlagen Sie Ihre Hefte auf.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v20",
+      "word": "слова́рь",
+      "plain": "словарь",
+      "transliteration": "slovar'",
+      "german": "Wörterbuch",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "словаря́", "nominative_pl": "словари́", "animate": false },
+      "example_ru": "Я ищу́ э́то сло́во в словаре́.",
+      "example_de": "Ich suche dieses Wort im Wörterbuch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v21",
+      "word": "дверь",
+      "plain": "дверь",
+      "transliteration": "dver'",
+      "german": "Tür",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "две́ри", "nominative_pl": "две́ри", "animate": false },
+      "example_ru": "Закро́йте, пожа́луйста, дверь.",
+      "example_de": "Schließen Sie bitte die Tür.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v22",
+      "word": "пло́щадь",
+      "plain": "площадь",
+      "transliteration": "ploshchad'",
+      "german": "Platz; Fläche",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "пло́щади", "nominative_pl": "пло́щади", "animate": false },
+      "example_ru": "Кра́сная пло́щадь о́чень больша́я.",
+      "example_de": "Der Rote Platz ist sehr groß.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v23",
+      "word": "жизнь",
+      "plain": "жизнь",
+      "transliteration": "zhizn'",
+      "german": "Leben",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "жи́зни", "nominative_pl": "жи́зни", "animate": false },
+      "example_ru": "Жизнь в большо́м го́роде бы́страя.",
+      "example_de": "Das Leben in der Großstadt ist schnell.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v24",
+      "word": "любо́вь",
+      "plain": "любовь",
+      "transliteration": "lyubov'",
+      "german": "Liebe",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "любви́", "nominative_pl": "-", "animate": false },
+      "example_ru": "Любо́вь к му́зыке объединя́ет люде́й.",
+      "example_de": "Die Liebe zur Musik verbindet Menschen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v25",
+      "word": "вещь",
+      "plain": "вещь",
+      "transliteration": "veshch'",
+      "german": "Sache, Ding",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "ве́щи", "nominative_pl": "ве́щи", "animate": false },
+      "example_ru": "Не забу́дьте ва́ши ве́щи в ваго́не.",
+      "example_de": "Vergessen Sie Ihre Sachen nicht im Waggon.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v26",
+      "word": "ключ",
+      "plain": "ключ",
+      "transliteration": "klyuch",
+      "german": "Schlüssel",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "ключа́", "nominative_pl": "ключи́", "animate": false },
+      "example_ru": "Где мой ключ от кварти́ры?",
+      "example_de": "Wo ist mein Wohnungsschlüssel?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v27",
+      "word": "врач",
+      "plain": "врач",
+      "transliteration": "vrach",
+      "german": "Arzt",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "врача́", "nominative_pl": "врачи́", "animate": true },
+      "example_ru": "Врач принима́ет сего́дня до пяти́.",
+      "example_de": "Der Arzt hat heute bis fünf Uhr Sprechstunde.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v28",
+      "word": "това́рищ",
+      "plain": "товарищ",
+      "transliteration": "tovarishch",
+      "german": "Kamerad, Gefährte, Kollege",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "това́рища", "nominative_pl": "това́рищи", "animate": true },
+      "example_ru": "Мой ста́рый това́рищ живёт в Каза́ни.",
+      "example_de": "Mein alter Kamerad wohnt in Kasan.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v29",
+      "word": "борщ",
+      "plain": "борщ",
+      "transliteration": "borshch",
+      "german": "Borschtsch (Rote-Bete-Suppe)",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "борща́", "nominative_pl": "борщи́", "animate": false },
+      "example_ru": "Ба́бушка ва́рит вку́сный борщ.",
+      "example_de": "Die Großmutter kocht leckeren Borschtsch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v30",
+      "word": "плащ",
+      "plain": "плащ",
+      "transliteration": "plashch",
+      "german": "Regenmantel, Trenchcoat",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "плаща́", "nominative_pl": "плащи́", "animate": false },
+      "example_ru": "О́сенью лу́чше носи́ть плащ.",
+      "example_de": "Im Herbst trägt man besser einen Regenmantel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v31",
+      "word": "щётка",
+      "plain": "щётка",
+      "transliteration": "shchyotka",
+      "german": "Bürste",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "щётки", "nominative_pl": "щётки", "animate": false },
+      "example_ru": "Зубна́я щётка лежи́т в ва́нной.",
+      "example_de": "Die Zahnbürste liegt im Badezimmer.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v32",
+      "word": "ча́шка",
+      "plain": "чашка",
+      "transliteration": "chashka",
+      "german": "Tasse",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "ча́шки", "nominative_pl": "ча́шки", "animate": false },
+      "example_ru": "На столе́ стои́т ча́шка ча́я.",
+      "example_de": "Auf dem Tisch steht eine Tasse Tee.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v33",
+      "word": "маши́на",
+      "plain": "машина",
+      "transliteration": "mashina",
+      "german": "Auto; Maschine",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "маши́ны", "nominative_pl": "маши́ны", "animate": false },
+      "example_ru": "Но́вая маши́на стои́т во дворе́.",
+      "example_de": "Das neue Auto steht im Hof.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v34",
+      "word": "шко́ла",
+      "plain": "школа",
+      "transliteration": "shkola",
+      "german": "Schule",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "шко́лы", "nominative_pl": "шко́лы", "animate": false },
+      "example_ru": "Шко́ла нахо́дится ря́дом с на́шим до́мом.",
+      "example_de": "Die Schule befindet sich neben unserem Haus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v35",
+      "word": "жира́ф",
+      "plain": "жираф",
+      "transliteration": "zhiraf",
+      "german": "Giraffe",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "жира́фа", "nominative_pl": "жира́фы", "animate": true },
+      "example_ru": "В зоопа́рке мы ви́дели высо́кого жира́фа.",
+      "example_de": "Im Zoo sahen wir eine hohe Giraffe.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v36",
+      "word": "цирк",
+      "plain": "цирк",
+      "transliteration": "tsirk",
+      "german": "Zirkus",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "ци́рка", "nominative_pl": "ци́рки", "animate": false },
+      "example_ru": "Де́ти о́чень лю́бят ходи́ть в цирк.",
+      "example_de": "Kinder gehen sehr gern in den Zirkus.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v37",
+      "word": "подъе́зд",
+      "plain": "подъезд",
+      "transliteration": "pod'ezd",
+      "german": "Hauseingang, Treppenhaus",
+      "pos": "noun",
+      "grammar": { "gender": "m", "genitive_sg": "подъе́зда", "nominative_pl": "подъе́зды", "animate": false },
+      "example_ru": "Наш подъе́зд — тре́тий спра́ва.",
+      "example_de": "Unser Hauseingang ist der dritte rechts.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v38",
+      "word": "объявле́ние",
+      "plain": "объявление",
+      "transliteration": "ob'yavlenie",
+      "german": "Anzeige, Aushang, Durchsage",
+      "pos": "noun",
+      "grammar": { "gender": "n", "genitive_sg": "объявле́ния", "nominative_pl": "объявле́ния", "animate": false },
+      "example_ru": "На двери́ виси́т объявле́ние о ремо́нте.",
+      "example_de": "An der Tür hängt ein Aushang über die Renovierung.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l02_v39",
+      "word": "семья́",
+      "plain": "семья",
+      "transliteration": "sem'ya",
+      "german": "Familie",
+      "pos": "noun",
+      "grammar": { "gender": "f", "genitive_sg": "семьи́", "nominative_pl": "се́мьи", "animate": false },
+      "example_ru": "У меня́ больша́я и дру́жная семья́.",
+      "example_de": "Ich habe eine große und enge Familie.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l02_v40",
+      "word": "письмо́",
+      "plain": "письмо",
+      "transliteration": "pis'mo",
+      "german": "Brief",
+      "pos": "noun",
+      "grammar": { "gender": "n", "genitive_sg": "письма́", "nominative_pl": "пи́сьма", "animate": false },
+      "example_ru": "Я получи́л дли́нное письмо́ от бра́та.",
+      "example_de": "Ich habe einen langen Brief von meinem Bruder bekommen.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l02_d01",
+      "title_de": "Am Hauseingang mit dem Aushang",
+      "title_ru": "У подъе́зда",
+      "context_de": "Maxim und Lena treffen sich vor dem Wohnhaus und lesen einen Aushang.",
+      "lines": [
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Ле́на, посмотри́ на дверь подъе́зда. Там но́вое объявле́ние!",
+          "de": "Lena, schau auf die Haustür. Da hängt ein neuer Aushang!",
+          "note_de": "Beide Wörter enthalten das Härtezeichen Ъ (подъе́зд, объявле́ние)."
+        },
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "Да, чита́ю: «В суббо́ту не бу́дет рабо́тать лифт». А у нас шесто́й эта́ж!",
+          "de": "Ja, ich lese: „Am Samstag wird der Fahrstuhl nicht funktionieren.“ Und wir wohnen im sechsten Stock!",
+          "note_de": "У нас = bei uns"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Ничего́, э́то то́лько оди́н день. Пойдём в суббо́ту к мое́й семье́?",
+          "de": "Macht nichts, das ist nur ein Tag. Gehen wir am Samstag zu meiner Familie?",
+          "note_de": "Ничего́! = Macht nichts! (Aussprache: [nʲɪtɕɪˈvo])"
+        },
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "Отли́чная иде́я! Мать бу́дет вари́ть борщ?",
+          "de": "Ausgezeichnete Idee! Wird deine Mutter Borschtsch kochen?",
+          "note_de": "борщ: langes, weiches щ"
+        },
+        {
+          "speaker": "Макси́м",
+          "voice": "male",
+          "ru": "Коне́чно! А я возьму́ плащ — обеща́ют дождь.",
+          "de": "Natürlich! Und ich nehme einen Regenmantel mit – sie sagen Regen voraus.",
+          "note_de": "плащ (m., kein Ь) vs. дождь (m., weiches дь)"
+        },
+        {
+          "speaker": "Ле́на",
+          "voice": "female",
+          "ru": "Не забу́дь ключ и тетра́дь со словарём!",
+          "de": "Vergiss den Schlüssel und das Heft mit dem Wörterbuch nicht!",
+          "note_de": "ключ (m.), тетра́дь (f.), слова́рь (m.)"
+        }
+      ]
+    },
+    {
+      "id": "ru_l02_d02",
+      "title_de": "Aussprachetraining: брат oder брать?",
+      "title_ru": "Тру́дные па́ры",
+      "context_de": "Eine Lehrerin übt mit ihrem Schüler weiche und harte Konsonantenpaare.",
+      "lines": [
+        {
+          "speaker": "Преподава́тельница",
+          "voice": "female",
+          "ru": "Повтори́те па́ру: «брат» — «брать». Чу́вствуете ра́зницу?",
+          "de": "Wiederholen Sie das Paar: „брат“ – „брать“. Spüren Sie den Unterschied?",
+          "note_de": "чу́вствовать = fühlen (erstes в ist stumm!)"
+        },
+        {
+          "speaker": "То́мас",
+          "voice": "male",
+          "ru": "Да! В сло́ве «брать» коне́ц звучи́т мя́гко.",
+          "de": "Ja! Im Wort „брать“ klingt das Ende weich.",
+          "note_de": "мя́гко = weich (Adv.)"
+        },
+        {
+          "speaker": "Преподава́тельница",
+          "voice": "female",
+          "ru": "Прекра́сно! А тепе́рь «у́гол» и «у́голь».",
+          "de": "Wunderbar! Und jetzt „у́гол“ und „у́голь“.",
+          "note_de": "л (hart, Zungenrücken tief) vs. ль (weich, Zungenspitze/Rücken hoch)"
+        },
+        {
+          "speaker": "То́мас",
+          "voice": "male",
+          "ru": "У́гол — э́то Ecke, а у́голь — э́то Kohle!",
+          "de": "У́гол ist Ecke, und у́голь ist Kohle!",
+          "note_de": "Die Bedeutung kippt allein durch das Weichheitszeichen Ь."
+        },
+        {
+          "speaker": "Преподава́тельница",
+          "voice": "female",
+          "ru": "Ве́рно! И по́мните: «жи» и «ши» всегда́ твёрдые — «маши́на», «жизнь».",
+          "de": "Richtig! Und denken Sie daran: „жи“ und „ши“ sind immer hart – „маши́на“, „жизнь“.",
+          "note_de": "Auch wenn И geschrieben wird, klingt es wie Ы."
+        },
+        {
+          "speaker": "То́мас",
+          "voice": "male",
+          "ru": "А «ч» и «щ» — всегда́ мя́гкие, как «ча́шка» и «борщ»!",
+          "de": "Und „ч“ und „щ“ sind immer weich, wie „ча́шка“ und „борщ“!",
+          "note_de": "Perfekte Zusammenfassung der Zischlautregel."
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l02_r01",
+    "title_de": "Ein ganz normaler Tag der Familie",
+    "title_ru": "Обы́чный день семьи́",
+    "text_ru": "Ра́нним у́тром вся семья́ собира́ется на ку́хне. Мать налива́ет ча́шку горя́чего ча́я, а дочь кладёт на стол тетра́дь и слова́рь. Мой брат уже́ надева́ет плащ и и́щет ключ от подъе́зда. На двери́ виси́т объявле́ние: ря́дом с пло́щадью откры́лась но́вая шко́ла. По́сле шко́лы брат и дочь иду́т в цирк смотре́ть жира́фа. Пото́м они́ прохо́дят ми́мо ста́рой маши́ны и слы́шат весёлый шум у пло́щади. Ве́чером вся семья́ у́жинает вме́сте: на столе́ горя́чий борщ, хлеб и соль, а в углу́ стои́т чи́стая щётка. Пото́м я пишу́ письмо́ ста́рому това́рищу и слы́шу, как ти́хо начина́ется ночь.",
+    "translation_de": "Am frühen Morgen versammelt sich die ganze Familie in der Küche. Die Mutter gießt eine Tasse heißen Tee ein, und die Tochter legt ein Heft und ein Wörterbuch auf den Tisch. Mein Bruder zieht schon den Regenmantel an und sucht den Schlüssel für den Hauseingang. An der Tür hängt eine Bekanntmachung: Neben dem Platz hat eine neue Schule eröffnet. Nach der Schule gehen der Bruder und die Tochter in den Zirkus, um die Giraffe zu sehen. Danach kommen sie an einem alten Auto vorbei und hören fröhlichen Lärm auf dem Platz. Abends isst die ganze Familie zusammen zu Abend: Auf dem Tisch stehen heißer Borschtsch, Brot und Salz, und in der Ecke steht eine saubere Bürste. Danach schreibe ich einen Brief an einen alten Kameraden und höre, wie leise die Nacht beginnt.",
+    "notes_de": "Markieren Sie beim Lesen alle Wörter mit **Ь** (`семья́`, `мать`, `дочь`, `тетра́дь`, `слова́рь`, `дверь`, `пло́щадь`, `соль`, `письмо́`, `ночь`) und mit **Ъ** (`подъе́зда`, `объявле́ние`). Vergleichen Sie außerdem hartes **ж/ш/ц** in `жира́фа`, `шко́ла`, `цирк` mit weichem **ч/щ** in `ча́шку`, `дочь`, `плащ`, `борщ`, `това́рищу`."
+  },
+  "exercises": [
+    {
+      "id": "ru_l02_e01",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf hartes vs. weiches т/ть am Wortende.",
+      "audio_text_ru": "брать",
+      "voice": "female",
+      "phonetic_focus_de": "Harter vs. weicher Auslaut: т / ть",
+      "options": [
+        { "ru": "брат", "plain": "брат", "german": "Bruder" },
+        { "ru": "брать", "plain": "брать", "german": "nehmen" }
+      ],
+      "correct_index": 1,
+      "explanation_de": "In `брать` palatalisiert das Weichheitszeichen **Ь** das auslautende **т** zu weichem [tʲ]."
+    },
+    {
+      "id": "ru_l02_e02",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf hartes л vs. weiches ль.",
+      "audio_text_ru": "у́голь",
+      "voice": "male",
+      "phonetic_focus_de": "Harter vs. weicher Auslaut: л / ль",
+      "options": [
+        { "ru": "у́гол", "plain": "угол", "german": "Ecke, Winkel" },
+        { "ru": "у́голь", "plain": "уголь", "german": "Kohle" }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Hartes russisches `л` klingt dunkel und dumpf (`у́гол`), weiches `ль` dagegen hell mit angehobenem Zungenrücken (`у́голь`)."
+    },
+    {
+      "id": "ru_l02_e03",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf hartes с vs. weiches сь.",
+      "audio_text_ru": "вес",
+      "voice": "female",
+      "phonetic_focus_de": "Harter vs. weicher Auslaut: с / сь",
+      "options": [
+        { "ru": "вес", "plain": "вес", "german": "Gewicht" },
+        { "ru": "весь", "plain": "весь", "german": "ganz, alle" }
+      ],
+      "correct_index": 0,
+      "explanation_de": "In `вес` ist nur das erste `в` weich, das finale `с` bleibt hart ([vʲes]). In `весь` sind beide Konsonanten weich ([vʲesʲ])."
+    },
+    {
+      "id": "ru_l02_e04",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf den Unterschied zwischen hartem л und weichem ль.",
+      "audio_text_ru": "мель",
+      "voice": "male",
+      "phonetic_focus_de": "Harter vs. weicher Auslaut: л / ль",
+      "options": [
+        { "ru": "мел", "plain": "мел", "german": "Kreide" },
+        { "ru": "мель", "plain": "мель", "german": "Sandbank, Untiefe" }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Das Weichheitszeichen am Ende von `мель` hellt den l-Laut deutlich auf und erzeugt einen eigenen lexikalischen Eintrag."
+    },
+    {
+      "id": "ru_l02_e05",
+      "type": "minimal_pair",
+      "prompt_de": "Welches Wort hörst du? Achte auf weiches ч vs. langes weiches щ.",
+      "audio_text_ru": "плащ",
+      "voice": "female",
+      "phonetic_focus_de": "Affrikate ч [tɕ] vs. langes weiches щ [ɕː]",
+      "options": [
+        { "ru": "плач", "plain": "плач", "german": "Weinen, Schluchzen" },
+        { "ru": "плащ", "plain": "плащ", "german": "Regenmantel" }
+      ],
+      "correct_index": 1,
+      "explanation_de": "`ч` ist eine kurze Affrikate (mit Verschluss, wie *tsch*), während `щ` ein langer, ununterbrochener weicher Zischlaut ist."
+    },
+    {
+      "id": "ru_l02_e06",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre das Wort und wähle die korrekte deutsche Übersetzung.",
+      "audio_text_ru": "подъе́зд",
+      "voice": "male",
+      "options": ["Hauseingang / Treppenhaus", "Wörterbuch", "Regenmantel", "Schlüssel"],
+      "correct_index": 0,
+      "explanation_de": "`подъе́зд` (mit trennendem Härtezeichen Ъ!) bedeutet „Hauseingang / Treppenhaus“."
+    },
+    {
+      "id": "ru_l02_e07",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den Satz und wähle die genau richtige Schreibung.",
+      "audio_text_ru": "На двери́ виси́т объявле́ние.",
+      "voice": "female",
+      "options": [
+        "На двери́ виси́т объявле́ние.",
+        "На двери́ виси́т обявле́ние.",
+        "На две́ре виси́т объявле́ние.",
+        "На двери́ виси́т объевле́ние."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Nach dem konsonantischen Präfix `об-` und vor `я` steht zwingend das Härtezeichen `Ъ` (`объявле́ние`)."
+    },
+    {
+      "id": "ru_l02_e08",
+      "type": "audio_comprehension",
+      "subtype": "logical_reply",
+      "prompt_de": "Höre die Frage und wähle die passende Antwort.",
+      "audio_text_ru": "Где мой ключ от кварти́ры?",
+      "voice": "male",
+      "options": [
+        "Он лежи́т ря́дом с тетра́дью.",
+        "Борщ о́чень горя́чий.",
+        "Э́та шко́ла ря́дом с ци́рком.",
+        "Весь день шёл дождь."
+      ],
+      "correct_index": 0,
+      "explanation_de": "Die Frage nach dem Schlüssel (`ключ`, m.) wird logisch mit `Он лежи́т ря́дом с тетра́дью.` („Er liegt neben dem Heft.“) beantwortet."
+    },
+    {
+      "id": "ru_l02_e09",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das korrekte Zeichen für die Lücke.",
+      "sentence_ru": "Моя́ сем___я́ живёт в Москве́.",
+      "sentence_de": "Meine Familie wohnt in Moskau.",
+      "options": ["ь", "ъ", "й", "ы"],
+      "correct_index": 0,
+      "explanation_de": "Im Wortinneren (nicht nach einem Präfix) trennt das **Weichheitszeichen Ь** den Konsonanten vom Vokal `я`, sodass `семья́` [sʲɪmʲˈja] lautet."
+    },
+    {
+      "id": "ru_l02_e10",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle das richtige Zeichen nach dem Präfix под-.",
+      "sentence_ru": "Наш под___е́зд — тре́тий спра́ва.",
+      "sentence_de": "Unser Hauseingang ist der dritte rechts.",
+      "options": ["ъ", "ь", "й", "о"],
+      "correct_index": 0,
+      "explanation_de": "Zwischen dem konsonantischen Präfix `под-` und dem iotierten Vokal `е` steht stets das **Härtezeichen Ъ** (`подъе́зд`)."
+    },
+    {
+      "id": "ru_l02_e11",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekt geschriebene Form nach der Zischlautregel.",
+      "sentence_ru": "На столе́ стои́т краси́вая ___.",
+      "sentence_de": "Auf dem Tisch steht eine schöne Tasse.",
+      "options": ["ча́шка", "чя́шка", "щя́шка", "ця́шка"],
+      "correct_index": 0,
+      "explanation_de": "Nach `ч` und `щ` steht niemals `я` oder `ю`, sondern immer `а` und `у`: **`ча́шка`**."
+    },
+    {
+      "id": "ru_l02_e12",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Mein Bruder möchte Unterricht nehmen.“",
+      "target_tokens": ["Мой", "брат", "хо́чет", "брать", "уро́ки."],
+      "distractors": ["бра́та", "беру́", "хотя́т"],
+      "translation_ru": "Мой брат хо́чет брать уро́ки.",
+      "voice": "male",
+      "explanation_de": "Subjekt: `мой брат` (hartes т); Infinitiv nach `хо́чет`: `брать` (weiches ть)."
+    },
+    {
+      "id": "ru_l02_e13",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Reichen Sie bitte das Salz.“",
+      "target_tokens": ["Переда́йте,", "пожа́луйста,", "соль."],
+      "distractors": ["со́ли", "сол", "дверь"],
+      "translation_ru": "Переда́йте, пожа́луйста, соль.",
+      "voice": "female",
+      "explanation_de": "Das feminine Nomen `соль` endet auf ein weiches `ль` und ist im Akkusativ formgleich mit dem Nominativ."
+    },
+    {
+      "id": "ru_l02_e14",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den kurzen Abschnitt und beantworte die Frage.",
+      "passage_ru": "По́сле шко́лы брат и дочь иду́т в цирк смотре́ть жира́фа. Ве́чером вся семья́ у́жинает вме́сте: на столе́ горя́чий борщ, хлеб и соль.",
+      "question_de": "Was steht abends auf dem Tisch?",
+      "options": [
+        "Heißer Borschtsch, Brot und Salz",
+        "Schwarzer Kaffee und Tee",
+        "Kreide und ein Wörterbuch",
+        "Ein Brief und ein Schlüssel"
+      ],
+      "correct_index": 0,
+      "explanation_de": "Der zweite Satz nennt wörtlich: `горя́чий борщ, хлеб и соль`."
+    },
+    {
+      "id": "ru_l02_e15",
+      "type": "matching_pairs",
+      "mode": "cyrillic_german",
+      "prompt_de": "Ordne die Wörter mit Weichheitszeichen und Zischlauten ihren Bedeutungen zu.",
+      "pairs": [
+        { "left": "слова́рь", "right": "Wörterbuch" },
+        { "left": "пло́щадь", "right": "Platz / Fläche" },
+        { "left": "вещь", "right": "Sache / Ding" },
+        { "left": "тетра́дь", "right": "Heft" },
+        { "left": "врач", "right": "Arzt" }
+      ],
+      "voice": "female",
+      "explanation_de": "Achten Sie auf den Unterschied zwischen femininen Nomen mit Ь (пло́щадь, вещь, тетра́дь) und maskulinen Nomen ohne Ь nach ч (врач)."
+    },
+    {
+      "id": "ru_l02_e16",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre genau hin: Unterscheide weiche Konsonanten und Zischlaute und ordne zu.",
+      "pairs": [
+        { "left": "Audio 1", "right": "борщ", "audio_ru": "борщ" },
+        { "left": "Audio 2", "right": "семья́", "audio_ru": "семья́" },
+        { "left": "Audio 3", "right": "маши́на", "audio_ru": "маши́на" },
+        { "left": "Audio 4", "right": "дверь", "audio_ru": "дверь" }
+      ],
+      "voice": "male",
+      "explanation_de": "Achten Sie auf langes weiches щ (`борщ`), trennendes ь (`семья́`), hartes ши (`маши́на`) und weiches рь (`дверь`)."
+    }
+  ]
+}

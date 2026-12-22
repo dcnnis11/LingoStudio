@@ -1,0 +1,1301 @@
+{
+  "id": 7,
+  "module_id": 1,
+  "language_code": "ru",
+  "title_de": "Pluralbildung, 7- & 8-Buchstaben-Regel & erste Alltagsdialoge",
+  "title_ru": "Мно́жественное число́ и пра́вила орфогра́фии",
+  "subtitle_de": "Regelmäßiger und unregelmäßiger Plural, Rechtschreibregeln und sicheres Sprechen im Alltag",
+  "level": "A1",
+  "estimated_minutes": 35,
+  "xp_reward": 160,
+  "summary_de": "Zum Abschluss von Modul 1 lernst du die Pluralbildung russischer Substantive — sowohl die regelmäßigen Endungen (-ы, -и, -а, -я) als auch die zwei goldenen Orthografieregeln (7- und 8-Buchstaben-Regel). Zudem prägst du dir die wichtigsten unregelmäßigen Pluralformen (друг → друзья́, дом → дома́, глаз → глаза́, ребёнок → де́ти) ein und wendest dein Wissen in kurzen Alltagsdialogen über Etikette und Geografie an.",
+  "grammar_sections": [
+    {
+      "heading_de": "1. Regelmäßige Pluralbildung (Мно́жественное число́)",
+      "body_md": "Der Nominativ Plural richtet sich nach dem **Genus** und dem **Stammauslaut** (hart vs. weich) im Singular:\n\n| Genus | Singular-Endung | Plural-Endung | Beispiele (Sg. → Pl.) |\n|---|---|---|---|\n| **Maskulinum** | harter Konsonant | **`-ы`** | стол → стол**ы́**, журна́л → журна́л**ы** |\n| **Maskulinum** | `-й`, `-ь` | **`-и`** | музе́й → музе́**и**, слова́рь → словар**и́** |\n| **Femininum** | `-а` (nach hartem Kons.) | **`-ы`** | страна́ → стра́н**ы**, у́лица → у́лиц**ы** |\n| **Femininum** | `-я`, `-ия`, `-ь` | **`-и`** | неде́ля → неде́л**и**, ста́нция → ста́нци**и**, ночь → но́ч**и** |\n| **Neutrum** | `-о` | **`-а`** | окно́ → о́кн**а**, ме́сто → мест**а́** |\n| **Neutrum** | `-е`, `-ие` | **`-я`** | мо́ре → мор**я́**, зда́ние → зда́ни**я** |\n\n**Wichtige Betonungswechsel:** Viele kurze Substantive verschieben im Plural die Betonung (z. B. `страна́ → стра́ны`, `окно́ → о́кна`, `мо́ре → моря́`, `сло́во → слова́`). Lerne die Pluralform deshalb immer direkt mit Betonungszeichen!",
+      "examples": [
+        {
+          "ru": "Здесь на́ши но́вые словари́ и журна́лы.",
+          "de": "Hier sind unsere neuen Wörterbücher und Zeitschriften.",
+          "note_de": "слова́рь (-ь → -и), журна́л (hart → -ы)",
+          "voice": "female"
+        },
+        {
+          "ru": "Э́ти ста́рые зда́ния о́чень краси́вые.",
+          "de": "Diese alten Gebäude sind sehr schön.",
+          "note_de": "зда́ние → зда́ния (Neutrum auf -ие)",
+          "voice": "male"
+        },
+        {
+          "ru": "О́кна в кла́ссе откры́ты.",
+          "de": "Die Fenster im Klassenzimmer sind geöffnet.",
+          "note_de": "окно́ → о́кна mit Betonungsverschiebung",
+          "voice": "female"
+        }
+      ]
+    },
+    {
+      "heading_de": "2. Die 7- und 8-Buchstaben-Regel der Rechtschreibung",
+      "body_md": "Diese beiden Orthografieregeln begleiten dich durch die **gesamte** russische Grammatik (Plural, Kasusendungen, Adjektive und Verben):\n\n### Die 7-Buchstaben-Regel: **`г, к, х, ж, ч, ш, щ`**\nNach den 3 Kehllauten (**г, к, х**) und den 4 Zischlauten (**ж, ч, ш, щ**) darf man **niemals `ы`**, sondern muss immer **`и`** schreiben!\n- `кни́га → кни́г**и**` (nicht `*кни́гы`!)\n- `язы́к → язык**и́**` (nicht `*языкы́`!)\n- `рука́ → ру́к**и**`, `врач → врач**и́**`, `каранда́ш → карандаш**и́**`, `това́рищ → това́рищ**и**`\n\n### Die 8-Buchstaben-Regel: **`г, к, х, ж, ч, ш, щ, ц`**\nNach diesen 8 Buchstaben darf man **niemals `ю` oder `я`**, sondern muss immer **`у` bzw. `а`** schreiben!\n- `учу́сь` (nicht `*учю́сь`), `пишу́` (nicht `*пишю́`), `живу́т` (nicht `*живют`)\n- `крича́т` (nicht `*кричят`), `нача́ть` (nicht `*начять`)\n\n*(Zusatz: Die 5-Buchstaben-Regel besagt, dass nach `ж, ч, ш, щ, ц` ein **unbetontes** `о` zu **`е`** wird, z. B. `не́мцем`, `хоро́шее`.)*",
+      "examples": [
+        {
+          "ru": "На столе́ лежа́т ру́чки, кни́ги и карандаши́.",
+          "de": "Auf dem Tisch liegen Kugelschreiber, Bücher und Bleistifte.",
+          "note_de": "7-Buchstaben-Regel nach к, г, ш → immer -и!",
+          "voice": "male"
+        },
+        {
+          "ru": "Хоро́шие врачи́ рабо́тают в э́той кли́нике.",
+          "de": "Gute Ärzte arbeiten in dieser Klinik.",
+          "note_de": "7-Buchstaben-Regel nach ч → врачи́",
+          "voice": "female"
+        },
+        {
+          "ru": "Мои́ бра́тья пишу́т? Нет, они́ ещё не пи́шут.",
+          "de": "Schreiben meine Brüder? Nein, sie schreiben noch nicht.",
+          "note_de": "8-Buchstaben-Regel nach ш → пи́шут (nie *пи́шют)",
+          "voice": "male"
+        }
+      ]
+    },
+    {
+      "heading_de": "3. Wichtige unregelmäßige Pluralformen (Ausnahmen)",
+      "body_md": "Eine Kerngruppe hochfrequenter Alltagswörter bildet den Plural nicht nach dem Standardmuster. Präge dir diese drei Hauptgruppen frühzeitig ein:\n\n| Gruppe | Singular | Plural | Deutsch |\n|---|---|---|---|\n| **Maskulina auf betontes `-а́ / -я́`** | дом, го́род, глаз, а́дрес, по́езд, па́спорт, учи́тель | дом**а́**, город**а́**, глаз**а́**, адрес**а́**, поезд**а́**, паспорт**а́**, учител**я́** | Häuser, Städte, Augen, Adressen, Züge, Pässe, Lehrer |\n| **Stamm auf `-ья` / `-ья́`** | брат, друг, сын, стул, де́рево | бра́т**ья**, друз**ья́**, сынов**ья́**, сту́л**ья**, дере́в**ья** | Brüder, Freunde, Söhne, Stühle, Bäume |\n| **Völlig unregelmäßig / Suppletiv** | челове́к, ребёнок, мать, дочь, и́мя | **лю́ди**, **де́ти**, ма́т**ери**, до́ч**ери**, им**ена́** | Menschen, Kinder, Mütter, Töchter, Namen |\n\n**Wichtiger Hinweis zu `глаз`:** Trotz der Auslautverhärtung [s] schreibt man den Plural **`глаза́`** (mit `з`!). Und `друг` wechselt den Konsonanten **`г → з`** vor **`-ья́`**: `друзья́`.",
+      "examples": [
+        {
+          "ru": "Мои́ друзья́ живу́т в ра́зных города́х.",
+          "de": "Meine Freunde leben in verschiedenen Städten.",
+          "note_de": "друг → друзья́; го́род → города́ (hier im Präpositiv Pl. города́х)",
+          "voice": "female"
+        },
+        {
+          "ru": "В но́вом райо́не высо́кие дома́ и краси́вые дере́вья.",
+          "de": "Im neuen Viertel stehen hohe Häuser und schöne Bäume.",
+          "note_de": "дом → дома́; де́рево → дере́вья",
+          "voice": "male"
+        },
+        {
+          "ru": "У неё зелёные глаза́ и о́чень до́брые де́ти.",
+          "de": "Sie hat grüne Augen und sehr liebe Kinder.",
+          "note_de": "глаз → глаза́; ребёнок → де́ти",
+          "voice": "female"
+        },
+        {
+          "ru": "Бра́тья и сёстры сидя́т за одно́м столо́м.",
+          "de": "Die Brüder und Schwestern sitzen an einem Tisch.",
+          "note_de": "брат → бра́тья; сестра́ → сёстры",
+          "voice": "male"
+        }
+      ]
+    }
+  ],
+  "merkkaesten": [
+    {
+      "kind": "merksatz",
+      "title_de": "Die 7-Buchstaben-Regel kurz & knapp",
+      "body_md": "Merke dir die Kombination **`г, к, х`** (Kehllaute) + **`ж, ч, ш, щ`** (Zischlaute). Nach diesen sieben Buchstaben schreibst du **nie `ы`**, sondern **immer `и`** (`кни́ги`, `врачи́`, `парки`, `реки́`)."
+    },
+    {
+      "kind": "achtung",
+      "title_de": "«до́ма» (zu Hause) vs. «дома́» (Häuser)!",
+      "body_md": "Die Betonung verändert die Bedeutung komplett:\n- **`до́ма`** (1. Silbe) = Adverb *zu Hause* (`Я сего́дня до́ма.`)\n- **`дома́`** (2. Silbe) = Plural *die Häuser* (`Э́то но́вые дома́.`)\n\nEbenso: `го́рода` (*der Stadt*, Gen. Sg.) vs. **`города́`** (*die Städte*, Nom. Pl.)!"
+    },
+    {
+      "kind": "eselsbruecke",
+      "title_de": "«лю́ди» und «де́ти» — wie im Englischen/Deutschen",
+      "body_md": "Genau wie *person → people* gibt es im Russischen **`челове́к`** (*Mensch*) → **`лю́ди`** (*Leute/Menschen*) und **`ребёнок`** (*Kind*) → **`де́ти`** (*Kinder*). Tipp: Nach Zahlen (2, 3, 5 …) benutzt man dennoch `челове́ка` (`два челове́ка`, `пять челове́к`)."
+    },
+    {
+      "kind": "kultur",
+      "title_de": "Warum russische Großstädte «адреса́» und «поезда́» lieben",
+      "body_md": "Die unregelmäßige Pluralendung **`-а́`** bei Maskulina (`дома́`, `города́`, `поезда́`, `паспорта́`, `адреса́`) ist im modernen Russisch tatsächlich **produktiv**: Noch vor 100 Jahren sagte man `дире́кторы` und `профе́ссоры`, heute gelten `директора́` und `профессора́` als völlig normaler Standard."
+    }
+  ],
+  "cultural_note": {
+    "title_de": "Unterwegs in Russland: Geografie, Entfernungen und Small Talk",
+    "body_md": "Auf einer Zugreise durch Russland — etwa von Moskau nach Irkutsk oder Kasan — kommen Mitreisende rasch ins Gespräch. Klassische Fragen lauten: `Вы из какого го́рода?` (*Aus welcher Stadt kommen Sie?*), `Каки́е города́ вы уже́ ви́дели?` (*Welche Städte haben Sie schon gesehen?*) und `У вас есть де́ти?` (*Haben Sie Kinder?*). Gastfreundschaft wird großgeschrieben: Oft teilt man mitgenommenes Essen (`пирожки́`, `я́блоки`, `чай`) und tauscht am Ende der Fahrt **`адреса́`** oder Kontaktdaten aus."
+  },
+  "vocabulary": [
+    {
+      "id": "ru_l07_v01",
+      "word": "друг",
+      "plain": "друг",
+      "transliteration": "drug",
+      "german": "Freund (Pl.: друзья́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "дру́га",
+        "nominative_pl": "друзья́",
+        "animate": true
+      },
+      "example_ru": "Мои́ друзья́ уже́ ждут нас в кафе́.",
+      "example_de": "Meine Freunde warten schon im Café auf uns.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v02",
+      "word": "дом",
+      "plain": "дом",
+      "transliteration": "dom",
+      "german": "Haus (Pl.: дома́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "до́ма",
+        "nominative_pl": "дома́",
+        "animate": false
+      },
+      "example_ru": "На э́той у́лице о́чень краси́вые дома́.",
+      "example_de": "In dieser Straße stehen sehr schöne Häuser.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v03",
+      "word": "глаз",
+      "plain": "глаз",
+      "transliteration": "glaz",
+      "german": "Auge (Pl.: глаза́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "гла́за",
+        "nominative_pl": "глаза́",
+        "animate": false
+      },
+      "example_ru": "У неё больши́е ка́рие глаза́.",
+      "example_de": "Sie hat große braune Augen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v04",
+      "word": "го́род",
+      "plain": "город",
+      "transliteration": "gorod",
+      "german": "Stadt (Pl.: города́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "го́рода",
+        "nominative_pl": "города́",
+        "animate": false
+      },
+      "example_ru": "Мы лю́бим путеше́ствовать и смотре́ть но́вые города́.",
+      "example_de": "Wir reisen gern und schauen uns neue Städte an.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v05",
+      "word": "а́дрес",
+      "plain": "адрес",
+      "transliteration": "adres",
+      "german": "Adresse (Pl.: адреса́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "а́дреса",
+        "nominative_pl": "адреса́",
+        "animate": false
+      },
+      "example_ru": "Запиши́те, пожа́луйста, ва́ши адреса́.",
+      "example_de": "Schreiben Sie bitte Ihre Adressen auf.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v06",
+      "word": "по́езд",
+      "plain": "поезд",
+      "transliteration": "pojezd",
+      "german": "Zug (Pl.: поезда́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "по́езда",
+        "nominative_pl": "поезда́",
+        "animate": false
+      },
+      "example_ru": "Поезда́ в Петербу́рг хо́дят ка́ждый час.",
+      "example_de": "Die Züge nach Petersburg fahren jede Stunde.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v07",
+      "word": "па́спорт",
+      "plain": "паспорт",
+      "transliteration": "pasport",
+      "german": "Reisepass (Pl.: паспорта́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "па́спорта",
+        "nominative_pl": "паспорта́",
+        "animate": false
+      },
+      "example_ru": "Покажи́те, пожа́луйста, ва́ши паспорта́.",
+      "example_de": "Zeigen Sie bitte Ihre Reisepässe.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v08",
+      "word": "брат",
+      "plain": "брат",
+      "transliteration": "brat",
+      "german": "Bruder (Pl.: бра́тья)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "бра́та",
+        "nominative_pl": "бра́тья",
+        "animate": true
+      },
+      "example_ru": "Мои́ бра́тья живу́т в Калинингра́де.",
+      "example_de": "Meine Brüder wohnen in Kaliningrad.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v09",
+      "word": "сын",
+      "plain": "сын",
+      "transliteration": "syn",
+      "german": "Sohn (Pl.: сыновья́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сы́на",
+        "nominative_pl": "сыновья́",
+        "animate": true
+      },
+      "example_ru": "Их сыновья́ хорошо́ игра́ют в футбо́л.",
+      "example_de": "Ihre Söhne spielen gut Fußball.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v10",
+      "word": "сестра́",
+      "plain": "сестра",
+      "transliteration": "sestra",
+      "german": "Schwester (Pl.: сёстры)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "сестры́",
+        "nominative_pl": "сёстры",
+        "animate": true
+      },
+      "example_ru": "Мои́ сёстры у́чатся в университе́те.",
+      "example_de": "Meine Schwestern studieren an der Universität.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v11",
+      "word": "челове́к",
+      "plain": "человек",
+      "transliteration": "chelovek",
+      "german": "Mensch (Pl.: лю́ди)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "челове́ка",
+        "nominative_pl": "лю́ди",
+        "animate": true
+      },
+      "example_ru": "Здесь рабо́тают о́чень до́брые лю́ди.",
+      "example_de": "Hier arbeiten sehr nette Menschen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v12",
+      "word": "ребёнок",
+      "plain": "ребёнок",
+      "transliteration": "rebjonok",
+      "german": "Kind (Pl.: де́ти)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ребёнка",
+        "nominative_pl": "де́ти",
+        "animate": true
+      },
+      "example_ru": "Де́ти игра́ют во дворе́.",
+      "example_de": "Die Kinder spielen im Hof.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v13",
+      "word": "мать",
+      "plain": "мать",
+      "transliteration": "mat'",
+      "german": "Mutter (Pl.: ма́тери)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ма́тери",
+        "nominative_pl": "ма́тери",
+        "animate": true
+      },
+      "example_ru": "Все ма́тери гордя́тся свои́ми детьми́.",
+      "example_de": "Alle Mütter sind stolz auf ihre Kinder.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v14",
+      "word": "дочь",
+      "plain": "дочь",
+      "transliteration": "doch'",
+      "german": "Tochter (Pl.: до́чери)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "до́чери",
+        "nominative_pl": "до́чери",
+        "animate": true
+      },
+      "example_ru": "У них две тала́нтливые до́чери.",
+      "example_de": "Sie haben zwei talentierte Töchter.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v15",
+      "word": "стул",
+      "plain": "стул",
+      "transliteration": "stul",
+      "german": "Stuhl (Pl.: сту́лья)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "сту́ла",
+        "nominative_pl": "сту́лья",
+        "animate": false
+      },
+      "example_ru": "Поста́вь, пожа́луйста, сту́лья вокру́г стола́.",
+      "example_de": "Stell bitte die Stühle um den Tisch.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v16",
+      "word": "де́рево",
+      "plain": "дерево",
+      "transliteration": "derevo",
+      "german": "Baum (Pl.: дере́вья)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "де́рева",
+        "nominative_pl": "дере́вья",
+        "animate": false
+      },
+      "example_ru": "О́сенью дере́вья в па́рке золоты́е.",
+      "example_de": "Im Herbst sind die Bäume im Park golden.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v17",
+      "word": "врач",
+      "plain": "врач",
+      "transliteration": "vrach",
+      "german": "Arzt (Pl.: врачи́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "врача́",
+        "nominative_pl": "врачи́",
+        "animate": true
+      },
+      "example_ru": "В э́той больни́це о́пытные врачи́.",
+      "example_de": "In diesem Krankenhaus gibt es erfahrene Ärzte.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v18",
+      "word": "каранда́ш",
+      "plain": "карандаш",
+      "transliteration": "karandash",
+      "german": "Bleistift (Pl.: карандаши́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "карандаша́",
+        "nominative_pl": "карандаши́",
+        "animate": false
+      },
+      "example_ru": "В пена́ле лежа́т цветны́е карандаши́.",
+      "example_de": "Im Mäppchen liegen Buntstifte.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v19",
+      "word": "ру́чка",
+      "plain": "ручка",
+      "transliteration": "ruchka",
+      "german": "Kugelschreiber; Griff (Pl.: ру́чки)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ру́чки",
+        "nominative_pl": "ру́чки",
+        "animate": false
+      },
+      "example_ru": "Где мои́ си́ние ру́чки?",
+      "example_de": "Wo sind meine blauen Kugelschreiber?",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v20",
+      "word": "кни́га",
+      "plain": "книга",
+      "transliteration": "kniga",
+      "german": "Buch (Pl.: кни́ги)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "кни́ги",
+        "nominative_pl": "кни́ги",
+        "animate": false
+      },
+      "example_ru": "Э́ти кни́ги о́чень интере́сные.",
+      "example_de": "Diese Bücher sind sehr interessant.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v21",
+      "word": "журна́л",
+      "plain": "журнал",
+      "transliteration": "zhurnal",
+      "german": "Zeitschrift (Pl.: журна́лы)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "журна́ла",
+        "nominative_pl": "журна́лы",
+        "animate": false
+      },
+      "example_ru": "На столе́ лежа́т ста́рые журна́лы.",
+      "example_de": "Auf dem Tisch liegen alte Zeitschriften.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v22",
+      "word": "газе́та",
+      "plain": "газета",
+      "transliteration": "gazeta",
+      "german": "Zeitung (Pl.: газе́ты)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "газе́ты",
+        "nominative_pl": "газе́ты",
+        "animate": false
+      },
+      "example_ru": "Де́душка ка́ждое у́тро покупа́ет газе́ты.",
+      "example_de": "Opa kauft jeden Morgen Zeitungen.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v23",
+      "word": "у́лица",
+      "plain": "улица",
+      "transliteration": "ulitsa",
+      "german": "Straße (Pl.: у́лицы)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "у́лицы",
+        "nominative_pl": "у́лицы",
+        "animate": false
+      },
+      "example_ru": "У́лицы в це́нтре о́чень широ́кие.",
+      "example_de": "Die Straßen im Zentrum sind sehr breit.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v24",
+      "word": "река́",
+      "plain": "река",
+      "transliteration": "reka",
+      "german": "Fluss (Pl.: ре́ки)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "реки́",
+        "nominative_pl": "ре́ки",
+        "animate": false
+      },
+      "example_ru": "Во́лга и Енисе́й — вели́кие ре́ки Росси́и.",
+      "example_de": "Wolga und Jenissej sind große Flüsse Russlands.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v25",
+      "word": "о́зеро",
+      "plain": "озеро",
+      "transliteration": "ozero",
+      "german": "See (Pl.: озёра)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "о́зера",
+        "nominative_pl": "озёра",
+        "animate": false
+      },
+      "example_ru": "В Каре́лии о́чень чи́стые озёра.",
+      "example_de": "In Karelien gibt es sehr klare Seen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v26",
+      "word": "гора́",
+      "plain": "гора",
+      "transliteration": "gora",
+      "german": "Berg (Pl.: го́ры)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "горы́",
+        "nominative_pl": "го́ры",
+        "animate": false
+      },
+      "example_ru": "Кавка́зские го́ры о́чень высо́кие.",
+      "example_de": "Die Kaukasusberge sind sehr hoch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v27",
+      "word": "лес",
+      "plain": "лес",
+      "transliteration": "les",
+      "german": "Wald (Pl.: леса́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ле́са",
+        "nominative_pl": "леса́",
+        "animate": false
+      },
+      "example_ru": "В Сиби́ри густы́е зелёные леса́.",
+      "example_de": "In Sibirien gibt es dichte grüne Wälder.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v28",
+      "word": "о́стров",
+      "plain": "остров",
+      "transliteration": "ostrov",
+      "german": "Insel (Pl.: острова́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "о́строва",
+        "nominative_pl": "острова́",
+        "animate": false
+      },
+      "example_ru": "На Байка́ле есть краси́вые острова́.",
+      "example_de": "Auf dem Baikalsee gibt es schöne Inseln.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v29",
+      "word": "парк",
+      "plain": "парк",
+      "transliteration": "park",
+      "german": "Park (Pl.: па́рки)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "па́рка",
+        "nominative_pl": "па́рки",
+        "animate": false
+      },
+      "example_ru": "Ле́том па́рки полны́ люде́й.",
+      "example_de": "Im Sommer sind die Parks voller Menschen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v30",
+      "word": "эта́ж",
+      "plain": "этаж",
+      "transliteration": "etazh",
+      "german": "Stockwerk (Pl.: этажи́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "этажа́",
+        "nominative_pl": "этажи́",
+        "animate": false
+      },
+      "example_ru": "В э́том зда́нии ве́рхние этажи́ све́тлые.",
+      "example_de": "In diesem Gebäude sind die oberen Stockwerke hell.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v31",
+      "word": "нож",
+      "plain": "нож",
+      "transliteration": "nozh",
+      "german": "Messer (Pl.: ножи́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ножа́",
+        "nominative_pl": "ножи́",
+        "animate": false
+      },
+      "example_ru": "О́стрые ножи́ лежа́т в я́щике.",
+      "example_de": "Die scharfen Messer liegen in der Schublade.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v32",
+      "word": "ключ",
+      "plain": "ключ",
+      "transliteration": "kljuch",
+      "german": "Schlüssel (Pl.: ключи́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ключа́",
+        "nominative_pl": "ключи́",
+        "animate": false
+      },
+      "example_ru": "Извини́, где твои́ ключи́?",
+      "example_de": "Entschuldige, wo sind deine Schlüssel?",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v33",
+      "word": "плащ",
+      "plain": "плащ",
+      "transliteration": "plashch",
+      "german": "Regenmantel (Pl.: плащи́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "плаща́",
+        "nominative_pl": "плащи́",
+        "animate": false
+      },
+      "example_ru": "В дождь лю́ди но́сят плащи́ и зонты́.",
+      "example_de": "Bei Regen tragen die Menschen Regenmäntel und Schirme.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v34",
+      "word": "ме́сто",
+      "plain": "место",
+      "transliteration": "mesto",
+      "german": "Platz, Ort (Pl.: места́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "ме́ста",
+        "nominative_pl": "места́",
+        "animate": false
+      },
+      "example_ru": "Э́ти места́ свобо́дны, сади́тесь!",
+      "example_de": "Diese Plätze sind frei, nehmen Sie Platz!",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v35",
+      "word": "сло́во",
+      "plain": "слово",
+      "transliteration": "slovo",
+      "german": "Wort (Pl.: слова́)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "сло́ва",
+        "nominative_pl": "слова́",
+        "animate": false
+      },
+      "example_ru": "Я уже́ зна́ю мно́гие ру́сские слова́.",
+      "example_de": "Ich kenne schon viele russische Wörter.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v36",
+      "word": "пра́вило",
+      "plain": "правило",
+      "transliteration": "pravilo",
+      "german": "Regel (Pl.: пра́вила)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "n",
+        "genitive_sg": "пра́вила",
+        "nominative_pl": "пра́вила",
+        "animate": false
+      },
+      "example_ru": "Э́ти пра́вила легко́ запо́мнить.",
+      "example_de": "Diese Regeln sind leicht zu merken.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v37",
+      "word": "тради́ция",
+      "plain": "традиция",
+      "transliteration": "traditsija",
+      "german": "Tradition (Pl.: тради́ции)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "тради́ции",
+        "nominative_pl": "тради́ции",
+        "animate": false
+      },
+      "example_ru": "У на́шей семьи́ есть ста́рые тради́ции.",
+      "example_de": "Unsere Familie hat alte Traditionen.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v38",
+      "word": "роди́тели",
+      "plain": "родители",
+      "transliteration": "roditeli",
+      "german": "Eltern (nur Plural)",
+      "pos": "noun",
+      "grammar": {
+        "gender": "pl",
+        "genitive_sg": "-",
+        "nominative_pl": "роди́тели",
+        "animate": true
+      },
+      "example_ru": "Мои́ роди́тели сего́дня прие́дут в го́сти.",
+      "example_de": "Meine Eltern kommen heute zu Besuch.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v39",
+      "word": "ра́зный",
+      "plain": "разный",
+      "transliteration": "raznyj",
+      "german": "verschieden, unterschiedlich",
+      "pos": "adjective",
+      "grammar": {
+        "notes": "Plural: ра́зные"
+      },
+      "example_ru": "Лю́ди живу́т в ра́зных страна́х.",
+      "example_de": "Menschen leben in verschiedenen Ländern.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v40",
+      "word": "сади́ться",
+      "plain": "садиться",
+      "transliteration": "sadit'sja",
+      "german": "sich setzen, Platz nehmen",
+      "pos": "verb",
+      "grammar": {
+        "aspect": "impf",
+        "aspect_pair": "сесть",
+        "conjugation": "II",
+        "form_1sg": "сажу́сь",
+        "form_3pl": "садя́тся",
+        "case_government": "куда́? (на/в + Akk.)"
+      },
+      "example_ru": "Сади́тесь, пожа́луйста, вот свобо́дные сту́лья.",
+      "example_de": "Nehmen Sie bitte Platz, hier sind freie Stühle.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v41",
+      "word": "нога́",
+      "plain": "нога",
+      "transliteration": "noga",
+      "german": "Bein, Fuß",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "ноги́",
+        "nominative_pl": "но́ги",
+        "animate": false,
+        "notes": "7-Buchstaben-Regel: г → ги; Akzentwechsel im Pl."
+      },
+      "example_ru": "По́сле прогу́лки у меня́ уста́ли но́ги.",
+      "example_de": "Nach dem Spaziergang tun mir die Beine weh / sind meine Beine müde.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v42",
+      "word": "па́лец",
+      "plain": "палец",
+      "transliteration": "palec",
+      "german": "Finger, Zeh",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "па́льца",
+        "nominative_pl": "па́льцы",
+        "animate": false,
+        "notes": "flüchtiges е in allen obliquen Formen"
+      },
+      "example_ru": "У меня́ замёрзли па́льцы без перча́ток.",
+      "example_de": "Mir sind ohne Handschuhe die Finger gefroren.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v43",
+      "word": "звезда́",
+      "plain": "звезда",
+      "transliteration": "zvezda",
+      "german": "Stern",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "звезды́",
+        "nominative_pl": "звёзды",
+        "animate": false,
+        "notes": "Plural mit Stammwechsel е → ё"
+      },
+      "example_ru": "Но́чью в не́бе видны́ я́ркие звёзды.",
+      "example_de": "Nachts sieht man am Himmel helle Sterne.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v44",
+      "word": "пти́ца",
+      "plain": "птица",
+      "transliteration": "ptica",
+      "german": "Vogel",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "пти́цы",
+        "nominative_pl": "пти́цы",
+        "animate": true,
+        "notes": "nach ц im Plural immer -ы"
+      },
+      "example_ru": "У́тром в па́рке пою́т пти́цы.",
+      "example_de": "Morgens singen im Park die Vögel.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v45",
+      "word": "луна́",
+      "plain": "луна",
+      "transliteration": "luna",
+      "german": "Mond",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "луны́",
+        "nominative_pl": "лу́ны",
+        "animate": false,
+        "notes": "Akzentwechsel im Plural"
+      },
+      "example_ru": "Сего́дня но́чью све́тит по́лная луна́.",
+      "example_de": "Heute Nacht scheint der Vollmond.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v46",
+      "word": "ка́мень",
+      "plain": "камень",
+      "transliteration": "kamen'",
+      "german": "Stein",
+      "pos": "noun",
+      "grammar": {
+        "gender": "m",
+        "genitive_sg": "ка́мня",
+        "nominative_pl": "ка́мни",
+        "animate": false,
+        "notes": "flüchtiges е; weicher Stamm → -и im Pl."
+      },
+      "example_ru": "На берегу́ реки́ лежа́т гла́дкие ка́мни.",
+      "example_de": "Am Flussufer liegen glatte Steine.",
+      "voice": "male"
+    },
+    {
+      "id": "ru_l07_v47",
+      "word": "пе́сня",
+      "plain": "песня",
+      "transliteration": "pesnja",
+      "german": "Lied",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "пе́сни",
+        "nominative_pl": "пе́сни",
+        "animate": false,
+        "notes": "weicher Stamm auf -ня → -и im Pl."
+      },
+      "example_ru": "Мы ча́сто слу́шаем ру́сские пе́сни.",
+      "example_de": "Wir hören oft russische Lieder.",
+      "voice": "female"
+    },
+    {
+      "id": "ru_l07_v48",
+      "word": "трава́",
+      "plain": "трава",
+      "transliteration": "trava",
+      "german": "Gras",
+      "pos": "noun",
+      "grammar": {
+        "gender": "f",
+        "genitive_sg": "травы́",
+        "nominative_pl": "тра́вы",
+        "animate": false,
+        "notes": "Plural тра́вы bedeutet meist 'Kräuter / Gräser'"
+      },
+      "example_ru": "Весно́й во дворе́ растёт све́жая трава́.",
+      "example_de": "Im Frühling wächst im Hof frisches Gras.",
+      "voice": "male"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "ru_l07_d01",
+      "title_de": "Im Zug: Wohin reisen Sie?",
+      "title_ru": "В по́езде до Каза́ни",
+      "context_de": "Zwei Reisende teilen sich ein Abteil auf dem Weg von Moskau nach Kasan.",
+      "lines": [
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "До́брый ве́чер! Извини́те, э́ти места́ свобо́дны?",
+          "de": "Guten Abend! Entschuldigen Sie, sind diese Plätze frei?",
+          "note_de": "ме́сто → места́ (Neutrum-Plural)."
+        },
+        {
+          "speaker": "Андре́й",
+          "voice": "male",
+          "ru": "Да, пожа́луйста, сади́тесь! Вот и ва́ши ключи́ упа́ли.",
+          "de": "Ja, bitte, setzen Sie sich! Und hier sind Ihre Schlüssel heruntergefallen.",
+          "note_de": "ключ → ключи́ (7-Buchstaben-Regel nach ч)."
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Ой, большо́е спаси́бо! Я е́ду в Каза́нь. Там живу́т мои́ друзья́ и роди́тели.",
+          "de": "Oh, vielen Dank! Ich fahre nach Kasan. Dort wohnen meine Freunde und Eltern.",
+          "note_de": "друг → друзья́ (unregelmäßig); роди́тели nur Plural."
+        },
+        {
+          "speaker": "Андре́й",
+          "voice": "male",
+          "ru": "Замеча́тельно! Мне о́чень нра́вятся ста́рые города́ на Во́лге — там краси́вые у́лицы и широ́кие ре́ки.",
+          "de": "Wunderbar! Mir gefallen die alten Städte an der Wolga sehr — dort gibt es schöne Straßen und breite Flüsse.",
+          "note_de": "го́род → города́; река́ → ре́ки (7-Buchstaben-Regel)."
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "А у вас есть де́ти?",
+          "de": "Und haben Sie Kinder?",
+          "note_de": "ребёнок → де́ти (suppletiver Plural)."
+        },
+        {
+          "speaker": "Андре́й",
+          "voice": "male",
+          "ru": "Да, два сы́на. Они́ уже́ гото́вят паспорта́ для пое́здки в Берли́н!",
+          "de": "Ja, zwei Söhne. Sie bereiten schon ihre Pässe für eine Reise nach Berlin vor!",
+          "note_de": "па́спорт → паспорта́ (unregelmäßiger Plural auf -а́)."
+        },
+        {
+          "speaker": "Еле́на",
+          "voice": "female",
+          "ru": "Как здо́рово! Прия́тного пути́!",
+          "de": "Wie toll! Gute Reise!",
+          "note_de": "Feste Reisewunsch-Formel im Genitiv."
+        }
+      ]
+    }
+  ],
+  "reading_passage": {
+    "id": "ru_l07_r01",
+    "title_de": "Städte, Flüsse und Menschen in Russland",
+    "title_ru": "Города́, ре́ки и лю́ди Росси́и",
+    "text_ru": "Росси́я — страна́ контра́стов. Здесь есть огро́мные города́, таки́е как Москва́, Санкт-Петербу́рг и Новосиби́рск, но та́кже ти́хие дере́вни и густы́е леса́. Высо́кие го́ры Кавка́за, чи́стые озёра Каре́лии и дли́нные ре́ки Сиби́ри удивля́ют ка́ждого тури́ста. По всей стране́ хо́дят ско́рые поезда́, а ле́том па́рки и у́лицы полны́ люде́й. В выходны́е ма́тери, отцы́ и де́ти гуля́ют вме́сте. Мои́ ру́сские друзья́ ча́сто повторя́ют посло́вицу: «Ста́рый друг лу́чше но́вых двух!» Зна́ние языка́, кни́ги и пра́вила ве́жливости помога́ют находи́ть друзе́й в любо́м ме́сте. Ка́ждый но́вый го́род да́рит нам тёплые воспомина́ния и но́вые адреса́.",
+    "translation_de": "Russland ist ein Land der Kontraste. Hier gibt es riesige Städte wie Moskau, Sankt Petersburg und Nowosibirsk, aber auch stille Dörfer und dichte Wälder. Die hohen Berge des Kaukasus, die klaren Seen Kareliens und die langen Flüsse Sibiriens versetzen jeden Touristen in Staunen. Im ganzen Land fahren Schnellzüge, und im Sommer sind Parks und Straßen voller Menschen. Am Wochenende gehen Mütter, Väter und Kinder gemeinsam spazieren. Meine russischen Freunde wiederholen oft das Sprichwort: „Ein alter Freund ist besser als zwei neue!“ Sprachkenntnisse, Bücher und Höflichkeitsregeln helfen dabei, an jedem Ort Freunde zu finden. Jede neue Stadt schenkt uns warme Erinnerungen und neue Adressen.",
+    "notes_de": "Im Text findest du fast alle Pluraltypen dieser Lektion gebündelt: unregelmäßige `-а́`-Plurale (`города́`, `леса́`, `поезда́`), `-ья́`-Plurale (`друзья́`), suppletive Plurale (`лю́ди`, `де́ти`), die 7-Buchstaben-Regel (`ре́ки`, `па́рки`, `кни́ги`), Neutrum-Plurale (`озёра`, `пра́вила`) und Betonungsverschiebungen (`го́ры` von `гора́`)."
+  },
+  "exercises": [
+    {
+      "id": "ru_l07_e01",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle den korrekten Plural von «кни́га» (7-Buchstaben-Regel beachten!).",
+      "sentence_ru": "На столе́ лежа́т но́вые ___.",
+      "sentence_de": "Auf dem Tisch liegen neue Bücher.",
+      "options": [
+        "кни́гы",
+        "кни́ги",
+        "кни́га",
+        "кни́ге"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Nach **`г`** verbietet die 7-Buchstaben-Regel `ы` — man schreibt immer **`и`**: **`кни́ги`**."
+    },
+    {
+      "id": "ru_l07_e02",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle den unregelmäßigen Plural von «друг».",
+      "sentence_ru": "Мои́ ___ живу́т в Санкт-Петербу́рге.",
+      "sentence_de": "Meine Freunde wohnen in Sankt Petersburg.",
+      "options": [
+        "дру́ги",
+        "дру́гы",
+        "друзья́",
+        "друзе́й"
+      ],
+      "correct_index": 2,
+      "voice": "male",
+      "explanation_de": "`друг` bildet den unregelmäßigen Nominativ Plural mit Konsonantenwechsel `г → з` und Endung `-ья́`: **`друзья́`**."
+    },
+    {
+      "id": "ru_l07_e03",
+      "type": "matching_pairs",
+      "mode": "nom_case",
+      "prompt_de": "Ordne jedem Singular seinen korrekten Nominativ Plural zu.",
+      "pairs": [
+        {
+          "left": "челове́к",
+          "right": "лю́ди"
+        },
+        {
+          "left": "ребёнок",
+          "right": "де́ти"
+        },
+        {
+          "left": "глаз",
+          "right": "глаза́"
+        },
+        {
+          "left": "стул",
+          "right": "сту́лья"
+        },
+        {
+          "left": "дом",
+          "right": "дома́"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Alle fünf Paare gehören zu den wichtigsten unregelmäßigen Pluralformen im Russischen."
+    },
+    {
+      "id": "ru_l07_e04",
+      "type": "minimal_pair",
+      "prompt_de": "Höre auf die Betonung: Bedeutet das Wort ‚zu Hause‘ oder ‚Häuser‘?",
+      "audio_text_ru": "дома́",
+      "voice": "male",
+      "phonetic_focus_de": "Betonungsminimalpaar: до́ма (zu Hause) vs. дома́ (Häuser)",
+      "options": [
+        {
+          "ru": "до́ма",
+          "plain": "дома",
+          "german": "zu Hause (Adv.)"
+        },
+        {
+          "ru": "дома́",
+          "plain": "дома",
+          "german": "Häuser (Pl.)"
+        }
+      ],
+      "correct_index": 1,
+      "explanation_de": "Hier liegt die Betonung auf der **zweiten** Silbe (`дома́`), also ist der Plural *die Häuser* gemeint."
+    },
+    {
+      "id": "ru_l07_e05",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „In diesem Viertel stehen hohe Häuser und Bäume.“",
+      "target_tokens": [
+        "Здесь",
+        "высо́кие",
+        "дома́",
+        "и",
+        "дере́вья."
+      ],
+      "distractors": [
+        "до́ма",
+        "до́мы",
+        "де́рева"
+      ],
+      "translation_ru": "Здесь высо́кие дома́ и дере́вья.",
+      "voice": "female",
+      "explanation_de": "`дом → дома́` (Betonung hinten!) und `де́рево → дере́вья` (unregelmäßig auf `-ья`)."
+    },
+    {
+      "id": "ru_l07_e06",
+      "type": "audio_comprehension",
+      "subtype": "meaning",
+      "prompt_de": "Höre den Satz und wähle die korrekte deutsche Übersetzung.",
+      "audio_text_ru": "Покажи́те, пожа́луйста, ва́ши паспорта́ и адреса́.",
+      "voice": "male",
+      "options": [
+        "Zeigen Sie bitte Ihren Reisepass und Ihren Namen.",
+        "Zeigen Sie bitte Ihre Reisepässe und Ihre Adressen.",
+        "Schreiben Sie bitte die Städte und Straßen auf.",
+        "Nehmen Sie bitte Ihre Schlüssel und Mäntel."
+      ],
+      "correct_index": 1,
+      "explanation_de": "`паспорта́` (*Reisepässe*) und `адреса́` (*Adressen*) sind beide unregelmäßige Maskulin-Plurale auf **`-а́`**."
+    },
+    {
+      "id": "ru_l07_e07",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Verbform nach der 8-Buchstaben-Regel.",
+      "sentence_ru": "В на́шем кла́ссе ученики́ мно́го ___.",
+      "sentence_de": "In unserer Klasse schreiben die Schüler viel.",
+      "options": [
+        "пи́шют",
+        "пи́шут",
+        "пи́шу",
+        "пи́шя"
+      ],
+      "correct_index": 1,
+      "voice": "female",
+      "explanation_de": "Nach **`ш`** verbietet die 8-Buchstaben-Regel `ю` — es steht immer **`у`**: **`пи́шут`**."
+    },
+    {
+      "id": "ru_l07_e08",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den kurzen Text und beantworte die Frage.",
+      "passage_ru": "В суббо́ту у нас в гостя́х все на́ши бра́тья, сёстры и их де́ти. Мы ста́вим но́вые сту́лья вокру́г стола́, а пото́м идём в парк смотре́ть на высо́кие дере́вья и о́зеро.",
+      "question_de": "Welche unregelmäßigen Plurale stehen im Text?",
+      "options": [
+        "бра́тья, де́ти, сту́лья, дере́вья",
+        "сёстры, о́зеро, парк, стол",
+        "дома́, глаза́, паспорта́",
+        "врачи́, ключи́, ножи́"
+      ],
+      "correct_index": 0,
+      "explanation_de": "`бра́тья` (`брат`), `де́ти` (`ребёнок`), `сту́лья` (`стул`) und `дере́вья` (`де́рево`) sind allesamt unregelmäßige Pluralformen."
+    },
+    {
+      "id": "ru_l07_e09",
+      "type": "matching_pairs",
+      "mode": "audio_cyrillic",
+      "prompt_de": "Höre jeden Plural und ordne ihn der richtigen kyrillischen Form zu.",
+      "pairs": [
+        {
+          "left": "Audio 1",
+          "right": "врачи́",
+          "audio_ru": "врачи́"
+        },
+        {
+          "left": "Audio 2",
+          "right": "города́",
+          "audio_ru": "города́"
+        },
+        {
+          "left": "Audio 3",
+          "right": "о́кна",
+          "audio_ru": "о́кна"
+        },
+        {
+          "left": "Audio 4",
+          "right": "ключи́",
+          "audio_ru": "ключи́"
+        }
+      ],
+      "voice": "female",
+      "explanation_de": "Beachte die Betonungen: `врачи́`, `города́`, `о́кна` (1. Silbe!) und `ключи́`."
+    },
+    {
+      "id": "ru_l07_e10",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Diese Plätze sind frei, nehmen Sie Platz!“",
+      "target_tokens": [
+        "Э́ти",
+        "места́",
+        "свобо́дны,",
+        "сади́тесь!"
+      ],
+      "distractors": [
+        "ме́сто",
+        "ме́сты",
+        "Э́тот"
+      ],
+      "translation_ru": "Э́ти места́ свобо́дны, сади́тесь!",
+      "voice": "male",
+      "explanation_de": "`ме́сто` (n.) bildet den Plural `места́` mit Betonung auf `-а́`; dazu passen das Pluralpronomen `э́ти` und die Kurzform `свобо́дны`."
+    },
+    {
+      "id": "ru_l07_e11",
+      "type": "grammar_cloze",
+      "prompt_de": "Wähle die korrekte Pluralform von «река́».",
+      "sentence_ru": "В Росси́и о́чень дли́нные ___.",
+      "sentence_de": "In Russland gibt es sehr lange Flüsse.",
+      "options": [
+        "ре́кы",
+        "реки́",
+        "ре́ки",
+        "ре́ка"
+      ],
+      "correct_index": 2,
+      "voice": "female",
+      "explanation_de": "Achte auf zwei Dinge: 1. 7-Buchstaben-Regel nach `к` → **`и`**, 2. Betonung wandert nach vorn → **`ре́ки`** (`реки́` wäre Genitiv Singular!)."
+    },
+    {
+      "id": "ru_l07_e12",
+      "type": "minimal_pair",
+      "prompt_de": "Höre auf die Betonung: Singular ‚der Stadt‘ (Genitiv) oder Plural ‚die Städte‘?",
+      "audio_text_ru": "го́рода",
+      "voice": "female",
+      "phonetic_focus_de": "Betonungsminimalpaar: го́рода (Gen. Sg.) vs. города́ (Nom. Pl.)",
+      "options": [
+        {
+          "ru": "го́рода",
+          "plain": "города",
+          "german": "der Stadt (Gen. Sg.)"
+        },
+        {
+          "ru": "города́",
+          "plain": "города",
+          "german": "die Städte (Nom. Pl.)"
+        }
+      ],
+      "correct_index": 0,
+      "explanation_de": "Die Betonung liegt auf der **ersten** Silbe (`го́рода`), also hörst du den Genitiv Singular (*der Stadt*)."
+    },
+    {
+      "id": "ru_l07_e13",
+      "type": "word_bank",
+      "prompt_de": "Baue den russischen Satz: „Sie hat zwei talentierte Töchter.“",
+      "target_tokens": [
+        "У",
+        "неё",
+        "две",
+        "тала́нтливые",
+        "до́чери."
+      ],
+      "distractors": [
+        "до́чи",
+        "дочь",
+        "два"
+      ],
+      "translation_ru": "У неё две тала́нтливые до́чери.",
+      "voice": "female",
+      "explanation_de": "Vor femininem `дочь` steht **`две`** (nicht `два`), und der unregelmäßige Plural lautet **`до́чери`** (mit Suffix `-ер-`)."
+    },
+    {
+      "id": "ru_l07_e14",
+      "type": "audio_comprehension",
+      "subtype": "transcript",
+      "prompt_de": "Höre den Satz und wähle die korrekte Schreibung.",
+      "audio_text_ru": "На столе́ лежа́т карандаши́ и ру́чки.",
+      "voice": "male",
+      "options": [
+        "На столе́ лежа́т карандашы́ и ру́чкы.",
+        "На столе́ лежа́т карандаши́ и ру́чки.",
+        "На столе́ лежа́т карандаши́ и ру́чьки.",
+        "На столе́ лежя́т карандаши́ и ру́чки."
+      ],
+      "correct_index": 1,
+      "explanation_de": "Gleich beide Regeln wirken hier zusammen: 7-Buchstaben-Regel (`карандаши́`, `ру́чки`) und 8-Buchstaben-Regel (`лежа́т`, nie `*лежя́т`)."
+    },
+    {
+      "id": "ru_l07_e15",
+      "type": "reading_comprehension",
+      "prompt_de": "Lies den Dialogausschnitt und beantworte die Frage.",
+      "passage_ru": "— Извини́те, а где вы́ход к поезда́м?\n— Пря́мо, пото́м напра́во. Там вися́т табли́чки и пра́вила для пассажи́ров.\n— Спаси́бо большо́е!\n— Пожа́луйста! Прия́тного пути́!",
+      "question_de": "Welcher unregelmäßige Plural kommt im Dialog vor?",
+      "options": [
+        "пра́вила",
+        "поезда́",
+        "табли́чки",
+        "пассажи́ров"
+      ],
+      "correct_index": 1,
+      "explanation_de": "`по́езд` bildet den unregelmäßigen Plural **`поезда́`** (mit betontem `-а́`). `пра́вила` und `табли́чки` sind regelmäßige Plurale."
+    }
+  ]
+}
